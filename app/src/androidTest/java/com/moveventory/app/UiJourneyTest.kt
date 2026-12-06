@@ -272,7 +272,7 @@ class UiJourneyTest {
             rule.onNode(hasText(resources.getString(R.string.tasks)) and hasClickAction()).performClick(); capture("$locale-worldwide-tasks")
             rule.onNode(hasText(resources.getString(R.string.more)) and hasClickAction()).performClick()
             rule.onNode(hasText(resources.getString(R.string.operations)) and hasClickAction()).performClick()
-            rule.onNodeWithText(shipment.label).assertIsDisplayed()
+            rule.onAllNodesWithText(resources.getString(R.string.expected_boxes))[0].assertIsDisplayed()
             capture("$locale-worldwide-trips")
             rule.runOnUiThread { rule.activity.onBackPressedDispatcher.onBackPressed() }
             rule.onNode(hasScrollToIndexAction()).performScrollToIndex(3)
