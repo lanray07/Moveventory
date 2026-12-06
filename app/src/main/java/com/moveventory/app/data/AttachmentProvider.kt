@@ -36,6 +36,8 @@ class AttachmentProvider:ContentProvider() {
     override fun update(uri:Uri,values:ContentValues?,selection:String?,selectionArgs:Array<out String>?):Int=throw UnsupportedOperationException()
     companion object {
         private val grants=ConcurrentHashMap<String,Pair<String,Long>>()
+        fun revoke(id:String) { grants.entries.removeIf { it.value.first==id } }
+        fun revokeAll() { grants.clear() }
         fun uri(context:Context,id:String):Uri {
             grants.entries.removeIf { it.value.second<System.currentTimeMillis() }
             val token=BoxQr.newId(); grants[token]=id to System.currentTimeMillis()+300000

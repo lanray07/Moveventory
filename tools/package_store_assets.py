@@ -7,7 +7,7 @@ from localization import ROOT,TARGETS
 
 out=ROOT/'deliverables/store-assets'
 source=ROOT/'deliverables/validation/fire/screenshots'
-scenes=['dashboard','finder','contents','label-preview','rooms','tasks','trips','budget']
+scenes=['dashboard','finder','contents','label-preview','rooms','tasks','trips','budget','quotes']
 manifest=[]
 with zipfile.ZipFile(out/'Moveventory-Fire-listing-drafts.zip','w',zipfile.ZIP_DEFLATED) as archive:
     for locale in TARGETS:
@@ -36,5 +36,6 @@ with zipfile.ZipFile(out/'Moveventory-Fire-listing-drafts.zip','w',zipfile.ZIP_D
             with Image.open(path) as image: assert image.size==(size,size)
             archive.write(path,'icons/'+path.name)
     archive.writestr('REVIEW_REQUIRED.txt','Draft native Fire screenshots and machine-drafted listing copy. Not approved for submission. Native-language, privacy, commercial, functionality and account-specific checks remain required. Headlines are recommendations, not painted over screenshots.\n')
+    archive.writestr('MANIFEST.json',json.dumps(manifest,ensure_ascii=False,indent=2)+'\n')
 (out/'screenshots'/'FIRE_CANDIDATE_MANIFEST.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2),encoding='utf-8')
 print(f'Packaged {len(manifest)} real Fire screenshots, 22 candidate listings and two icon sizes. Review required.')

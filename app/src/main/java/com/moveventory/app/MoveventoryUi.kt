@@ -1,6 +1,5 @@
 @file:OptIn(androidx.compose.material3.ExperimentalMaterial3Api::class, androidx.compose.foundation.layout.ExperimentalLayoutApi::class)
 package com.moveventory.app
-
 import android.content.res.Configuration
 import androidx.annotation.StringRes
 import androidx.activity.compose.BackHandler
@@ -41,7 +40,6 @@ import java.text.NumberFormat
 import java.time.LocalDate
 import java.time.temporal.ChronoUnit
 import java.util.Locale
-
 val Slate = Color(0xFF17384A)
 val Teal = Color(0xFF217565)
 val Sand = Color(0xFFF0E1CB)
@@ -51,11 +49,14 @@ val Ivory = Color(0xFFFAF8F3)
     LocalConfiguration.current
     return if(args.isEmpty()) LocalContext.current.getString(id) else LocalContext.current.getString(id, *args)
 }
+
 @Composable fun appLocale(): Locale = LocalConfiguration.current.locales[0]
+
 @Composable fun countText(id: Int, count: Int): String {
     LocalConfiguration.current
     return LocalContext.current.resources.getQuantityString(id, count, count)
 }
+
 @Composable fun statusText(status: String): String {
     val id = when(status) {
         "PLANNED" -> R.string.status_PLANNED; "PACKING" -> R.string.status_PACKING; "PACKED" -> R.string.status_PACKED
@@ -127,7 +128,7 @@ val Ivory = Color(0xFFFAF8F3)
                 }
                 if (busy) LinearProgressIndicator(Modifier.fillMaxWidth())
                 Box(Modifier.weight(1f).fillMaxWidth()) {
-                    if (project == null) Welcome { createProject = true }
+                    if (project == null) Welcome(vm,activity) { createProject = true }
                     else if (labels) LabelStudio(data, project!!, { labels = false }, activity, boxId)
                     else if (boxId != null && data.boxes.any { it.id == boxId }) BoxDetail(data.boxes.first { it.id == boxId }, data, vm, activity,
                         onBack = { vm.openedBox.value = null }, onLabels = { labels = true })
@@ -161,11 +162,27 @@ val Ivory = Color(0xFFFAF8F3)
         confirmButton = { TextButton({ activity.cancelVoice() }) { Text(tr(R.string.stop)) } })
     if(activity.voiceUnavailable) Notice(tr(R.string.voice), tr(R.string.voice_unavailable)) { activity.voiceUnavailable = false; openFinder() }
     activity.transcript?.let { value ->
-        var edited by remember(value) { mutableStateOf(value) }
-        FormDialog(tr(R.string.transcript), { activity.transcript = null }, { vm.query.value = edited; activity.transcript = null; openFinder() }, tr(R.string.search_button)) {
-            Field(tr(R.string.finder), edited, { edited = it })
+        var edited by remember(value) { mutableStateOf(value) }; var action by remember(value) { mutableStateOf("SEARCH") }
+        val boxes=data.boxes.filter { it.projectId==project?.id && it.status!="ARCHIVED" }
+        var target by remember(value) { mutableStateOf(boxId ?: boxes.firstOrNull()?.id.orEmpty()) }; var quantity by remember(value) { mutableStateOf("1") }; var status by remember(value) { mutableStateOf("PACKING") }
+        val box=boxes.find { it.id==target }
+        val valid=edited.isNotBlank() && (action=="SEARCH" || (box!=null && (action!="ADD" || (edited.length<=160 && quantity.toIntOrNull() in 1..1000000)) && (action!="STATUS" || MovementPolicy.allowed(box.status,status,false))))
+        FormDialog(tr(R.string.transcript), { activity.transcript = null }, {
+            when(action) {
+                "ADD"->vm.run { vm.repository.saveItem(Item(boxId=requireNotNull(box).id,name=edited.trim(),quantity=quantity.toInt())) }
+                "STATUS"->vm.run { vm.repository.saveBox(requireNotNull(box).copy(status=status)) }
+                else->{ vm.query.value=edited.take(160); openFinder() }
+            }; activity.transcript=null
+        },tr(if(action=="SEARCH") R.string.search_button else R.string.save),valid=valid) {
+            Text(tr(R.string.voice_action_note)); Choice(tr(R.string.voice_action),action,listOf("SEARCH" to tr(R.string.search_button),"ADD" to tr(R.string.new_item),"STATUS" to tr(R.string.status_change))) { action=it }
+            Field(tr(if(action=="ADD") R.string.item_name else R.string.transcript), edited, { edited = it })
+            if(action!="SEARCH") Choice(tr(R.string.boxes),target,boxes.map { it.id to "${it.code} · ${it.name}" }) { target=it }
+            if(action=="ADD") Field(tr(R.string.quantity),quantity,{ quantity=it },true)
+            if(action=="STATUS") { Text(tr(R.string.confirm_status)); Choice(tr(R.string.status),status,BoxStatus.entries.map { it.name to statusText(it.name) }) { status=it } }
         }
     }
+    PhotoEditor(activity)
+    activity.tripScanReview?.let { (trip,id,delivery)->data.boxes.find { it.id==id }?.let { b->Confirm(b.code,tr(if(delivery) R.string.confirm_delivery else R.string.confirm_load),{ activity.tripScanReview=null }) { vm.run { vm.repository.recordShipment(trip,id,delivery) }; activity.tripScanReview=null } } }
     activity.restorePreview?.let { preview -> Confirm(tr(R.string.restore_confirm), tr(R.string.restore_detail, preview.projects.size, preview.boxes.size),
         { activity.restorePreview = null }) { vm.run { vm.repository.restore(preview); vm.selectedProject.value = ""; vm.openedBox.value = null }; activity.restorePreview = null } }
 }
@@ -183,25 +200,36 @@ val Ivory = Color(0xFFFAF8F3)
         }
     }
 }
-@Composable private fun Welcome(create: () -> Unit) {
+
+@Composable private fun Welcome(vm:AppViewModel,activity:MainActivity,create: () -> Unit) {
+    var step by rememberSaveable { mutableIntStateOf(0) }; val settings by vm.settings.collectAsStateWithLifecycle()
     Column(Modifier.fillMaxSize().padding(32.dp).verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.Center) {
-        Image(painterResource(R.drawable.onboarding_packing), null, Modifier.fillMaxWidth().heightIn(max = 260.dp))
-        Spacer(Modifier.height(24.dp)); Text(tr(R.string.welcome), style = MaterialTheme.typography.displaySmall, fontFamily = FontFamily.Serif)
-        Text(tr(R.string.welcome_body), Modifier.padding(vertical = 20.dp), style = MaterialTheme.typography.bodyLarge)
-        Button(create, Modifier.heightIn(min = 52.dp)) { Icon(Icons.Outlined.Add, null); Spacer(Modifier.width(8.dp)); Text(tr(R.string.new_project)) }
+        Image(painterResource(R.drawable.onboarding_packing), null, Modifier.fillMaxWidth().heightIn(max = 220.dp))
+        Spacer(Modifier.height(24.dp)); Text(tr(when(step) { 0->R.string.welcome; 1->R.string.onboarding_labels; else->R.string.onboarding_preferences }), style = MaterialTheme.typography.headlineLarge, fontFamily = FontFamily.Serif)
+        Text(tr(when(step) { 0->R.string.welcome_body; 1->R.string.onboarding_privacy; else->R.string.onboarding_voice }),Modifier.padding(vertical=20.dp))
+        if(step==2) {
+            Choice(tr(R.string.language),settings.locale,listOf("" to tr(R.string.system_language))+supportedLocales.map { it to java.util.Locale.forLanguageTag(it).getDisplayName(java.util.Locale.forLanguageTag(it)) }) { vm.setting("locale",it) }
+            Toggle(tr(R.string.dark_mode),settings.dark,{ vm.setting("dark",it) }); Toggle(tr(R.string.speak_enabled),settings.spoken,{ vm.setting("spoken",it) })
+        }
+        Button({ if(step<2) step++ else create() },Modifier.heightIn(min=52.dp)) { Text(tr(if(step==2) R.string.new_project else R.string.next_step)) }
+        if(step>0) TextButton({ step-- }) { Text(tr(R.string.back)) }
     }
 }
+
 @Composable fun PageTitle(title: String, subtitle: String = "") {
     Text(title, style = MaterialTheme.typography.headlineMedium, fontFamily = FontFamily.Serif, fontWeight = FontWeight.Medium)
     if (subtitle.isNotBlank()) Text(subtitle, Modifier.padding(top = 6.dp, bottom = 12.dp), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
 }
+
 @Composable fun Panel(modifier: Modifier = Modifier, content: @Composable ColumnScope.() -> Unit) {
     Surface(modifier.fillMaxWidth(), shape = RoundedCornerShape(20.dp), color = MaterialTheme.colorScheme.surface, tonalElevation = 1.dp) {
         Column(Modifier.padding(20.dp), verticalArrangement = Arrangement.spacedBy(10.dp), content = content)
     }
 }
+
 @Composable private fun Dashboard(data: Snapshot, project: Project, finder: () -> Unit, newBox: () -> Unit, labels: () -> Unit, tasks: () -> Unit, vm: AppViewModel) {
     val boxes = data.boxes.filter { it.projectId == project.id && it.status != "ARCHIVED" }
+    val first=boxes.filter { b->b.openFirst || data.planning.boxPlans.any { it.boxId==b.id && it.priority in listOf("OPEN_FIRST","ESSENTIAL","SAME_DAY") } }
     val packed = boxes.count { it.status in packedStatuses }
     val taskList = data.tasks.filter { it.projectId == project.id }
     LazyColumn(Modifier.fillMaxSize(), contentPadding = PaddingValues(22.dp), verticalArrangement = Arrangement.spacedBy(18.dp)) {
@@ -234,8 +262,8 @@ val Ivory = Color(0xFFFAF8F3)
         } }
         item { Panel {
             Text(tr(R.string.open_first), style = MaterialTheme.typography.titleLarge)
-            boxes.filter { it.openFirst }.take(4).forEach { b -> TextButton({ vm.openedBox.value = b.id }) { Text("${b.code} · ${b.name}") } }
-            if(boxes.none { it.openFirst }) Text(tr(R.string.no_matches), color = MaterialTheme.colorScheme.onSurfaceVariant)
+            first.take(4).forEach { b -> TextButton({ vm.openedBox.value = b.id }) { Text("${b.code} · ${b.name}") } }
+            if(first.isEmpty()) Text(tr(R.string.no_matches), color = MaterialTheme.colorScheme.onSurfaceVariant)
         } }
         item { Panel {
             Row(verticalAlignment = Alignment.CenterVertically) { Text(tr(R.string.next_tasks), Modifier.weight(1f), style = MaterialTheme.typography.titleLarge); TextButton(tasks) { Text(tr(R.string.tasks)) } }
@@ -293,6 +321,7 @@ val Ivory = Color(0xFFFAF8F3)
         }
     }
 }
+
 @Composable fun BoxCard(box: Box, items: List<Item>, click: () -> Unit) {
     val numbers=NumberFormat.getIntegerInstance(appLocale())
     Surface(onClick = click, shape = RoundedCornerShape(18.dp), color = MaterialTheme.colorScheme.surface, tonalElevation = 1.dp) {
@@ -319,6 +348,7 @@ val Ivory = Color(0xFFFAF8F3)
     var edit by remember { mutableStateOf(false) }; var newItem by remember { mutableStateOf(false) }; var editingItem by remember { mutableStateOf<Item?>(null) }
     var transferItem by remember { mutableStateOf<Item?>(null) }; var deleteItem by remember { mutableStateOf<Item?>(null) }
     var changeStatus by remember { mutableStateOf(false) }; var delete by remember { mutableStateOf(false) }
+    var plan by remember { mutableStateOf<Any?>(null) }; var merge by remember { mutableStateOf<Item?>(null) }; var unbox by remember { mutableStateOf<Item?>(null) }; var unpackAll by remember { mutableStateOf(false) }
     var unpack by remember { mutableStateOf<Item?>(null) }; var storage by remember { mutableStateOf(false) }; var attachment by remember { mutableStateOf<Attachment?>(null) }
     val contents = data.items.filter { it.boxId == box.id }; val settings by vm.settings.collectAsStateWithLifecycle()
     val privateCopy = labelCopy(); val preview = remember(box, privateCopy) { LabelRenderer.labelBitmap(LabelRecord(box), LabelLayout(), LabelOptions(), privateCopy, 100) }
@@ -328,13 +358,21 @@ val Ivory = Color(0xFFFAF8F3)
         item { PageTitle(box.name, box.code) }
         item { Panel {
             Text(statusText(box.status), style = MaterialTheme.typography.titleLarge)
+            data.planning.boxPlans.find { it.boxId==box.id }?.let { plan->
+                Text(optionLabel(plan.priority))
+                if(plan.size.isNotBlank()) Text(plan.size)
+                if(listOf(plan.length,plan.width,plan.height).any { it.isNotBlank() }) Text(listOf(plan.length,plan.width,plan.height).map { NumberInput.display(it,appLocale()) }.joinToString(" × ")+" "+optionLabel(plan.lengthUnit))
+                if(plan.weight.isNotBlank()) Text(NumberInput.display(plan.weight,appLocale())+" "+optionLabel(plan.weightUnit))
+                if(plan.packingDate.isNotBlank()) Text(plan.packingDate)
+                data.operations.members.find { it.id==plan.memberId }?.let { Text(it.name) }
+            }
             Text("${tr(R.string.destination)}: ${box.destination.ifBlank { tr(R.string.room_unknown) }}")
             Text("${tr(R.string.last_location)}: ${box.location.ifBlank { tr(R.string.recorded_location_unknown) }}")
             Text(tr(R.string.offline_search_note), style = MaterialTheme.typography.bodySmall)
             FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 Button({ changeStatus = true }) { Text(tr(R.string.status_change)) }
                 OutlinedButton(onLabels) { Icon(Icons.Outlined.Print, null); Text(tr(R.string.labels)) }
-                OutlinedButton({ storage=true }) { Text(tr(R.string.store_box)) }
+                OutlinedButton({ storage=true }) { Text(tr(R.string.store_box)) }; OutlinedButton({ plan=data.planning.boxPlans.find { it.boxId==box.id } ?: BoxPlan(box.id) }) { Text(tr(R.string.edit_details)) }; OutlinedButton({ unpackAll=true }) { Text(tr(R.string.unpack_box)) }
             }
             if(settings.spoken) { val spokenText = "${box.code}. ${box.name}. ${statusText(box.status)}. ${box.location}. " + contents.joinToString { "${it.quantity} ${it.name}" }
                 TextButton({ activity.speak(spokenText) }) { Icon(Icons.AutoMirrored.Outlined.VolumeUp, null); Text(tr(R.string.read_aloud)) }
@@ -354,6 +392,9 @@ val Ivory = Color(0xFFFAF8F3)
                 }
                 val unpacked=data.operations.itemOptions.find { it.itemId==item.id }?.unpacked ?: 0
                 TextButton({ unpack=item }) { Text("${tr(R.string.unpacked_quantity)}: $unpacked / ${item.quantity}") }
+                data.planning.itemPlans.find { it.itemId==item.id && it.unit.isNotBlank() }?.let { Text(it.unit) }
+                data.planning.attachmentPlans.filter { it.itemId==item.id }.forEach { link->data.operations.attachments.find { it.id==link.attachmentId }?.let { a->TextButton({ attachment=a }) { Text(a.name) } } }
+                FlowRow { TextButton({ plan=data.planning.itemPlans.find { it.itemId==item.id } ?: ItemPlan(item.id) }) { Text(tr(R.string.plan_unit)) }; TextButton({ merge=item }) { Text(tr(R.string.merge_items)) }; TextButton({ unbox=item }) { Text(tr(R.string.unbox_item)) } }
                 HorizontalDivider()
             }
             OutlinedButton({ newItem = true }) { Text(tr(R.string.new_item)) }
@@ -364,7 +405,7 @@ val Ivory = Color(0xFFFAF8F3)
         } }
         item { Panel { Text(tr(R.string.attachments),style=MaterialTheme.typography.titleLarge); Text(tr(R.string.attachment_note))
             data.operations.attachments.filter { it.boxId==box.id }.forEach { a->TextButton({ attachment=a }) { Text(a.name) } }
-            OutlinedButton({ activity.importAttachment(box.projectId,box.id) }) { Text(tr(R.string.add_attachment)) }
+            OutlinedButton({ activity.importAttachment(box.projectId,box.id) }) { Text(tr(R.string.add_attachment)) }; OutlinedButton({ activity.takePhoto(box.projectId,box.id) }) { Text(tr(R.string.camera_photo)) }; OutlinedButton({ activity.importPhoto(box.projectId,box.id) }) { Text(tr(R.string.gallery_photo)) }
         } }
         item { Panel { Text(tr(R.string.history), style = MaterialTheme.typography.titleLarge)
             val events = data.movements.filter { it.boxId == box.id }
@@ -373,9 +414,16 @@ val Ivory = Color(0xFFFAF8F3)
             data.transfers.filter { it.fromBoxId == box.id || it.toBoxId == box.id }.take(20).forEach { t ->
                 Text("${t.quantity} × ${t.itemName} · ${data.boxes.find { it.id == t.fromBoxId }?.code ?: "—"} → ${data.boxes.find { it.id == t.toBoxId }?.code ?: "—"}") }
         } }
-        item { FlowRow { TextButton({ vm.run { vm.repository.createBox(box.projectId, box.name, box.code.substringBefore('-'), box.sourceRoom, box.destination, box.fragile, box.heavy, box.openFirst) } }) { Text(tr(R.string.copy_structure)) }
+        item { FlowRow { TextButton({ vm.run { vm.repository.duplicateBox(box.id) } }) { Text(tr(R.string.copy_structure)) }
             TextButton({ delete = true }) { Text(tr(R.string.delete), color = MaterialTheme.colorScheme.error) } } }
     }
+    plan?.let { value->PlanEditor(value,data,data.projects.first { it.id==box.projectId },vm) { plan=null } }
+    if(unpackAll) Confirm(tr(R.string.unpack_box),tr(R.string.unpack_box_note),{ unpackAll=false }) { vm.run { vm.repository.markBoxUnpacked(box.id) }; unpackAll=false }
+    merge?.let { source->
+        var target by remember(source.id) { mutableStateOf("") }; val candidates=contents.filter { compatibleItems(data,source,it) }
+        FormDialog(tr(R.string.merge_items),{ merge=null },{ vm.run { vm.repository.mergeItems(source.id,target) }; merge=null },valid=candidates.any { it.id==target }) { Text(tr(R.string.merge_note)); if(candidates.isEmpty()) Text(tr(R.string.empty_merge)) else Choice(tr(R.string.contents),target,candidates.map { it.id to "${it.name} · ${it.quantity}" }) { target=it } }
+    }
+    unbox?.let { item->var quantity by remember(item.id) { mutableStateOf(item.quantity.toString()) }; FormDialog(tr(R.string.unbox_item),{ unbox=null },{ vm.run { vm.repository.unboxItem(item.id,quantity.toInt()) }; unbox=null },valid=quantity.toIntOrNull() in 1..item.quantity) { Text(tr(R.string.unbox_note)); Text(tr(R.string.unbox_metadata_note)); Field(tr(R.string.quantity),quantity,{ quantity=it },true) } }
     if(edit) BoxForm(box, { edit = false }) { name, _, source, destination, fragile, heavy, first, notes ->
         vm.run { vm.repository.saveBox(box.copy(name = name, sourceRoom = source, destination = destination, fragile = fragile, heavy = heavy, openFirst = first, notes = notes)) }; edit = false
     }
@@ -418,28 +466,39 @@ val Ivory = Color(0xFFFAF8F3)
         DropdownMenu(expanded, { expanded = false }, Modifier.heightIn(max = 340.dp)) { values.forEach { (key,text) -> DropdownMenuItem(text = { Text(text) }, onClick = { onSelect(key); expanded = false }) } }
     }
 }
+
 @Composable fun Field(label: String, value: String, change: (String) -> Unit, numeric: Boolean = false, password: Boolean = false) {
     val locale=appLocale()
-    OutlinedTextField(if(numeric) NumberInput.display(value,locale) else value, { change((if(numeric) NumberInput.canonical(it,locale) else it).take(500)) }, Modifier.fillMaxWidth(), label = { Text(label) }, singleLine = true,
+    val dateOrTime=!password && (label.contains("YYYY-MM-DD") || label.contains("HH:mm"))
+    OutlinedTextField(if(numeric || dateOrTime) NumberInput.display(value,locale) else value, { change((if(numeric) NumberInput.canonical(it,locale) else if(dateOrTime) NumberInput.asciiDigits(it) else it).take(500)) }, Modifier.fillMaxWidth(), label = { Text(label) }, singleLine = true,
         keyboardOptions = KeyboardOptions(keyboardType = if(password) KeyboardType.Password else if(numeric) KeyboardType.Decimal else KeyboardType.Text),
         visualTransformation = if(password) PasswordVisualTransformation() else VisualTransformation.None)
 }
+
 @Composable fun Toggle(label: String, value: Boolean, change: (Boolean) -> Unit) {
     Row(Modifier.fillMaxWidth().toggleable(value, onValueChange = change).heightIn(min = 52.dp), verticalAlignment = Alignment.CenterVertically) {
         Text(label, Modifier.weight(1f)); Switch(value, null)
     }
 }
+
 @Composable fun FormDialog(title: String, dismiss: () -> Unit, save: () -> Unit, button: String = tr(R.string.save), valid: Boolean = true, content: @Composable ColumnScope.() -> Unit) {
+    var submitted by remember { mutableStateOf(false) }
+    LaunchedEffect(submitted) { if(submitted) { kotlinx.coroutines.delay(500); submitted=false } }
     Dialog(dismiss, DialogProperties(usePlatformDefaultWidth = false)) {
         Surface(Modifier.widthIn(max = 560.dp).fillMaxWidth(.94f).fillMaxHeight(.90f), shape = RoundedCornerShape(24.dp)) {
             Column(Modifier.padding(22.dp)) {
                 Text(title, style = MaterialTheme.typography.headlineSmall)
                 Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(vertical = 16.dp), verticalArrangement = Arrangement.spacedBy(12.dp), content = content)
-                Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.End) { TextButton(dismiss) { Text(tr(R.string.cancel)) }; Button(save, enabled = valid) { Text(button) } }
+                Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.End) { TextButton(dismiss) { Text(tr(R.string.cancel)) }; Button({ if(!submitted) { submitted=true; save() } }, enabled = valid && !submitted) { Text(button) } }
             }
         }
     }
 }
+
 @Composable fun Notice(title: String, message: String, dismiss: () -> Unit) = AlertDialog(onDismissRequest = dismiss, title = { Text(title) }, text = { Text(message) }, confirmButton = { TextButton(dismiss) { Text(tr(R.string.close)) } })
-@Composable fun Confirm(title: String, message: String, dismiss: () -> Unit, proceed: () -> Unit) = AlertDialog(onDismissRequest = dismiss,
-    title = { Text(title) }, text = { Text(message) }, dismissButton = { TextButton(dismiss) { Text(tr(R.string.cancel)) } }, confirmButton = { Button(proceed) { Text(tr(R.string.proceed)) } })
+
+@Composable fun Confirm(title: String, message: String, dismiss: () -> Unit, proceed: () -> Unit) {
+    var submitted by remember { mutableStateOf(false) }
+    LaunchedEffect(submitted) { if(submitted) { kotlinx.coroutines.delay(500); submitted=false } }
+    AlertDialog(onDismissRequest = dismiss,title = { Text(title) }, text = { Text(message) }, dismissButton = { TextButton(dismiss) { Text(tr(R.string.cancel)) } }, confirmButton = { Button({ if(!submitted) { submitted=true; proceed() } },enabled=!submitted) { Text(tr(R.string.proceed)) } })
+}

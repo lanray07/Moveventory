@@ -20,6 +20,7 @@ source={
  'headline_6':'Keep moving tasks together',
  'headline_7':'Check each box as it arrives',
  'headline_8':'Record costs and compare quotes',
+ 'headline_9':'Compare recorded quotations',
  'intent_1':'moving box inventory','intent_2':'packing tracker','intent_3':'find box contents','intent_4':'moving checklist','intent_5':'printable QR box labels'
 }
 cache={}
@@ -41,8 +42,17 @@ for locale in TARGETS:
         if locale=='zh-Hant':
             from opencc import OpenCC
             convert=OpenCC('s2t').convert; values={key:convert(value) for key,value in values.items()}
+    editorial=json.loads((ROOT/'tools/store-editorial.json').read_text(encoding='utf-8'))
+    values.update(editorial.get(locale,{}))
     payload={'locale':locale,'status':'DRAFT_NOT_APPROVED','human_reviewed':False,
         'validation':'Functional copy only. Native-language review, commercial approval and current account-specific metadata requirements remain outstanding. Search intents are hypotheses, not measured keyword volumes.',
         'fields':values}
     (folder/(locale+'-draft.json')).write_text(json.dumps(payload,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     print(locale+': candidate metadata draft',flush=True)
+
+# Keep native screenshot captions synchronized with the exact listing drafts.
+headlines={}
+for locale in TARGETS:
+    fields=json.loads((folder/(locale+'-draft.json')).read_text(encoding='utf-8'))['fields']
+    headlines[locale]=[fields['headline_'+str(index)] for index in range(1,10)]
+(ROOT/'app/src/androidTest/assets/store-headlines.json').write_text(json.dumps(headlines,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')

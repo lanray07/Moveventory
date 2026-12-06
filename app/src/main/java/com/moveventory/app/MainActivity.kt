@@ -33,6 +33,8 @@ class MainActivity : ComponentActivity() {
     private var pendingExport: ExportRequest? = null
     private var attachmentProject:String?=null
     private var attachmentBox:String?=null
+    private var replacingAttachment:String?=null
+    private var exportingAttachment:String?=null
     private var csvProject:String?=null
     private var pendingReport:MovingReport?=null
     private var password: CharArray? = null
@@ -69,16 +71,80 @@ class MainActivity : ComponentActivity() {
     }
 
     private val attachmentImport=registerForActivityResult(ActivityResultContracts.OpenDocument()) { uri->
-        val project=attachmentProject; val box=attachmentBox; attachmentProject=null; attachmentBox=null
+        val project=attachmentProject; val box=attachmentBox; val replacement=replacingAttachment; attachmentProject=null; attachmentBox=null; replacingAttachment=null
         if(uri!=null && project!=null) model.run {
             val mime=contentResolver.getType(uri) ?: throw IllegalArgumentException()
             val bytes=requireNotNull(contentResolver.openInputStream(uri)).use { it.readBytesLimited(AttachmentCipher.MAX_FILE_BYTES) }
             try {
                 require(AttachmentFiles.matches(bytes,mime))
                 val name=contentResolver.query(uri,arrayOf(android.provider.OpenableColumns.DISPLAY_NAME),null,null,null)?.use { c->if(c.moveToFirst()) c.getString(0) else null }?.take(160) ?: "attachment"
-                model.repository.addAttachment(project,box,name,mime,bytes)
+                if(replacement==null) model.repository.addAttachment(project,box,name,mime,bytes) else model.repository.replaceAttachment(replacement,name,mime,bytes)
             } finally { bytes.fill(0) }
         }
+    }
+    private var photoProject:String?=null
+    private var photoBox:String?=null
+    private var captureFile:java.io.File?=null
+    var photo by mutableStateOf<android.graphics.Bitmap?>(null)
+        private set
+    private val cameraPermission=registerForActivityResult(ActivityResultContracts.RequestPermission()) { granted->if(granted) launchPhoto() else model.error.value=true }
+    private val cameraCapture=registerForActivityResult(ActivityResultContracts.TakePicture()) { captured->
+        val file=captureFile; captureFile=null
+        if(captured && file!=null) model.run { try { val bitmap=PhotoTools.decode(file); kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.Main) { photo=bitmap } } finally { file.delete() } }
+        else file?.delete()
+    }
+    private val photoImport=registerForActivityResult(ActivityResultContracts.OpenDocument()) { uri->
+        if(uri!=null) model.run {
+            val file=java.io.File.createTempFile("import-",".image",java.io.File(cacheDir,"condition-capture").apply { mkdirs() })
+            try {
+                val bytes=requireNotNull(contentResolver.openInputStream(uri)).use { it.readBytesLimited(32*1024*1024) }
+                try { file.writeBytes(bytes) } finally { bytes.fill(0) }
+                val bitmap=PhotoTools.decode(file); kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.Main) { photo=bitmap }
+            } finally { file.delete() }
+        }
+    }
+    fun importPhoto(projectId:String,boxId:String?=null) {
+        photoProject=projectId; photoBox=boxId
+        try { photoImport.launch(arrayOf("image/jpeg","image/png","image/webp")) } catch(_:Exception) { model.error.value=true }
+    }
+    fun takePhoto(projectId:String,boxId:String?=null) {
+        photoProject=projectId; photoBox=boxId
+        if(!packageManager.hasSystemFeature(PackageManager.FEATURE_CAMERA_ANY)) { model.error.value=true; return }
+        if(checkSelfPermission(Manifest.permission.CAMERA)==PackageManager.PERMISSION_GRANTED) launchPhoto() else cameraPermission.launch(Manifest.permission.CAMERA)
+    }
+    private fun launchPhoto() {
+        try {
+            val folder=java.io.File(cacheDir,"condition-capture").apply { mkdirs() }
+            captureFile?.delete(); val file=java.io.File.createTempFile("photo-",".jpg",folder); captureFile=file
+            cameraCapture.launch(androidx.core.content.FileProvider.getUriForFile(this,packageName+".capture",file))
+        } catch(_:Exception) { captureFile?.delete(); captureFile=null; model.error.value=true }
+    }
+    fun transformPhoto(crop:Boolean) {
+        val old=photo ?: return
+        try { val next=if(crop) PhotoTools.crop(old) else PhotoTools.rotate(old); photo=next } catch(_:Exception) { model.error.value=true }
+    }
+    fun discardPhoto() { photo=null }
+    fun retakePhoto() { discardPhoto(); launchPhoto() }
+    fun savePhoto(name:String,condition:String) {
+        val bitmap=photo ?: return; val project=photoProject ?: return; val box=photoBox
+        // Copy before releasing the UI preview; saving/encryption runs off the main thread.
+        val copy=bitmap.copy(android.graphics.Bitmap.Config.ARGB_8888,false); discardPhoto()
+        model.run { try {
+            val bytes=PhotoTools.jpeg(copy)
+            try { val saved=model.repository.addAttachment(project,box,name,"image/jpeg",bytes); model.repository.savePlan(AttachmentPlan(saved.id,category="PHOTO",condition=condition)) } finally { bytes.fill(0) }
+        } finally { copy.recycle() } }
+    }
+    private val documentExport=registerForActivityResult(ActivityResultContracts.CreateDocument("application/octet-stream")) { uri->
+        val attachment=exportingAttachment; exportingAttachment=null
+        if(uri!=null && attachment!=null) model.run {
+            val current=requireNotNull(model.repository.snapshot().operations.attachments.find { it.id==attachment })
+            val bytes=requireNotNull(model.repository.attachmentCipher).decrypt(current.payload)
+            try { requireNotNull(contentResolver.openOutputStream(uri)).use { it.write(bytes) } } finally { bytes.fill(0) }
+        }
+    }
+    fun exportAttachment(attachment:Attachment) {
+        exportingAttachment=attachment.id
+        try { documentExport.launch(attachment.name) } catch(_:Exception) { exportingAttachment=null; model.error.value=true }
     }
     private val csvExport=registerForActivityResult(ActivityResultContracts.CreateDocument("text/csv")) { uri->
         val project=csvProject; csvProject=null
@@ -104,10 +170,10 @@ class MainActivity : ComponentActivity() {
         }
     }
 
-    fun importAttachment(projectId:String,boxId:String?=null) {
-        attachmentProject=projectId; attachmentBox=boxId
+    fun importAttachment(projectId:String,boxId:String?=null,replaceId:String?=null) {
+        attachmentProject=projectId; attachmentBox=boxId; replacingAttachment=replaceId
         try { attachmentImport.launch(arrayOf("application/pdf","image/jpeg","image/png","image/webp")) }
-        catch (_:Exception) { attachmentProject=null; attachmentBox=null; model.error.value=true }
+        catch (_:Exception) { attachmentProject=null; attachmentBox=null; replacingAttachment=null; model.error.value=true }
     }
     fun openAttachment(attachment:Attachment) {
         try { startActivity(Intent(Intent.ACTION_VIEW).setDataAndType(AttachmentProvider.uri(this,attachment.id),attachment.mime).addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)) }
@@ -118,7 +184,21 @@ class MainActivity : ComponentActivity() {
         try { csvExport.launch("Moveventory-inventory.csv") } catch (_:Exception) { csvProject=null; model.error.value=true }
     }
 
-    private val scanner = registerForActivityResult(ScanContract()) { result -> result.contents?.let { model.resolveScan(it) } }
+    private var tripScanId:String?=null
+    var tripScanReview by mutableStateOf<Triple<String,String,Boolean>?>(null)
+    fun scanTrip(tripId:String) { tripScanId=tripId; scan() }
+    fun reviewTripCode(tripId:String,code:String) { model.run {
+        val s=model.repository.snapshot(); val trip=requireNotNull(s.operations.shipments.find { it.id==tripId })
+        val id=com.moveventory.app.domain.BoxQr.parse(code)
+        val box=s.boxes.find { it.projectId==trip.projectId && (it.id==id || it.code.equals(code.trim(),true)) }
+        val assignment=s.operations.shipmentBoxes.find { it.shipmentId==tripId && it.boxId==box?.id }
+        if(box==null || assignment==null) model.scanIssue.value=true
+        else tripScanReview=Triple(tripId,box.id,assignment.loadedAt!=null)
+    } }
+    private val scanner = registerForActivityResult(ScanContract()) { result ->
+        val trip=tripScanId; tripScanId=null
+        result.contents?.let { if(trip==null) model.resolveScan(it) else reviewTripCode(trip,it) }
+    }
     private val pdfExport = registerForActivityResult(ActivityResultContracts.CreateDocument("application/pdf")) { uri ->
         val request = pendingExport; pendingExport = null
         if (uri != null && request != null) model.run {
@@ -163,17 +243,28 @@ class MainActivity : ComponentActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        exportingAttachment=savedInstanceState?.getString("document-export"); tripScanId=savedInstanceState?.getString("trip-scan"); csvProject=savedInstanceState?.getString("csv-project")
+        photoProject=savedInstanceState?.getString("photo-project"); photoBox=savedInstanceState?.getString("photo-box")
+        captureFile=savedInstanceState?.getString("capture-name")?.takeIf { Regex("photo-[a-zA-Z0-9.-]+\\.jpg").matches(it) }?.let { java.io.File(cacheDir,"condition-capture/"+it) }
+        java.io.File(cacheDir,"condition-capture").listFiles()?.filter { it!=captureFile && it.lastModified()<System.currentTimeMillis()-60*60*1000L }?.forEach { it.delete() }
         lifecycleScope.launch {
             val settings=preferences.data.first()
             lockRequired=settings[androidx.datastore.preferences.core.booleanPreferencesKey("app_lock")]==true
             unlocked=!lockRequired
             settingsLoaded=true
         }
+        attachmentProject=savedInstanceState?.getString("attachment-project"); attachmentBox=savedInstanceState?.getString("attachment-box"); replacingAttachment=savedInstanceState?.getString("attachment-replace")
         tts = TextToSpeech(this) { ttsReady = it == TextToSpeech.SUCCESS }
         setContent { MoveventoryApp(model, this) }
     }
+    override fun onSaveInstanceState(outState:Bundle) {
+        outState.putString("document-export",exportingAttachment); outState.putString("trip-scan",tripScanId); outState.putString("csv-project",csvProject)
+        outState.putString("photo-project",photoProject); outState.putString("photo-box",photoBox); outState.putString("capture-name",captureFile?.name)
+        outState.putString("attachment-project",attachmentProject); outState.putString("attachment-box",attachmentBox); outState.putString("attachment-replace",replacingAttachment)
+        super.onSaveInstanceState(outState)
+    }
     fun scan() {
-        if (!packageManager.hasSystemFeature(PackageManager.FEATURE_CAMERA_ANY)) { model.scanIssue.value = true; return }
+        if (!packageManager.hasSystemFeature(PackageManager.FEATURE_CAMERA_ANY)) { model.scanIssue.value = true; tripScanId=null; return }
         try { scanner.launch(ScanOptions().setDesiredBarcodeFormats(ScanOptions.QR_CODE).setOrientationLocked(false).setBeepEnabled(false)
             .setCaptureActivity(LocalizedCaptureActivity::class.java).setPrompt(localizedText(R.string.scan_prompt))) } catch (_: Exception) { model.scanIssue.value = true }
     }

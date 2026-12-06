@@ -5,11 +5,11 @@ from PIL import Image,ImageOps,ImageDraw,ImageStat
 from localization import TARGETS
 
 parser=argparse.ArgumentParser(); parser.add_argument('folder',type=Path); args=parser.parse_args()
-screens=['dashboard','finder','contents','label-preview','rooms','tasks','trips','budget']
+screens=['dashboard','finder','contents','label-preview','rooms','tasks','trips','budget','quotes']
 out=args.folder/'review'; out.mkdir(parents=True,exist_ok=True)
 report=[]
 for locale in TARGETS:
-    sheet=Image.new('RGB',(1280,480),'#e5e5e5'); draw=ImageDraw.Draw(sheet)
+    sheet=Image.new('RGB',(1280,240*((len(screens)+3)//4)),'#e5e5e5'); draw=ImageDraw.Draw(sheet)
     for index,screen in enumerate(screens):
         file=args.folder/f'{locale}-worldwide-{screen}.png'
         with Image.open(file) as source:

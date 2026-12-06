@@ -5,6 +5,8 @@ import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.material3.*
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.outlined.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.testTag
@@ -38,7 +40,7 @@ import java.math.BigDecimal
         item { TextButton(back) { Text(tr(R.string.back)) }; PageTitle(tr(R.string.operations),tr(R.string.operations_note))
             Choice(tr(R.string.operations),section,sections) { section=it }
             if(section !in listOf("payments","attachments")) Button({ editing=null; add=true }) { Text(tr(R.string.add)) }
-            if(section=="attachments") { Text(tr(R.string.attachment_note)); Button({ activity.importAttachment(project.id) }) { Text(tr(R.string.add_attachment)) } }
+            if(section=="attachments") { Text(tr(R.string.attachment_note)); Button({ activity.importAttachment(project.id) }) { Text(tr(R.string.add_attachment)) }; Button({ activity.takePhoto(project.id) }) { Text(tr(R.string.camera_photo)) }; Button({ activity.importPhoto(project.id) }) { Text(tr(R.string.gallery_photo)) } }
             if(section=="payments") Text(tr(R.string.payment_note))
         }
         if(records.isEmpty()) item { Text(tr(R.string.operations_empty)) }
@@ -53,8 +55,17 @@ import java.math.BigDecimal
                     data.boxes.filter { it.projectId==project.id && it.status=="STORAGE" && it.location==record.label }.forEach { b->TextButton({ vm.openedBox.value=b.id }) { Text("${b.code} · ${b.name}") } }
                 }
                 is PropertyProfile -> { Text(record.label,style=MaterialTheme.typography.titleLarge); Text(record.address) }
-                is HouseholdMember -> Text(record.name,style=MaterialTheme.typography.titleLarge)
-                is RemovalCompany -> { Text(record.name,style=MaterialTheme.typography.titleLarge); Text(listOf(record.contact,record.phone,record.email,record.website,record.notes).filter { it.isNotBlank() }.joinToString("\n")) }
+                is HouseholdMember -> {
+                    val plan=data.planning.memberPlans.find { it.memberId==record.id } ?: MemberPlan(record.id)
+                    Row { Icon(when(plan.avatar) { "STAR"->Icons.Outlined.Star; "HOME"->Icons.Outlined.Home; "LEAF"->Icons.Outlined.Park; else->Icons.Outlined.Person },optionLabel(plan.avatar)); Text(record.name,style=MaterialTheme.typography.titleLarge) }
+                    data.rooms.find { it.id==plan.roomId }?.let { Text(it.name) }; if(plan.notes.isNotBlank()) Text(plan.notes)
+                    data.planning.boxPlans.filter { it.memberId==record.id }.forEach { assigned->data.boxes.find { it.id==assigned.boxId }?.let { Text("${it.code} · ${it.name}") } }
+                    val tasks=data.tasks.filter { task->data.operations.taskOptions.any { it.taskId==task.id && it.memberId==record.id } }; Text(tr(R.string.task_progress,tasks.count { it.done },tasks.size))
+                }
+                is RemovalCompany -> { Text(record.name,style=MaterialTheme.typography.titleLarge); Text(listOf(record.contact,record.phone,record.email,record.website,record.notes).filter { it.isNotBlank() }.joinToString("\n"))
+                    data.planning.companyPlans.find { it.companyId==record.id }?.let { Text(optionLabel(it.booking)); if(it.address.isNotBlank()) Text(it.address); if(it.services.isNotBlank()) Text(it.services) }
+                    data.quotes.filter { q->data.planning.quotePlans.any { it.quoteId==q.id && it.companyId==record.id } }.forEach { Text("${tr(R.string.quotes)}: ${moneyFormat(it.amount,it.currency)} · ${it.services}") }
+                }
                 is LooseItem -> { Text(record.name,style=MaterialTheme.typography.titleLarge); Text("${java.text.NumberFormat.getIntegerInstance(locale).format(record.quantity)} · ${record.destination}"); Text(dispositionText(record.disposition)); Text(record.notes) }
                 is Quote -> { val paid=quotePaid(record,op.payments)
                     Text(record.company,style=MaterialTheme.typography.titleLarge); Text(moneyFormat(record.amount,record.currency))
@@ -77,11 +88,11 @@ import java.math.BigDecimal
     if(add) OperationForm(section,editing,project,vm) { add=false; editing=null }
     deleting?.let { record -> Confirm(tr(R.string.delete),tr(R.string.delete_record),{ deleting=null }) {
         vm.run { vm.repository.database.operations().also { dao-> when(record) {
-            is PropertyProfile->dao.deleteProperty(record); is HouseholdMember->vm.repository.deleteMember(record); is RemovalCompany->dao.deleteCompany(record); is LooseItem->dao.deleteLoose(record); is Attachment->vm.repository.deleteAttachment(record)
+            is PropertyProfile->vm.repository.removeProperty(record); is HouseholdMember->vm.repository.deleteMember(record); is RemovalCompany->vm.repository.removeCompany(record); is LooseItem->dao.deleteLoose(record); is Attachment->vm.repository.deleteAttachment(record)
         } } }; deleting=null
     } }
     open?.let { a->Confirm(tr(R.string.open_attachment),tr(R.string.open_attachment_note),{ open=null }) { activity.openAttachment(a); open=null } }
-    trip?.let { id->data.operations.shipments.find { it.id==id }?.let { ShipmentDialog(data,it,vm) { trip=null } } }
+    trip?.let { id->data.operations.shipments.find { it.id==id }?.let { ShipmentDialog(data,it,vm,activity) { trip=null } } }
     payment?.let { q ->
         var amount by remember(q.id) { mutableStateOf("") }; var refund by remember(q.id) { mutableStateOf(false) }
         val paid=quotePaid(q,op.payments)
@@ -127,12 +138,16 @@ import java.math.BigDecimal
 
 @Composable private fun dispositionText(value:String)=tr(when(value) { "DONATE"->R.string.donate_item; "SELL"->R.string.sell_item; "RECYCLE"->R.string.recycle_item; "KEEP"->R.string.keep_item; else->R.string.move_item })
 
-@Composable private fun ShipmentDialog(data:Snapshot, trip:Shipment, vm:AppViewModel, close:()->Unit) {
+@Composable private fun ShipmentDialog(data:Snapshot, trip:Shipment, vm:AppViewModel, activity:MainActivity, close:()->Unit) {
     var confirmation by remember { mutableStateOf<Pair<Box,Boolean>?>(null) }
     var arrival by remember { mutableStateOf(false) }
     AlertDialog(onDismissRequest=close,title={ Text(trip.label) },confirmButton={ TextButton(close,modifier=Modifier.testTag("trip-close")) { Text(tr(R.string.back)) } },text={
         LazyColumn(verticalArrangement=Arrangement.spacedBy(12.dp)) {
-            item { Text(trip.destination); Text(tr(R.string.assign_boxes)) }
+            item { Text(trip.destination); Text(tr(R.string.assign_boxes)); Text(tr(R.string.trip_scan_note))
+                OutlinedButton({ activity.scanTrip(trip.id) }) { Text(tr(R.string.scan_for_trip)) }
+                var code by remember { mutableStateOf("") }
+                Field(tr(R.string.box_code),code,{ code=it }); TextButton({ activity.reviewTripCode(trip.id,code) },enabled=code.isNotBlank()) { Text(tr(R.string.confirm_scan)) }
+            }
             items(data.boxes.filter { it.projectId==trip.projectId && it.status!="ARCHIVED" },key={ it.id }) { box->
                 val assignment=data.operations.shipmentBoxes.find { it.shipmentId==trip.id && it.boxId==box.id }
                 Column { Row { Checkbox(assignment!=null,{ checked->if(checked) vm.run { vm.repository.assign(trip.id,box.id) } },enabled=assignment==null); Text("${box.code} · ${box.name}") }

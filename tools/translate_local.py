@@ -50,22 +50,25 @@ def drafts(strings,lang):
     return out
 
 def generate_resources():
-    us={key:value.replace('colour','color').replace('Colour','Color').replace('organise','organize').replace('organiser','organizer').replace('centre','center').replace('labelling','labeling').replace('cancelled','canceled') for key,value in SOURCE.items()}
+    write_android('',SOURCE)
+    us={key:value.replace('colour','color').replace('Colour','Color').replace('organis','organiz').replace('centre','center').replace('Centre','Center').replace('labelling','labeling').replace('labelled','labeled').replace('cancelled','canceled') for key,value in SOURCE.items()}
     write_android('b+en+US',us)
     ET.ElementTree(ET.parse(ROOT/'app/src/main/res/values/plurals.xml').getroot()).write(ROOT/'app/src/main/res/values-b+en+US/plurals.xml',encoding='utf-8',xml_declaration=True)
     families={}
     base_written=set()
     base_plural_written=set()
     glossary=json.loads((ROOT/'tools/localization-glossary.json').read_text(encoding='utf-8'))
+    editorial_strings=json.loads((ROOT/'tools/string-editorial.json').read_text(encoding='utf-8'))
     glossary_keys=['dashboard','boxes','rooms','tasks','more','finder','finder_hint','save','cancel']
     for locale in TARGETS:
         if locale.startswith('en'): continue
         lang=locale.split('-')[0]
         if lang not in families:
-            existing=manual.get(lang,{})
+            existing=manual.get(lang,{}) | editorial_strings.get(lang,{})
             families[lang]=existing|drafts({k:v for k,v in SOURCE.items() if k not in existing},lang)
             print(lang+': '+str(len(families[lang]))+' string drafts',flush=True)
         translated=families[lang].copy()
+        translated.update(editorial_strings.get(locale,{}))
         if lang in glossary: translated.update(zip(glossary_keys,glossary[lang]))
         translated['app_name']=SOURCE['app_name']
         if locale=='pt-PT': translated.update({'dashboard':'A sua mudança','rooms':'Divisões','finder_hint':'Procure objetos, caixas, divisões ou etiquetas','save':'Guardar'})
@@ -100,6 +103,27 @@ def generate_resources():
         if lang not in base_plural_written:
             ET.ElementTree(root).write(ROOT/'app/src/main/res'/('values-'+('in' if lang=='id' else lang))/'plurals.xml',encoding='utf-8',xml_declaration=True)
             base_plural_written.add(lang)
+    # Whole-sentence plural copy avoids the duplicated/reordered fragments produced
+    # when a translation engine sees each side of a placeholder independently.
+    editorial=json.loads((ROOT/'tools/plural-editorial.json').read_text(encoding='utf-8'))
+    for folder in (ROOT/'app/src/main/res').glob('values*'):
+        if not (folder/'plurals.xml').exists(): continue
+        qualifier=folder.name.removeprefix('values-')
+        lang='en' if folder.name=='values' else (qualifier.split('+')[1] if qualifier.startswith('b+') else qualifier.split('-')[0])
+        if lang=='in': lang='id'
+        if lang not in editorial: continue
+        root=ET.Element('resources')
+        convert=lambda value:value
+        if 'Hant' in qualifier:
+            from opencc import OpenCC
+            convert=OpenCC('s2t').convert
+        for key,quantities in editorial[lang].items():
+            entry=ET.SubElement(root,'plurals',name=key)
+            for quantity,value in quantities.items():
+                if qualifier=='b+pt+PT': value=value.replace('registrada','registada').replace('registradas','registadas')
+                ET.SubElement(entry,'item',quantity=quantity).text=convert(value).replace("'","\\'")
+        ET.indent(root)
+        ET.ElementTree(root).write(folder/'plurals.xml',encoding='utf-8',xml_declaration=True)
     print('Machine drafts generated; native-language review remains required.',flush=True)
 
 

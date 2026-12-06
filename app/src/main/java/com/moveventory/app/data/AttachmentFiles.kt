@@ -19,6 +19,7 @@ suspend fun InventoryRepository.addAttachment(projectId:String,boxId:String?,nam
     require(dao.allProjects().any { it.id==projectId }); require(boxId==null || dao.boxById(boxId)?.projectId==projectId)
     require(name.isNotBlank() && AttachmentFiles.matches(bytes,mime))
     val cipher=requireNotNull(attachmentCipher); val payload=cipher.encrypt(bytes)
-    try { database.operations().attachment(Attachment(projectId=projectId,boxId=boxId,name=name.take(160),mime=mime,payload=payload)) }
+    val value=Attachment(projectId=projectId,boxId=boxId,name=name.take(160),mime=mime,payload=payload)
+    try { database.operations().attachment(value); value }
     catch(error:Exception) { cipher.delete(payload); throw error }
 }

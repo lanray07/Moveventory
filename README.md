@@ -17,6 +17,7 @@ Debug package: `com.moveventory.app.debug`. Production package: `com.moveventory
 
 ```powershell
 python tools/localization.py --validate
+python -m unittest discover -s tools -p "test_*.py"
 ./gradlew.bat :app:testDebugUnitTest :app:lintDebug :app:assembleDebug :app:assembleRelease
 $env:ANDROID_SERIAL = 'your-test-device-id'
 ./gradlew.bat :app:connectedDebugAndroidTest
@@ -38,7 +39,7 @@ Print studio offers A4, US Letter, individual and custom layouts, partial-sheet 
 
 Records remain in private Android storage, with automatic Android backups disabled. Password-encrypted local backups preserve IDs and are validated before a confirmed transactional replacement. The database itself is not separately encrypted. No app INTERNET permission, analytics or remote AI is configured.
 
-The requested 22 locale variants are included: en-GB, en-US, en-AU, es-ES, es-419, fr-FR, fr-CA, de-DE, it-IT, pt-BR, pt-PT, nl-NL, pl-PL, sv-SE, ja-JP, hi-IN, ar, tr-TR, id-ID, ko-KR, zh-Hans and zh-Hant. Translations are drafts awaiting native-language review. Arabic uses RTL layout. Users can select a language or use device defaults; unsupported languages fall back to English. Numeric fields accept local digits and separators; financial validation respects currency precision.
+528 interface strings and required plural quantities cover 22 locale variants: en-GB, en-US, en-AU, es-ES, es-419, fr-FR, fr-CA, de-DE, it-IT, pt-BR, pt-PT, nl-NL, pl-PL, sv-SE, ja-JP, hi-IN, ar, tr-TR, id-ID, ko-KR, zh-Hans and zh-Hant. Translations are drafts awaiting native-language review. Arabic uses RTL layout. Users can select a language or use device defaults; unsupported languages fall back to English. Numeric fields accept local digits and separators; financial validation respects currency precision.
 
 Offline translation regeneration is optional: install `requirements-localization.txt`, run `python tools/prepare_translation_model.py`, then `python tools/translate_local.py`. The pinned development model processes public interface copy only. Model weights stay in ignored `tmp/` and are not bundled in the APK. No translation credentials or paid provider are required. Regional adaptation and grammar still need review.
 
@@ -48,11 +49,11 @@ More → Moving operations contains trips, expected-box reconciliation, storage,
 
 Box details include unpacked quantities, condition/value metadata, item handling flags, storage placement, and photo/document import. PDF/JPEG/PNG/WebP attachments have a 5 MB per-file limit, are encrypted with Android Keystore, and open through temporary read grants. Password backups decrypt attachment envelopes within the encrypted backup and re-encrypt them under the receiving device's key. Optional device-credential locking requires an existing secure device screen lock.
 
-Tasks support household assignments, notes, fixed dates, moving-date offsets, and opt-in approximate reminders with 22:00–08:00 quiet hours. Device notification permission/settings and battery policies affect delivery. Notifications contain generic copy rather than household task details.
+Tasks support household assignments, notes, fixed dates, moving-date offsets, and opt-in approximate reminders with configurable quiet hours (22:00–08:00 by default) and 24-hour snooze. Device notification permission/settings and battery policies affect delivery. Notifications contain generic copy rather than household task details.
 
 The thirteen report categories export to PDF, CSV, or text through Android's document/share UI. Notes, addresses, values, member names and contacts are optional and excluded by default. Exports require confirmation and are not encrypted. CSV cells receive spreadsheet-formula protection. Inventory CSV interchange is also available.
 
-Voice provides push-to-talk search transcription for review and optional user-initiated box readout. Android speech/TTS availability depends on the device, engine and locale. The device speech service may use the internet; permission and privacy explanations precede microphone use. Text and touch remain available. Expanded voice command actions are not implemented.
+Voice provides push-to-talk search transcription for review and optional user-initiated box readout. Android speech/TTS availability depends on the device, engine and locale. The device speech service may use the internet; permission and privacy explanations precede microphone use. Text and touch remain available. Reviewed transcripts can be used for search, adding a belonging or changing the selected box status after confirmation. Free-form command interpretation is not connected.
 
 ## Commercial configuration & release
 
@@ -60,7 +61,11 @@ Pricing, SKU and Premium limits remain proposals. This development build does no
 
 Optional owner signing is wired through the four `MOVEVENTORY_SIGNING_*` variables in `.env.example`. Gradle reads process environment variables; it does not automatically load that file. All four must be supplied together, with the keystore kept outside the checkout. With none configured, release output remains unsigned. No production key has been created or tested in this task.
 
-The Fire candidate asset pack is generated with `python tools/package_store_assets.py` after device captures exist. It contains eight native screens per locale, candidate listing copy, and 114/512 px store icon variants. Native-language review, final commercial approval and account-specific submission checks remain required; the script never uploads anything.
+The Fire candidate asset pack is generated with `python tools/package_store_assets.py` after device captures exist. It contains nine native screens per locale, candidate listing copy, and 114/512 px store icon variants. Native-language review, final commercial approval and account-specific submission checks remain required; the script never uploads anything.
+
+Premium composed screenshot candidates are generated with `python tools/package_premium_screenshots.py`. Use `docs/SCREENSHOT_SUBMISSION_GUIDE.md` when filling submission forms: select the matching locale/device set and review every image. Both packs preserve genuine localized app UI; no submission or upload is automated.
+
+Project and record planning details persist in Room schema 3, with migration and encrypted-backup coverage. Room checklists, box measurements/priority, item units/merge/unboxing, quote service details, document metadata/expiry and category insights are available. Camera/gallery photo review supports rotation and centre crop before encrypted storage; actual camera and external provider journeys still require device validation.
 
 The Amazon Appstore no longer distributes to non-Amazon Android devices. Fire tablet testing is recorded by exact model and API, with untested configurations explicitly separated. No store submission, account changes, production service provisioning or publication is performed by the build scripts.
 

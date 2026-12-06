@@ -1,23 +1,23 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
   <plurals name="days_until_count">
-    <item quantity="one">%1$d Dia para se mover dia</item>
-    <item quantity="many">%1$d Dia para se mover dia</item>
-    <item quantity="other">%1$d Dia para se mover dia</item>
+    <item quantity="one">%1$d dia até a mudança</item>
+    <item quantity="many">%1$d dias até a mudança</item>
+    <item quantity="other">%1$d dias até a mudança</item>
   </plurals>
   <plurals name="days_since_count">
-    <item quantity="one">%1$d Dia após o dia em movimento</item>
-    <item quantity="many">%1$d dias desde o dia em movimento</item>
-    <item quantity="other">%1$d dias desde o dia em movimento</item>
+    <item quantity="one">%1$d dia desde a mudança</item>
+    <item quantity="many">%1$d dias desde a mudança</item>
+    <item quantity="other">%1$d dias desde a mudança</item>
   </plurals>
   <plurals name="boxes_count">
-    <item quantity="one">%1$d Caixa registrada</item>
-    <item quantity="many">%1$d Caixas registradas</item>
-    <item quantity="other">%1$d Caixas registradas</item>
+    <item quantity="one">%1$d caixa registada</item>
+    <item quantity="many">%1$d caixas registadas</item>
+    <item quantity="other">%1$d caixas registadas</item>
   </plurals>
   <plurals name="selected_boxes_count">
-    <item quantity="one">%1$d Caixa selecionada</item>
-    <item quantity="many">%1$d Caixas selecionadas</item>
-    <item quantity="other">%1$d Caixas selecionadas</item>
+    <item quantity="one">%1$d caixa selecionada</item>
+    <item quantity="many">%1$d caixas selecionadas</item>
+    <item quantity="other">%1$d caixas selecionadas</item>
   </plurals>
 </resources>

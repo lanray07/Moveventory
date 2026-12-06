@@ -18,7 +18,7 @@ TARGETS = ['en-GB','en-US','en-AU','es-ES','es-419','fr-FR','fr-CA','de-DE','it-
 PLACEHOLDER = re.compile(r'%\d+\$[dsf]')
 
 def write_android(language, translations):
-    folder = ROOT / 'app/src/main/res' / ('values-' + language)
+    folder = ROOT / 'app/src/main/res' / ('values-' + language if language else 'values')
     folder.mkdir(parents=True, exist_ok=True)
     tree = ET.Element('resources')
     for key, value in translations.items():
@@ -26,6 +26,8 @@ def write_android(language, translations):
             raise ValueError('Unknown key ' + key)
         if sorted(PLACEHOLDER.findall(value)) != sorted(PLACEHOLDER.findall(SOURCE[key])):
             raise ValueError('Placeholder mismatch ' + language + ':' + key)
+        for literal in ['YYYY-MM-DD','HH:mm']:
+            if literal in SOURCE[key] and literal not in value: value+=' ('+literal+')'
         attributes = {'name':key}
         if '%' in value and not PLACEHOLDER.search(value): attributes['formatted'] = 'false'
         ET.SubElement(tree,'string',**attributes).text = value.replace("'", "\\'")
@@ -65,10 +67,16 @@ def translate(locale):
     write_android('b+'+locale.replace('-','+'),translated)
 
 def validate():
+    editorial=json.loads((ROOT/'tools/plural-editorial.json').read_text(encoding='utf-8'))
     plural_source = {e.attrib['name']: e for e in ET.parse(ROOT/'app/src/main/res/values/plurals.xml').getroot()}
     for file in (ROOT/'app/src/main/res').glob('values*/plurals.xml'):
         for plural in ET.parse(file).getroot():
             quantities = {e.attrib['quantity'] for e in plural}
+            qualifier=file.parent.name.removeprefix('values-')
+            lang='en' if file.parent.name=='values' else (qualifier.split('+')[1] if qualifier.startswith('b+') else qualifier.split('-')[0])
+            if lang=='in': lang='id'
+            expected=set(editorial.get(lang,{}).get(plural.attrib['name'],{'other':''}))
+            if not expected.issubset(quantities): raise ValueError(str(file)+': missing required plural quantities '+str(expected-quantities))
             if 'other' not in quantities: raise ValueError(str(file)+': missing other plural')
             if file.parent.name == 'values-ar' and quantities != {'zero','one','two','few','many','other'}: raise ValueError('Arabic plural coverage')
             for item in plural:
@@ -80,8 +88,12 @@ def validate():
         if locale.startswith('en') and not (ROOT/'app/src/main/res'/candidates[0]/'strings.xml').exists(): translations = SOURCE
         else:
             file = next((ROOT/'app/src/main/res'/c/'strings.xml' for c in candidates if (ROOT/'app/src/main/res'/c/'strings.xml').exists()),None)
-            translations = {e.attrib['name']:e.text or '' for e in ET.parse(file).getroot()} if file else {}
+            elements=list(ET.parse(file).getroot()) if file else []
+            translations = {e.attrib['name']:e.text or '' for e in elements}
+            if len(elements)!=len(translations): raise ValueError('Duplicate translation keys: '+locale)
         missing = sorted(set(SOURCE)-set(translations))
+        empty=[key for key,value in translations.items() if not value.strip()]
+        if empty: raise ValueError('Empty translations: '+locale+': '+str(empty))
         errors = [k for k,v in translations.items() if k in SOURCE and sorted(PLACEHOLDER.findall(v)) != sorted(PLACEHOLDER.findall(SOURCE[k]))]
         plural_file=next((ROOT/'app/src/main/res'/c/'plurals.xml' for c in candidates if (ROOT/'app/src/main/res'/c/'plurals.xml').exists()),None)
         plural_missing=[] if locale.startswith('en') else sorted(set(plural_source)-({e.attrib['name'] for e in ET.parse(plural_file).getroot()} if plural_file else set()))

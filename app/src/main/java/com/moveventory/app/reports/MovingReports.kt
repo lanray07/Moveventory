@@ -32,7 +32,7 @@ object MovingReports {
                 row(item.name,copy.number(item.quantity)+" × · "+listOf(item.category,item.tags).filter { it.isNotBlank() }.joinToString(" · "))
                 if(privacy.notes && item.description.isNotBlank()) row(copy.label("notes"),item.description)
                 options[item.id]?.let { o->
-                    if(o.condition.isNotBlank()) row(copy.label("condition"),o.condition)
+                    if(privacy.notes && o.condition.isNotBlank()) row(copy.label("condition"),o.condition)
                     if(privacy.values && o.value.isNotBlank()) row(copy.label("value"),copy.money(o.value,o.currency))
                 }
             }
@@ -41,7 +41,7 @@ object MovingReports {
             ReportKind.INVENTORY,ReportKind.CONTENTS->boxes.sortedBy { it.code }.forEach { box(it,true) }
             ReportKind.ROOMS->boxes.sortedWith(compareBy<Box> { it.destination }.thenBy { it.code }).forEach { box(it) }
             ReportKind.FRAGILE->boxes.filter { b->b.fragile || items[b.id].orEmpty().any { options[it.id]?.fragile==true } }.forEach { box(it,true) }
-            ReportKind.FIRST->boxes.filter { b->b.openFirst || items[b.id].orEmpty().any { options[it.id]?.priority==true } }.forEach { box(it,true) }
+            ReportKind.FIRST->boxes.filter { b->b.openFirst || s.planning.boxPlans.any { it.boxId==b.id && it.priority in listOf("OPEN_FIRST","ESSENTIAL","SAME_DAY") } || items[b.id].orEmpty().any { options[it.id]?.priority==true } }.forEach { box(it,true) }
             ReportKind.LOADING,ReportKind.DELIVERY->s.operations.shipments.filter { it.projectId==project.id }.forEach { trip->
                 row(trip.label,trip.destination)
                 s.operations.shipmentBoxes.filter { it.shipmentId==trip.id }.forEach { assignment->
@@ -51,7 +51,8 @@ object MovingReports {
             ReportKind.STORAGE->boxes.filter { it.status=="STORAGE" }.sortedBy { it.location }.forEach { box(it,true) }
             ReportKind.TASKS->s.tasks.filter { it.projectId==project.id }.forEach { t->
                 val option=s.operations.taskOptions.find { it.taskId==t.id }
-                row(t.title,listOf(copy.label(if(t.done) "done" else "pending"),t.dueDate).filter { it.isNotBlank() }.joinToString(" · "))
+                val due=com.moveventory.app.ReminderPolicy.due(t,option ?: TaskOptions(t.id),project)?.format(java.time.format.DateTimeFormatter.ofLocalizedDate(java.time.format.FormatStyle.MEDIUM).withLocale(copy.locale)).orEmpty()
+                row(t.title,listOf(copy.label(if(t.done) "done" else "pending"),due).filter { it.isNotBlank() }.joinToString(" · "))
                 if(privacy.notes && !option?.notes.isNullOrBlank()) row(copy.label("notes"),option!!.notes)
                 if(privacy.members) s.operations.members.find { it.id==option?.memberId }?.let { row(copy.label("member"),it.name) }
             }

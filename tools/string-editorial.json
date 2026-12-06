@@ -1,0 +1,101 @@
+{
+  "fr": {
+    "plan_reminder": "Rappels"
+  },
+  "es": {
+    "plan_reminder": "Recordatorios"
+  },
+  "de": {
+    "plan_reminder": "Erinnerungen"
+  },
+  "it": {
+    "plan_reminder": "Promemoria"
+  },
+  "pt": {
+    "plan_reminder": "Lembretes"
+  },
+  "nl": {
+    "plan_reminder": "Herinneringen"
+  },
+  "pl": {
+    "plan_reminder": "Przypomnienia"
+  },
+  "sv": {
+    "plan_reminder": "Påminnelser"
+  },
+  "ja": {
+    "plan_reminder": "リマインダー",
+    "quotes": "引越しの見積もり",
+    "new_quote": "見積もりを追加",
+    "no_quotes": "見積もりはまだありません。",
+    "quote_note": "料金だけでなく、含まれるサービスも比較しましょう。見積もりはユーザーが入力した記録です。",
+    "plan_quoteDate": "見積日 (YYYY-MM-DD)",
+    "plan_quoteId": "関連する見積もり",
+    "template_quotes": "引越しの見積もりを依頼して比較する",
+    "plan_loading": "積み込み",
+    "plan_unloading": "荷下ろし",
+    "plan_packing": "荷造り",
+    "plan_dismantling": "家具の分解",
+    "plan_reassembly": "家具の組み立て",
+    "plan_storage": "保管",
+    "plan_materials": "梱包資材",
+    "branding": "Moveventoryのブランド表示を含める",
+    "label_pages": "1ページに%1$d枚 · 全%2$dページ"
+  },
+  "hi": {
+    "plan_reminder": "अनुस्मारक",
+    "quotes": "घर बदलने के खर्च के अनुमान",
+    "new_quote": "खर्च का अनुमान जोड़ें",
+    "no_quotes": "खर्च का कोई अनुमान दर्ज नहीं है।",
+    "quote_note": "कीमत के साथ शामिल सेवाओं की भी तुलना करें। ये अनुमान उपयोगकर्ता द्वारा दर्ज किए जाते हैं।",
+    "template_quotes": "घर बदलने के खर्च के अनुमान माँगें और तुलना करें",
+    "labels_hint": "हर डिब्बे के लिए साफ़ और उपयोगी लेबल।",
+    "branding": "Moveventory का नाम शामिल करें",
+    "label_pages": "हर पृष्ठ पर %1$d लेबल · %2$d पृष्ठ",
+    "print_advice": "100% या वास्तविक आकार पर प्रिंट करें। पृष्ठ के अनुसार आकार बदलने का विकल्प बंद रखें। पहले एक पृष्ठ जाँचें; प्रिंटर के मार्जिन और लेबल शीट अलग हो सकते हैं।"
+  },
+  "ar": {
+    "plan_reminder": "التذكيرات"
+  },
+  "tr": {
+    "plan_reminder": "Hatırlatıcılar"
+  },
+  "id": {
+    "plan_reminder": "Pengingat"
+  },
+  "ko": {
+    "plan_reminder": "알림"
+  },
+  "zh": {
+    "plan_reminder": "提醒"
+  },
+  "pt-PT": {
+    "settings": "Definições",
+    "new_item": "Adicionar objetos",
+    "item_name": "Nome do objeto",
+    "box_name": "Nome da caixa",
+    "new_box": "Nova caixa",
+    "moving_date": "Data da mudança",
+    "currency": "Moeda",
+    "budget": "Orçamento previsto",
+    "amount": "Montante",
+    "payment": "Pagamento",
+    "refund": "Reembolso",
+    "voice": "Pesquisa por voz",
+    "speak_enabled": "Ativar leitura em voz alta",
+    "document_name": "Nome do documento",
+    "rename_document": "Mudar o nome do documento",
+    "replace_document": "Substituir documento",
+    "gallery_photo": "Importar e editar fotografia",
+    "camera_photo": "Tirar fotografia do estado do objeto",
+    "save_photo": "Guardar fotografia encriptada",
+    "retake_photo": "Tirar outra fotografia"
+  },
+  "fr-CA": {
+    "email": "Courriel",
+    "storage_places": "Lieux d’entreposage",
+    "store_box": "Entreposer ce carton",
+    "monthly_cost": "Coût mensuel enregistré",
+    "currency": "Devise"
+  }
+}

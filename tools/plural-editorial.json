@@ -1,0 +1,314 @@
+{
+  "en": {
+    "days_until_count": {
+      "one": "%1$d day to moving day",
+      "other": "%1$d days to moving day"
+    },
+    "days_since_count": {
+      "one": "%1$d day since moving day",
+      "other": "%1$d days since moving day"
+    },
+    "boxes_count": {
+      "one": "%1$d box recorded",
+      "other": "%1$d boxes recorded"
+    },
+    "selected_boxes_count": {
+      "one": "%1$d box selected",
+      "other": "%1$d boxes selected"
+    }
+  },
+  "fr": {
+    "days_until_count": {
+      "one": "%1$d jour avant le déménagement",
+      "many": "%1$d de jours avant le déménagement",
+      "other": "%1$d jours avant le déménagement"
+    },
+    "days_since_count": {
+      "one": "%1$d jour depuis le déménagement",
+      "many": "%1$d de jours depuis le déménagement",
+      "other": "%1$d jours depuis le déménagement"
+    },
+    "boxes_count": {
+      "one": "%1$d carton enregistré",
+      "many": "%1$d cartons enregistrés",
+      "other": "%1$d cartons enregistrés"
+    },
+    "selected_boxes_count": {
+      "one": "%1$d carton sélectionné",
+      "many": "%1$d cartons sélectionnés",
+      "other": "%1$d cartons sélectionnés"
+    }
+  },
+  "es": {
+    "days_until_count": {
+      "one": "%1$d día para la mudanza",
+      "many": "%1$d días para la mudanza",
+      "other": "%1$d días para la mudanza"
+    },
+    "days_since_count": {
+      "one": "%1$d día desde la mudanza",
+      "many": "%1$d días desde la mudanza",
+      "other": "%1$d días desde la mudanza"
+    },
+    "boxes_count": {
+      "one": "%1$d caja registrada",
+      "many": "%1$d cajas registradas",
+      "other": "%1$d cajas registradas"
+    },
+    "selected_boxes_count": {
+      "one": "%1$d caja seleccionada",
+      "many": "%1$d cajas seleccionadas",
+      "other": "%1$d cajas seleccionadas"
+    }
+  },
+  "de": {
+    "days_until_count": {
+      "one": "%1$d Tag bis zum Umzug",
+      "other": "%1$d Tage bis zum Umzug"
+    },
+    "days_since_count": {
+      "one": "%1$d Tag seit dem Umzug",
+      "other": "%1$d Tage seit dem Umzug"
+    },
+    "boxes_count": {
+      "one": "%1$d Karton erfasst",
+      "other": "%1$d Kartons erfasst"
+    },
+    "selected_boxes_count": {
+      "one": "%1$d Karton ausgewählt",
+      "other": "%1$d Kartons ausgewählt"
+    }
+  },
+  "it": {
+    "days_until_count": {
+      "one": "%1$d giorno al trasloco",
+      "many": "%1$d giorni al trasloco",
+      "other": "%1$d giorni al trasloco"
+    },
+    "days_since_count": {
+      "one": "%1$d giorno dal trasloco",
+      "many": "%1$d giorni dal trasloco",
+      "other": "%1$d giorni dal trasloco"
+    },
+    "boxes_count": {
+      "one": "%1$d scatola registrata",
+      "many": "%1$d scatole registrate",
+      "other": "%1$d scatole registrate"
+    },
+    "selected_boxes_count": {
+      "one": "%1$d scatola selezionata",
+      "many": "%1$d scatole selezionate",
+      "other": "%1$d scatole selezionate"
+    }
+  },
+  "pt": {
+    "days_until_count": {
+      "one": "%1$d dia até a mudança",
+      "many": "%1$d dias até a mudança",
+      "other": "%1$d dias até a mudança"
+    },
+    "days_since_count": {
+      "one": "%1$d dia desde a mudança",
+      "many": "%1$d dias desde a mudança",
+      "other": "%1$d dias desde a mudança"
+    },
+    "boxes_count": {
+      "one": "%1$d caixa registrada",
+      "many": "%1$d caixas registradas",
+      "other": "%1$d caixas registradas"
+    },
+    "selected_boxes_count": {
+      "one": "%1$d caixa selecionada",
+      "many": "%1$d caixas selecionadas",
+      "other": "%1$d caixas selecionadas"
+    }
+  },
+  "nl": {
+    "days_until_count": {
+      "one": "%1$d dag tot de verhuizing",
+      "other": "%1$d dagen tot de verhuizing"
+    },
+    "days_since_count": {
+      "one": "%1$d dag sinds de verhuizing",
+      "other": "%1$d dagen sinds de verhuizing"
+    },
+    "boxes_count": {
+      "one": "%1$d doos vastgelegd",
+      "other": "%1$d dozen vastgelegd"
+    },
+    "selected_boxes_count": {
+      "one": "%1$d doos geselecteerd",
+      "other": "%1$d dozen geselecteerd"
+    }
+  },
+  "pl": {
+    "days_until_count": {
+      "one": "%1$d dzień do przeprowadzki",
+      "few": "%1$d dni do przeprowadzki",
+      "many": "%1$d dni do przeprowadzki",
+      "other": "%1$d dni do przeprowadzki"
+    },
+    "days_since_count": {
+      "one": "%1$d dzień od przeprowadzki",
+      "few": "%1$d dni od przeprowadzki",
+      "many": "%1$d dni od przeprowadzki",
+      "other": "%1$d dni od przeprowadzki"
+    },
+    "boxes_count": {
+      "one": "Zapisano %1$d pudełko",
+      "few": "Zapisano %1$d pudełka",
+      "many": "Zapisano %1$d pudełek",
+      "other": "Zapisano %1$d pudełka"
+    },
+    "selected_boxes_count": {
+      "one": "Wybrano %1$d pudełko",
+      "few": "Wybrano %1$d pudełka",
+      "many": "Wybrano %1$d pudełek",
+      "other": "Wybrano %1$d pudełka"
+    }
+  },
+  "sv": {
+    "days_until_count": {
+      "one": "%1$d dag till flytten",
+      "other": "%1$d dagar till flytten"
+    },
+    "days_since_count": {
+      "one": "%1$d dag sedan flytten",
+      "other": "%1$d dagar sedan flytten"
+    },
+    "boxes_count": {
+      "one": "%1$d registrerad låda",
+      "other": "%1$d registrerade lådor"
+    },
+    "selected_boxes_count": {
+      "one": "%1$d vald låda",
+      "other": "%1$d valda lådor"
+    }
+  },
+  "ja": {
+    "days_until_count": {
+      "other": "引っ越しまであと%1$d日"
+    },
+    "days_since_count": {
+      "other": "引っ越しから%1$d日"
+    },
+    "boxes_count": {
+      "other": "登録済みの箱：%1$d個"
+    },
+    "selected_boxes_count": {
+      "other": "選択中の箱：%1$d個"
+    }
+  },
+  "ko": {
+    "days_until_count": {
+      "other": "이사까지 %1$d일"
+    },
+    "days_since_count": {
+      "other": "이사 후 %1$d일"
+    },
+    "boxes_count": {
+      "other": "등록된 상자 %1$d개"
+    },
+    "selected_boxes_count": {
+      "other": "선택한 상자 %1$d개"
+    }
+  },
+  "zh": {
+    "days_until_count": {
+      "other": "距离搬家还有%1$d天"
+    },
+    "days_since_count": {
+      "other": "搬家后已过%1$d天"
+    },
+    "boxes_count": {
+      "other": "已记录%1$d个箱子"
+    },
+    "selected_boxes_count": {
+      "other": "已选择%1$d个箱子"
+    }
+  },
+  "tr": {
+    "days_until_count": {
+      "one": "Taşınmaya %1$d gün",
+      "other": "Taşınmaya %1$d gün"
+    },
+    "days_since_count": {
+      "one": "Taşınmadan bu yana %1$d gün",
+      "other": "Taşınmadan bu yana %1$d gün"
+    },
+    "boxes_count": {
+      "one": "%1$d kutu kaydedildi",
+      "other": "%1$d kutu kaydedildi"
+    },
+    "selected_boxes_count": {
+      "one": "%1$d kutu seçildi",
+      "other": "%1$d kutu seçildi"
+    }
+  },
+  "id": {
+    "days_until_count": {
+      "other": "%1$d hari menuju pindahan"
+    },
+    "days_since_count": {
+      "other": "%1$d hari sejak pindahan"
+    },
+    "boxes_count": {
+      "other": "%1$d kotak tercatat"
+    },
+    "selected_boxes_count": {
+      "other": "%1$d kotak dipilih"
+    }
+  },
+  "hi": {
+    "days_until_count": {
+      "one": "स्थानांतरण में %1$d दिन शेष",
+      "other": "स्थानांतरण में %1$d दिन शेष"
+    },
+    "days_since_count": {
+      "one": "स्थानांतरण के बाद %1$d दिन",
+      "other": "स्थानांतरण के बाद %1$d दिन"
+    },
+    "boxes_count": {
+      "one": "%1$d डिब्बे दर्ज",
+      "other": "%1$d डिब्बे दर्ज"
+    },
+    "selected_boxes_count": {
+      "one": "%1$d डिब्बे चुने गए",
+      "other": "%1$d डिब्बे चुने गए"
+    }
+  },
+  "ar": {
+    "days_until_count": {
+      "zero": "%1$d يوم حتى الانتقال",
+      "one": "%1$d يوم حتى الانتقال",
+      "two": "%1$d يوم حتى الانتقال",
+      "few": "%1$d يوم حتى الانتقال",
+      "many": "%1$d يوم حتى الانتقال",
+      "other": "%1$d يوم حتى الانتقال"
+    },
+    "days_since_count": {
+      "zero": "%1$d يوم منذ الانتقال",
+      "one": "%1$d يوم منذ الانتقال",
+      "two": "%1$d يوم منذ الانتقال",
+      "few": "%1$d يوم منذ الانتقال",
+      "many": "%1$d يوم منذ الانتقال",
+      "other": "%1$d يوم منذ الانتقال"
+    },
+    "boxes_count": {
+      "zero": "عدد الصناديق المسجلة: %1$d",
+      "one": "عدد الصناديق المسجلة: %1$d",
+      "two": "عدد الصناديق المسجلة: %1$d",
+      "few": "عدد الصناديق المسجلة: %1$d",
+      "many": "عدد الصناديق المسجلة: %1$d",
+      "other": "عدد الصناديق المسجلة: %1$d"
+    },
+    "selected_boxes_count": {
+      "zero": "عدد الصناديق المحددة: %1$d",
+      "one": "عدد الصناديق المحددة: %1$d",
+      "two": "عدد الصناديق المحددة: %1$d",
+      "few": "عدد الصناديق المحددة: %1$d",
+      "many": "عدد الصناديق المحددة: %1$d",
+      "other": "عدد الصناديق المحددة: %1$d"
+    }
+  }
+}

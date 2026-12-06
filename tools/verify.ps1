@@ -3,6 +3,8 @@ $ErrorActionPreference = 'Stop'
 Set-Location (Split-Path $PSScriptRoot -Parent)
 python tools/localization.py --validate
 if ($LASTEXITCODE -ne 0) { throw 'Localization validation failed' }
+python -m unittest discover -s tools -p 'test_*.py'
+if ($LASTEXITCODE -ne 0) { throw 'Localization unit tests failed' }
 ./gradlew.bat :app:testDebugUnitTest :app:assembleDebug :app:assembleRelease :app:lintDebug --console=plain
 if ($LASTEXITCODE -ne 0) { throw 'Build or checks failed' }
 if ($Serial) {

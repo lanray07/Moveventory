@@ -16,9 +16,9 @@ The original master brief remains the acceptance contract. Implemented code and 
 ## Further product implementation
 
 - Complete the broader structured voice commands and assistant workflows. Existing search/readout must retain typed/touch alternatives. A room task template is not a complete AI assistant.
-- Expand room/project management, quote service comparisons, analytics/insights and preparation workflows to every detailed master-brief field and interaction.
+- Review the implemented optional planning fields, structure duplication, room checklists, quote service comparisons, insights and document/photo management against every detailed master-brief acceptance case. Complete broader local assistant and any remaining household/loose-storage shortcuts.
 - Finish approved Amazon purchase, entitlement and restore integration with server receipt verification. SKU, Amazon app authentication public key and a verification service are not configured in this repository. Do not grant ownership based solely on a client callback.
-- Produce eight final screenshot compositions and reviewed store metadata per approved listing locale, based on actual implemented screens. Draft rendering captures are evidence, not final store assets.
+- Review nine native and premium composed screenshot candidates per locale, and select the strongest allowed set for the actual submission form. Obtain reviewed store copy for each approved listing locale. Draft rendering captures are evidence, not final store assets.
 
 ## External release evidence
 

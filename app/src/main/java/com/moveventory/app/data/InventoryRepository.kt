@@ -50,6 +50,7 @@ class InventoryRepository(val database: InventoryDatabase,val attachmentCipher:A
         dao.item(item); index(box)
     }
     suspend fun deleteItem(item: Item) = database.withTransaction {
+        database.planning().attachmentPlans().filter { it.itemId==item.id }.forEach { database.planning().save(it.copy(itemId="")) }
         dao.deleteItem(item); dao.boxById(item.boxId)?.let { index(it) }
     }
     suspend fun saveItemOptions(options:ItemOptions)=database.withTransaction {
@@ -60,6 +61,8 @@ class InventoryRepository(val database: InventoryDatabase,val attachmentCipher:A
     suspend fun deleteBox(box: Box) {
         val removed=database.withTransaction {
             val refs=database.operations().attachments().filter { it.boxId==box.id }.map { it.payload }
+            val ids=dao.contents(box.id).map { it.id }.toSet()
+            database.planning().attachmentPlans().filter { it.itemId in ids }.forEach { database.planning().save(it.copy(itemId="")) }
             dao.clearIndex(box.id); dao.deleteBox(box); refs
         }
         removed.forEach { attachmentCipher?.delete(it) }
@@ -84,7 +87,7 @@ class InventoryRepository(val database: InventoryDatabase,val attachmentCipher:A
         index(from); index(to)
     }
     suspend fun snapshot(): Snapshot = database.withTransaction {
-        Snapshot(dao.allProjects(), dao.allRooms(), dao.allBoxes(), dao.allItems(), dao.allMovements(), dao.allTransfers(), dao.allTasks(), dao.allExpenses(), dao.allQuotes(),database.operations().readAll())
+        Snapshot(dao.allProjects(), dao.allRooms(), dao.allBoxes(), dao.allItems(), dao.allMovements(), dao.allTransfers(), dao.allTasks(), dao.allExpenses(), dao.allQuotes(),database.operations().readAll(),database.planning().readAll())
     }
     suspend fun restore(snapshot: Snapshot) {
       val created=mutableListOf<String>(); val removed=mutableListOf<String>()
@@ -102,7 +105,7 @@ class InventoryRepository(val database: InventoryDatabase,val attachmentCipher:A
             } finally { bytes.fill(0) }
         }
         removed+=oldReferences-restoredAttachments.map { it.payload }.toSet()
-        dao.deleteAll(); dao.clearSearch()
+        AttachmentProvider.revokeAll(); dao.deleteAll(); dao.clearSearch()
         snapshot.projects.forEach { dao.project(it) }; snapshot.rooms.forEach { dao.room(it) }
         snapshot.boxes.forEach { dao.box(it) }; snapshot.items.forEach { dao.item(it) }
         snapshot.movements.forEach { dao.movement(it) }; snapshot.transfers.forEach { dao.transfer(it) }
@@ -113,12 +116,14 @@ class InventoryRepository(val database: InventoryDatabase,val attachmentCipher:A
             operations.payments.forEach { op.payment(it) }; restoredAttachments.forEach { op.attachment(it) }; operations.loose.forEach { op.loose(it) }
             operations.taskOptions.forEach { op.taskOption(it) }; operations.itemOptions.forEach { op.itemOption(it) }
         }
+        restorePlanning(snapshot.planning)
         snapshot.boxes.forEach { index(it) }
       } } catch(error:Exception) { created.forEach { attachmentCipher?.delete(it) }; throw error }
       removed.forEach { attachmentCipher?.delete(it) }
     }
     companion object {
         fun validateSnapshot(s: Snapshot) {
+            PlanningRules.validate(s)
             require(s.projects.size <= 1000 && s.boxes.size <= 100000 && s.items.size <= 500000)
             fun unique(ids: List<String>) { require(ids.distinct().size == ids.size) }
             unique(s.projects.map { it.id }); unique(s.boxes.map { it.id }); unique(s.items.map { it.id })
@@ -126,7 +131,7 @@ class InventoryRepository(val database: InventoryDatabase,val attachmentCipher:A
             unique(s.tasks.map { it.id }); unique(s.expenses.map { it.id }); unique(s.quotes.map { it.id })
             val projects = s.projects.map { it.id }.toSet(); val boxes = s.boxes.associateBy { it.id }
             require(s.boxes.map { it.projectId to it.code }.distinct().size == s.boxes.size)
-            s.projects.forEach { require(it.name.isNotBlank()); Money.parse(it.budget,it.currency); require(it.plannedBoxes == null || it.plannedBoxes > 0) }
+            s.projects.forEach { require(it.name.isNotBlank()); PlanningRules.date(it.movingDate); Money.parse(it.budget,it.currency); require(it.plannedBoxes == null || it.plannedBoxes > 0) }
             s.boxes.forEach { require(it.projectId in projects && it.name.isNotBlank()); BoxQr.create(it.id); require(it.status in BoxStatus.entries.map { status -> status.name }) }
             s.items.forEach { require(it.boxId in boxes && it.quantity in 1..1000000 && it.name.isNotBlank()) }
             s.rooms.forEach { require(it.projectId in projects) }; s.tasks.forEach { require(it.projectId in projects && it.title.isNotBlank()) }
@@ -146,7 +151,7 @@ class InventoryRepository(val database: InventoryDatabase,val attachmentCipher:A
             s.quotes.forEach { val paid=quotePaid(it,o.payments); require(paid>=java.math.BigDecimal.ZERO && paid<=Money.parse(it.amount,it.currency)) }
             o.attachments.forEach { require(it.projectId in projects && (it.boxId==null || boxes[it.boxId]?.projectId==it.projectId)); require(it.payload.length<=10*1024*1024 && it.mime in setOf("application/pdf","image/jpeg","image/png","image/webp")) }
             o.loose.forEach { require(it.projectId in projects && it.quantity in 1..1000000 && it.name.isNotBlank()) }
-            o.taskOptions.forEach { option-> val task=requireNotNull(s.tasks.find { t->t.id==option.taskId }); require(option.memberId==null || o.members.any { it.id==option.memberId && it.projectId==task.projectId }) }
+            o.taskOptions.forEach { option-> require(option.relativeDays==null || option.relativeDays in -3650..3650); val task=requireNotNull(s.tasks.find { t->t.id==option.taskId }); require(option.memberId==null || o.members.any { it.id==option.memberId && it.projectId==task.projectId }) }
             o.itemOptions.forEach { value-> require(s.items.any { it.id==value.itemId && value.unpacked in 0..it.quantity }); if(value.value.isNotBlank()) Money.parse(value.value,value.currency); java.util.Currency.getInstance(value.currency) }
         }
     }

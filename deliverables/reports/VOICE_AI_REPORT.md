@@ -1,9 +1,9 @@
 # Voice and local assistance
 
-- **PASS** — Runtime recognition capability checks report no service on both tested configurations. The actual unavailable-service dialog closes into working typed search; no microphone request is made when the service is absent.
-- **NOT TESTED** — Successful speech recognition, accent/language handling, offline speech and spoken TTS output. The app implements push-to-talk transcript review and user-initiated opt-in readout, with lifecycle cancellation and errors handled. Availability depends on installed device services.
-- **NOT TESTED** — Expanded voice commands that add records or change statuses are not implemented. No background listening or audio recording storage is implemented.
-- **NOT TESTED** — The room-based editable packing-task template exists but lacks comprehensive user-journey tests. Additional inventory summaries, structured natural-language record entry, moving-plan scheduling and quotation explanations are not complete.
-- **BLOCKED** — No optional remote AI provider/backend is configured. No API keys are embedded, no private household data is uploaded, and no remote inference is represented as connected.
+Runtime recognition checks report no service on the tested Fire and AOSP configurations. The unavailable-service dialog and working typed-search fallback are tested; no microphone request is made when recognition is absent.
 
-No supported speech-language matrix is advertised. Interface language coverage and speech-engine support are separate. Neither a translated UI nor a detected TTS service proves a particular spoken language works.
+Push-to-talk transcripts are reviewed before choosing search, add-belonging or selected-box status actions. Mutations require confirmation. Optional readout is user initiated, with lifecycle cancellation and error handling. There is no background listening or stored recording. These reviewed actions are implemented; successful recognition, accents/languages, offline speech and audible TTS remain untested on supported engines.
+
+Sixteen optional moving-date checklist templates, room task suggestions and recorded-data insights are implemented. Free-form command interpretation, richer quotation explanations and a remote AI assistant remain incomplete. No provider/backend is configured, no API key is embedded and no household data is uploaded.
+
+No supported speech-language matrix is advertised. Translated interface coverage does not establish speech-engine compatibility. Do not manufacture voice-specific store screenshots or market successful voice use before a supported engine is tested.

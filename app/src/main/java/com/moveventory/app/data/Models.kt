@@ -44,6 +44,6 @@ data class Quote(@PrimaryKey val id: String = BoxQr.newId(), val projectId: Stri
 data class Snapshot(val projects: List<Project> = emptyList(), val rooms: List<RoomRecord> = emptyList(), val boxes: List<Box> = emptyList(),
     val items: List<Item> = emptyList(), val movements: List<Movement> = emptyList(), val transfers: List<ItemTransfer> = emptyList(),
     val tasks: List<MovingTask> = emptyList(), val expenses: List<Expense> = emptyList(), val quotes: List<Quote> = emptyList(),
-    val operations:Operations = Operations())
+    val operations:Operations = Operations(), val planning:Planning = Planning())
 
 data class FinderHit(val box: Box, val items: List<Item>, val score: Int)

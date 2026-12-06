@@ -16,7 +16,7 @@ val android.content.Context.preferences by preferencesDataStore("settings")
 data class FinderFilter(val fragile: Boolean = false, val openFirst: Boolean = false, val outstanding: Boolean = false,
     val room: String = "", val status: String = "")
 data class UserSettings(val locale: String = "", val dark: Boolean = false, val spoken: Boolean = false,
-    val recent: List<String> = emptyList(), val saved: List<String> = emptyList(),val appLock:Boolean=false)
+    val recent: List<String> = emptyList(), val saved: List<String> = emptyList(),val appLock:Boolean=false,val quietStart:String="22:00",val quietEnd:String="08:00")
 
 class AppViewModel(application: Application) : AndroidViewModel(application) {
     val repository = InventoryRepository(InventoryDatabase.open(application),AttachmentCipher(application))
@@ -26,6 +26,7 @@ class AppViewModel(application: Application) : AndroidViewModel(application) {
     val filter = MutableStateFlow(FinderFilter())
     val error = MutableStateFlow(false)
     val busy = MutableStateFlow(false)
+    private val running=java.util.concurrent.atomic.AtomicInteger(0)
     val openedBox = MutableStateFlow<String?>(null)
     val scanIssue = MutableStateFlow(false)
     fun resolveScan(payload: String) = run {
@@ -35,16 +36,17 @@ class AppViewModel(application: Application) : AndroidViewModel(application) {
     }
     @Suppress("UNCHECKED_CAST")
     val snapshot = combine(listOf<Flow<Any>>(dao.projects(), dao.rooms(), dao.boxes(), dao.items(), dao.movements(), dao.transfers(), dao.tasks(), dao.expenses(), dao.quotes(),
-        repository.database.operations().watch(androidx.sqlite.db.SimpleSQLiteQuery("SELECT 1")).map { repository.database.operations().readAll() })) { v ->
+        repository.database.operations().watch(androidx.sqlite.db.SimpleSQLiteQuery("SELECT 1")).map { repository.database.operations().readAll() },
+        repository.database.planning().watch(androidx.sqlite.db.SimpleSQLiteQuery("SELECT 1")).map { repository.database.planning().readAll() })) { v ->
         Snapshot(v[0] as List<Project>, v[1] as List<RoomRecord>, v[2] as List<Box>, v[3] as List<Item>, v[4] as List<Movement>,
-            v[5] as List<ItemTransfer>, v[6] as List<MovingTask>, v[7] as List<Expense>, v[8] as List<Quote>,v[9] as Operations)
+            v[5] as List<ItemTransfer>, v[6] as List<MovingTask>, v[7] as List<Expense>, v[8] as List<Quote>,v[9] as Operations,v[10] as Planning)
     }.stateIn(viewModelScope, SharingStarted.Eagerly, Snapshot())
     val project = combine(snapshot, selectedProject) { data, id -> data.projects.find { it.id == id } ?: data.projects.firstOrNull() }
         .stateIn(viewModelScope, SharingStarted.Eagerly, null)
 
     init { viewModelScope.launch(Dispatchers.IO) {
         repository.cleanAttachmentVault()
-        snapshot.map { data->data.operations.taskOptions.any { option->option.reminder && data.tasks.any { it.id==option.taskId && !it.done } } }
+        snapshot.map { data->data.operations.taskOptions.any { option->option.reminder && data.tasks.any { it.id==option.taskId && !it.done } } || data.planning.projectPlans.any { it.reminder=="ON" } || data.planning.quotePlans.any { it.reminder=="ON" } || data.planning.storagePlans.any { it.reminder=="ON" } || data.planning.attachmentPlans.any { it.reminder=="ON" } }
             .distinctUntilChanged().collect { TaskReminders.configure(application,it) }
     } }
 
@@ -56,7 +58,7 @@ class AppViewModel(application: Application) : AndroidViewModel(application) {
             val contents=s.items.groupBy { it.boxId }; val itemOptions=s.operations.itemOptions.associateBy { it.itemId }
             s.boxes.filter { b -> b.projectId == p?.id && (indexed == null || b.id in indexed) &&
                 (!f.fragile || b.fragile || contents[b.id].orEmpty().any { itemOptions[it.id]?.fragile==true }) &&
-                (!f.openFirst || b.openFirst || contents[b.id].orEmpty().any { itemOptions[it.id]?.priority==true }) &&
+                (!f.openFirst || b.openFirst || s.planning.boxPlans.any { it.boxId==b.id && it.priority in listOf("OPEN_FIRST","ESSENTIAL","SAME_DAY") } || contents[b.id].orEmpty().any { itemOptions[it.id]?.priority==true }) &&
                 (!f.outstanding || b.status in listOf("LOADED", "IN_TRANSIT", "READY")) &&
                 (f.room.isEmpty() || b.destination == f.room) && (f.status.isEmpty() || b.status == f.status) }
                 .mapNotNull { b ->
@@ -69,13 +71,14 @@ class AppViewModel(application: Application) : AndroidViewModel(application) {
 
     val settings = application.preferences.data.map { p ->
         UserSettings(p[stringPreferencesKey("locale")] ?: "", p[booleanPreferencesKey("dark")] ?: false,
-            p[booleanPreferencesKey("spoken")] ?: false, split(p[stringPreferencesKey("recent")]), split(p[stringPreferencesKey("saved")]),p[booleanPreferencesKey("app_lock")] ?: false)
+            p[booleanPreferencesKey("spoken")] ?: false, split(p[stringPreferencesKey("recent")]), split(p[stringPreferencesKey("saved")]),p[booleanPreferencesKey("app_lock")] ?: false,p[stringPreferencesKey("quiet_start")] ?: "22:00",p[stringPreferencesKey("quiet_end")] ?: "08:00")
     }.stateIn(viewModelScope, SharingStarted.Eagerly, UserSettings())
 
     fun run(action: suspend () -> Unit) { viewModelScope.launch(Dispatchers.IO) {
-        busy.value = true
-        try { action() } catch (_: Exception) { error.value = true } finally { busy.value = false }
+        synchronized(running) { running.incrementAndGet(); busy.value = true }
+        try { action() } catch (_: Exception) { error.value = true } finally { synchronized(running) { busy.value = running.decrementAndGet()>0 } }
     } }
+    fun quietHours(start:String,end:String)=run { java.time.LocalTime.parse(start); java.time.LocalTime.parse(end); getApplication<Application>().preferences.edit { it[stringPreferencesKey("quiet_start")]=start; it[stringPreferencesKey("quiet_end")]=end } }
     fun setting(key: String, value: String) = run { getApplication<Application>().preferences.edit { it[stringPreferencesKey(key)] = value } }
     fun setting(key: String, value: Boolean) = run { getApplication<Application>().preferences.edit { it[booleanPreferencesKey(key)] = value } }
     fun rememberSearch(save: Boolean = false) = run {

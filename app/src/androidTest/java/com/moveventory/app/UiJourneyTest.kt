@@ -19,12 +19,12 @@ class UiJourneyTest {
     private var capturedPrevious=false
     private var fixtureProjectId=""
     private lateinit var previousPreferences: Preferences
-    private lateinit var previousReminderMarks:Map<String,String>
+    private lateinit var previousReminderMarks:Map<String,*>
     @Before fun setup() {
         vm = ViewModelProvider(rule.activity)[AppViewModel::class.java]
         runBlocking {
             previousPreferences = rule.activity.preferences.data.first()
-            previousReminderMarks=rule.activity.getSharedPreferences("reminder-deliveries",android.content.Context.MODE_PRIVATE).all.mapNotNull { (key,value)->(value as? String)?.let { key to it } }.toMap()
+            previousReminderMarks=rule.activity.getSharedPreferences("reminder-deliveries",android.content.Context.MODE_PRIVATE).all.toMap()
             rule.activity.preferences.edit {
                 it[stringPreferencesKey("locale")] = ""; it[booleanPreferencesKey("dark")] = false; it[booleanPreferencesKey("spoken")]=false
                 it.remove(stringPreferencesKey("recent")); it.remove(stringPreferencesKey("saved")); it.remove(stringPreferencesKey("filter"))
@@ -51,7 +51,7 @@ class UiJourneyTest {
     @After fun restore() {
         runBlocking {
             if(::previousPreferences.isInitialized) rule.activity.preferences.updateData { previousPreferences }
-            if(::previousReminderMarks.isInitialized) rule.activity.getSharedPreferences("reminder-deliveries",android.content.Context.MODE_PRIVATE).edit().clear().also { edit->previousReminderMarks.forEach { (key,value)->edit.putString(key,value) } }.commit()
+            if(::previousReminderMarks.isInitialized) rule.activity.getSharedPreferences("reminder-deliveries",android.content.Context.MODE_PRIVATE).edit().clear().also { edit->previousReminderMarks.forEach { (key,value)->when(value) { is String->edit.putString(key,value); is Long->edit.putLong(key,value); is Int->edit.putInt(key,value); is Boolean->edit.putBoolean(key,value); is Float->edit.putFloat(key,value); is Set<*>->edit.putStringSet(key,value.filterIsInstance<String>().toSet()) } } }.commit()
             if(capturedPrevious) vm.repository.restore(previous)
         }
         if(::vm.isInitialized) vm.openedBox.value=null
@@ -67,7 +67,17 @@ class UiJourneyTest {
         val context=InstrumentationRegistry.getInstrumentation().targetContext
         val folder=File(context.getExternalFilesDir(null),"screenshots").apply { mkdirs() }
         automation.takeScreenshot()?.let { image ->
-            File(folder,"$name.png").outputStream().use { image.compress(Bitmap.CompressFormat.PNG,100,it) }; image.recycle()
+            try {
+                File(folder,"$name.png").outputStream().use { image.compress(Bitmap.CompressFormat.PNG,100,it) }
+                if(name.contains("-worldwide-")) {
+                    val locale=name.substringBefore("-worldwide-"); val scene=name.substringAfter("-worldwide-")
+                    val index=listOf("dashboard","finder","contents","label-preview","rooms","tasks","trips","budget","quotes").indexOf(scene)
+                    val headlines=InstrumentationRegistry.getInstrumentation().context.assets.open("store-headlines.json").bufferedReader().use { com.google.gson.JsonParser.parseReader(it).asJsonObject }
+                    val headline=headlines[locale].asJsonArray[index].asString
+                    val crop=StoreScreenshotRenderer.contentBounds(image.width,image.height,rule.activity.window.decorView.rootWindowInsets)
+                    StoreScreenshotRenderer.render(image,headline,File(context.getExternalFilesDir(null),"premium-screenshots/$locale-$scene.png"),rightToLeft=locale=="ar",crop=crop)
+                }
+            } finally { image.recycle() }
         }
     }
     @Test fun finderOpensRealInventoryAndLabelPreview() {
@@ -79,8 +89,10 @@ class UiJourneyTest {
         rule.onNodeWithText("KIT-007").assertIsDisplayed(); rule.onNodeWithText("New kitchen · Delivered").assertIsDisplayed()
         capture("02-smart-box-finder")
         rule.onNodeWithText("Kitchen appliances").performClick()
+        rule.onNode(hasScrollToIndexAction()).performScrollToNode(hasText("1 × Coffee machine"))
         rule.onNodeWithText("1 × Coffee machine").assertExists()
         capture("03-box-contents")
+        rule.onNode(hasScrollToIndexAction()).performScrollToNode(hasText("Print studio"))
         rule.onNodeWithText("Print studio").performClick()
         rule.onNodeWithText("Private by design: QR codes contain only a random box ID. Contents are excluded unless you choose to include them.").assertExists()
         capture("04-print-studio")
@@ -88,6 +100,7 @@ class UiJourneyTest {
         rule.waitUntil(10000) { rule.onAllNodesWithContentDescription("Label preview").fetchSemanticsNodes().isNotEmpty() }
         capture("05-label-preview")
         rule.runOnUiThread { rule.activity.onBackPressedDispatcher.onBackPressed() }
+        rule.onNode(hasScrollToIndexAction()).performScrollToNode(hasText("1 × Coffee machine"))
         rule.onNodeWithText("1 × Coffee machine").assertExists()
         rule.runOnUiThread { rule.activity.onBackPressedDispatcher.onBackPressed() }
         rule.onNodeWithText("Smart Box Finder").assertExists()
@@ -154,11 +167,11 @@ class UiJourneyTest {
         rule.waitUntil(10000) { vm.snapshot.value.operations.shipments.size==1 }
         capture("06-trip-reconciliation")
         rule.onNode(hasText("Expected boxes") and hasClickAction()).performClick()
-        rule.onAllNodes(isToggleable())[0].performClick()
+        rule.onAllNodes(isToggleable())[0].performScrollTo().performClick()
         rule.waitUntil(10000) { vm.snapshot.value.operations.shipmentBoxes.size==1 }
-        rule.onNodeWithText("Record loading").performClick(); rule.onNodeWithText("Continue").performClick()
+        rule.onNodeWithText("Record loading").performScrollTo().performClick(); rule.onNodeWithText("Continue").performClick()
         rule.waitUntil(10000) { vm.snapshot.value.operations.shipmentBoxes.single().loadedAt!=null }
-        rule.onNodeWithText("Record delivery").performClick(); rule.onNodeWithText("Continue").performClick()
+        rule.onNodeWithText("Record delivery").performScrollTo().performClick(); rule.onNodeWithText("Continue").performClick()
         rule.waitUntil(10000) { vm.snapshot.value.operations.shipmentBoxes.single().deliveredAt!=null }
         rule.onNodeWithTag("trip-close").performClick()
         rule.onNodeWithText("1 expected · 0 not loaded · 0 awaiting delivery · 1 delivered").assertExists()
@@ -231,6 +244,91 @@ class UiJourneyTest {
             rule.runOnUiThread { activity.setAppLock(false); activity.unlocked=true }
         }
     }
+    @Test fun reviewedVoiceTextAddsOnlyTheConfirmedBelonging() {
+        rule.runOnUiThread { rule.activity.transcript="Fixture spoken lantern" }
+        rule.onNode(hasText("Action after review") and hasClickAction()).performClick()
+        rule.onNodeWithText(rule.activity.getString(R.string.new_item)).performClick()
+        rule.onNodeWithText("Save").performClick()
+        rule.waitUntil(10000) { vm.snapshot.value.items.any { it.name=="Fixture spoken lantern" } }
+        org.junit.Assert.assertEquals(1,vm.snapshot.value.items.count { it.name=="Fixture spoken lantern" })
+    }
+    @Test fun checklistTemplatesAreReviewableAndDoNotDuplicateExistingTasks() {
+        rule.onNodeWithText("Tasks").performClick(); rule.onNodeWithText("Moving checklist templates").performClick()
+        rule.onNodeWithText("Add selected tasks").performClick()
+        rule.waitUntil(10000) { vm.snapshot.value.tasks.size==18 }
+        rule.onNodeWithText("Moving checklist templates").performClick(); rule.onNodeWithText("Add selected tasks").performClick()
+        rule.waitUntil(10000) { !vm.busy.value }; org.junit.Assert.assertEquals(18,vm.snapshot.value.tasks.size)
+        org.junit.Assert.assertTrue(vm.snapshot.value.operations.taskOptions.any { it.relativeDays==-7 })
+    }
+    @Test fun projectStructureCanBeDuplicatedAndDeletedWithoutTouchingOriginal() {
+        rule.onNodeWithText("More").performClick(); rule.onNodeWithText("Duplicate project structure").performScrollTo().performClick()
+        rule.onNode(hasSetTextAction()).performTextReplacement("Fixture second move"); rule.onNodeWithText("Save").performClick()
+        rule.waitUntil(10000) { vm.snapshot.value.projects.size==2 && vm.project.value?.name=="Fixture second move" }
+        val duplicate=vm.project.value!!; org.junit.Assert.assertTrue(vm.snapshot.value.items.none { item->vm.snapshot.value.boxes.any { it.projectId==duplicate.id && it.id==item.boxId } })
+        rule.onNodeWithText("Delete this project").performScrollTo().performClick(); rule.onNodeWithText("Continue").performClick()
+        rule.waitUntil(10000) { vm.snapshot.value.projects.size==1 && !vm.busy.value }
+        org.junit.Assert.assertEquals(fixtureProjectId,vm.snapshot.value.projects.single().id); org.junit.Assert.assertEquals(4,vm.snapshot.value.items.size)
+    }
+    @Test fun quietHoursCanBeChangedThroughSettings() {
+        rule.onNodeWithText("More").performClick(); rule.onNode(hasScrollToIndexAction()).performScrollToIndex(6)
+        rule.onNodeWithText("Quiet hours").performScrollTo().performClick()
+        rule.onAllNodes(hasSetTextAction())[0].performTextReplacement("13:00"); rule.onAllNodes(hasSetTextAction())[1].performTextReplacement("15:30")
+        rule.onNodeWithText("Save").performClick(); rule.waitUntil(10000) { vm.settings.value.quietStart=="13:00" && vm.settings.value.quietEnd=="15:30" }
+    }
+    @Test fun manualTripCodeRequiresConfirmationAndRejectsUnassignedBoxes() {
+        val ids=runBlocking { val p=vm.repository.snapshot().projects.single(); val b=vm.repository.snapshot().boxes.first { it.code=="KIT-007" }; val trip=Shipment(projectId=p.id,label="Code review"); vm.repository.database.operations().shipment(trip); vm.repository.assign(trip.id,b.id); trip.id to b.id }
+        rule.runOnUiThread { rule.activity.reviewTripCode(ids.first,"KIT-007") }
+        rule.waitUntil(10000) { rule.activity.tripScanReview!=null }
+        org.junit.Assert.assertNull(runBlocking { vm.repository.snapshot() }.operations.shipmentBoxes.single().loadedAt)
+        rule.onNodeWithText("Continue").performClick(); rule.waitUntil(10000) { vm.snapshot.value.operations.shipmentBoxes.single().loadedAt!=null }
+        rule.runOnUiThread { rule.activity.reviewTripCode(ids.first,"LIV-003") }; rule.waitUntil(10000) { vm.scanIssue.value }
+        org.junit.Assert.assertEquals(1,vm.snapshot.value.operations.shipmentBoxes.size)
+    }
+    @Test fun roomPlanningDetailsPersistFromTheActualForm() {
+        rule.onNodeWithText("Rooms").performClick()
+        rule.onAllNodesWithText("Edit planning details")[0].performClick()
+        rule.onNode(hasSetTextAction() and hasText(rule.activity.getString(R.string.plan_plannedBoxes))).performTextInput("6")
+        rule.onNode(hasSetTextAction() and hasText(rule.activity.getString(R.string.plan_notes))).performTextInput("Fictional room note")
+        rule.onNode(hasSetTextAction() and hasText(rule.activity.getString(R.string.plan_checklist))).performTextInput("Check supplies\nPack shelves")
+        rule.onNodeWithText("Save").assertIsEnabled().performClick()
+        rule.waitUntil(10000) { vm.snapshot.value.planning.roomPlans.any { it.plannedBoxes=="6" && it.notes=="Fictional room note" } }
+    }
+    @Test fun reminderPostsGenericPrivateNotificationAndSnoozes() {
+        val activity=rule.activity
+        val manager=activity.getSystemService(android.content.Context.NOTIFICATION_SERVICE) as android.app.NotificationManager
+        org.junit.Assume.assumeTrue(manager.areNotificationsEnabled())
+        org.junit.Assume.assumeTrue(android.os.Build.VERSION.SDK_INT<33 || activity.checkSelfPermission(android.Manifest.permission.POST_NOTIFICATIONS)==android.content.pm.PackageManager.PERMISSION_GRANTED)
+        val reminderId=runBlocking {
+            activity.preferences.edit { it[stringPreferencesKey("quiet_start")]="00:00"; it[stringPreferencesKey("quiet_end")]="00:00" }
+            activity.getSharedPreferences("reminder-deliveries",android.content.Context.MODE_PRIVATE).edit().clear().commit()
+            val task=MovingTask(projectId=fixtureProjectId,title="PRIVATE_HOUSEHOLD_TASK",dueDate=java.time.LocalDate.now().minusDays(1).toString())
+            vm.repository.dao.task(task); vm.repository.database.operations().taskOption(TaskOptions(task.id,reminder=true))
+            task.id
+        }
+        val request=androidx.work.OneTimeWorkRequestBuilder<TaskReminderWorker>().build()
+        androidx.work.WorkManager.getInstance(activity).enqueue(request)
+        rule.waitUntil(30000) { manager.activeNotifications.any { it.id==1701 } }
+        val notification=manager.activeNotifications.single { it.id==1701 }.notification
+        org.junit.Assert.assertEquals(android.app.Notification.VISIBILITY_PRIVATE,notification.visibility)
+        org.junit.Assert.assertEquals(activity.getString(R.string.reminder_body),notification.extras.getCharSequence(android.app.Notification.EXTRA_TEXT).toString())
+        org.junit.Assert.assertFalse(notification.extras.toString().contains("PRIVATE_HOUSEHOLD_TASK"))
+        notification.actions.single().actionIntent.send()
+        rule.waitUntil(10000) { activity.getSharedPreferences("reminder-deliveries",android.content.Context.MODE_PRIVATE).getLong("snoozeUntil",0)>System.currentTimeMillis() && manager.activeNotifications.none { it.id==1701 } }
+        File(activity.getExternalFilesDir(null),"validation/reminder-delivery.json").writeText("""{"private_copy":"PASS","notification_posted":"PASS","snooze_24h":"PASS","exact_timing_guaranteed":false}""")
+        runBlocking { vm.repository.dao.allTasks().find { it.id==reminderId }?.let { vm.repository.dao.task(it.copy(done=true)) } }
+        androidx.work.WorkManager.getInstance(activity).cancelWorkById(request.id)
+    }
+    @Test fun replacementRevokesEarlierDocumentViewerGrant()=runBlocking {
+        val b=vm.repository.snapshot().boxes.first()
+        val saved=vm.repository.addAttachment(b.projectId,b.id,"Before.pdf","application/pdf","%PDF-1.7 BEFORE".toByteArray())
+        val old=AttachmentProvider.uri(rule.activity,saved.id)
+        org.junit.Assert.assertTrue(rule.activity.contentResolver.openInputStream(old)!!.use { it.readBytes().isNotEmpty() })
+        vm.repository.savePlan(AttachmentPlan(saved.id,notes="Retain metadata")); vm.repository.replaceAttachment(saved.id,"After.pdf","application/pdf","%PDF-1.7 AFTER".toByteArray())
+        org.junit.Assert.assertTrue(runCatching { rule.activity.contentResolver.openInputStream(old)!!.close() }.isFailure)
+        val current=AttachmentProvider.uri(rule.activity,saved.id)
+        org.junit.Assert.assertEquals("%PDF-1.7 AFTER",rule.activity.contentResolver.openInputStream(current)!!.use { String(it.readBytes()) })
+        org.junit.Assert.assertEquals("Retain metadata",vm.repository.snapshot().planning.attachmentPlans.single().notes)
+    }
     @Test fun worldwideDraftResourcesRenderFinderAndLabels() {
         val fixtures=InstrumentationRegistry.getInstrumentation().context.assets.open("localized-fixtures.json").bufferedReader().use { com.google.gson.JsonParser.parseReader(it).asJsonObject }
         for(locale in supportedLocales) {
@@ -246,7 +344,7 @@ class UiJourneyTest {
                     rooms=snapshot.rooms.mapIndexed { i,room->room.copy(name=if(i==0) fixture[1] else resources.getString(R.string.rooms)+" ${i+1}") },
                     tasks=snapshot.tasks.map { it.copy(title=resources.getString(R.string.plan_task,fixture[1]),dueDate="2027-01-10") },
                     expenses=listOf(Expense(projectId=project.id,title=resources.getString(R.string.storage_places),amount="125.00",currency="GBP")),
-                    quotes=listOf(Quote(projectId=project.id,company="MoveCo",amount="650.00",currency="GBP",services=resources.getString(R.string.services))),
+                    quotes=listOf(Quote(projectId=project.id,company="MoveCo A",amount="650.00",currency="GBP",services=resources.getString(R.string.plan_loading)),Quote(projectId=project.id,company="MoveCo B",amount="820.00",currency="GBP",services=resources.getString(R.string.plan_materials))),
                     operations=Operations(shipments=listOf(shipment),shipmentBoxes=boxes.map { ShipmentBox(shipment.id,it.id,loadedAt=if(it.status=="LOADED" || it.status=="DELIVERED") 1L else null,deliveredAt=if(it.status=="DELIVERED") 2L else null) })))
                 rule.activity.preferences.edit { it[stringPreferencesKey("locale")]=locale }
                 vm.openedBox.value=null; vm.query.value=fixture[2]
@@ -277,6 +375,9 @@ class UiJourneyTest {
             rule.runOnUiThread { rule.activity.onBackPressedDispatcher.onBackPressed() }
             rule.onNode(hasScrollToIndexAction()).performScrollToIndex(3)
             rule.onNodeWithText(resources.getString(R.string.budget_title)).assertExists(); capture("$locale-worldwide-budget")
+            rule.onNode(hasScrollToIndexAction()).performScrollToIndex(4)
+            rule.onNodeWithText("MoveCo A",substring=true).assertExists()
+            capture("$locale-worldwide-quotes")
         }
     }
 }

@@ -27,6 +27,10 @@ import kotlinx.coroutines.flow.Flow
     @Delete suspend fun deleteItem(value: Item)
     @Delete suspend fun deleteBox(value: Box)
     @Delete suspend fun deleteTask(value: MovingTask)
+    @Delete suspend fun deleteProject(value:Project)
+    @Delete suspend fun deleteRoom(value:RoomRecord)
+    @Delete suspend fun deleteExpense(value:Expense)
+    @Delete suspend fun deleteQuote(value:Quote)
     @Query("SELECT * FROM Box WHERE id=:id") suspend fun boxById(id: String): Box?
     @Query("SELECT * FROM Item WHERE id=:id") suspend fun itemById(id: String): Item?
     @Query("SELECT * FROM Item WHERE boxId=:id") suspend fun contents(id: String): List<Item>
@@ -50,11 +54,12 @@ import kotlinx.coroutines.flow.Flow
 @Database(entities = [Project::class, RoomRecord::class, Box::class, Item::class, Movement::class, ItemTransfer::class,
     MovingTask::class, Expense::class, Quote::class, SearchDocument::class,PropertyProfile::class,HouseholdMember::class,
     StoragePlace::class,Shipment::class,ShipmentBox::class,RemovalCompany::class,QuotePayment::class,Attachment::class,
-    LooseItem::class,TaskOptions::class,ItemOptions::class], version = 2, exportSchema = true,
-    autoMigrations=[AutoMigration(from=1,to=2)])
+    LooseItem::class,TaskOptions::class,ItemOptions::class,ProjectPlan::class,RoomPlan::class,BoxPlan::class,ItemPlan::class,TaskPlan::class,QuotePlan::class,ExpensePlan::class,CompanyPlan::class,MemberPlan::class,AttachmentPlan::class,StoragePlan::class], version = 3, exportSchema = true,
+    autoMigrations=[AutoMigration(from=1,to=2),AutoMigration(from=2,to=3)])
 abstract class InventoryDatabase : RoomDatabase() {
     abstract fun dao(): InventoryDao
     abstract fun operations():OperationsDao
+    abstract fun planning():PlanningDao
     companion object {
         fun open(context: Context) = Room.databaseBuilder(context, InventoryDatabase::class.java, "moveventory.db").build()
     }

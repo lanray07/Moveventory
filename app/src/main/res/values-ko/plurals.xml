@@ -1,15 +1,15 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
   <plurals name="days_until_count">
-    <item quantity="other">%1$d 날이 움직이는 날</item>
+    <item quantity="other">이사까지 %1$d일</item>
   </plurals>
   <plurals name="days_since_count">
-    <item quantity="other">%1$d 움직이는 날 이후의 날</item>
+    <item quantity="other">이사 후 %1$d일</item>
   </plurals>
   <plurals name="boxes_count">
-    <item quantity="other">%1$d 상자 기록</item>
+    <item quantity="other">등록된 상자 %1$d개</item>
   </plurals>
   <plurals name="selected_boxes_count">
-    <item quantity="other">%1$d 선택된 상자</item>
+    <item quantity="other">선택한 상자 %1$d개</item>
   </plurals>
 </resources>

@@ -1,19 +1,19 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
   <plurals name="days_until_count">
-    <item quantity="one">%1$d चलने के लिए दिन</item>
-    <item quantity="other">%1$d चलने के लिए दिन</item>
+    <item quantity="one">स्थानांतरण में %1$d दिन शेष</item>
+    <item quantity="other">स्थानांतरण में %1$d दिन शेष</item>
   </plurals>
   <plurals name="days_since_count">
-    <item quantity="one">%1$d चलने के दिन के बाद</item>
-    <item quantity="other">%1$d चलने के दिन के बाद</item>
+    <item quantity="one">स्थानांतरण के बाद %1$d दिन</item>
+    <item quantity="other">स्थानांतरण के बाद %1$d दिन</item>
   </plurals>
   <plurals name="boxes_count">
-    <item quantity="one">%1$d बॉक्स रिकॉर्ड</item>
-    <item quantity="other">%1$d बॉक्स रिकॉर्ड</item>
+    <item quantity="one">%1$d डिब्बे दर्ज</item>
+    <item quantity="other">%1$d डिब्बे दर्ज</item>
   </plurals>
   <plurals name="selected_boxes_count">
-    <item quantity="one">%1$d बॉक्स चुनें</item>
-    <item quantity="other">%1$d चुने हुए बॉक्स</item>
+    <item quantity="one">%1$d डिब्बे चुने गए</item>
+    <item quantity="other">%1$d डिब्बे चुने गए</item>
   </plurals>
 </resources>

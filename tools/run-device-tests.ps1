@@ -19,3 +19,4 @@ $destination = Join-Path 'deliverables/validation' $Label
 New-Item -ItemType Directory -Force $destination | Out-Null
 & $adbTool -s $Serial pull /sdcard/Android/data/com.moveventory.app.debug/files/validation "$destination/"
 & $adbTool -s $Serial pull /sdcard/Android/data/com.moveventory.app.debug/files/screenshots "$destination/"
+& $adbTool -s $Serial pull /sdcard/Android/data/com.moveventory.app.debug/files/premium-screenshots "$destination/"

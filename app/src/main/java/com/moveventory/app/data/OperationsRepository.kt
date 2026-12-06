@@ -73,6 +73,7 @@ suspend fun InventoryRepository.renameRoom(room:RoomRecord,name:String)=database
 suspend fun InventoryRepository.deleteMember(member:HouseholdMember)=database.withTransaction {
     val op=database.operations()
     op.taskOptions().filter { it.memberId==member.id }.forEach { op.taskOption(it.copy(memberId=null)) }
+    database.planning().boxPlans().filter { it.memberId==member.id }.forEach { database.planning().save(it.copy(memberId="")) }
     op.deleteMember(member)
 }
 suspend fun InventoryRepository.saveStorage(value:StoragePlace)=database.withTransaction {

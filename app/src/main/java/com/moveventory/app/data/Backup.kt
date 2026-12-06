@@ -34,6 +34,7 @@ object Backup {
         cipher.updateAAD(magic)
         val json=com.google.gson.JsonParser.parseString(String(cipher.doFinal(bytes.copyOfRange(36, bytes.size)), Charsets.UTF_8)).asJsonObject
         if(!json.has("operations")) json.add("operations",Gson().toJsonTree(Operations()))
+        if(!json.has("planning")) json.add("planning",Gson().toJsonTree(Planning()))
         val snapshot = Gson().fromJson(json, Snapshot::class.java)
         require(snapshot.operations.attachments.none { AttachmentCipher().local(it.payload) })
         InventoryRepository.validateSnapshot(snapshot)
