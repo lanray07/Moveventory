@@ -1,10 +1,10 @@
 {
   "date": "2026-12-06",
-  "status": "SAVED_DRAFT_NOT_SUBMITTED",
+  "status": "APP_SETUP_SAVED_RELEASE_INCOMPLETE_NOT_SUBMITTED",
   "evidence": "Manual live browser observations; reread after reload. No Amazon review/approval implied. FNV fingerprints are non-cryptographic equality checks over UTF-16 UI strings/asset identifiers, not security hashes. Local file SHA-256 values trace the files selected for upload; Amazon-served bytes were not independently downloaded or compared.",
   "app_id": "amzn1.devportal.mobileapp.2fcde107cc044dae97232abbd572eabc",
   "release_id": "amzn1.devportal.apprelease.34cbd469220d49cd919991cbcd7c07d7",
-  "category": "Productivity > Organizers & Assistants",
+  "category": "Business > Organizers & Assistants",
   "support_email_entered": true,
   "support_email_note": "Owner-supplied email entered; excluded from public repository. Browser observations mask the value. Re-entering the supplied value left no pending Save action.",
   "support_url": "https://github.com/lanray07/Moveventory/issues",
@@ -709,22 +709,16 @@
       ]
     }
   ],
-  "rating_answers_entered": 11,
-  "rating_fields_unanswered": [
-    "Account creation or other personal information collected?",
-    "User Generated Content or User to User Communication"
-  ],
+  "rating_answers_entered": 13,
+  "rating_fields_unanswered": [],
   "pending": [
-    "Target audience ages",
-    "User data privacy declaration",
-    "Owner approval of pricing and distribution defaults",
-    "Optional SKU decision",
-    "Owner-signed production binary",
+    "Owner-signed production binary and resulting supported-device selection",
+    "Export/import compliance certification by an authorized owner",
+    "Final country/distribution and optional SKU review",
     "Purchase integration and sandbox validation",
     "Native-language and broader release reviews"
   ],
   "defaults_not_commercially_approved": {
-    "price": "Free",
     "distribution": "All countries and regions"
   },
   "production_binary_uploaded": false,
@@ -745,5 +739,331 @@
     "pl-PL",
     "pt-PT",
     "sv-SE"
-  ]
+  ],
+  "category_note": "Fresh navigation displayed Business as the persisted primary category despite earlier Productivity selections. The initial creation selector showed Organizers & Assistants in both categories. Earlier transient selections are not evidence of a saved Productivity primary category.",
+  "rating_status": "Complete; all 13 selected answers reread after fresh navigation",
+  "rating_answers": {
+    "violence": "None",
+    "cartoon_violence": "None",
+    "drug_references": "None",
+    "nudity": "None",
+    "sexual_content": "None",
+    "intolerance": "None",
+    "profanity": "None",
+    "academic_app": false,
+    "account_creation_or_personal_information": true,
+    "advertisements": false,
+    "gambling": false,
+    "location_detection_services": false,
+    "user_generated_content_or_communication": true
+  },
+  "rating_rationale": "Personal information and private user-created records/media are present. Yes to the combined questions does not claim account creation or a social communication service. Earlier partial rating selections did not persist; the completed questionnaire now does.",
+  "approved_owner_choices": {
+    "intended_audience": "18+ only",
+    "download_price": "Free",
+    "publication": "Do not publish"
+  },
+  "audience_price_reload_verified": true,
+  "privacy_questionnaire": {
+    "status": "Saved for review",
+    "rows": 39,
+    "collected_types": [
+      "Address",
+      "Contacts / Phone Logs",
+      "Files and doc",
+      "In-app search history",
+      "Name",
+      "Other financial info",
+      "Other user-generated content",
+      "Photos",
+      "Purchase history",
+      "Voice or sound recordings"
+    ],
+    "all_rows_reopened_and_verified_after_fresh_navigation": true,
+    "entries": [
+      {
+        "type": "Name",
+        "collected": true,
+        "third_party_transfer": false,
+        "purposes": [
+          "App functionality"
+        ]
+      },
+      {
+        "type": "Email Address",
+        "collected": false,
+        "third_party_transfer": false,
+        "purposes": []
+      },
+      {
+        "type": "User IDs",
+        "collected": false,
+        "third_party_transfer": false,
+        "purposes": []
+      },
+      {
+        "type": "Address",
+        "collected": true,
+        "third_party_transfer": false,
+        "purposes": [
+          "App functionality"
+        ]
+      },
+      {
+        "type": "Phone number",
+        "collected": false,
+        "third_party_transfer": false,
+        "purposes": []
+      },
+      {
+        "type": "Race and ethnicity",
+        "collected": false,
+        "third_party_transfer": false,
+        "purposes": []
+      },
+      {
+        "type": "Sexual orientation",
+        "collected": false,
+        "third_party_transfer": false,
+        "purposes": []
+      },
+      {
+        "type": "Political or religious beliefs",
+        "collected": false,
+        "third_party_transfer": false,
+        "purposes": []
+      },
+      {
+        "type": "Other user info",
+        "collected": false,
+        "third_party_transfer": false,
+        "purposes": []
+      },
+      {
+        "type": "User payment info",
+        "collected": false,
+        "third_party_transfer": false,
+        "purposes": []
+      },
+      {
+        "type": "Purchase history",
+        "collected": true,
+        "third_party_transfer": false,
+        "purposes": [
+          "App functionality"
+        ]
+      },
+      {
+        "type": "Credit score",
+        "collected": false,
+        "third_party_transfer": false,
+        "purposes": []
+      },
+      {
+        "type": "Other financial info",
+        "collected": true,
+        "third_party_transfer": false,
+        "purposes": [
+          "App functionality"
+        ]
+      },
+      {
+        "type": "Device or other ID",
+        "collected": false,
+        "third_party_transfer": false,
+        "purposes": []
+      },
+      {
+        "type": "Advertising ID",
+        "collected": false,
+        "third_party_transfer": false,
+        "purposes": []
+      },
+      {
+        "type": "Health & Biometrics Info",
+        "collected": false,
+        "third_party_transfer": false,
+        "purposes": []
+      },
+      {
+        "type": "Fitness info",
+        "collected": false,
+        "third_party_transfer": false,
+        "purposes": []
+      },
+      {
+        "type": "Approximate location",
+        "collected": false,
+        "third_party_transfer": false,
+        "purposes": []
+      },
+      {
+        "type": "Precise location",
+        "collected": false,
+        "third_party_transfer": false,
+        "purposes": []
+      },
+      {
+        "type": "Web browsing history",
+        "collected": false,
+        "third_party_transfer": false,
+        "purposes": []
+      },
+      {
+        "type": "Photos",
+        "collected": true,
+        "third_party_transfer": false,
+        "purposes": [
+          "App functionality"
+        ]
+      },
+      {
+        "type": "Videos",
+        "collected": false,
+        "third_party_transfer": false,
+        "purposes": []
+      },
+      {
+        "type": "Voice or sound recordings",
+        "collected": true,
+        "third_party_transfer": false,
+        "purposes": [
+          "App functionality"
+        ]
+      },
+      {
+        "type": "Music files",
+        "collected": false,
+        "third_party_transfer": false,
+        "purposes": []
+      },
+      {
+        "type": "Other audio files",
+        "collected": false,
+        "third_party_transfer": false,
+        "purposes": []
+      },
+      {
+        "type": "Crash logs",
+        "collected": false,
+        "third_party_transfer": false,
+        "purposes": []
+      },
+      {
+        "type": "Diagnostics",
+        "collected": false,
+        "third_party_transfer": false,
+        "purposes": []
+      },
+      {
+        "type": "Other app performance data",
+        "collected": false,
+        "third_party_transfer": false,
+        "purposes": []
+      },
+      {
+        "type": "App interactions",
+        "collected": false,
+        "third_party_transfer": false,
+        "purposes": []
+      },
+      {
+        "type": "In-app search history",
+        "collected": true,
+        "third_party_transfer": false,
+        "purposes": [
+          "App functionality"
+        ]
+      },
+      {
+        "type": "Installed apps",
+        "collected": false,
+        "third_party_transfer": false,
+        "purposes": []
+      },
+      {
+        "type": "Other user-generated content",
+        "collected": true,
+        "third_party_transfer": false,
+        "purposes": [
+          "App functionality"
+        ]
+      },
+      {
+        "type": "Other actions",
+        "collected": false,
+        "third_party_transfer": false,
+        "purposes": []
+      },
+      {
+        "type": "Emails",
+        "collected": false,
+        "third_party_transfer": false,
+        "purposes": []
+      },
+      {
+        "type": "SMS or MMS",
+        "collected": false,
+        "third_party_transfer": false,
+        "purposes": []
+      },
+      {
+        "type": "Other in-app messages",
+        "collected": false,
+        "third_party_transfer": false,
+        "purposes": []
+      },
+      {
+        "type": "Files and doc",
+        "collected": true,
+        "third_party_transfer": false,
+        "purposes": [
+          "App functionality"
+        ]
+      },
+      {
+        "type": "Calendar events",
+        "collected": false,
+        "third_party_transfer": false,
+        "purposes": []
+      },
+      {
+        "type": "Contacts / Phone Logs",
+        "collected": true,
+        "third_party_transfer": false,
+        "purposes": [
+          "App functionality"
+        ]
+      }
+    ],
+    "scope": "Conservative disclosure includes private on-device records and optional device speech-service processing. Financial records are not payment-card processing. Contractor contacts are covered under Contacts; account identifiers and user contact-profile fields are not collected as separate features. Stored recent/saved searches are disclosed. Location rows concern user-location processing; entered property addresses are covered under Address.",
+    "transfer_rationale": "The No transfer answers apply the documented exclusions for service-provider processing and explicitly user-initiated sharing/export actions. They do not mean no data can leave the device. Third-party service-specific practices and final policy review remain release requirements.",
+    "sources": [
+      "https://developer.amazon.com/docs/app-submission/appstore-privacy-labels",
+      "https://developer.amazon.com/docs/policy-center/privacy-security",
+      "https://developer.amazon.com/docs/app-submission/user-account-and-data-deletion"
+    ]
+  },
+  "account_creation": false,
+  "data_deletion_available": true,
+  "data_deletion_url": "https://github.com/lanray07/Moveventory/blob/codex/smart-finder-qr-labels/DELETE_DATA.md",
+  "data_deletion_url_verified_http": 200,
+  "data_deletion_reload_verified": true,
+  "release_preparation": {
+    "form_opened": true,
+    "url": "https://developer.amazon.com/apps-and-games/console/app/amzn1.devportal.mobileapp.2fcde107cc044dae97232abbd572eabc/release/amzn1.devportal.apprelease.34cbd469220d49cd919991cbcd7c07d7/release-tracks/app-details",
+    "testing_instructions_file": "docs/AMAZON_TESTING_INSTRUCTIONS.txt",
+    "testing_instructions_entered_in_open_form": true,
+    "testing_instructions_persisted_before_binary_upload": false,
+    "testing_instructions_note": "The form did not retain these notes when returning before a binary was attached. They were re-entered and left in the open form; reuse the local source after upload.",
+    "export_compliance_checked": false,
+    "publication_date": "",
+    "submit_for_review_clicked": false,
+    "navigation_note": "Back to Tracks followed by immediate policy navigation produced an undefined-route error; the known valid setup URL recovered the saved draft."
+  },
+  "ci": {
+    "commit": "788b6d0ed4ae150f3cfec39aafbe97478116a5ee",
+    "status": "success",
+    "url": "https://github.com/lanray07/Moveventory/actions/runs/47700096535"
+  }
 }

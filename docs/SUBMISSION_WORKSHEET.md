@@ -5,14 +5,14 @@ Status: **saved in the live Amazon console; not submitted or published**. Browse
 ## Saved and checked after reload
 
 - App title: `Moveventory - Moving Box Inventory`. Amazon rejected the en dash in the original new-app title; the ASCII hyphen was accepted.
-- Category: Productivity > Organizers & Assistants.
+- Category: the persisted selector shows Business > Organizers & Assistants. Earlier Productivity selections did not persist as the primary category; the creation selector showed this shared subcategory under both Business and Productivity.
 - Support: https://github.com/lanray07/Moveventory/issues
 - Privacy: https://github.com/lanray07/Moveventory/blob/codex/smart-finder-qr-labels/PRIVACY.md
 - Descriptions: en-US, en-GB, en-AU, de-DE, es-ES, fr-FR, it-IT, ja-JP, nl-NL, pl-PL, pt-BR, pt-PT and sv-SE. Each has a title, short description, six-paragraph long description, five feature bullets and keywords. Ten non-English titles/descriptions/keyword sets were corrected before entry. The console normalizes keywords into individual terms.
 - Tablet assets: en-US, en-GB, en-AU, de-DE, es-ES, fr-FR, it-IT, ja-JP and pt-BR. Each has two icons (512/114 px) and nine matching premium screenshots at 1920 × 1200. All nine galleries show Complete. Newly enabled locales initially copied English images; these were replaced with matching localized assets. No videos or Fire TV assets were added.
 - All 13 descriptions and nine galleries were reread after reloading the page. Text fingerprints and gallery identifiers matched the preceding observations. This proves draft persistence, not Amazon review or language approval. The browser masks the support email; re-entering the supplied value left no pending Save action.
 - Implemented languages selectable in general information were checked: Arabic, Chinese, Dutch, English, French, German, Hindi, Italian, Japanese, Korean, Polish, Portuguese and Spanish. Swedish, Turkish and Indonesian were not offered in that general language selector.
-- Eleven rating answers were entered from current application behavior: no supplied violence/cartoon violence/drug references/nudity/sexual content/intolerance/profanity; not an academic app; no ads, gambling or location-detection services. The console still reports two unanswered rating fields.
+- All 13 rating questions are complete and were reread after fresh navigation. The seven supplied-content categories are None; academic/ads/gambling/location detection are No. Personal-information and user-generated-content questions are Yes for private records/media. Earlier partial rating selections had not persisted; the complete questionnaire now does.
 
 ## Actual locale and field limits
 
@@ -20,14 +20,21 @@ The description selector also offers en-IN and es-MX; exact matching prepared va
 
 The current console allows 1,200 characters for short descriptions, 4,000 for long descriptions, up to ten feature bullets, and 3–10 tablet screenshots including 1920 × 1200. Entered listings use five bullets. The generator retains its conservative 2,000-byte short-description check from Amazon documentation; actual drafts also fit the console character limit.
 
-## Remaining owner and release decisions
+## Completed owner choices and privacy forms
 
-- Pricing and distribution: the new draft defaults to Free and all countries/regions. These were not changed into approved commercial decisions. Optional SKU remains blank. Purchasing/receipt verification still requires engineering and sandbox validation.
-- Target audience: restricted-age default remains, with no age groups selected. The owner must decide intended audience; this differs from the content rating.
-- Rating questions left blank: “Account creation or other personal information collected?” and “User Generated Content or User to User Communication”. Private household records and optional user media require interpretation under Amazon's definitions despite the absence of account creation or built-in social communication.
-- User data privacy: “Does your app collect user data or transfer user data to third parties?” remains unanswered. No app INTERNET permission does not settle this: users can store names/addresses/media, use external speech services, and request exports/viewers.
-- Owner-signed production APK and release creation remain pending. Debug and unsigned APKs were not uploaded. No Fire TV or Vega compatibility is established.
-- Native-language, legal/privacy, trademark, commercial and broader device/provider reviews remain outstanding. No human-review or publication approval flags were set.
+The owner explicitly chose an adults-only (18+) audience and Free download. These settings were entered and confirmed after navigating away and returning. Other age groups remain unchecked. No publication date was set.
+
+The user-data answer is Yes. All 39 detailed privacy rows were completed, saved with Save and Close, reopened after fresh navigation and individually checked. The console shows Saved for review. Collected types cover names, addresses, recorded purchase history/other financial information, photos, optional speech input, search history, private user-created content, files/documents and contacts. Each selected purpose is App functionality; advertising/analytics purposes are not selected. Transfer answers apply Amazon's documented exceptions for provider processing and user-initiated sharing. This does not claim data never leaves the device or certify policy compliance. The full mapping, rationale and official sources are in the console audit.
+
+Account creation is No; data deletion is Yes, linked to the verified GitHub DELETE_DATA.md instructions. The in-app path is More > Privacy & your data > Delete all local records. Search controls are under More > Preferences > Clear search history. PRIVACY.md now explicitly describes locally saved searches. No private user records were deleted as part of filling these forms.
+
+## Remaining release requirements
+
+- Owner-signed production APK is needed before the console enables supported-device selection. Debug and unsigned APKs were not uploaded. No Fire TV or Vega compatibility is established.
+- The export/import-compliance certification, including encryption-related requirements, remains unchecked for the authorized owner's assessment. No Submit for Review or publication action was taken.
+- Testing instructions were entered in the release form, but Amazon did not retain them when returning before a binary was attached. They were re-entered and left in the open form; docs/AMAZON_TESTING_INSTRUCTIONS.txt preserves the reusable source. Release creation remains incomplete.
+- All-country distribution remains the draft default pending final market review; optional SKU remains blank. Purchasing/receipt verification still needs engineering and sandbox validation.
+- Native-language, legal/privacy, trademark, commercial and broader device/provider reviews remain outstanding. Human-review and publication approval flags remain false.
 
 ## Reusable preparation
 
@@ -35,4 +42,4 @@ The current console allows 1,200 characters for short descriptions, 4,000 for lo
 
 The public project website is https://github.com/lanray07/Moveventory. This setup page exposed a support website field, which uses GitHub Issues; no separate project-website field was present. Existing URL checks remain in `deliverables/validation/github-urls.json`.
 
-Resume the existing draft, resolve pending declarations and commercial settings, then prepare the owner-signed release. Final submission/publication remains a separate authorized action.
+Resume the existing draft with an owner-signed release, review market/device choices and export certification, and restore the testing instructions if needed. The owner explicitly instructed that the app must not be published yet.

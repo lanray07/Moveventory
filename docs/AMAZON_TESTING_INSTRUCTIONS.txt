@@ -1,0 +1,13 @@
+No account, login, or test credentials are required. This is a touch-first Fire tablet app; Fire TV and Vega support are not established.
+
+Create a moving project, add a room and a box, then record an item with a distinctive name and quantity. Search for that item in Smart Box Finder and confirm the returned box and its last saved location. Similar items in different boxes should remain separate. Locations are user-entered records, not live tracking.
+
+Open the box label preview and export a PDF sheet or PNG label. Check that its code, destination and handling flags match the box. Contents are excluded by default. A QR payload is an opaque identifier; another device needs the restored database to resolve it. Camera scanning and physical printing depend on the device and installed services.
+
+Test moving tasks, trip loading/delivery confirmations, stored quotes, expenses, and reports. Review report privacy options before export. Test backup/restore using disposable sample records and a password of at least 12 characters.
+
+Voice search and spoken readout are optional and depend on installed speech services and supported languages. Typed input and touch controls remain available. The local assistant shows editable command proposals before Save.
+
+Deletion: More > Privacy & your data > Delete all local records. This is destructive; use disposable test data. More > Preferences > Clear search history clears recent/saved searches and filters.
+
+This draft is not authorized for submission. Production signing, purchase/restore integration and sandbox validation remain release gates; do not represent purchases as available in this development version.

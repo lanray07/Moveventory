@@ -20,6 +20,12 @@
       "http_status": 200,
       "authentication": "none",
       "scope": "Public accessibility; store acceptance unverified"
+    },
+    {
+      "url": "https://github.com/lanray07/Moveventory/blob/codex/smart-finder-qr-labels/DELETE_DATA.md",
+      "http_status": 200,
+      "authentication": "none",
+      "scope": "Deletion instructions publicly accessible; store approval unverified"
     }
   ]
 }
