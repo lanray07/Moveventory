@@ -101,7 +101,9 @@ import androidx.room.withTransaction
     val settings by vm.settings.collectAsState()
     var expense by remember { mutableStateOf(false) }; var quote by remember { mutableStateOf(false) }; var backup by remember { mutableStateOf<Boolean?>(null) }
     var deleteAll by remember { mutableStateOf(false) }; var editProject by remember { mutableStateOf(false) }; var plan by remember { mutableStateOf(false) }
-    var insights by remember { mutableStateOf(false) }
+    var insights by remember { mutableStateOf(false) }; var unpacking by remember { mutableStateOf(false) }; var localTools by remember { mutableStateOf(false) }
+    if(unpacking) { UnpackingScreen(data,project,vm) { unpacking=false }; return }
+    if(localTools) { LocalToolsScreen(data,project,vm,activity) { localTools=false }; return }
     if(insights) { InsightsScreen(data,project) { insights=false }; return }
     var quiet by remember { mutableStateOf(false) }
     var operations by remember { mutableStateOf(false) }; var details by remember { mutableStateOf(false) }; var duplicate by remember { mutableStateOf(false) }; var deleteProject by remember { mutableStateOf(false) }
@@ -109,7 +111,7 @@ import androidx.room.withTransaction
     if(operations) { OperationsScreen(data,project,vm,activity) { operations=false }; return }
     val expenses = data.expenses.filter { it.projectId == project.id }; val quotes = data.quotes.filter { it.projectId == project.id }
     LazyColumn(contentPadding = PaddingValues(22.dp), verticalArrangement = Arrangement.spacedBy(18.dp)) {
-        item { PageTitle(tr(R.string.more), tr(R.string.offline)); OutlinedButton({ insights=true }) { Text(tr(R.string.insights)) } }
+        item { PageTitle(tr(R.string.more), tr(R.string.offline)); OutlinedButton({ insights=true }) { Text(tr(R.string.insights)) }; OutlinedButton({ unpacking=true }) { Text(tr(R.string.unpacking_dashboard)) } }
         item { Panel { Text(tr(R.string.operations),style=MaterialTheme.typography.titleLarge); Text(tr(R.string.operations_note)); Button({ operations=true }) { Text(tr(R.string.operations)) } } }
         item { Panel { Text(tr(R.string.project), style = MaterialTheme.typography.titleLarge)
             Text(project.name); TextButton({ details=true }) { Text(tr(R.string.planning_details)) }; FlowRow { TextButton({ editProject = true }) { Text(tr(R.string.edit_project)) }
@@ -136,7 +138,7 @@ import androidx.room.withTransaction
                 Text("${q.company} · ${moneyFormat(q.amount, q.currency)}", style = MaterialTheme.typography.titleMedium); Text(q.services)
             }; OutlinedButton({ quote = true }) { Text(tr(R.string.new_quote)) }
         } }
-        item { Panel { Text(tr(R.string.local_assistant), style = MaterialTheme.typography.titleLarge); Text(tr(R.string.plan_note)); Button({ plan = true }) { Text(tr(R.string.local_assistant)) } } }
+        item { Panel { Text(tr(R.string.local_assistant), style = MaterialTheme.typography.titleLarge); Text(tr(R.string.plan_note)); Button({ plan = true }) { Text(tr(R.string.local_assistant)) }; OutlinedButton({ localTools=true }) { Text(tr(R.string.local_tools)) } } }
         item { Panel { Text(tr(R.string.settings), style = MaterialTheme.typography.titleLarge)
             Choice(tr(R.string.language), settings.locale, listOf("" to tr(R.string.system_language))+supportedLocales.map { tag->tag to java.util.Locale.forLanguageTag(tag).getDisplayName(java.util.Locale.forLanguageTag(tag)) }) { vm.setting("locale", it) }
             Toggle(tr(R.string.dark_mode), settings.dark, { vm.setting("dark", it) }); Toggle(tr(R.string.speak_enabled), settings.spoken, { vm.setting("spoken", it) })

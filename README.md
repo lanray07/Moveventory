@@ -17,6 +17,7 @@ Debug package: `com.moveventory.app.debug`. Production package: `com.moveventory
 
 ```powershell
 python tools/localization.py --validate
+python tools/validate_store_copy.py
 python -m unittest discover -s tools -p "test_*.py"
 ./gradlew.bat :app:testDebugUnitTest :app:lintDebug :app:assembleDebug :app:assembleRelease
 $env:ANDROID_SERIAL = 'your-test-device-id'
@@ -39,7 +40,7 @@ Print studio offers A4, US Letter, individual and custom layouts, partial-sheet 
 
 Records remain in private Android storage, with automatic Android backups disabled. Password-encrypted local backups preserve IDs and are validated before a confirmed transactional replacement. The database itself is not separately encrypted. No app INTERNET permission, analytics or remote AI is configured.
 
-528 interface strings and required plural quantities cover 22 locale variants: en-GB, en-US, en-AU, es-ES, es-419, fr-FR, fr-CA, de-DE, it-IT, pt-BR, pt-PT, nl-NL, pl-PL, sv-SE, ja-JP, hi-IN, ar, tr-TR, id-ID, ko-KR, zh-Hans and zh-Hant. Translations are drafts awaiting native-language review. Arabic uses RTL layout. Users can select a language or use device defaults; unsupported languages fall back to English. Numeric fields accept local digits and separators; financial validation respects currency precision.
+553 interface strings and required plural quantities cover 22 locale variants: en-GB, en-US, en-AU, es-ES, es-419, fr-FR, fr-CA, de-DE, it-IT, pt-BR, pt-PT, nl-NL, pl-PL, sv-SE, ja-JP, hi-IN, ar, tr-TR, id-ID, ko-KR, zh-Hans and zh-Hant. Translations are drafts awaiting native-language review. Arabic uses RTL layout. Users can select a language or use device defaults; unsupported languages fall back to English. Numeric fields accept local digits and separators; financial validation respects currency precision.
 
 Offline translation regeneration is optional: install `requirements-localization.txt`, run `python tools/prepare_translation_model.py`, then `python tools/translate_local.py`. The pinned development model processes public interface copy only. Model weights stay in ignored `tmp/` and are not bundled in the APK. No translation credentials or paid provider are required. Regional adaptation and grammar still need review.
 
@@ -65,8 +66,10 @@ The Fire candidate asset pack is generated with `python tools/package_store_asse
 
 Premium composed screenshot candidates are generated with `python tools/package_premium_screenshots.py`. Use `docs/SCREENSHOT_SUBMISSION_GUIDE.md` when filling submission forms: select the matching locale/device set and review every image. Both packs preserve genuine localized app UI; no submission or upload is automated.
 
-Project and record planning details persist in Room schema 3, with migration and encrypted-backup coverage. Room checklists, box measurements/priority, item units/merge/unboxing, quote service details, document metadata/expiry and category insights are available. Camera/gallery photo review supports rotation and centre crop before encrypted storage; actual camera and external provider journeys still require device validation.
+Project and record planning details persist in Room schema 4, with migration and encrypted-backup coverage. Room checklists, box measurements/priority, item units/merge/unboxing, quote service details, document metadata/expiry and category insights are available. Camera/gallery photo review supports rotation and centre crop before encrypted storage; actual camera and external provider journeys still require device validation.
 
 The Amazon Appstore no longer distributes to non-Amazon Android devices. Fire tablet testing is recorded by exact model and API, with untested configurations explicitly separated. No store submission, account changes, production service provisioning or publication is performed by the build scripts.
 
 See `docs/ARCHITECTURE.md`, `docs/IMPLEMENTATION_PLAN.md`, `docs/ASSET_PROMPTS.md`, `.env.example` and `deliverables/` for architecture, artwork provenance, optional development translation configuration and evidence.
+
+Local planning tools summarize recorded progress, flag possible duplicate names, suggest room order from user priorities, and provide editable supply lists and moving-quote enquiries. Supply tasks are added only after review. The unpacking overview separates partial progress, remaining quantities and completed rooms. Household members can have multiple assigned rooms. Loose belongings retain structured metadata through unboxing/reboxing and support confirmed storage arrival, search and retrieval. No live tracking or external AI is implied.

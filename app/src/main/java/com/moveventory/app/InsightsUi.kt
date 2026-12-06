@@ -19,16 +19,16 @@ fun storageProjection(storage:StoragePlace):BigDecimal?=runCatching {
 
 @Composable fun InsightsScreen(s:Snapshot,p:Project,back:()->Unit) {
     androidx.activity.compose.BackHandler(onBack=back)
-    val boxes=s.boxes.filter { it.projectId==p.id && it.status!="ARCHIVED" }; val items=s.items.filter { item->boxes.any { it.id==item.boxId } }
+    val boxes=s.boxes.filter { it.projectId==p.id && it.status!="ARCHIVED" }; val overview=unpackingOverview(s,p.id)
     val format=java.text.NumberFormat.getIntegerInstance(appLocale())
     LazyColumn(contentPadding=PaddingValues(22.dp),verticalArrangement=Arrangement.spacedBy(16.dp)) {
         item { TextButton(back) { Text(tr(R.string.back)) }; PageTitle(tr(R.string.insights),tr(R.string.recorded_insights)) }
         item { Panel { Text(tr(R.string.boxes),style=MaterialTheme.typography.titleLarge); Text(format.format(boxes.size))
             boxes.groupingBy { it.status }.eachCount().forEach { (status,count)->Text("${statusText(status)}: ${format.format(count)}") }
             Text("${tr(R.string.fragile)}: ${format.format(boxes.count { it.fragile })}"); Text("${tr(R.string.open_first)}: ${format.format(boxes.count { it.openFirst || s.planning.boxPlans.any { plan->plan.boxId==it.id && plan.priority in listOf("OPEN_FIRST","ESSENTIAL","SAME_DAY") } })}")
-            Text("${tr(R.string.remaining_items)}: ${format.format(items.sumOf { item->item.quantity.toLong()-(s.operations.itemOptions.find { it.itemId==item.id }?.unpacked ?: 0) })}")
+            Text("${tr(R.string.remaining_items)}: ${format.format(overview.remaining)}")
             val rooms=s.rooms.filter { it.projectId==p.id }
-            Text("${tr(R.string.completed_rooms)}: ${format.format(rooms.count { room->boxes.any { it.destination==room.name } && boxes.filter { it.destination==room.name }.all { it.status=="UNPACKED" } })}")
+            Text("${tr(R.string.completed_rooms)}: ${format.format(overview.completedRooms)}")
             rooms.forEach { room->Text("${room.name}: ${format.format(boxes.count { it.destination==room.name })}") }
         } }
         item { Panel { Text(tr(R.string.tasks),style=MaterialTheme.typography.titleLarge); Text(tr(R.string.task_progress,s.tasks.count { it.projectId==p.id && it.done },s.tasks.count { it.projectId==p.id })) } }

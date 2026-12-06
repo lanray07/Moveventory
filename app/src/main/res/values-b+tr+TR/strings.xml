@@ -1,6 +1,32 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
   <string name="plan_reminder">Hatırlatıcılar</string>
+  <string name="quotes">Taşınma teklifleri</string>
+  <string name="new_quote">Teklif ekle</string>
+  <string name="no_quotes">Kaydedilmiş teklif yok.</string>
+  <string name="plan_quoteDate">Teklif tarihi (YYYY-MM-DD)</string>
+  <string name="plan_quoteId">Bağlı teklif</string>
+  <string name="template_quotes">Taşınma teklifleri isteyin ve karşılaştırın</string>
+  <string name="plan_packing">Paketleme</string>
+  <string name="plan_loading">Yükleme</string>
+  <string name="plan_unloading">Boşaltma</string>
+  <string name="plan_dismantling">Sökme</string>
+  <string name="plan_reassembly">Montaj</string>
+  <string name="plan_storage">Depolama</string>
+  <string name="plan_materials">Ambalaj malzemeleri</string>
+  <string name="quote_note">Fiyatı ve dahil olan hizmetleri karşılaştırın. Teklifler kullanıcı tarafından kaydedilir.</string>
+  <string name="supplies_template">Taşınma kutuları\nKoli bandı\nKağıt veya koruyucu malzeme\nKutu etiketleri\nİşaretleme kalemleri\nMezura</string>
+  <string name="assigned_rooms">Atanan odalar</string>
+  <string name="record_storage_arrival">Depoya varışı kaydet</string>
+  <string name="record_retrieval">Depodan alımı kaydet</string>
+  <string name="box_loose">Kutuya yerleştir</string>
+  <string name="storage_inventory">Depolanan eşyalar</string>
+  <string name="unpacking_dashboard">Kutu açma özeti</string>
+  <string name="local_tools">Yerel planlama yardımcısı</string>
+  <string name="enquiry_draft">Düzenlenebilir taşınma teklifi talebi</string>
+  <string name="branding">Moveventory adını ekle</string>
+  <string name="labels_hint">Her kutu için okunaklı etiketler.</string>
+  <string name="room_colour">Mavi-yeşil vurgular kullan</string>
   <string name="app_name">Moveventory</string>
   <string name="tagline">Sessiz bir hareket, bir kutu aynı anda.</string>
   <string name="dashboard">Taşınmanız</string>
@@ -69,7 +95,6 @@
   <string name="transfer_note">Tüm miktarı hareket ettirin veya kutular arasında bölün.</string>
   <string name="no_other_box">Bu harekette mülklerin aktarılması için başka bir kutu oluşturun.</string>
   <string name="labels">baskı stüdyosu</string>
-  <string name="labels_hint">İşinizi yaptığınız kadar çok çalışan etiketler.</string>
   <string name="select_boxes">Kutuları seçin</string>
   <string name="selected_count">%1$d Seçilen kutular</string>
   <string name="select_all">Tüm seçenekleri</string>
@@ -86,8 +111,6 @@
   <string name="gap">Genişlik (mm )</string>
   <string name="start_slot">Kullanılan etiketleri kaydırın (0 bazlı)</string>
   <string name="invalid_layout">Bu boyutlar uygun değildir. etiketleri en az 70 × 90 mm kullanın.</string>
-  <string name="branding">Moveventory Branding\'i içerir</string>
-  <string name="room_colour">Teal Accent Kullanımı</string>
   <string name="include_contents">Özel içerik özetini içerir</string>
   <string name="include_notes">Not İşleme dahil</string>
   <string name="privacy_label">Tasarılı olarak özel: QR kodları yalnızca rastgele bir kutu kimliği içerir. içerikler dahil etmeyi seçmedikçe hariç hariç.</string>
@@ -145,11 +168,8 @@
   <string name="estimate">tahmin maliyeti</string>
   <string name="actual">kaydedilen harcamalar</string>
   <string name="remaining">Kayıtlı bütçeyi tutmak</string>
-  <string name="quotes">Cevapları kaldırmak</string>
-  <string name="new_quote">Cevap eklemek</string>
   <string name="company">Şirket Adı</string>
   <string name="services">dahil hizmetler / dışlamalar</string>
-  <string name="quote_note">Hizmet aralığını ve fiyatı karşılaştırın. alıntılar kullanıcı tarafından girilen kayıtlardır.</string>
   <string name="settings">Öncelikler</string>
   <string name="language">App Dil</string>
   <string name="system_language">Device Dil</string>
@@ -212,7 +232,6 @@
   <string name="label_pages">%1$d sayfaya göre etiketler; %2$d sayfalar</string>
   <string name="summary">kaydedilen genel bakış</string>
   <string name="no_expenses">Kayıtlı olmayan harcamalar.</string>
-  <string name="no_quotes">Hiçbir alıntı kaydedilmemiştir.</string>
   <string name="no_projects">İlk hareketli projenizi oluşturun.</string>
   <string name="save_location">Güncelleştirme Konumu</string>
   <string name="private_export">Paylaşmadan önce görülebilen bilgileri inceleyin.</string>
@@ -402,17 +421,9 @@
   <string name="plan_unit">Ölçüm Birimi</string>
   <string name="plan_category">Kategori</string>
   <string name="plan_roomId">Ödeme Oda</string>
-  <string name="plan_quoteDate">İsim Tarihi (YYYY-MM-DD)</string>
   <string name="plan_expiryDate">Geçerlilik Tarihi (YYYY-MM-DD)</string>
   <string name="plan_movingDate">Önerilen hareket tarihi (YYY-MM-DD) (YYYY-MM-DD)</string>
   <string name="plan_deposit">İsteyen mevduat (toplamda dahil)</string>
-  <string name="plan_packing">Paketleme Hizmetleri</string>
-  <string name="plan_loading">yükleme hizmeti</string>
-  <string name="plan_unloading">Yükleme Hizmetleri</string>
-  <string name="plan_dismantling">mobilya yıkımı</string>
-  <string name="plan_reassembly">Mobilya yeniden yapılandırma</string>
-  <string name="plan_storage">Geçici depolama</string>
-  <string name="plan_materials">Paketleme malzemeleri</string>
   <string name="plan_additionalCharges">Ek ücretler zaten alınan toplamda dahil</string>
   <string name="plan_insurance">Kayıtlı Sigorta Bilgileri</string>
   <string name="plan_exclusions">Kaldırılan hizmetler</string>
@@ -423,7 +434,6 @@
   <string name="plan_booking">rezervasyon durumu</string>
   <string name="plan_avatar">Profil simgesi</string>
   <string name="plan_itemId">Bağlantılı Üye</string>
-  <string name="plan_quoteId">Bağlantılı alıntılar</string>
   <string name="plan_expenseId">Bağlantılı Maliyetler</string>
   <string name="plan_taskId">Bağlantılı Görev</string>
   <string name="plan_storageId">Bağlantılı depolama</string>
@@ -505,7 +515,6 @@
   <string name="onboarding_voice">Kayıtlar bu cihazda kalır. Şifreli yedekleme seçmeli. Ses ve konuşulan geribildirim yüklü hizmetlere bağlıdır; konuşma hizmetleri kendi ağ bağlantısını kullanabilir. Her çalışma akışını metin ve dokunuş ile kullanabilirsiniz.</string>
   <string name="next_step">devamı</string>
   <string name="template_declutter">Yorum Yapılan malları muhafaza etmek, bağışlamak veya geri dönüştürmek</string>
-  <string name="template_quotes">İsteyin ve kaldırma alıntıları karşılaştırın</string>
   <string name="template_supplies">Plan kutuları ve ambalaj malzemeleri</string>
   <string name="template_address">Yorum Yapmanız Gereken Değişiklikler</string>
   <string name="template_utilities">Plan Kullanım Okumaları ve Hesap Değişiklikleri</string>
@@ -527,5 +536,21 @@
   <string name="retake_photo_note">Fotoğraf makinesini açın.Ayrıca başka bir görüntü de iptal edebilir ve ithal edebilirsiniz.</string>
   <string name="photo_retention_note">Alınan / ithal edilen resimler yerel depolama için yeniden düzenlenir.</string>
   <string name="room_counts">%1$d kaydedildi · %2$d paketlenmiş · %3$d teslimat · %4$d paketlenmemiş</string>
-  <string name="unbox_metadata_note">Açıklama, koşul, birim ve kaydedilen değer boş öğe notlarında saklanır. öğe özel işleme bayrakları otomatik olarak boş kayıtlara atıfta bulunmaz.</string>
+  <string name="unbox_metadata_note">Açıklama, kategoriler, etiketler, koşullar, birimler, değerler ve işleme bayrakları yapılandırılmış boş öğe ayrıntılarında saklanır.</string>
+  <string name="storage_arrival_note">Eşyaların seçilen depoya vardığını onaylayın. Bu kayıt sizin beyanınızdır; canlı takip yapılmaz.</string>
+  <string name="retrieval_note">Depodan alımı onaylayın ve hedefi girin. Bu kayıt bağımsız bir teslimat doğrulaması değildir.</string>
+  <string name="box_loose_note">Kutuyu ve kutusuz eşyalardan düşülecek miktarı kontrol edin. Depolanan eşyaları önce teslim alın.</string>
+  <string name="loose_storage_note">Kayıtlı kaydedilen kutularınızı ve boş eşyalarınızı arayın. Yerler ve varışlar kullanıcı tarafından belirlenir.</string>
+  <string name="loose_metadata">ayrıntıları içeren</string>
+  <string name="disposal_outcome">Satış, bağış veya dağıtım sonuçları</string>
+  <string name="disposal_completed">Tamamlanma Tarihi (YYYY-MM-DD)</string>
+  <string name="partially_unpacked">kısmen paketlenmemiş kutular</string>
+  <string name="awaiting_unpacking">Paketlemeyi bekleyen kutular</string>
+  <string name="possible_duplicates">Mümkün çiftleşen eşyalar</string>
+  <string name="duplicates_note">Kayıtlı isimlerin eşleşmesi farklı eşyaları açıklayabilir. kutularını ve detaylarını inceleyin; hiçbir şey otomatik olarak birleşmez.</string>
+  <string name="room_sequence">Önerilen oda siparişi</string>
+  <string name="sequence_note">Seçilen önceliklerinize ve kalan eşyalarına dayanarak. bu yerel öneriyi inceleyin ve uyarlayın.</string>
+  <string name="supply_checklist">Teklif kontrol listesi</string>
+  <string name="enquiry_template">Merhaba, %1$s tarihindeki taşınma için yazılı teklif gönderebilir misiniz? Paketleme, yükleme, taşıma, boşaltma, depolama, sigorta, kapsam dışı hizmetler, iptal koşulları ve ek ücretleri ayrı ayrı belirtin. Teşekkürler.</string>
+  <string name="assistant_local_note">Bu araçlar, bu cihazdaki kayıtlarınızı ve düzenlenebilir şablonları kullanır. Harici bir yapay zekâ hizmeti bağlı değildir. Değişiklik yapmadan önce her öneriyi gözden geçirin.</string>
 </resources>

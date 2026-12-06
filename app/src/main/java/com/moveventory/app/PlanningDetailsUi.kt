@@ -73,7 +73,7 @@ fun quoteScope(p:QuotePlan)=listOf(p.packing,p.loading,p.unloading,p.dismantling
         is QuotePlan->listOf("companyId","quoteDate","expiryDate","movingDate","deposit","packing","loading","unloading","dismantling","reassembly","storage","materials","additionalCharges","insurance","exclusions","cancellation","reminder","notes")
         is ExpensePlan->listOf("category","date","notes")
         is CompanyPlan->listOf("address","services","booking")
-        is MemberPlan->listOf("avatar","roomId","notes")
+        is MemberPlan->listOf("avatar","notes")
         is AttachmentPlan->listOf("category","condition","itemId","quoteId","expenseId","taskId","storageId","notes","expiryDate","reminder")
         is StoragePlan->listOf("reminder")
         else->error("Unsupported planning record")

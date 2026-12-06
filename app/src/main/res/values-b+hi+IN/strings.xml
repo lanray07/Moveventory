@@ -1,6 +1,34 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
   <string name="plan_reminder">अनुस्मारक</string>
+  <string name="quotes">घर बदलने के खर्च के अनुमान</string>
+  <string name="new_quote">खर्च का अनुमान जोड़ें</string>
+  <string name="no_quotes">खर्च का कोई अनुमान दर्ज नहीं है।</string>
+  <string name="quote_note">कीमत के साथ शामिल सेवाओं की भी तुलना करें। ये अनुमान उपयोगकर्ता द्वारा दर्ज किए जाते हैं।</string>
+  <string name="template_quotes">घर बदलने के खर्च के अनुमान माँगें और तुलना करें</string>
+  <string name="labels_hint">हर डिब्बे के लिए साफ़ और उपयोगी लेबल।</string>
+  <string name="branding">Moveventory का नाम शामिल करें</string>
+  <string name="label_pages">हर पृष्ठ पर %1$d लेबल · %2$d पृष्ठ</string>
+  <string name="print_advice" formatted="false">100% या वास्तविक आकार पर प्रिंट करें। पृष्ठ के अनुसार आकार बदलने का विकल्प बंद रखें। पहले एक पृष्ठ जाँचें; प्रिंटर के मार्जिन और लेबल शीट अलग हो सकते हैं।</string>
+  <string name="plan_quoteDate">अनुमान की तारीख (YYYY-MM-DD)</string>
+  <string name="plan_quoteId">संबंधित खर्च का अनुमान</string>
+  <string name="plan_packing">पैकिंग</string>
+  <string name="plan_loading">सामान चढ़ाना</string>
+  <string name="plan_unloading">सामान उतारना</string>
+  <string name="plan_dismantling">फर्नीचर खोलना</string>
+  <string name="plan_reassembly">फर्नीचर जोड़ना</string>
+  <string name="plan_storage">भंडारण</string>
+  <string name="plan_materials">पैकिंग सामग्री</string>
+  <string name="room_colour">हरा-नीला रंग इस्तेमाल करें</string>
+  <string name="supplies_template">घर बदलने के डिब्बे\nपैकिंग टेप\nकागज़ या सुरक्षा सामग्री\nडिब्बों के लेबल\nमार्कर पेन\nमापने का टेप</string>
+  <string name="assigned_rooms">सौंपे गए कमरे</string>
+  <string name="record_storage_arrival">भंडारण स्थान पर पहुँच दर्ज करें</string>
+  <string name="record_retrieval">सामान वापस लेना दर्ज करें</string>
+  <string name="box_loose">डिब्बे में पैक करें</string>
+  <string name="storage_inventory">भंडारण में रखा सामान</string>
+  <string name="unpacking_dashboard">सामान खोलने की प्रगति</string>
+  <string name="local_tools">डिवाइस पर योजना सहायक</string>
+  <string name="enquiry_draft">खर्च के अनुमान का अनुरोध संपादित करें</string>
   <string name="app_name">Moveventory</string>
   <string name="tagline">एक शांत आंदोलन, एक बार में एक बॉक्स।</string>
   <string name="dashboard">आपका घर बदलना</string>
@@ -69,7 +97,6 @@
   <string name="transfer_note">पूरी मात्रा को स्थानांतरित करें या इसे बॉक्स के बीच विभाजित करें।</string>
   <string name="no_other_box">इस आंदोलन में संपत्ति स्थानांतरित करने के लिए एक और बॉक्स बनाएं।</string>
   <string name="labels">प्रिंट स्टूडियो</string>
-  <string name="labels_hint">हर डिब्बे के लिए साफ़ और उपयोगी लेबल।</string>
   <string name="select_boxes">बॉक्स चुनें</string>
   <string name="selected_count">%1$d चुने हुए बॉक्स</string>
   <string name="select_all">सभी चुनें</string>
@@ -86,8 +113,6 @@
   <string name="gap">अंतर (mm )</string>
   <string name="start_slot">उपयोग किए जाने वाले लेबल को हटा दें (0-आधारित)</string>
   <string name="invalid_layout">इन आयामों को फिट नहीं किया जाता है. लेबल का उपयोग कम से कम 70 × 90 मिमी का उपयोग करें.</string>
-  <string name="branding">Moveventory का नाम शामिल करें</string>
-  <string name="room_colour">Teal Accent का उपयोग करें</string>
   <string name="include_contents">निजी सामग्री का सारांश शामिल करें</string>
   <string name="include_notes">नोटों का प्रबंधन</string>
   <string name="privacy_label">डिजाइन के अनुसार निजी: QR कोड में केवल एक यादृच्छिक बॉक्स आईडी होता है. सामग्री को शामिल करने का विकल्प नहीं है जब तक कि आप उन्हें शामिल नहीं करते हैं.</string>
@@ -95,7 +120,6 @@
   <string name="export_png">इस लेबल को PNG के रूप में निर्यात करें</string>
   <string name="print">प्रिंट लेबल</string>
   <string name="preview">लेबल पूर्वावलोकन</string>
-  <string name="print_advice" formatted="false">100% या वास्तविक आकार पर प्रिंट करें। पृष्ठ के अनुसार आकार बदलने का विकल्प बंद रखें। पहले एक पृष्ठ जाँचें; प्रिंटर के मार्जिन और लेबल शीट अलग हो सकते हैं।</string>
   <string name="export_confirm">चुने हुए लेबलों का निर्यात?</string>
   <string name="export_warning">बॉक्स नाम और गंतव्य कमरे दिखाई देंगे. किसी भी चयनित सामग्री और नोट्स भी दिखाई देंगे. केवल उन लोगों के साथ साझा करें जिन पर आप भरोसा करते हैं.</string>
   <string name="proceed">जारी है</string>
@@ -145,11 +169,8 @@
   <string name="estimate">अनुमानित लागत</string>
   <string name="actual">रिकॉर्ड किए गए खर्च</string>
   <string name="remaining">रिकॉर्ड बजट बनाए रखना</string>
-  <string name="quotes">घर बदलने के खर्च के अनुमान</string>
-  <string name="new_quote">खर्च का अनुमान जोड़ें</string>
   <string name="company">कंपनी का नाम</string>
   <string name="services">सेवाओं / निष्कर्षों में शामिल</string>
-  <string name="quote_note">कीमत के साथ शामिल सेवाओं की भी तुलना करें। ये अनुमान उपयोगकर्ता द्वारा दर्ज किए जाते हैं।</string>
   <string name="settings">प्राथमिकताएं</string>
   <string name="language">App भाषा</string>
   <string name="system_language">डिवाइस भाषा</string>
@@ -209,10 +230,8 @@
   <string name="confirm_transfer">आइटम स्थानांतरण की पुष्टि करें</string>
   <string name="move_date_invalid">YYY-MM-DD प्रारूप में एक वैध तारीख का उपयोग करें। (YYYY-MM-DD)</string>
   <string name="search_button">खोज</string>
-  <string name="label_pages">हर पृष्ठ पर %1$d लेबल · %2$d पृष्ठ</string>
   <string name="summary">रिकॉर्ड की समीक्षा</string>
   <string name="no_expenses">कोई खर्च नहीं हुआ।</string>
-  <string name="no_quotes">खर्च का कोई अनुमान दर्ज नहीं है।</string>
   <string name="no_projects">अपना पहला चलने वाला प्रोजेक्ट बनाएं।</string>
   <string name="save_location">स्थान अद्यतन</string>
   <string name="private_export">साझा करने से पहले दिखाई देने वाली जानकारी की समीक्षा करें।</string>
@@ -402,17 +421,9 @@
   <string name="plan_unit">माप इकाई</string>
   <string name="plan_category">श्रेणी</string>
   <string name="plan_roomId">निर्धारित कमरे</string>
-  <string name="plan_quoteDate">कटौती की तारीख (YYY-MM-DD) (YYYY-MM-DD)</string>
   <string name="plan_expiryDate">समाप्ति तिथि (YYYY-MM-DD)</string>
   <string name="plan_movingDate">प्रस्तावित आंदोलन की तारीख (YYY-MM-DD) (YYYY-MM-DD)</string>
   <string name="plan_deposit">जमा की मांग की गई है (कुल में शामिल)</string>
-  <string name="plan_packing">पैकिंग सेवा</string>
-  <string name="plan_loading">लोड सेवा</string>
-  <string name="plan_unloading">अपलोड सेवा</string>
-  <string name="plan_dismantling">फर्नीचर विघटन</string>
-  <string name="plan_reassembly">फर्नीचर पुनर्स्थापना</string>
-  <string name="plan_storage">अस्थायी भंडारण</string>
-  <string name="plan_materials">पैकेजिंग सामग्री</string>
   <string name="plan_additionalCharges">अब तक के अतिरिक्त शुल्क को कुल में शामिल किया गया</string>
   <string name="plan_insurance">रिकॉर्ड बीमा जानकारी</string>
   <string name="plan_exclusions">निषिद्ध सेवाएं</string>
@@ -423,7 +434,6 @@
   <string name="plan_booking">बुकिंग की स्थिति</string>
   <string name="plan_avatar">प्रोफ़ाइल प्रतीक</string>
   <string name="plan_itemId">जुड़ा हुआ है</string>
-  <string name="plan_quoteId">लिंक कथन</string>
   <string name="plan_expenseId">संबंधित खर्च</string>
   <string name="plan_taskId">संबंधित कार्य</string>
   <string name="plan_storageId">लिंक भंडारण</string>
@@ -505,7 +515,6 @@
   <string name="onboarding_voice">रिकॉर्ड इस डिवाइस पर रहते हैं. एन्क्रिप्टेड बैकअप वैकल्पिक हैं. वॉयस और भाषण प्रतिक्रिया स्थापित सेवाओं पर निर्भर करती है; भाषण सेवाएं अपने स्वयं के नेटवर्क कनेक्शन का उपयोग कर सकती हैं. आप पाठ और स्पर्श के साथ हर कार्यप्रवाह का उपयोग कर सकते हैं.</string>
   <string name="next_step">जारी है</string>
   <string name="template_declutter">रखने, दान करने या पुनर्नवीनीकरण करने के लिए समीक्षा संपत्ति</string>
-  <string name="template_quotes">घर बदलने के खर्च के अनुमान माँगें और तुलना करें</string>
   <string name="template_supplies">योजना बॉक्स और पैकिंग आपूर्ति</string>
   <string name="template_address">संदर्भ परिवर्तन आप व्यवस्था करने की जरूरत है</string>
   <string name="template_utilities">योजना उपयोगिता पढ़ाई और खाता परिवर्तन</string>
@@ -527,5 +536,21 @@
   <string name="retake_photo_note">वापसी कैमरा खोलता है. आप भी रद्द कर सकते हैं और एक और छवि आयात कर सकते हैं.</string>
   <string name="photo_retention_note">रिकॉर्ड / आयातित छवियों को स्थानीय भंडारण के लिए पुनर्विचार किया जाता है. बचत से पहले समीक्षा दिशा निर्देश।</string>
   <string name="room_counts">%1$d रिकॉर्ड · %2$d पैकेजिंग %3$d वितरित करें · %4$d अनपेक</string>
-  <string name="unbox_metadata_note">विवरण, स्थिति, इकाई और रिकॉर्ड किए गए मूल्य को खाली-आइटम नोट्स में रखा जाता है. आइटम-विशिष्ट प्रबंधन झंडे स्वचालित रूप से खाली-आइटम रिकॉर्ड में आवंटित नहीं होते हैं.</string>
+  <string name="unbox_metadata_note">विवरण, श्रेणी, टैग, स्थिति, इकाई, मूल्य और प्रबंधन झंडे संरचित खाली-आइटम विवरण में रखा जाता है।</string>
+  <string name="storage_arrival_note">चुने गए भंडारण स्थान पर सामान पहुँचने की पुष्टि करें। यह आपकी पुष्टि का रिकॉर्ड है, लाइव ट्रैकिंग नहीं।</string>
+  <string name="retrieval_note">सामान वापस लेने की पुष्टि करें और गंतव्य दर्ज करें। यह रिकॉर्ड किसी स्वतंत्र पक्ष द्वारा डिलीवरी की पुष्टि नहीं है।</string>
+  <string name="box_loose_note">डिब्बा और खुले सामान में से कम की जाने वाली मात्रा जाँचें। भंडारण में रखा सामान पहले वापस लें।</string>
+  <string name="loose_storage_note">अपने रिकॉर्ड किए गए संग्रहीत बॉक्स और खाली संपत्ति की खोज करें. स्थान और आगमन उपयोगकर्ता द्वारा निर्धारित हैं.</string>
+  <string name="loose_metadata">संबंधित विवरण</string>
+  <string name="disposal_outcome">रिकॉर्ड बिक्री, दान या डिस्काउंट परिणाम</string>
+  <string name="disposal_completed">पूरा होने की तारीख (YYYY-MM-DD)</string>
+  <string name="partially_unpacked">भाग रूप से अवरुद्ध बॉक्स</string>
+  <string name="awaiting_unpacking">अपार्टमेंट का इंतजार करने वाले बॉक्स</string>
+  <string name="possible_duplicates">संभावित दोहरी संपत्ति</string>
+  <string name="duplicates_note">रिकॉर्ड किए गए नामों को फिट करना अलग-अलग संपत्तियों का वर्णन कर सकता है. उनके बॉक्स और विवरणों की समीक्षा करें; कुछ भी स्वचालित रूप से मिश्रित नहीं होता है.</string>
+  <string name="room_sequence">अनुशंसित कमरे का आदेश</string>
+  <string name="sequence_note">आपके द्वारा चुने गए प्राथमिकताओं और शेष संपत्ति के आधार पर. इस स्थानीय सुझाव की समीक्षा और अनुकूलन.</string>
+  <string name="supply_checklist">पैकेजिंग आपूर्ति चेकलिस्ट</string>
+  <string name="enquiry_template">नमस्ते, कृपया %1$s को घर बदलने के लिए लिखित खर्च का अनुमान भेजें। पैकिंग, सामान चढ़ाना, परिवहन, सामान उतारना, भंडारण, बीमा, शामिल न होने वाली सेवाएँ, रद्द करने की शर्तें और अतिरिक्त शुल्क अलग-अलग बताएँ। धन्यवाद।</string>
+  <string name="assistant_local_note">ये उपकरण इस डिवाइस पर सहेजे गए आपके रिकॉर्ड और संपादित किए जा सकने वाले नमूनों का उपयोग करते हैं। कोई बाहरी AI सेवा जुड़ी नहीं है। बदलाव करने से पहले हर सुझाव जाँचें।</string>
 </resources>

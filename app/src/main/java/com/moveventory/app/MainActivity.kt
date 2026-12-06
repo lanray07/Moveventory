@@ -317,7 +317,14 @@ class MainActivity : ComponentActivity() {
         if (!ttsReady) { voiceUnavailable = true; return }
         val locale = Locale.forLanguageTag(model.settings.value.locale.ifBlank { Locale.getDefault().toLanguageTag() })
         val supported = tts?.setLanguage(locale) ?: TextToSpeech.LANG_NOT_SUPPORTED
-        if (supported < 0) voiceUnavailable = true else tts?.speak(text, TextToSpeech.QUEUE_FLUSH, null, "box-details")
+        if (supported < 0) voiceUnavailable = true else {
+            val parts=speechChunks(text,minOf(3500,TextToSpeech.getMaxSpeechInputLength()-1))
+            for((index,part) in parts.withIndex()) {
+                if(tts?.speak(part,if(index==0) TextToSpeech.QUEUE_FLUSH else TextToSpeech.QUEUE_ADD,null,"moving-record-$index")!=TextToSpeech.SUCCESS) {
+                    tts?.stop(); voiceUnavailable=true; break
+                }
+            }
+        }
     }
     override fun onStop() { super.onStop(); if(lockRequired) unlocked=false; recognizer?.cancel(); listening = false; tts?.stop() }
     override fun onDestroy() { recognizer?.destroy(); tts?.shutdown(); password?.fill('\u0000'); super.onDestroy() }

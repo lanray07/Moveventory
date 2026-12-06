@@ -1,6 +1,33 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
   <string name="plan_reminder">알림</string>
+  <string name="quotes">이사 견적</string>
+  <string name="new_quote">견적 추가</string>
+  <string name="no_quotes">저장된 견적이 없습니다.</string>
+  <string name="plan_quoteDate">견적 날짜 (YYYY-MM-DD)</string>
+  <string name="plan_quoteId">연결된 견적</string>
+  <string name="template_quotes">이사 견적 요청 및 비교</string>
+  <string name="plan_packing">포장</string>
+  <string name="plan_loading">상차</string>
+  <string name="plan_unloading">하차</string>
+  <string name="plan_dismantling">가구 분해</string>
+  <string name="plan_reassembly">가구 조립</string>
+  <string name="plan_storage">보관</string>
+  <string name="plan_materials">포장재</string>
+  <string name="local_assistant">짐 싸기 계획</string>
+  <string name="quote_note">가격과 포함된 서비스를 함께 비교하세요. 견적은 사용자가 입력한 기록입니다.</string>
+  <string name="supplies_template">이사 상자\n포장 테이프\n종이 또는 완충재\n상자 라벨\n마커 펜\n줄자</string>
+  <string name="assigned_rooms">담당 방</string>
+  <string name="record_storage_arrival">보관 장소 도착 기록</string>
+  <string name="record_retrieval">물품 회수 기록</string>
+  <string name="box_loose">상자에 담기</string>
+  <string name="storage_inventory">보관 중인 물품</string>
+  <string name="unpacking_dashboard">짐 풀기 현황</string>
+  <string name="local_tools">기기 내 이사 계획 도우미</string>
+  <string name="enquiry_draft">수정 가능한 이사 견적 요청</string>
+  <string name="branding">Moveventory 이름 표시</string>
+  <string name="labels_hint">상자를 알아보기 쉬운 선명한 라벨.</string>
+  <string name="room_colour">청록색 강조 사용</string>
   <string name="app_name">Moveventory</string>
   <string name="tagline">조용한 움직임, 한 번에 하나의 상자.</string>
   <string name="dashboard">나의 이사</string>
@@ -69,7 +96,6 @@
   <string name="transfer_note">전체 양을 움직이거나 상자 사이에 분할하십시오.</string>
   <string name="no_other_box">이 움직임에서 재산을 전송하기 위해 또 다른 상자를 만듭니다.</string>
   <string name="labels">프린트 스튜디오</string>
-  <string name="labels_hint">당신이 하는 것만큼 열심히 일하는 라벨.</string>
   <string name="select_boxes">상자 선택</string>
   <string name="selected_count">%1$d 선택된 상자</string>
   <string name="select_all">모든 선택</string>
@@ -86,8 +112,6 @@
   <string name="gap">가스 (mm )</string>
   <string name="start_slot">사용된 라벨을 스크립트하십시오 (0 기반)</string>
   <string name="invalid_layout">이러한 크기는 적합하지 않습니다.최소 70 × 90 mm의 라벨을 사용하십시오.</string>
-  <string name="branding">Moveventory 브랜딩 포함</string>
-  <string name="room_colour">테일 액센트 사용하기</string>
   <string name="include_contents">개인 콘텐츠 요약 포함</string>
   <string name="include_notes">메모 처리 포함</string>
   <string name="privacy_label">디자인에 따라 개인: QR 코드는 우연한 상자 ID만 포함합니다.</string>
@@ -145,11 +169,8 @@
   <string name="estimate">추정된 비용</string>
   <string name="actual">기록된 지출</string>
   <string name="remaining">기록된 예산을 유지하기</string>
-  <string name="quotes">삭제 Quotes</string>
-  <string name="new_quote">추가 인용문</string>
   <string name="company">회사 이름</string>
   <string name="services">포함된 서비스 / 제외</string>
-  <string name="quote_note">서비스 범위와 가격을 비교합니다.수수료는 사용자 지정 기록입니다.</string>
   <string name="settings">선호도</string>
   <string name="language">App 언어</string>
   <string name="system_language">장치 언어</string>
@@ -165,7 +186,6 @@
   <string name="delete_all">모든 지역 기록 삭제</string>
   <string name="premium">모비 벤토리 프리미엄</string>
   <string name="premium_note">프리미엄 구매는 이 개발 건물에서 사용할 수 없습니다. 지불은 수행되지 않습니다. 가격 및 기능 제한은 평가 중입니다. 검색 및 라벨 도구는 테스트를 위해 사용할 수 있습니다.</string>
-  <string name="local_assistant">패키지 계획</string>
   <string name="plan_note">편집 가능한 로컬 템플릿은 기록된 방을 기반으로 합니다. 체크리스트에 추가하기 전에 제안을 검토합니다. 외부 AI 서비스가 연결되지 않습니다.</string>
   <string name="plan_task">패키지 및 레이블 : %1$s</string>
   <string name="add_plan">제안된 작업을 추가</string>
@@ -212,7 +232,6 @@
   <string name="label_pages">%1$d 페이지별 레이블 · %2$d 페이지</string>
   <string name="summary">기록된 리뷰</string>
   <string name="no_expenses">기록된 비용은 없습니다.</string>
-  <string name="no_quotes">인용문은 기록되지 않았다.</string>
   <string name="no_projects">당신의 첫 번째 움직이는 프로젝트를 만드십시오.</string>
   <string name="save_location">업데이트 위치</string>
   <string name="private_export">공유하기 전에 눈에 띄는 정보를 검토합니다.</string>
@@ -402,17 +421,9 @@
   <string name="plan_unit">측정 단위</string>
   <string name="plan_category">카테고리</string>
   <string name="plan_roomId">지정된 방</string>
-  <string name="plan_quoteDate">인용 날짜 (YYYY-MM-DD)</string>
   <string name="plan_expiryDate">연기 날짜 (YYYY-MM-DD)</string>
   <string name="plan_movingDate">제안된 이동 날짜 (YYY-MM-DD) (YYYY-MM-DD)</string>
   <string name="plan_deposit">요청된 입금 ( 총 포함)</string>
-  <string name="plan_packing">패키지 서비스</string>
-  <string name="plan_loading">충전 서비스</string>
-  <string name="plan_unloading">다운로드 서비스</string>
-  <string name="plan_dismantling">가구 분해</string>
-  <string name="plan_reassembly">가구 재구성</string>
-  <string name="plan_storage">일시적인 저장</string>
-  <string name="plan_materials">포장 재료</string>
   <string name="plan_additionalCharges">추가 수수료는 이미 수수료 전체에 포함되어 있습니다.</string>
   <string name="plan_insurance">등록된 보험 정보</string>
   <string name="plan_exclusions">제외된 서비스</string>
@@ -423,7 +434,6 @@
   <string name="plan_booking">예약 상태</string>
   <string name="plan_avatar">프로필 상징</string>
   <string name="plan_itemId">링크가 포함된</string>
-  <string name="plan_quoteId">연결된 인용문</string>
   <string name="plan_expenseId">연결된 비용</string>
   <string name="plan_taskId">연결된 작업</string>
   <string name="plan_storageId">연결된 저장소</string>
@@ -505,7 +515,6 @@
   <string name="onboarding_voice">레코드는 이 장치에 남아 있습니다. 암호화 된 백업은 선택적입니다. 음성 및 연설 반응은 설치된 서비스에 따라 달라집니다. 연설 서비스는 자신의 네트워크 연결을 사용할 수 있습니다.</string>
   <string name="next_step">계속해서</string>
   <string name="template_declutter">보관, 기부 또는 재활용을 위한 재료 검토</string>
-  <string name="template_quotes">요청 및 제거 인용문 비교</string>
   <string name="template_supplies">계획 상자 및 포장 공급</string>
   <string name="template_address">검토 주소 변경 사항 당신이 해결해야합니다</string>
   <string name="template_utilities">계획 유용성 읽기 및 계좌 변경</string>
@@ -527,5 +536,21 @@
   <string name="retake_photo_note">반환하면 카메라가 열립니다.또한 다른 이미지를 취소하고 가져올 수 있습니다.</string>
   <string name="photo_retention_note">캡처/수입된 이미지는 현지 저장소로 재구성됩니다.</string>
   <string name="room_counts">%1$d 녹음된 · %2$d 패키지 · %3$d 배달된 · %4$d 포장 없는</string>
-  <string name="unbox_metadata_note">설명, 조건, 단위 및 기록된 값은 빈 항목 노트에 보관됩니다. 항목 특정 처리 깃발은 빈 기록에 자동으로 할당되지 않습니다.</string>
+  <string name="unbox_metadata_note">설명, 카테고리, 태그, 상태, 단위, 가치 및 처리 깃발은 구조화 된 낭비 항목 세부 사항에 보관됩니다.</string>
+  <string name="storage_arrival_note">선택한 보관 장소에 물품이 도착했는지 확인하세요. 사용자의 확인을 기록하며 실시간 추적은 하지 않습니다.</string>
+  <string name="retrieval_note">물품 회수를 확인하고 목적지를 입력하세요. 이 기록은 독립적인 배송 확인이 아닙니다.</string>
+  <string name="box_loose_note">상자와 개별 물품에서 차감할 수량을 확인하세요. 보관 중인 물품은 먼저 회수해야 합니다.</string>
+  <string name="loose_storage_note">기록된 저장된 상자와 빈 자산을 검색합니다. 위치 및 도착은 사용자 지정됩니다.</string>
+  <string name="loose_metadata">관련 세부 사항</string>
+  <string name="disposal_outcome">기록된 판매, 기부 또는 배제 결과</string>
+  <string name="disposal_completed">완료 날짜 (YYYY-MM-DD)</string>
+  <string name="partially_unpacked">부분적으로 포장되지 않은 상자</string>
+  <string name="awaiting_unpacking">배달을 기다리는 상자</string>
+  <string name="possible_duplicates">가능한 복제물</string>
+  <string name="duplicates_note">기록된 이름과 일치하는 것은 다른 속성을 설명할 수 있습니다. 상자와 세부 사항을 검토; 아무것도 자동으로 결합되지 않습니다.</string>
+  <string name="room_sequence">추천 방 주문</string>
+  <string name="sequence_note">선택한 우선 순위와 나머지 부품을 기반으로.이 지역 제안을 검토하고 적응합니다.</string>
+  <string name="supply_checklist">공급 체크리스트 포장</string>
+  <string name="enquiry_template">안녕하세요. %1$s 이사에 대한 서면 견적을 부탁드립니다. 포장, 상차, 운반, 하차, 보관, 보험, 제외 항목, 취소 조건 및 추가 비용을 구분해 알려주세요. 감사합니다.</string>
+  <string name="assistant_local_note">이 도구는 기기에 저장된 기록과 수정 가능한 서식을 사용합니다. 외부 AI 서비스에 연결되어 있지 않습니다. 변경하기 전에 모든 제안을 검토하세요.</string>
 </resources>

@@ -21,6 +21,7 @@ jobs:
       - name: Validate localization
         run: |
           python3 tools/localization.py --validate
+          python3 tools/validate_store_copy.py
           python3 -m unittest discover -s tools -p 'test_*.py'
       - name: Build and check
         run: bash gradlew :app:testDebugUnitTest :app:lintDebug :app:assembleDebug :app:assembleDebugAndroidTest :app:assembleRelease --console=plain

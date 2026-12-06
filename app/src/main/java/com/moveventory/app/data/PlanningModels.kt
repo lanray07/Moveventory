@@ -35,10 +35,17 @@ data class AttachmentPlan(@PrimaryKey val attachmentId:String, val itemId:String
 @Entity(foreignKeys=[ForeignKey(entity=StoragePlace::class,parentColumns=["id"],childColumns=["storageId"],onDelete=ForeignKey.CASCADE)])
 data class StoragePlan(@PrimaryKey val storageId:String, val reminder:String="OFF")
 
-data class Planning(val projectPlans:List<ProjectPlan> = emptyList(), val roomPlans:List<RoomPlan> = emptyList(), val boxPlans:List<BoxPlan> = emptyList(), val itemPlans:List<ItemPlan> = emptyList(), val taskPlans:List<TaskPlan> = emptyList(), val quotePlans:List<QuotePlan> = emptyList(), val expensePlans:List<ExpensePlan> = emptyList(), val companyPlans:List<CompanyPlan> = emptyList(), val memberPlans:List<MemberPlan> = emptyList(), val attachmentPlans:List<AttachmentPlan> = emptyList(), val storagePlans:List<StoragePlan> = emptyList())
+data class Planning(val projectPlans:List<ProjectPlan> = emptyList(), val roomPlans:List<RoomPlan> = emptyList(), val boxPlans:List<BoxPlan> = emptyList(), val itemPlans:List<ItemPlan> = emptyList(), val taskPlans:List<TaskPlan> = emptyList(), val quotePlans:List<QuotePlan> = emptyList(), val expensePlans:List<ExpensePlan> = emptyList(), val companyPlans:List<CompanyPlan> = emptyList(), val memberPlans:List<MemberPlan> = emptyList(), val attachmentPlans:List<AttachmentPlan> = emptyList(), val storagePlans:List<StoragePlan> = emptyList(), val memberRooms:List<MemberRoom> = emptyList(), val loosePlans:List<LoosePlan> = emptyList(), val loosePlacements:List<LoosePlacement> = emptyList())
 
 @Dao interface PlanningDao {
-    @RawQuery(observedEntities=[ProjectPlan::class,RoomPlan::class,BoxPlan::class,ItemPlan::class,TaskPlan::class,QuotePlan::class,ExpensePlan::class,CompanyPlan::class,MemberPlan::class,AttachmentPlan::class,StoragePlan::class])
+    @Query("SELECT * FROM MemberRoom") suspend fun memberRooms():List<MemberRoom>
+    @Query("DELETE FROM MemberRoom WHERE memberId=:id") suspend fun clearMemberRooms(id:String)
+    @Upsert suspend fun save(value:MemberRoom)
+    @Query("SELECT * FROM LoosePlan") suspend fun loosePlans():List<LoosePlan>
+    @Upsert suspend fun save(value:LoosePlan)
+    @Query("SELECT * FROM LoosePlacement") suspend fun loosePlacements():List<LoosePlacement>
+    @Upsert suspend fun save(value:LoosePlacement)
+    @RawQuery(observedEntities=[ProjectPlan::class,RoomPlan::class,BoxPlan::class,ItemPlan::class,TaskPlan::class,QuotePlan::class,ExpensePlan::class,CompanyPlan::class,MemberPlan::class,AttachmentPlan::class,StoragePlan::class,MemberRoom::class,LoosePlan::class,LoosePlacement::class])
     fun watch(query:androidx.sqlite.db.SupportSQLiteQuery):kotlinx.coroutines.flow.Flow<Int>
     @Query("SELECT * FROM ProjectPlan") suspend fun projectPlans():List<ProjectPlan>
     @Upsert suspend fun save(value:ProjectPlan)
@@ -64,4 +71,4 @@ data class Planning(val projectPlans:List<ProjectPlan> = emptyList(), val roomPl
     @Upsert suspend fun save(value:StoragePlan)
 }
 
-suspend fun PlanningDao.readAll()=Planning(projectPlans(),roomPlans(),boxPlans(),itemPlans(),taskPlans(),quotePlans(),expensePlans(),companyPlans(),memberPlans(),attachmentPlans(),storagePlans())
+suspend fun PlanningDao.readAll()=Planning(projectPlans(),roomPlans(),boxPlans(),itemPlans(),taskPlans(),quotePlans(),expensePlans(),companyPlans(),memberPlans(),attachmentPlans(),storagePlans(),memberRooms(),loosePlans(),loosePlacements())

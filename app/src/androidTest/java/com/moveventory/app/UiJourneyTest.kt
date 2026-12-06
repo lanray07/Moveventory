@@ -146,6 +146,63 @@ class UiJourneyTest {
             capture("$locale-label-preview")
         }
     }
+    @Test fun householdAssignmentFormSavesMultipleRooms() {
+        val member=HouseholdMember(projectId=fixtureProjectId,name="Alex")
+        runBlocking { vm.repository.database.operations().member(member) }
+        rule.waitUntil(10000) { vm.snapshot.value.operations.members.any { it.id==member.id } }
+        rule.onNodeWithText("More").performClick()
+        rule.onNode(hasText("Moving operations") and hasClickAction()).performClick()
+        rule.onNode(hasText(rule.activity.getString(R.string.shipments)) and hasClickAction()).performClick()
+        rule.onNodeWithText(rule.activity.getString(R.string.household)).performClick()
+        rule.onNode(hasText(rule.activity.getString(R.string.assigned_rooms)) and hasClickAction()).performClick()
+        rule.onNode(hasText("New kitchen") and isToggleable()).performClick()
+        rule.onNode(hasText("Living room") and isToggleable()).performClick()
+        rule.onNode(hasText(rule.activity.getString(R.string.save)) and hasClickAction()).performClick()
+        rule.waitUntil(10000) { assignedRoomIds(vm.snapshot.value,member.id).size==2 }
+        org.junit.Assert.assertEquals(setOf("New kitchen","Living room"),vm.snapshot.value.rooms.filter { it.id in assignedRoomIds(vm.snapshot.value,member.id) }.map { it.name }.toSet())
+        capture("16-household-room-assignments")
+    }
+    @Test fun unpackingOverviewCompletesOnlyTheConfirmedBox() {
+        rule.onNodeWithText("More").performClick()
+        rule.onNode(hasText(rule.activity.getString(R.string.unpacking_dashboard)) and hasClickAction()).performClick()
+        rule.onNode(hasScrollToIndexAction()).performScrollToNode(hasText(rule.activity.getString(R.string.unpack_box)))
+        capture("17-unpacking-overview")
+        rule.onNode(hasText(rule.activity.getString(R.string.unpack_box)) and hasClickAction()).performClick()
+        rule.onNodeWithText("Continue").performClick()
+        rule.waitUntil(10000) { vm.snapshot.value.boxes.first { it.code=="KIT-007" }.status=="UNPACKED" && !vm.busy.value }
+        val s=vm.snapshot.value;org.junit.Assert.assertEquals(2L,unpackingOverview(s,fixtureProjectId).remaining)
+        org.junit.Assert.assertEquals("PACKED",s.boxes.first { it.code=="LIV-003" }.status)
+        org.junit.Assert.assertEquals(1,unpackingOverview(s,fixtureProjectId).completedRooms)
+    }
+    @Test fun localSupplyTemplatePreservesLinesAndAddsOnlyReviewedTasks() {
+        org.junit.Assert.assertEquals(6,rule.activity.getString(R.string.supplies_template).lines().size)
+        rule.onNodeWithText("More").performClick()
+        rule.onNode(hasScrollToIndexAction()).performScrollToNode(hasText(rule.activity.getString(R.string.local_tools)))
+        rule.onNode(hasText(rule.activity.getString(R.string.local_tools)) and hasClickAction()).performClick()
+        rule.onNode(hasScrollToIndexAction()).performScrollToNode(hasText(rule.activity.getString(R.string.supply_checklist)))
+        rule.onNode(hasText(rule.activity.getString(R.string.supply_checklist)) and hasClickAction()).performClick()
+        rule.onNode(hasSetTextAction()).performTextReplacement("Packing tape\nMoving boxes")
+        rule.onNode(hasText(rule.activity.getString(R.string.add_selected_tasks)) and hasClickAction()).performClick()
+        rule.waitUntil(10000) { vm.snapshot.value.tasks.any { it.title=="Packing tape" } && vm.snapshot.value.tasks.any { it.title=="Moving boxes" } && !vm.busy.value }
+        org.junit.Assert.assertEquals(4,vm.snapshot.value.tasks.size)
+    }
+    @Test fun storedLooseSearchAndRetrievalUseActualForms() {
+        val place=StoragePlace(projectId=fixtureProjectId,label="QA Unit"); val loose=LooseItem(projectId=fixtureProjectId,name="Studio chair")
+        runBlocking { vm.repository.saveStorage(place);vm.repository.database.operations().loose(loose);vm.repository.storeLoose(loose.id,place.id) }
+        rule.waitUntil(10000) { vm.snapshot.value.planning.loosePlacements.any { it.looseId==loose.id } }
+        rule.onNodeWithText("More").performClick();rule.onNode(hasText("Moving operations") and hasClickAction()).performClick()
+        rule.onNode(hasText(rule.activity.getString(R.string.shipments)) and hasClickAction()).performClick();rule.onNodeWithText(rule.activity.getString(R.string.storage_places)).performClick()
+        rule.onNode(hasText(rule.activity.getString(R.string.storage_inventory)) and hasClickAction()).performClick()
+        val field=hasSetTextAction() and hasText(rule.activity.getString(R.string.finder_hint))
+        rule.onNode(field).performTextInput("no such belonging");rule.onNodeWithText(rule.activity.getString(R.string.no_matches)).assertExists()
+        rule.onNode(field).performTextReplacement("studio")
+        val list=hasScrollToIndexAction() and hasAnyDescendant(hasText(rule.activity.getString(R.string.loose_storage_note)))
+        rule.onNode(list).performScrollToNode(hasText(rule.activity.getString(R.string.record_retrieval)))
+        rule.onNode(hasText(rule.activity.getString(R.string.record_retrieval)) and hasClickAction()).performClick()
+        rule.onNode(hasSetTextAction() and hasText(rule.activity.getString(R.string.destination))).performTextReplacement("New studio")
+        rule.onNode(hasText(rule.activity.getString(R.string.save)) and hasClickAction()).performClick()
+        rule.waitUntil(10000) { vm.snapshot.value.planning.loosePlacements.any { it.looseId==loose.id && it.retrievedAt!=null } && vm.snapshot.value.operations.loose.any { it.id==loose.id && it.destination=="New studio" } }
+    }
     @Test fun missingSpeechServiceKeepsTypedSearchUsable() {
         org.junit.Assume.assumeFalse(android.speech.SpeechRecognizer.isRecognitionAvailable(rule.activity))
         rule.onNodeWithContentDescription("Voice search").performClick()

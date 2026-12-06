@@ -48,7 +48,14 @@ object MovingReports {
                     boxes.find { it.id==assignment.boxId }?.let { b->row("${b.code} · ${b.name}",copy.label(if(assignment.deliveredAt!=null) "delivered" else if(assignment.loadedAt!=null) "awaiting" else "notLoaded")) }
                 }
             }
-            ReportKind.STORAGE->boxes.filter { it.status=="STORAGE" }.sortedBy { it.location }.forEach { box(it,true) }
+            ReportKind.STORAGE->{
+                boxes.filter { it.status=="STORAGE" }.sortedBy { it.location }.forEach { box(it,true) }
+                s.operations.loose.filter { it.projectId==project.id }.forEach { loose->s.planning.loosePlacements.find { it.looseId==loose.id && it.retrievedAt==null }?.let { placement->
+                    val place=s.operations.storage.first { it.id==placement.storageId }; row(loose.name,copy.number(loose.quantity)+" × · "+place.label+" · "+loose.destination)
+                    if(privacy.notes && loose.notes.isNotBlank()) row(copy.label("notes"),loose.notes)
+                    s.planning.loosePlans.find { it.looseId==loose.id }?.let { plan->if(privacy.notes && plan.condition.isNotBlank()) row(copy.label("condition"),plan.condition); if(privacy.values && plan.value.isNotBlank()) row(copy.label("value"),copy.money(plan.value,plan.currency)) }
+                } }
+            }
             ReportKind.TASKS->s.tasks.filter { it.projectId==project.id }.forEach { t->
                 val option=s.operations.taskOptions.find { it.taskId==t.id }
                 val due=com.moveventory.app.ReminderPolicy.due(t,option ?: TaskOptions(t.id),project)?.format(java.time.format.DateTimeFormatter.ofLocalizedDate(java.time.format.FormatStyle.MEDIUM).withLocale(copy.locale)).orEmpty()

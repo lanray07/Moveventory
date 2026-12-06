@@ -26,6 +26,7 @@ if metadata.is_file():
         old=OUT/'android/release'/old_name
         if old_name!=name and old.is_file(): old.unlink()
     copy(actual.relative_to(ROOT),'android/release/'+name)
+copy('unpacking-regression-red.log','validation/diagnostics/unpacking-regression-before-fix.log')
 sample_source='deliverables/validation/fire/validation/'
 for name in ['A4','Letter','Single','Used-sheet']:
     copy(sample_source+f'Moveventory-{name}.pdf',f'qr-labels/sample-pdf-sheets/Moveventory-{name}.pdf')
@@ -39,7 +40,7 @@ for device in ['fire','emulator']:
 folder=OUT/'store-assets/screenshots'; folder.mkdir(parents=True,exist_ok=True)
 with (folder/'SCREENSHOT_MANIFEST.csv').open('w',encoding='utf-8',newline='') as file:
     writer=csv.DictWriter(file,fieldnames=['device','locale','file','use']); writer.writeheader(); writer.writerows(screenshots)
-for name in ['final-build.log','release-checks.log','test-apk-build.log','room-form-tests.log','finder-scroll-tests.log','property-link-tests.log','fire-tests.log','emulator-tests.log','localization-check.log','localization-unit-tests.log']:
+for name in ['final-build.log','release-checks.log','household-regression-tests.log','household-ui-tests.log','fire-tests.log','emulator-tests.log','localization-check.log','localization-unit-tests.log']:
     file=ROOT/name
     if file.is_file():
         raw=file.read_bytes()

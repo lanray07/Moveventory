@@ -1,6 +1,33 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
   <string name="plan_reminder">提醒</string>
+  <string name="quotes">搬家报价</string>
+  <string name="new_quote">添加报价</string>
+  <string name="no_quotes">尚未记录报价。</string>
+  <string name="plan_quoteDate">报价日期 (YYYY-MM-DD)</string>
+  <string name="plan_quoteId">关联报价</string>
+  <string name="template_quotes">索取并比较搬家报价</string>
+  <string name="plan_packing">打包</string>
+  <string name="plan_loading">装车</string>
+  <string name="plan_unloading">卸货</string>
+  <string name="plan_dismantling">家具拆卸</string>
+  <string name="plan_reassembly">家具组装</string>
+  <string name="plan_storage">仓储</string>
+  <string name="plan_materials">包装材料</string>
+  <string name="local_assistant">打包计划</string>
+  <string name="quote_note">比较价格和包含的服务。报价由用户自行记录。</string>
+  <string name="supplies_template">搬家纸箱\n封箱胶带\n包装纸或保护材料\n箱子标签\n记号笔\n卷尺</string>
+  <string name="assigned_rooms">负责的房间</string>
+  <string name="record_storage_arrival">记录入库</string>
+  <string name="record_retrieval">记录取回</string>
+  <string name="box_loose">装入箱子</string>
+  <string name="storage_inventory">仓储物品</string>
+  <string name="unpacking_dashboard">拆箱进度概览</string>
+  <string name="local_tools">本地搬家规划助手</string>
+  <string name="enquiry_draft">可编辑的搬家询价草稿</string>
+  <string name="branding">显示 Moveventory 品牌名称</string>
+  <string name="labels_hint">每个箱子都有清晰实用的标签。</string>
+  <string name="room_colour">使用蓝绿色点缀</string>
   <string name="app_name">Moveventory</string>
   <string name="tagline">一个平静的动作,一个盒子同时。</string>
   <string name="dashboard">我的搬家</string>
@@ -69,7 +96,6 @@
   <string name="transfer_note">移动全部数量或将其分成盒子之间。</string>
   <string name="no_other_box">在此移动中创建另一个盒子,以便将属性转移。</string>
   <string name="labels">印刷工作室</string>
-  <string name="labels_hint">标签,你所做的那样努力工作。</string>
   <string name="select_boxes">选择盒子</string>
   <string name="selected_count">%1$d 选择的盒子</string>
   <string name="select_all">选择所有</string>
@@ -86,8 +112,6 @@
   <string name="gap">差距(mm)</string>
   <string name="start_slot">使用的标签(基于0)</string>
   <string name="invalid_layout">这些尺寸不合适 使用标签至少70×90毫米。</string>
-  <string name="branding">包括Moveventory品牌</string>
-  <string name="room_colour">使用Tay Accent</string>
   <string name="include_contents">包含私人内容概述</string>
   <string name="include_notes">包含处理笔记</string>
   <string name="privacy_label">根据设计隐私:QR代码仅包含一个随机框 ID. 内容除非您选择将其包含。</string>
@@ -145,11 +169,8 @@
   <string name="estimate">估计成本</string>
   <string name="actual">记录的支出</string>
   <string name="remaining">保持记录预算</string>
-  <string name="quotes">删除引用</string>
-  <string name="new_quote">添加引用</string>
   <string name="company">公司名称</string>
   <string name="services">包含服务 / 排除</string>
-  <string name="quote_note">比较服务范围以及价格. 引用是用户引用的记录。</string>
   <string name="settings">偏好</string>
   <string name="language">应用语言</string>
   <string name="system_language">设备语言</string>
@@ -165,7 +186,6 @@
   <string name="delete_all">删除所有本地记录</string>
   <string name="premium">动画奖金</string>
   <string name="premium_note">优惠購買不在這個發展建築中,沒有付款,價格和功能限制正在評估中,搜尋和標籤工具可供測試。</string>
-  <string name="local_assistant">包装计划</string>
   <string name="plan_note">可编辑的本地模板,基于您的录制房间. 在将其添加到您的检查列表之前,查看建议. 没有外部人工智能服务连接。</string>
   <string name="plan_task">包和标签: %1$s</string>
   <string name="add_plan">添加提议任务</string>
@@ -212,7 +232,6 @@
   <string name="label_pages">%1$d 各页面标签 · %2$d 页面</string>
   <string name="summary">记录的概述</string>
   <string name="no_expenses">没有记录的费用。</string>
-  <string name="no_quotes">没有记录的引用。</string>
   <string name="no_projects">创建您的第一个移动项目。</string>
   <string name="save_location">更新位置</string>
   <string name="private_export">在分享之前查看可见的信息。</string>
@@ -402,17 +421,9 @@
   <string name="plan_unit">测量单位</string>
   <string name="plan_category">类别</string>
   <string name="plan_roomId">指定房间</string>
-  <string name="plan_quoteDate">引用日期(YYY-MM-DD) (YYYY-MM-DD)</string>
   <string name="plan_expiryDate">终止日期(YYYY-MM-DD)</string>
   <string name="plan_movingDate">提议移动日期(YYY-MM-DD) (YYYY-MM-DD)</string>
   <string name="plan_deposit">所需存款(包括总额)</string>
-  <string name="plan_packing">包装服务</string>
-  <string name="plan_loading">充电服务</string>
-  <string name="plan_unloading">解载服务</string>
-  <string name="plan_dismantling">家具拆除</string>
-  <string name="plan_reassembly">家具重组</string>
-  <string name="plan_storage">临时存储</string>
-  <string name="plan_materials">包装材料</string>
   <string name="plan_additionalCharges">额外的费用已经包括在引用的总额</string>
   <string name="plan_insurance">记录的保险信息</string>
   <string name="plan_exclusions">排除服务</string>
@@ -423,7 +434,6 @@
   <string name="plan_booking">预订状态</string>
   <string name="plan_avatar">个人资料符号</string>
   <string name="plan_itemId">连接属于</string>
-  <string name="plan_quoteId">链接引用</string>
   <string name="plan_expenseId">连接费用</string>
   <string name="plan_taskId">连接任务</string>
   <string name="plan_storageId">连接存储</string>
@@ -505,7 +515,6 @@
   <string name="onboarding_voice">记录留在此设备上. 加密备份是可选的. 声音和发言反馈取决于安装的服务; 发言服务可以使用自己的网络连接. 您可以使用任何工作流与文本和触摸。</string>
   <string name="next_step">继续</string>
   <string name="template_declutter">查看存储、捐赠或回收的物品</string>
-  <string name="template_quotes">请求和比较删除引用</string>
   <string name="template_supplies">计划盒子和包装供应</string>
   <string name="template_address">评论地址需要安排的变化</string>
   <string name="template_utilities">计划用途阅读和账户变更</string>
@@ -527,5 +536,21 @@
   <string name="retake_photo_note">返回打开相机,您也可以取消并进口另一个图像。</string>
   <string name="photo_retention_note">捕获/进口的图像将重新编辑为本地存储。</string>
   <string name="room_counts">%1$d 记录 · %2$d 包装 · %3$d 交付 · %4$d 未包装</string>
-  <string name="unbox_metadata_note">描述、条件、单位和记录值保留在空点笔记中,对物品的处理旗帜不会自动分配到空点记录中。</string>
+  <string name="unbox_metadata_note">描述、类别、标签、条件、单位、价值和处理旗帜在结构化空白项目细节中保留。</string>
+  <string name="storage_arrival_note">请确认物品已到达所选仓储地点。此操作仅记录您的确认，不提供实时追踪。</string>
+  <string name="retrieval_note">请确认已取回物品并输入目的地。此记录不代表独立的交付验证。</string>
+  <string name="box_loose_note">请检查箱子和将从散件清单中扣除的数量。仓储中的物品须先记录取回。</string>
+  <string name="loose_storage_note">查找您的存储记录的盒子和空缺的属性. 位置和抵达是用户指定的。</string>
+  <string name="loose_metadata">属于细节</string>
+  <string name="disposal_outcome">记录出售、捐赠或排放结果</string>
+  <string name="disposal_completed">完成日期(YYY-MM-DD) (YYYY-MM-DD)</string>
+  <string name="partially_unpacked">部分不包装的盒子</string>
+  <string name="awaiting_unpacking">包装等待的包装箱</string>
+  <string name="possible_duplicates">可能的双重属性</string>
+  <string name="duplicates_note">匹配记录的名称可以描述不同的属性 查看他们的盒子和细节; 没有什么是自动合并。</string>
+  <string name="room_sequence">建议的房间订单</string>
+  <string name="sequence_note">基于您所选择的优先事项和剩余属性 审查并适应本地建议。</string>
+  <string name="supply_checklist">包装供应检查列表</string>
+  <string name="enquiry_template">您好，请提供%1$s搬家的书面报价。请分别列明打包、装车、运输、卸货、仓储、保险、不包含的服务、取消条款及额外费用。谢谢。</string>
+  <string name="assistant_local_note">这些工具使用此设备上的记录和可编辑模板，未连接任何外部 AI 服务。请在修改前检查每条建议。</string>
 </resources>

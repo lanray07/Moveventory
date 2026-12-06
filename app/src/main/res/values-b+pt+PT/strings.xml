@@ -1,6 +1,32 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
   <string name="plan_reminder">Lembretes</string>
+  <string name="quotes">Orçamentos de mudanças</string>
+  <string name="new_quote">Adicionar orçamento</string>
+  <string name="no_quotes">Nenhum orçamento registado.</string>
+  <string name="plan_quoteDate">Data do orçamento (YYYY-MM-DD)</string>
+  <string name="plan_quoteId">Orçamento associado</string>
+  <string name="template_quotes">Pedir e comparar orçamentos de mudanças</string>
+  <string name="plan_packing">Embalagem</string>
+  <string name="plan_loading">Carregamento</string>
+  <string name="plan_unloading">Descarregamento</string>
+  <string name="plan_dismantling">Desmontagem</string>
+  <string name="plan_reassembly">Montagem</string>
+  <string name="plan_storage">Armazenamento</string>
+  <string name="plan_materials">Materiais de embalagem</string>
+  <string name="quote_note">Compare o preço e os serviços incluídos. Os orçamentos são registados pelo utilizador.</string>
+  <string name="supplies_template">Caixas de mudança\nFita adesiva\nPapel ou proteção\nEtiquetas para caixas\nMarcadores\nFita métrica</string>
+  <string name="assigned_rooms">Divisões atribuídas</string>
+  <string name="record_storage_arrival">Registar chegada ao armazenamento</string>
+  <string name="record_retrieval">Registar levantamento</string>
+  <string name="box_loose">Colocar em uma caixa</string>
+  <string name="storage_inventory">Objetos armazenados</string>
+  <string name="unpacking_dashboard">Visão geral do desembalar</string>
+  <string name="local_tools">Assistente local de planeamento</string>
+  <string name="enquiry_draft">Pedido de orçamento editável</string>
+  <string name="branding">Incluir o nome Moveventory</string>
+  <string name="labels_hint">Etiquetas claras para cada caixa.</string>
+  <string name="room_colour">Usar detalhes verde-azulados</string>
   <string name="app_name">Moveventory</string>
   <string name="tagline">Um movimento calmo, uma caixa ao mesmo tempo.</string>
   <string name="dashboard">A sua mudança</string>
@@ -69,7 +95,6 @@
   <string name="transfer_note">Mova a quantidade completa ou divida entre caixas.</string>
   <string name="no_other_box">Crie outra caixa neste movimento para transferir a propriedade.</string>
   <string name="labels">Estúdio de Impressão</string>
-  <string name="labels_hint">A marca que trabalha tão duro quanto você faz.</string>
   <string name="select_boxes">Escolha caixas</string>
   <string name="selected_count">%1$d Caixas selecionadas</string>
   <string name="select_all">Escolha todos</string>
@@ -86,8 +111,6 @@
   <string name="gap">Duração (mm )</string>
   <string name="start_slot">Descarregar etiquetas usadas (0-based)</string>
   <string name="invalid_layout">Essas dimensões não se encaixam. Use etiquetas pelo menos 70 × 90 mm.</string>
-  <string name="branding">Incluindo o Moveventory Branding</string>
-  <string name="room_colour">Use o acento de Teal</string>
   <string name="include_contents">Incluir um resumo de conteúdos privados</string>
   <string name="include_notes">Incluindo notas de manuseio</string>
   <string name="privacy_label">Privado por design: os códigos QR contêm apenas um ID de caixa aleatório. os conteúdos são excluídos, a menos que você opte por incluí-los.</string>
@@ -145,11 +168,8 @@
   <string name="estimate">Custo estimado</string>
   <string name="actual">Despesas registradas</string>
   <string name="remaining">Manter orçamento registado</string>
-  <string name="quotes">Remova as citações</string>
-  <string name="new_quote">Adicionar a citação</string>
   <string name="company">Nome da empresa</string>
   <string name="services">Serviços incluídos / exclusões</string>
-  <string name="quote_note">Compare o alcance do serviço e o preço. as citações são registros inseridos pelo usuário.</string>
   <string name="settings">Definições</string>
   <string name="language">Linguagem App</string>
   <string name="system_language">Linguagem de dispositivos</string>
@@ -212,7 +232,6 @@
   <string name="label_pages">%1$d Etiquetas por página; %2$d Páginas</string>
   <string name="summary">Revisão registrada</string>
   <string name="no_expenses">Não há custos registrados.</string>
-  <string name="no_quotes">Não há citações registradas.</string>
   <string name="no_projects">Crie seu primeiro projeto em movimento.</string>
   <string name="save_location">Atualização de localização</string>
   <string name="private_export">Revise as informações visíveis antes de compartilhar.</string>
@@ -402,17 +421,9 @@
   <string name="plan_unit">Unidade de medição</string>
   <string name="plan_category">Categoria</string>
   <string name="plan_roomId">Espaço atribuído</string>
-  <string name="plan_quoteDate">Data de Citação (YYYY-MM-DD)</string>
   <string name="plan_expiryDate">Data de expiração (YYY-MM-DD) (YYYY-MM-DD)</string>
   <string name="plan_movingDate">Data de movimento proposta (YYYY-MM-DD)</string>
   <string name="plan_deposit">Depósito solicitado (incluído no total)</string>
-  <string name="plan_packing">Serviço de embalagem</string>
-  <string name="plan_loading">Serviço de carga</string>
-  <string name="plan_unloading">Descarregar Serviço</string>
-  <string name="plan_dismantling">Desmantelamento de móveis</string>
-  <string name="plan_reassembly">Mobiliário reassemble</string>
-  <string name="plan_storage">armazenamento temporário</string>
-  <string name="plan_materials">Embalagem de materiais</string>
   <string name="plan_additionalCharges">Taxas adicionais já incluídas no total citado</string>
   <string name="plan_insurance">Informações registradas de seguros</string>
   <string name="plan_exclusions">Serviços excluídos</string>
@@ -423,7 +434,6 @@
   <string name="plan_booking">Estatuto de reserva</string>
   <string name="plan_avatar">Símbolo de perfil</string>
   <string name="plan_itemId">pertença ligada</string>
-  <string name="plan_quoteId">Citações vinculadas</string>
   <string name="plan_expenseId">Custos ligados</string>
   <string name="plan_taskId">Tarefas vinculadas</string>
   <string name="plan_storageId">armazenamento ligado</string>
@@ -505,7 +515,6 @@
   <string name="onboarding_voice">Os registros permanecem neste dispositivo. backups criptografados são opcionais. feedback de voz e falado depende dos serviços instalados; serviços de fala podem usar sua própria conexão de rede. Você pode usar cada fluxo de trabalho com texto e toque.</string>
   <string name="next_step">Continuar</string>
   <string name="template_declutter">Revisão de bens para armazenamento, doação ou reciclagem</string>
-  <string name="template_quotes">Solicitar e comparar citações de remoção</string>
   <string name="template_supplies">Caixas de planos e embalagens</string>
   <string name="template_address">Mudanças de endereço de revisão que você precisa organizar</string>
   <string name="template_utilities">Plano de leitura de utilidade e alterações de conta</string>
@@ -527,5 +536,21 @@
   <string name="retake_photo_note">O retorno abre a câmera. Você também pode cancelar e importar outra imagem.</string>
   <string name="photo_retention_note">Imagens capturadas/importadas são resignadas para armazenamento local. orientação de revisão antes de salvar.</string>
   <string name="room_counts">%1$d registrado · %2$d embalado %3$d entregue · %4$d Não embalado</string>
-  <string name="unbox_metadata_note">Descrição, condição, unidade e valor registado são mantidos em notas de item-loose. as bandeiras de manipulação específicas de item não são automaticamente atribuídas a registros de item-loose.</string>
+  <string name="unbox_metadata_note">Descrição, categoria, etiquetas, condição, unidade, valor e bandeiras de manutenção são mantidas em detalhes estruturados.</string>
+  <string name="storage_arrival_note">Confirme a chegada dos objetos ao local de armazenamento escolhido. É um registro da sua confirmação, sem rastreamento ao vivo.</string>
+  <string name="retrieval_note">Confirme a retirada e informe o destino. Este registro não verifica a entrega de forma independente.</string>
+  <string name="box_loose_note">Confira a caixa e a quantidade a retirar dos objetos avulsos. Retire primeiro os objetos armazenados.</string>
+  <string name="loose_storage_note">Busque suas caixas armazenadas e propriedades vazadas.Localidades e chegadas são utilizador-interpretado.</string>
+  <string name="loose_metadata">Detalhes pertencentes</string>
+  <string name="disposal_outcome">Resultados registados de venda, doação ou descarga</string>
+  <string name="disposal_completed">Data de conclusão (YYYY-MM-DD)</string>
+  <string name="partially_unpacked">Caixas parcialmente não embaladas</string>
+  <string name="awaiting_unpacking">Caixas de entrega esperando desembalagem</string>
+  <string name="possible_duplicates">Possíveis duplicidades</string>
+  <string name="duplicates_note">Compare os nomes registados pode descrever diferentes pertences. Revisar suas caixas e detalhes; nada é misturado automaticamente.</string>
+  <string name="room_sequence">Ordem de quarto recomendado</string>
+  <string name="sequence_note">Com base nas suas prioridades selecionadas e pertences restantes. revisar e adaptar esta sugestão local.</string>
+  <string name="supply_checklist">Embalagem de lista de checklist</string>
+  <string name="enquiry_template">Olá, poderiam enviar um orçamento por escrito para uma mudança em %1$s? Detalhem embalagem, carregamento, transporte, descarregamento, armazenamento, seguro, exclusões, cancelamento e taxas adicionais. Obrigado.</string>
+  <string name="assistant_local_note">Estas ferramentas usam seus dados e modelos editáveis neste dispositivo. Nenhum serviço externo de IA está conectado. Confira cada sugestão antes de fazer alterações.</string>
 </resources>

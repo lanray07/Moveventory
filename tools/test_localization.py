@@ -35,5 +35,10 @@ class LocalizationValidationTest(unittest.TestCase):
     def test_empty_copy_is_rejected(self):
         self.write(self.strings.replace('Cartons',''))
         with self.assertRaisesRegex(ValueError,'Empty'): self.validate()
+    def test_android_multiline_templates_preserve_line_breaks(self):
+        localization.write_android('b+fr+FR',{'title':'Premier\nDeuxième','detail':'%1$d enregistrés'})
+        import xml.etree.ElementTree as ET
+        value=ET.parse(self.locale/'strings.xml').getroot().find("string[@name='title']").text
+        self.assertEqual('Premier\\nDeuxième',value)
 
 if __name__=='__main__': unittest.main()

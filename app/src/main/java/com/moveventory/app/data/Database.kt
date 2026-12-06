@@ -5,6 +5,12 @@ import androidx.room.*
 import kotlinx.coroutines.flow.Flow
 
 @Dao interface InventoryDao {
+    @RawQuery(observedEntities=[Project::class, RoomRecord::class, Box::class, Item::class, Movement::class, ItemTransfer::class,
+    MovingTask::class, Expense::class, Quote::class, SearchDocument::class,PropertyProfile::class,HouseholdMember::class,
+    StoragePlace::class,Shipment::class,ShipmentBox::class,RemovalCompany::class,QuotePayment::class,Attachment::class,
+    LooseItem::class,TaskOptions::class,ItemOptions::class,ProjectPlan::class,RoomPlan::class,BoxPlan::class,ItemPlan::class,TaskPlan::class,QuotePlan::class,ExpensePlan::class,CompanyPlan::class,MemberPlan::class,AttachmentPlan::class,StoragePlan::class,MemberRoom::class,LoosePlan::class,LoosePlacement::class])
+    fun watchSnapshot(query:androidx.sqlite.db.SupportSQLiteQuery): Flow<Int>
+
     @Query("SELECT * FROM Project ORDER BY archived, name") fun projects(): Flow<List<Project>>
     @Query("SELECT * FROM Box ORDER BY code") fun boxes(): Flow<List<Box>>
     @Query("SELECT * FROM Item ORDER BY name") fun items(): Flow<List<Item>>
@@ -54,8 +60,8 @@ import kotlinx.coroutines.flow.Flow
 @Database(entities = [Project::class, RoomRecord::class, Box::class, Item::class, Movement::class, ItemTransfer::class,
     MovingTask::class, Expense::class, Quote::class, SearchDocument::class,PropertyProfile::class,HouseholdMember::class,
     StoragePlace::class,Shipment::class,ShipmentBox::class,RemovalCompany::class,QuotePayment::class,Attachment::class,
-    LooseItem::class,TaskOptions::class,ItemOptions::class,ProjectPlan::class,RoomPlan::class,BoxPlan::class,ItemPlan::class,TaskPlan::class,QuotePlan::class,ExpensePlan::class,CompanyPlan::class,MemberPlan::class,AttachmentPlan::class,StoragePlan::class], version = 3, exportSchema = true,
-    autoMigrations=[AutoMigration(from=1,to=2),AutoMigration(from=2,to=3)])
+    LooseItem::class,TaskOptions::class,ItemOptions::class,ProjectPlan::class,RoomPlan::class,BoxPlan::class,ItemPlan::class,TaskPlan::class,QuotePlan::class,ExpensePlan::class,CompanyPlan::class,MemberPlan::class,AttachmentPlan::class,StoragePlan::class,MemberRoom::class,LoosePlan::class,LoosePlacement::class], version = 4, exportSchema = true,
+    autoMigrations=[AutoMigration(from=1,to=2),AutoMigration(from=2,to=3),AutoMigration(from=3,to=4)])
 abstract class InventoryDatabase : RoomDatabase() {
     abstract fun dao(): InventoryDao
     abstract fun operations():OperationsDao

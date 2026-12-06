@@ -1,6 +1,32 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
   <string name="plan_reminder">Påminnelser</string>
+  <string name="quotes">Flyttofferter</string>
+  <string name="new_quote">Lägg till offert</string>
+  <string name="no_quotes">Inga offerter registrerade.</string>
+  <string name="plan_quoteDate">Offertdatum (YYYY-MM-DD)</string>
+  <string name="plan_quoteId">Länkad offert</string>
+  <string name="template_quotes">Begär och jämför flyttofferter</string>
+  <string name="plan_packing">Packning</string>
+  <string name="plan_loading">Lastning</string>
+  <string name="plan_unloading">Lossning</string>
+  <string name="plan_dismantling">Demontering</string>
+  <string name="plan_reassembly">Montering</string>
+  <string name="plan_storage">Magasinering</string>
+  <string name="plan_materials">Packmaterial</string>
+  <string name="quote_note">Jämför priset och vilka tjänster som ingår. Offerterna registreras av användaren.</string>
+  <string name="supplies_template">Flyttkartonger\nPacktejp\nPapper eller skyddsmaterial\nEtiketter\nMärkpennor\nMåttband</string>
+  <string name="assigned_rooms">Tilldelade rum</string>
+  <string name="record_storage_arrival">Registrera ankomst till förråd</string>
+  <string name="record_retrieval">Registrera hämtning</string>
+  <string name="box_loose">Packa i en låda</string>
+  <string name="storage_inventory">Magasinerade saker</string>
+  <string name="unpacking_dashboard">Översikt över uppackningen</string>
+  <string name="local_tools">Lokal planeringshjälp</string>
+  <string name="enquiry_draft">Redigerbar offertförfrågan</string>
+  <string name="branding">Visa namnet Moveventory</string>
+  <string name="labels_hint">Tydliga etiketter för varje låda.</string>
+  <string name="room_colour">Använd blågröna detaljer</string>
   <string name="app_name">Moveventory</string>
   <string name="tagline">En lugn rörelse, en låda på en gång.</string>
   <string name="dashboard">Din flytt</string>
@@ -69,7 +95,6 @@
   <string name="transfer_note">Flytta hela mängden eller dela den mellan lådan.</string>
   <string name="no_other_box">Skapa en annan låda i den här rörelsen för att överföra tillgångar.</string>
   <string name="labels">Printstudio</string>
-  <string name="labels_hint">Etikett som fungerar lika hårt som du gör.</string>
   <string name="select_boxes">Välj boxar</string>
   <string name="selected_count">%1$d Bokstäver utvalda</string>
   <string name="select_all">Välj alla</string>
@@ -86,8 +111,6 @@
   <string name="gap">Skillnaden (mm)</string>
   <string name="start_slot">Skip använda etiketter (0-baserade)</string>
   <string name="invalid_layout">Dessa dimensioner passar inte. Använd etiketter minst 70 × 90 mm.</string>
-  <string name="branding">Inkludera Moveventory Branding</string>
-  <string name="room_colour">Använd teal accent</string>
   <string name="include_contents">Inkludera privat innehåll sammanfattning</string>
   <string name="include_notes">Inkludera hantering av anteckningar</string>
   <string name="privacy_label">Private by design: QR-koder innehåller endast en slumpmässig box ID. Innehåll är uteslutna om du inte väljer att inkludera dem.</string>
@@ -145,11 +168,8 @@
   <string name="estimate">Beräknade kostnader</string>
   <string name="actual">Rekryterade utgifter</string>
   <string name="remaining">Förvarar rekordbudgeten</string>
-  <string name="quotes">Ta bort citat</string>
-  <string name="new_quote">Lägg till citat</string>
   <string name="company">Företagets namn</string>
   <string name="services">Inkluderade tjänster / uteslutningar</string>
-  <string name="quote_note">Jämför serviceområdet samt priset. citat är användarintresserade poster.</string>
   <string name="settings">Fördelar</string>
   <string name="language">App språk</string>
   <string name="system_language">Enhetsspråk</string>
@@ -212,7 +232,6 @@
   <string name="label_pages">%1$d Etiketter per sida · %2$d sidor</string>
   <string name="summary">Rekord överblick</string>
   <string name="no_expenses">Inga utgifter registrerade.</string>
-  <string name="no_quotes">Inga citat registrerade.</string>
   <string name="no_projects">Skapa ditt första rörliga projekt.</string>
   <string name="save_location">Uppdatera läge</string>
   <string name="private_export">Övervaka synlig information före delning.</string>
@@ -402,17 +421,9 @@
   <string name="plan_unit">Mätningsenhet</string>
   <string name="plan_category">Kategori</string>
   <string name="plan_roomId">Tilldelad rum</string>
-  <string name="plan_quoteDate">Datum för citat (YYYY-MM-DD)</string>
   <string name="plan_expiryDate">Utgångsdatum (YYYY-MM-DD)</string>
   <string name="plan_movingDate">Föreslagna flyttdatum (YYY-MM-DD) (YYYY-MM-DD)</string>
   <string name="plan_deposit">Begärda insättningar (inklusive totalt)</string>
-  <string name="plan_packing">Förpackningstjänst</string>
-  <string name="plan_loading">Laddningstjänst</string>
-  <string name="plan_unloading">Laddningstjänst</string>
-  <string name="plan_dismantling">Möbler avlägsnande</string>
-  <string name="plan_reassembly">Möbler ombyggda</string>
-  <string name="plan_storage">tillfällig lagring</string>
-  <string name="plan_materials">Förpackningsmaterial</string>
   <string name="plan_additionalCharges">Ytterligare avgifter som redan ingår i sammanlagt</string>
   <string name="plan_insurance">Registrerad försäkringsinformation</string>
   <string name="plan_exclusions">Uteslutna tjänster</string>
@@ -423,7 +434,6 @@
   <string name="plan_booking">bokningsstatus</string>
   <string name="plan_avatar">Profil symbol</string>
   <string name="plan_itemId">Länk tillhörande</string>
-  <string name="plan_quoteId">Länkade citat</string>
   <string name="plan_expenseId">Länkade utgifter</string>
   <string name="plan_taskId">länkade uppgifter</string>
   <string name="plan_storageId">Länkad lagring</string>
@@ -505,7 +515,6 @@
   <string name="onboarding_voice">Rekord stannar på den här enheten. Krypterade säkerhetskopior är valfria. röst och talade feedback beror på installerade tjänster; taltjänster kan använda sin egen nätverksanslutning. Du kan använda varje arbetsflöde med text och touch.</string>
   <string name="next_step">Fortsätt</string>
   <string name="template_declutter">Recensioner av tillgångar för att lagra, donera eller återvinna</string>
-  <string name="template_quotes">Be om och jämföra avlägsnande citat</string>
   <string name="template_supplies">Plan bokstäver och förpackningsförpackningar</string>
   <string name="template_address">Översikt adressändringar du behöver ordna</string>
   <string name="template_utilities">Plan användarläsningar och ändringar i kontot</string>
@@ -527,5 +536,21 @@
   <string name="retake_photo_note">Retaking öppnar kameran. Du kan också avbryta och importera en annan bild.</string>
   <string name="photo_retention_note">Fångade/importerade bilder återställs för lokal lagring. granskning av orientering före lagring.</string>
   <string name="room_counts">%1$d registrerad · %2$d förpackad · %3$d levereras · %4$d Oförpackad</string>
-  <string name="unbox_metadata_note">Beskrivning, villkor, enhet och registrerad värde förvaras i lösa objekt anteckningar. objektspecifika handlingsflaggor tilldelas inte automatiskt lösa poster.</string>
+  <string name="unbox_metadata_note">Beskrivning, kategori, taggar, tillstånd, enhet, värde och hantering flaggor behålls i strukturerade loose-objekt detaljer.</string>
+  <string name="storage_arrival_note">Bekräfta ankomsten till den valda förvaringsplatsen. Din uppgift registreras, utan spårning i realtid.</string>
+  <string name="retrieval_note">Bekräfta hämtningen och ange destinationen. Registreringen är ingen oberoende leveransbekräftelse.</string>
+  <string name="box_loose_note">Kontrollera lådan och antalet som tas från lösa saker. Hämta magasinerade saker först.</string>
+  <string name="loose_storage_note">Sök dina registrerade lagrade lås och tomma föremål. platser och ankomster är användarvänliga.</string>
+  <string name="loose_metadata">Tillhörande detaljer</string>
+  <string name="disposal_outcome">Rekordförsäljning, donation eller avveckling</string>
+  <string name="disposal_completed">Datum för slutförandet (YYYY-MM-DD)</string>
+  <string name="partially_unpacked">Delvis oförpackade lådor</string>
+  <string name="awaiting_unpacking">Levererade lådor som väntar på avföring</string>
+  <string name="possible_duplicates">Möjliga dubbeldelar</string>
+  <string name="duplicates_note">Matching registrerade namn kan beskriva olika tillhörigheter. granskning av deras lådor och detaljer; ingenting kombineras automatiskt.</string>
+  <string name="room_sequence">Föreslagna rum order</string>
+  <string name="sequence_note">Baserat på dina utvalda prioriteringar och återstående tillhörigheter. granskning och anpassning av detta lokala förslag.</string>
+  <string name="supply_checklist">Förpackning av försörjningschecklista</string>
+  <string name="enquiry_template">Hej, kan ni skicka en skriftlig flyttoffert för %1$s? Specificera packning, lastning, transport, lossning, magasinering, försäkring, undantag, avbokningsvillkor och extra avgifter separat. Tack.</string>
+  <string name="assistant_local_note">Verktygen använder dina sparade uppgifter och redigerbara mallar på den här enheten. Ingen extern AI-tjänst är ansluten. Granska varje förslag innan du gör ändringar.</string>
 </resources>

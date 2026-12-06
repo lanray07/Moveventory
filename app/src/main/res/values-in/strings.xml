@@ -1,6 +1,32 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
   <string name="plan_reminder">Pengingat</string>
+  <string name="quotes">Penawaran biaya pindahan</string>
+  <string name="new_quote">Tambah penawaran</string>
+  <string name="no_quotes">Belum ada penawaran tercatat.</string>
+  <string name="plan_quoteDate">Tanggal penawaran (YYYY-MM-DD)</string>
+  <string name="plan_quoteId">Penawaran terkait</string>
+  <string name="template_quotes">Minta dan bandingkan penawaran biaya pindahan</string>
+  <string name="plan_packing">Pengemasan</string>
+  <string name="plan_loading">Pemuatan</string>
+  <string name="plan_unloading">Pembongkaran muatan</string>
+  <string name="plan_dismantling">Pembongkaran furnitur</string>
+  <string name="plan_reassembly">Perakitan kembali</string>
+  <string name="plan_storage">Penyimpanan</string>
+  <string name="plan_materials">Bahan kemasan</string>
+  <string name="quote_note">Bandingkan harga dan layanan yang disertakan. Penawaran dimasukkan oleh pengguna.</string>
+  <string name="supplies_template">Kotak pindahan\nLakban pengemasan\nKertas atau bahan pelindung\nLabel kotak\nSpidol\nMeteran</string>
+  <string name="assigned_rooms">Ruangan yang ditugaskan</string>
+  <string name="record_storage_arrival">Catat kedatangan di penyimpanan</string>
+  <string name="record_retrieval">Catat pengambilan</string>
+  <string name="box_loose">Kemas ke dalam kotak</string>
+  <string name="storage_inventory">Barang dalam penyimpanan</string>
+  <string name="unpacking_dashboard">Ringkasan pembongkaran kotak</string>
+  <string name="local_tools">Asisten perencanaan lokal</string>
+  <string name="enquiry_draft">Permintaan penawaran pindahan yang dapat diedit</string>
+  <string name="branding">Sertakan nama Moveventory</string>
+  <string name="labels_hint">Label yang jelas untuk setiap kotak.</string>
+  <string name="room_colour">Gunakan aksen hijau kebiruan</string>
   <string name="app_name">Moveventory</string>
   <string name="tagline">Pergerakan yang lebih tenang, satu kotak sekaligus.</string>
   <string name="dashboard">Pindahan Anda</string>
@@ -69,7 +95,6 @@
   <string name="transfer_note">Memindahkan jumlah penuh atau membagikannya di antara kotak.</string>
   <string name="no_other_box">Mencipta kotak lain dalam langkah ini untuk memindahkan aset.</string>
   <string name="labels">Printer Studio</string>
-  <string name="labels_hint">Label yang bekerja keras seperti yang Anda lakukan.</string>
   <string name="select_boxes">Pilih kotak</string>
   <string name="selected_count">%1$d Kotak yang dipilih</string>
   <string name="select_all">Pilih semua</string>
@@ -86,8 +111,6 @@
   <string name="gap">Ukuran (mm)</string>
   <string name="start_slot">Langkah-langkah yang digunakan (berbasis 0 )</string>
   <string name="invalid_layout">Ukuran ini tidak sesuai. gunakan label setidaknya 70 × 90 mm.</string>
-  <string name="branding">Menggunakan Moveventory Branding</string>
-  <string name="room_colour">Menggunakan Teal Accent</string>
   <string name="include_contents">Menyertakan konten pribadi ringkasan</string>
   <string name="include_notes">Termasuk pengendalian catatan</string>
   <string name="privacy_label">Private by design: QR codes hanya mengandung ID kotak rawak. konten dikecualikan kecuali Anda memilih untuk memasukkannya.</string>
@@ -145,11 +168,8 @@
   <string name="estimate">Biaya yang dianggarkan</string>
   <string name="actual">Pengeluaran Rekod</string>
   <string name="remaining">Menjaga anggaran yang tercatat</string>
-  <string name="quotes">Menghapus kutipan</string>
-  <string name="new_quote">Tambahkan kutipan</string>
   <string name="company">Nama perusahaan</string>
   <string name="services">Layanan Termasuk / Pengecualian</string>
-  <string name="quote_note">Perbandingan jangkauan layanan serta harga. kutipan adalah rekaman yang dimasukkan pengguna.</string>
   <string name="settings">preferensi</string>
   <string name="language">Aplikasi Bahasa</string>
   <string name="system_language">Bahasa Device</string>
@@ -212,7 +232,6 @@
   <string name="label_pages">%1$d Label per halaman %2$d halaman</string>
   <string name="summary">Rekaman Overview</string>
   <string name="no_expenses">Tidak ada biaya yang tercatat.</string>
-  <string name="no_quotes">Tidak ada kutipan yang tercatat.</string>
   <string name="no_projects">Buatlah proyek bergerak pertama Anda.</string>
   <string name="save_location">Update Lokasi</string>
   <string name="private_export">Periksa informasi yang terlihat sebelum berbagi.</string>
@@ -402,17 +421,9 @@
   <string name="plan_unit">Unit Pengukuran</string>
   <string name="plan_category">Kategori</string>
   <string name="plan_roomId">Ruang yang diberikan</string>
-  <string name="plan_quoteDate">Tanggal pengumuman (YYYY-MM-DD)</string>
   <string name="plan_expiryDate">Tarikh akhir (YYYY-MM-DD)</string>
   <string name="plan_movingDate">Tarikh bergerak yang diusulkan (YYYY-MM-DD)</string>
   <string name="plan_deposit">Deposit yang diminta (termasuk dalam total)</string>
-  <string name="plan_packing">Pakaian Layanan</string>
-  <string name="plan_loading">Layanan Loading</string>
-  <string name="plan_unloading">Layanan Unloading</string>
-  <string name="plan_dismantling">Pembongkaran Perabot</string>
-  <string name="plan_reassembly">Perabot yang disusun kembali</string>
-  <string name="plan_storage">Penyimpanan sementara</string>
-  <string name="plan_materials">Pembungkusan bahan</string>
   <string name="plan_additionalCharges">Biaya tambahan yang sudah termasuk dalam total</string>
   <string name="plan_insurance">Informasi Asuransi Rekaman</string>
   <string name="plan_exclusions">Layanan yang dikecualikan</string>
@@ -423,7 +434,6 @@
   <string name="plan_booking">Status pemesanan</string>
   <string name="plan_avatar">Profil Simbol</string>
   <string name="plan_itemId">terhubung ke</string>
-  <string name="plan_quoteId">Keterhubungan kutipan</string>
   <string name="plan_expenseId">Biaya terhubung</string>
   <string name="plan_taskId">Tugas terhubung</string>
   <string name="plan_storageId">Penyimpanan terhubung</string>
@@ -505,7 +515,6 @@
   <string name="onboarding_voice">Rekor tetap pada perangkat ini. backup tersulit adalah pilihan. suara dan feedback berbicara tergantung pada layanan yang dipasang; layanan ucapan dapat menggunakan koneksi jaringan mereka sendiri. Anda dapat menggunakan setiap aliran kerja dengan teks dan sentuhan.</string>
   <string name="next_step">Selanjutnya</string>
   <string name="template_declutter">Produk yang dipertimbangkan untuk disimpan, disumbangkan, atau dikitar semula</string>
-  <string name="template_quotes">Meminta dan membandingkan kutipan penghapusan</string>
   <string name="template_supplies">Pemasaran kotak dan paket bekalan</string>
   <string name="template_address">Perubahan alamat review yang perlu diatur</string>
   <string name="template_utilities">Rencana bacaan utilitas dan perubahan akun</string>
@@ -527,5 +536,21 @@
   <string name="retake_photo_note">Kembali membuka kamera.Anda juga dapat membatalkan dan mengimpor gambar lain.</string>
   <string name="photo_retention_note">Gambar yang diambil/diimpor dikitar semula untuk penyimpanan lokal. orientasi ulasan sebelum menyimpan.</string>
   <string name="room_counts">%1$d yang tercatat; %2$d dikemaskan %3$d yang diserahkan; %4$d tidak dibungkus</string>
-  <string name="unbox_metadata_note">Deskripsi, kondisi, unit dan nilai yang tercatat disimpan dalam catatan item kosong. bendera pengendalian item spesifik tidak secara otomatis ditugaskan untuk catatan kosong.</string>
+  <string name="unbox_metadata_note">Deskripsi, kategori, tag, kondisi, unit, nilai dan pengendalian bendera disimpan dalam detail item yang terstruktur.</string>
+  <string name="storage_arrival_note">Konfirmasikan kedatangan barang di lokasi penyimpanan yang dipilih. Ini mencatat konfirmasi Anda, bukan pelacakan langsung.</string>
+  <string name="retrieval_note">Konfirmasikan pengambilan dan masukkan tujuan. Catatan ini bukan verifikasi penyerahan oleh pihak independen.</string>
+  <string name="box_loose_note">Periksa kotak dan jumlah yang akan dikurangi dari barang lepas. Ambil barang dari penyimpanan terlebih dahulu.</string>
+  <string name="loose_storage_note">Cari kotak yang disimpan dan barang kosong Anda. lokasi dan ketibaan adalah user-entered.</string>
+  <string name="loose_metadata">Termasuk detail</string>
+  <string name="disposal_outcome">Hasil penjualan, donasi atau pengeluaran yang tercatat</string>
+  <string name="disposal_completed">Tanggal penutupan (YYYY-MM-DD)</string>
+  <string name="partially_unpacked">Kotak yang tidak dibungkus</string>
+  <string name="awaiting_unpacking">Kertas yang ditinggalkan menunggu pembungkusan</string>
+  <string name="possible_duplicates">Kemungkinan duplikasi</string>
+  <string name="duplicates_note">Mematuhi nama yang tercatat dapat menggambarkan keahlian yang berbeda. periksa kotak dan detail mereka; tidak ada yang digabungkan secara otomatis.</string>
+  <string name="room_sequence">Ruang yang disarankan</string>
+  <string name="sequence_note">Berdasarkan keutamaan yang Anda pilih dan kepemilikan yang tersisa. ulangi dan menyesuaikan saran lokal ini.</string>
+  <string name="supply_checklist">Pembungkusan Supply Checklist</string>
+  <string name="enquiry_template">Halo, bisakah Anda mengirim penawaran biaya tertulis untuk pindahan pada %1$s? Rincikan pengemasan, pemuatan, pengangkutan, pembongkaran muatan, penyimpanan, asuransi, pengecualian, ketentuan pembatalan, dan biaya tambahan secara terpisah. Terima kasih.</string>
+  <string name="assistant_local_note">Alat ini menggunakan catatan dan templat yang dapat diedit di perangkat ini. Tidak ada layanan AI eksternal yang terhubung. Tinjau setiap saran sebelum membuat perubahan.</string>
 </resources>

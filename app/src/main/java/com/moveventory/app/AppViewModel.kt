@@ -34,13 +34,11 @@ class AppViewModel(application: Application) : AndroidViewModel(application) {
         val box = id?.let { dao.boxById(it) }
         if (box == null) scanIssue.value = true else { selectedProject.value = box.projectId; openedBox.value = box.id }
     }
-    @Suppress("UNCHECKED_CAST")
-    val snapshot = combine(listOf<Flow<Any>>(dao.projects(), dao.rooms(), dao.boxes(), dao.items(), dao.movements(), dao.transfers(), dao.tasks(), dao.expenses(), dao.quotes(),
-        repository.database.operations().watch(androidx.sqlite.db.SimpleSQLiteQuery("SELECT 1")).map { repository.database.operations().readAll() },
-        repository.database.planning().watch(androidx.sqlite.db.SimpleSQLiteQuery("SELECT 1")).map { repository.database.planning().readAll() })) { v ->
-        Snapshot(v[0] as List<Project>, v[1] as List<RoomRecord>, v[2] as List<Box>, v[3] as List<Item>, v[4] as List<Movement>,
-            v[5] as List<ItemTransfer>, v[6] as List<MovingTask>, v[7] as List<Expense>, v[8] as List<Quote>,v[9] as Operations,v[10] as Planning)
-    }.stateIn(viewModelScope, SharingStarted.Eagerly, Snapshot())
+    // Publish a coherent view of every related table after each transaction.
+    // Combining independent table streams exposed new statuses with old quantities.
+    val snapshot = dao.watchSnapshot(androidx.sqlite.db.SimpleSQLiteQuery("SELECT 1"))
+        .map { repository.snapshot() }.flowOn(Dispatchers.IO)
+        .stateIn(viewModelScope, SharingStarted.Eagerly, Snapshot())
     val project = combine(snapshot, selectedProject) { data, id -> data.projects.find { it.id == id } ?: data.projects.firstOrNull() }
         .stateIn(viewModelScope, SharingStarted.Eagerly, null)
 

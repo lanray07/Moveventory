@@ -1,0 +1,178 @@
+[
+  {
+    "locale": "en-GB",
+    "captions": 9,
+    "native_caption_sync": "PASS",
+    "known_terminology_regressions": "PASS",
+    "interface_editorial_sync": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "en-US",
+    "captions": 9,
+    "native_caption_sync": "PASS",
+    "known_terminology_regressions": "PASS",
+    "interface_editorial_sync": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "en-AU",
+    "captions": 9,
+    "native_caption_sync": "PASS",
+    "known_terminology_regressions": "PASS",
+    "interface_editorial_sync": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "es-ES",
+    "captions": 9,
+    "native_caption_sync": "PASS",
+    "known_terminology_regressions": "PASS",
+    "interface_editorial_sync": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "es-419",
+    "captions": 9,
+    "native_caption_sync": "PASS",
+    "known_terminology_regressions": "PASS",
+    "interface_editorial_sync": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "fr-FR",
+    "captions": 9,
+    "native_caption_sync": "PASS",
+    "known_terminology_regressions": "PASS",
+    "interface_editorial_sync": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "fr-CA",
+    "captions": 9,
+    "native_caption_sync": "PASS",
+    "known_terminology_regressions": "PASS",
+    "interface_editorial_sync": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "de-DE",
+    "captions": 9,
+    "native_caption_sync": "PASS",
+    "known_terminology_regressions": "PASS",
+    "interface_editorial_sync": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "it-IT",
+    "captions": 9,
+    "native_caption_sync": "PASS",
+    "known_terminology_regressions": "PASS",
+    "interface_editorial_sync": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "pt-BR",
+    "captions": 9,
+    "native_caption_sync": "PASS",
+    "known_terminology_regressions": "PASS",
+    "interface_editorial_sync": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "pt-PT",
+    "captions": 9,
+    "native_caption_sync": "PASS",
+    "known_terminology_regressions": "PASS",
+    "interface_editorial_sync": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "nl-NL",
+    "captions": 9,
+    "native_caption_sync": "PASS",
+    "known_terminology_regressions": "PASS",
+    "interface_editorial_sync": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "pl-PL",
+    "captions": 9,
+    "native_caption_sync": "PASS",
+    "known_terminology_regressions": "PASS",
+    "interface_editorial_sync": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "sv-SE",
+    "captions": 9,
+    "native_caption_sync": "PASS",
+    "known_terminology_regressions": "PASS",
+    "interface_editorial_sync": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "ja-JP",
+    "captions": 9,
+    "native_caption_sync": "PASS",
+    "known_terminology_regressions": "PASS",
+    "interface_editorial_sync": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "hi-IN",
+    "captions": 9,
+    "native_caption_sync": "PASS",
+    "known_terminology_regressions": "PASS",
+    "interface_editorial_sync": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "ar",
+    "captions": 9,
+    "native_caption_sync": "PASS",
+    "known_terminology_regressions": "PASS",
+    "interface_editorial_sync": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "tr-TR",
+    "captions": 9,
+    "native_caption_sync": "PASS",
+    "known_terminology_regressions": "PASS",
+    "interface_editorial_sync": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "id-ID",
+    "captions": 9,
+    "native_caption_sync": "PASS",
+    "known_terminology_regressions": "PASS",
+    "interface_editorial_sync": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "ko-KR",
+    "captions": 9,
+    "native_caption_sync": "PASS",
+    "known_terminology_regressions": "PASS",
+    "interface_editorial_sync": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "zh-Hans",
+    "captions": 9,
+    "native_caption_sync": "PASS",
+    "known_terminology_regressions": "PASS",
+    "interface_editorial_sync": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "zh-Hant",
+    "captions": 9,
+    "native_caption_sync": "PASS",
+    "known_terminology_regressions": "PASS",
+    "interface_editorial_sync": "PASS",
+    "human_reviewed": false
+  }
+]

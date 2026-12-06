@@ -1,6 +1,32 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
   <string name="plan_reminder">Herinneringen</string>
+  <string name="quotes">Verhuisoffertes</string>
+  <string name="new_quote">Offerte toevoegen</string>
+  <string name="no_quotes">Geen offertes opgeslagen.</string>
+  <string name="plan_quoteDate">Offertedatum (YYYY-MM-DD)</string>
+  <string name="plan_quoteId">Gekoppelde offerte</string>
+  <string name="template_quotes">Verhuisoffertes aanvragen en vergelijken</string>
+  <string name="plan_packing">Inpakken</string>
+  <string name="plan_loading">Laden</string>
+  <string name="plan_unloading">Lossen</string>
+  <string name="plan_dismantling">Demonteren</string>
+  <string name="plan_reassembly">Monteren</string>
+  <string name="plan_storage">Opslag</string>
+  <string name="plan_materials">Verpakkingsmateriaal</string>
+  <string name="quote_note">Vergelijk de prijs en inbegrepen diensten. Offertes worden door de gebruiker ingevoerd.</string>
+  <string name="supplies_template">Verhuisdozen\nVerpakkingstape\nPapier of beschermmateriaal\nDooslabels\nMarkeerstiften\nMeetlint</string>
+  <string name="assigned_rooms">Toegewezen kamers</string>
+  <string name="record_storage_arrival">Aankomst in opslag vastleggen</string>
+  <string name="record_retrieval">Ophalen vastleggen</string>
+  <string name="box_loose">In een doos pakken</string>
+  <string name="storage_inventory">Opgeslagen spullen</string>
+  <string name="unpacking_dashboard">Overzicht van het uitpakken</string>
+  <string name="local_tools">Lokale planningshulp</string>
+  <string name="enquiry_draft">Bewerkbare offerteaanvraag</string>
+  <string name="branding">Moveventory-naam opnemen</string>
+  <string name="labels_hint">Duidelijke labels voor elke doos.</string>
+  <string name="room_colour">Blauwgroene accenten gebruiken</string>
   <string name="app_name">Moveventory</string>
   <string name="tagline">Een rustige beweging, één doos tegelijk.</string>
   <string name="dashboard">Je verhuizing</string>
@@ -69,7 +95,6 @@
   <string name="transfer_note">Verplaats de volledige hoeveelheid of verdeel het tussen de dozen.</string>
   <string name="no_other_box">Creëer een andere doos in deze beweging om bezittingen over te dragen.</string>
   <string name="labels">Printer Studio</string>
-  <string name="labels_hint">Labels die zo hard werken als je doet.</string>
   <string name="select_boxes">Selecteer boxes</string>
   <string name="selected_count">%1$d Kasten geselecteerd</string>
   <string name="select_all">Selecteer alle</string>
@@ -86,8 +111,6 @@
   <string name="gap">Grijft (mm)</string>
   <string name="start_slot">Skip gebruikte etiketten (0-gebaseerde)</string>
   <string name="invalid_layout">Deze afmetingen passen niet aan. Gebruik labels van ten minste 70 × 90 mm.</string>
-  <string name="branding">Inclusief Moveventory branding</string>
-  <string name="room_colour">Gebruik teal accent</string>
   <string name="include_contents">Inclusief een samenvatting van privé-inhoud</string>
   <string name="include_notes">Inclusief handelsnotes</string>
   <string name="privacy_label">Private by design: QR codes bevatten slechts een willekeurige box ID. Inhoud is uitgesloten tenzij u ervoor kiest om ze te bevatten.</string>
@@ -145,11 +168,8 @@
   <string name="estimate">Verwachte kosten</string>
   <string name="actual">geregistreerde uitgaven</string>
   <string name="remaining">Het behoud van een geregistreerd budget</string>
-  <string name="quotes">verwijderen quotaties</string>
-  <string name="new_quote">Voeg een quotatie</string>
   <string name="company">Bedrijfnaam</string>
   <string name="services">Inbegrepen diensten / uitsluiten</string>
-  <string name="quote_note">Vergelijk de dienstverlening en de prijs.Citaten zijn gebruikersgerichte records.</string>
   <string name="settings">Voorkeuren</string>
   <string name="language">App taal</string>
   <string name="system_language">Device taal</string>
@@ -212,7 +232,6 @@
   <string name="label_pages">%1$d Label per pagina; %2$d pagina\'s</string>
   <string name="summary">geregistreerde overzicht</string>
   <string name="no_expenses">Geen kosten geregistreerd.</string>
-  <string name="no_quotes">Er zijn geen quotaties opgenomen.</string>
   <string name="no_projects">Maak je eerste bewegende project.</string>
   <string name="save_location">Update locatie</string>
   <string name="private_export">Bekijk de zichtbare informatie voor het delen.</string>
@@ -402,17 +421,9 @@
   <string name="plan_unit">Meetingseenheid</string>
   <string name="plan_category">Categorieën</string>
   <string name="plan_roomId">Aangewezen kamer</string>
-  <string name="plan_quoteDate">Datum van de quotatie (YYY-MM-DD) (YYYY-MM-DD)</string>
   <string name="plan_expiryDate">Uitgaansdatum (YYYY-MM-DD)</string>
   <string name="plan_movingDate">Voorstel voor bewegingsdatum (YYY-MM-DD) (YYYY-MM-DD)</string>
   <string name="plan_deposit">Vraagde storting (in totaal opgenomen)</string>
-  <string name="plan_packing">Verpakkingsdienst</string>
-  <string name="plan_loading">Loading dienst</string>
-  <string name="plan_unloading">Unloading dienst</string>
-  <string name="plan_dismantling">Meubels ontmantelen</string>
-  <string name="plan_reassembly">Meubels herverzamelen</string>
-  <string name="plan_storage">tijdelijke opslag</string>
-  <string name="plan_materials">Verpakkingsmateriaal</string>
   <string name="plan_additionalCharges">Toegevoegde vergoedingen reeds opgenomen in het getal</string>
   <string name="plan_insurance">geregistreerde verzekeringsinformatie</string>
   <string name="plan_exclusions">Uitgesloten diensten</string>
@@ -423,7 +434,6 @@
   <string name="plan_booking">Boekstatus</string>
   <string name="plan_avatar">Profil Symbol</string>
   <string name="plan_itemId">Verbinding behoort</string>
-  <string name="plan_quoteId">Verbindende quotatie</string>
   <string name="plan_expenseId">Verbindende kosten</string>
   <string name="plan_taskId">Verbindende taak</string>
   <string name="plan_storageId">Verbindende opslag</string>
@@ -505,7 +515,6 @@
   <string name="onboarding_voice">Records blijven op dit apparaat. versleutelde backups zijn optioneel. stem en gesproken feedback hangt af van de geïnstalleerde diensten; spraakdiensten kunnen hun eigen netwerkverbinding gebruiken. U kunt elke werkstrom gebruiken met tekst en touch.</string>
   <string name="next_step">voortgaan</string>
   <string name="template_declutter">Reviews voorwerpen om te bewaren, te doneren of te recycleeren</string>
-  <string name="template_quotes">Vraag en vergelijk verwijdering quotaties</string>
   <string name="template_supplies">Planboxes en verpakkingsvoorzieningen</string>
   <string name="template_address">Overzicht adres wijzigingen die u nodig hebt om te regelen</string>
   <string name="template_utilities">Plan utility lezingen en account wijzigingen</string>
@@ -527,5 +536,21 @@
   <string name="retake_photo_note">Door terug te keren opent u de camera. u kunt ook een andere afbeelding annuleren en importeren.</string>
   <string name="photo_retention_note">Gehaald/importeerde afbeeldingen worden omgezet voor lokale opslag. beoordeling oriëntatie voor opslag.</string>
   <string name="room_counts">%1$d geregistreerd · %2$d verpakt %3$d geleverd; %4$d Onverpakkingen</string>
-  <string name="unbox_metadata_note">Beschrijving, toestand, eenheid en geregistreerde waarde worden bewaard in loose-item notities. item-specifieke handelsvlaggen worden niet automatisch toegewezen aan loose records.</string>
+  <string name="unbox_metadata_note">Beschrijving, categorieën, tags, toestand, eenheid, waarde en handhaving vlaggen worden bewaard in gestructureerde loose-item details.</string>
+  <string name="storage_arrival_note">Bevestig de aankomst op de gekozen opslaglocatie. Dit legt jouw melding vast, zonder live tracking.</string>
+  <string name="retrieval_note">Bevestig het ophalen en vul de bestemming in. Deze registratie is geen onafhankelijke afleverbevestiging.</string>
+  <string name="box_loose_note">Controleer de doos en de hoeveelheid die uit de losse voorraad verdwijnt. Haal opgeslagen spullen eerst op.</string>
+  <string name="loose_storage_note">Zoek naar uw opgeslagen opgeslagen dozen en losse bezittingen.Locaties en aankomst zijn gebruikersgerichte.</string>
+  <string name="loose_metadata">Bijbehorende details</string>
+  <string name="disposal_outcome">geregistreerde verkoop, donatie of ontbossing</string>
+  <string name="disposal_completed">Datum van voltooiing (YYY-MM-DD) (YYYY-MM-DD)</string>
+  <string name="partially_unpacked">gedeeltelijk onverpakte koffers</string>
+  <string name="awaiting_unpacking">Leverde dozen wachten op ontpakking</string>
+  <string name="possible_duplicates">Mogelijke duplicaten</string>
+  <string name="duplicates_note">Het overeenkomen met de geregistreerde namen kan verschillende onderdelen beschrijven. beoordelen hun dozen en details; niets wordt automatisch samengevoegd.</string>
+  <string name="room_sequence">Aanbevolen kamerbestelling</string>
+  <string name="sequence_note">Op basis van uw geselecteerde prioriteiten en resterende onderdelen. beoordelen en aanpassen van deze lokale suggestie.</string>
+  <string name="supply_checklist">Verpakkingsvoorziening checklist</string>
+  <string name="enquiry_template">Goedendag, kunt u een schriftelijke verhuisofferte sturen voor %1$s? Vermeld inpakken, laden, vervoer, lossen, opslag, verzekering, uitsluitingen, annulering en extra kosten afzonderlijk. Dank u.</string>
+  <string name="assistant_local_note">Deze hulpmiddelen gebruiken je opgeslagen gegevens en bewerkbare sjablonen op dit apparaat. Er is geen externe AI-dienst verbonden. Controleer elk voorstel voordat je iets wijzigt.</string>
 </resources>

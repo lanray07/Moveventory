@@ -13,6 +13,7 @@ object PlanningRules {
     fun decimal(value:String) { if(value.isNotBlank()) require(Regex("[0-9]{1,7}(\\.[0-9]{1,3})?").matches(value) && BigDecimal(value)>BigDecimal.ZERO) }
     fun validate(s:Snapshot) {
         val p=s.planning
+        validateHouseholdWorkflows(s)
         fun <T> unique(values:List<T>,key:(T)->String) { require(values.map(key).distinct().size==values.size) }
         fun project(id:String)=requireNotNull(s.projects.find { it.id==id }).id
         fun company(id:String,pid:String) { require(id.isEmpty() || s.operations.companies.any { it.id==id && it.projectId==pid }) }
@@ -56,7 +57,7 @@ object PlanningRules {
 suspend fun InventoryRepository.restorePlanning(p:Planning) { database.planning().also { d->
     p.projectPlans.forEach { d.save(it) }; p.roomPlans.forEach { d.save(it) }; p.boxPlans.forEach { d.save(it) }; p.itemPlans.forEach { d.save(it) }
     p.taskPlans.forEach { d.save(it) }; p.quotePlans.forEach { d.save(it) }; p.expensePlans.forEach { d.save(it) }; p.companyPlans.forEach { d.save(it) }
-    p.memberPlans.forEach { d.save(it) }; p.attachmentPlans.forEach { d.save(it) }; p.storagePlans.forEach { d.save(it) }
+    p.memberPlans.forEach { d.save(it) }; p.attachmentPlans.forEach { d.save(it) }; p.storagePlans.forEach { d.save(it) }; p.memberRooms.forEach { d.save(it) }; p.loosePlans.forEach { d.save(it) }; p.loosePlacements.forEach { d.save(it) }
 } }
 
 fun withPlan(s:Snapshot,value:Any):Planning {
@@ -68,13 +69,13 @@ fun withPlan(s:Snapshot,value:Any):Planning {
         is TaskPlan->p.copy(taskPlans=replace(p.taskPlans,value){it.taskId}); is QuotePlan->p.copy(quotePlans=replace(p.quotePlans,value){it.quoteId})
         is ExpensePlan->p.copy(expensePlans=replace(p.expensePlans,value){it.expenseId}); is CompanyPlan->p.copy(companyPlans=replace(p.companyPlans,value){it.companyId})
         is MemberPlan->p.copy(memberPlans=replace(p.memberPlans,value){it.memberId}); is AttachmentPlan->p.copy(attachmentPlans=replace(p.attachmentPlans,value){it.attachmentId})
-        is StoragePlan->p.copy(storagePlans=replace(p.storagePlans,value){it.storageId}); else->throw IllegalArgumentException()
+        is StoragePlan->p.copy(storagePlans=replace(p.storagePlans,value){it.storageId}); is LoosePlan->p.copy(loosePlans=replace(p.loosePlans,value){it.looseId}); else->throw IllegalArgumentException()
     }
     return next
 }
 suspend fun InventoryRepository.savePlan(value:Any)=database.withTransaction {
     val s=snapshot(); val next=withPlan(s,value); PlanningRules.validate(s.copy(planning=next)); database.planning().also { d->when(value) {
-        is ProjectPlan->d.save(value); is RoomPlan->d.save(value); is BoxPlan->d.save(value); is ItemPlan->d.save(value); is TaskPlan->d.save(value); is QuotePlan->d.save(value); is ExpensePlan->d.save(value); is CompanyPlan->d.save(value); is MemberPlan->d.save(value); is AttachmentPlan->d.save(value); is StoragePlan->d.save(value); else->error("Unsupported planning record")
+        is ProjectPlan->d.save(value); is RoomPlan->d.save(value); is BoxPlan->d.save(value); is ItemPlan->d.save(value); is TaskPlan->d.save(value); is QuotePlan->d.save(value); is ExpensePlan->d.save(value); is CompanyPlan->d.save(value); is MemberPlan->d.save(value); is AttachmentPlan->d.save(value); is StoragePlan->d.save(value); is LoosePlan->d.save(value); else->error("Unsupported planning record")
     } }
 }
 
@@ -139,7 +140,10 @@ suspend fun InventoryRepository.mergeItems(sourceId:String,targetId:String)=data
 
 suspend fun InventoryRepository.unboxItem(id:String,quantity:Int)=database.withTransaction {
     val s=snapshot(); val item=requireNotNull(dao.itemById(id)); val b=requireNotNull(dao.boxById(item.boxId)); require(quantity in 1..item.quantity)
-    database.operations().loose(LooseItem(projectId=b.projectId,name=item.name,quantity=quantity,destination=b.destination,notes=listOf(item.description,s.operations.itemOptions.find { it.itemId==id }?.condition.orEmpty(),s.planning.itemPlans.find { it.itemId==id }?.unit.orEmpty(),s.operations.itemOptions.find { it.itemId==id && it.value.isNotBlank() }?.let { it.currency+" "+it.value }.orEmpty()).filter { it.isNotBlank() }.joinToString("\n")))
+    val loose=LooseItem(projectId=b.projectId,name=item.name,quantity=quantity,destination=b.destination,notes=item.description)
+    val options=s.operations.itemOptions.find { it.itemId==id } ?: ItemOptions(id)
+    database.operations().loose(loose)
+    savePlan(LoosePlan(loose.id,unit=s.planning.itemPlans.find { it.itemId==id }?.unit.orEmpty(),category=item.category,tags=item.tags,condition=options.condition,value=options.value,currency=options.currency,fragile=options.fragile,priority=options.priority))
     // Retain linked condition photos as box documents when the source record is removed.
     if(quantity==item.quantity) { s.planning.attachmentPlans.filter { it.itemId==id }.forEach { database.planning().save(it.copy(itemId="")) }; deleteItem(item) }
     else { val o=s.operations.itemOptions.find { it.itemId==id }; if(o!=null) database.operations().itemOption(o.copy(unpacked=minOf(o.unpacked,item.quantity-quantity))); saveItem(item.copy(quantity=item.quantity-quantity)) }

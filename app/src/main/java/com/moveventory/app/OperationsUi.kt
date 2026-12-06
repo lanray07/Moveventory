@@ -27,6 +27,7 @@ import java.math.BigDecimal
     var open by remember { mutableStateOf<Attachment?>(null) }
     var report by remember { mutableStateOf(false) }
     var reports by remember { mutableStateOf(false) }
+    var roomsFor by remember { mutableStateOf<HouseholdMember?>(null) }; var stored by remember { mutableStateOf<StoragePlace?>(null) }
     val op=data.operations
     val sections=listOf("shipments" to tr(R.string.shipments),"storage" to tr(R.string.storage_places),"properties" to tr(R.string.properties),
         "members" to tr(R.string.household),"companies" to tr(R.string.contacts),"loose" to tr(R.string.loose_items),"payments" to tr(R.string.payments),"attachments" to tr(R.string.attachments))
@@ -52,13 +53,15 @@ import java.math.BigDecimal
                     Button({ trip=record.id }) { Text(tr(R.string.expected_boxes)) }
                 }
                 is StoragePlace -> { Text(record.label,style=MaterialTheme.typography.titleLarge); Text("${record.provider} · ${record.unit}"); Text(moneyFormat(record.monthlyCost,record.currency)); Text("${record.startDate} — ${record.endDate}")
+                    if(record.archived) Text(tr(R.string.status_ARCHIVED))
+                    TextButton({ stored=record }) { Text(tr(R.string.storage_inventory)) }
                     data.boxes.filter { it.projectId==project.id && it.status=="STORAGE" && it.location==record.label }.forEach { b->TextButton({ vm.openedBox.value=b.id }) { Text("${b.code} · ${b.name}") } }
                 }
                 is PropertyProfile -> { Text(record.label,style=MaterialTheme.typography.titleLarge); Text(record.address) }
                 is HouseholdMember -> {
                     val plan=data.planning.memberPlans.find { it.memberId==record.id } ?: MemberPlan(record.id)
                     Row { Icon(when(plan.avatar) { "STAR"->Icons.Outlined.Star; "HOME"->Icons.Outlined.Home; "LEAF"->Icons.Outlined.Park; else->Icons.Outlined.Person },optionLabel(plan.avatar)); Text(record.name,style=MaterialTheme.typography.titleLarge) }
-                    data.rooms.find { it.id==plan.roomId }?.let { Text(it.name) }; if(plan.notes.isNotBlank()) Text(plan.notes)
+                    data.rooms.filter { it.id in assignedRoomIds(data,record.id) }.forEach { Text(it.name) }; TextButton({ roomsFor=record }) { Text(tr(R.string.assigned_rooms)) }; if(plan.notes.isNotBlank()) Text(plan.notes)
                     data.planning.boxPlans.filter { it.memberId==record.id }.forEach { assigned->data.boxes.find { it.id==assigned.boxId }?.let { Text("${it.code} · ${it.name}") } }
                     val tasks=data.tasks.filter { task->data.operations.taskOptions.any { it.taskId==task.id && it.memberId==record.id } }; Text(tr(R.string.task_progress,tasks.count { it.done },tasks.size))
                 }
@@ -66,7 +69,7 @@ import java.math.BigDecimal
                     data.planning.companyPlans.find { it.companyId==record.id }?.let { Text(optionLabel(it.booking)); if(it.address.isNotBlank()) Text(it.address); if(it.services.isNotBlank()) Text(it.services) }
                     data.quotes.filter { q->data.planning.quotePlans.any { it.quoteId==q.id && it.companyId==record.id } }.forEach { Text("${tr(R.string.quotes)}: ${moneyFormat(it.amount,it.currency)} · ${it.services}") }
                 }
-                is LooseItem -> { Text(record.name,style=MaterialTheme.typography.titleLarge); Text("${java.text.NumberFormat.getIntegerInstance(locale).format(record.quantity)} · ${record.destination}"); Text(dispositionText(record.disposition)); Text(record.notes) }
+                is LooseItem -> { Text(record.name,style=MaterialTheme.typography.titleLarge); Text("${java.text.NumberFormat.getIntegerInstance(locale).format(record.quantity)} · ${record.destination}"); Text(dispositionText(record.disposition)); Text(record.notes); LooseDetails(record,data,vm) }
                 is Quote -> { val paid=quotePaid(record,op.payments)
                     Text(record.company,style=MaterialTheme.typography.titleLarge); Text(moneyFormat(record.amount,record.currency))
                     Text(tr(R.string.paid_amount,moneyFormat(paid.toPlainString(),record.currency)))
@@ -83,6 +86,8 @@ import java.math.BigDecimal
         } }
         item { Panel { Text(tr(R.string.report_export),style=MaterialTheme.typography.titleLarge); OutlinedButton({ reports=true }) { Text(tr(R.string.report_export)) }; Text(tr(R.string.report_note)); OutlinedButton({ report=true }) { Text(tr(R.string.export_csv)) } } }
     }
+    roomsFor?.let { AssignedRoomsDialog(it,data,vm) { roomsFor=null } }
+    stored?.let { StoredInventoryDialog(it,data,vm) { stored=null } }
     if(report) Confirm(tr(R.string.export_csv),tr(R.string.report_note),{ report=false }) { activity.exportInventory(project.id); report=false }
     if(reports) ReportsDialog(data,project,activity) { reports=false }
     if(add) OperationForm(section,editing,project,vm) { add=false; editing=null }

@@ -30,7 +30,7 @@ def write_android(language, translations):
             if literal in SOURCE[key] and literal not in value: value+=' ('+literal+')'
         attributes = {'name':key}
         if '%' in value and not PLACEHOLDER.search(value): attributes['formatted'] = 'false'
-        ET.SubElement(tree,'string',**attributes).text = value.replace("'", "\\'")
+        ET.SubElement(tree,'string',**attributes).text = value.replace("'", "\\'").replace('\n','\\n').replace('\t','\\t')
     ET.indent(tree)
     ET.ElementTree(tree).write(folder/'strings.xml',encoding='utf-8',xml_declaration=True)
 
