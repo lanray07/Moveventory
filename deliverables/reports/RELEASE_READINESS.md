@@ -1,36 +1,42 @@
 # Moveventory release-readiness report
 
-Date: 6 December 2026. Status: **release blocked**. Version 0.2.0 is a development milestone; the full master brief is not complete. See `MASTER_BRIEF_COVERAGE.md` for remaining engineering work.
+Date: 6 December 2026. Version 0.3.0. Status: **release blocked**. The master brief is not complete; MASTER_BRIEF_COVERAGE.md separates implemented workflows from remaining engineering and review.
 
 ## Implemented milestone
 
-Smart Box Finder and private UUID QR labels are joined by expected/load/delivery trip reconciliation, storage placements, properties, household members, company contacts, loose inventory, quotation payments/refunds, unpacking quantities, item condition/value, encrypted document/photo attachments, thirteen report categories, approximate task reminders and optional device-credential lock. These features use persistent local records. Purchases remain explicitly unavailable.
+Smart Box Finder and private printable UUID QR labels remain the priority. This milestone adds persistent project/room/box/item/task/quote/expense/contact/member/document/storage planning details, room checklists, structure duplication, scoped deletion, strict compatible item merges, unboxing, whole-box unpacking, guarded quotation editing, recorded-data insights, 16 optional moving-date templates, configurable private reminders and 24-hour snooze.
 
-Attachment work uncovered a Fire Keystore single-call encryption limit. Streaming encryption verifies the expected ciphertext length; native regressions cover 1 KiB, 64 KiB, 1 MiB and 5 MiB bodies, independent destination keys, backup restore and read-only attachment access. Bodies live in private encrypted files to avoid SQLite CursorWindow limits.
+Camera/gallery review, rotation and centre crop are implemented before encrypted JPEG storage. Document metadata search, rename/replace/export and typed links preserve record identity; replaced viewer tokens are revoked. Actual camera/gallery/provider journeys still need device validation. Reviewed voice transcripts offer search/add-belonging/selected-status actions with confirmation; successful speech/TTS services and free-form interpretation remain unverified or incomplete. Purchases are explicitly unavailable.
 
-## Build verification
+Room schema 3 migrations and encrypted backups preserve optional planning metadata. Regression fixes use explicit logical editor field order across Android runtimes and preserve checklist completion when a property link is removed. The Finder journey scrolls to contents on portrait devices before asserting them.
 
-Debug APK, test APK and unsigned release APK compiled with JDK 17. JVM tests: **32, zero failures**. Android lint: **zero errors, 163 warnings**; no error-hiding baseline. The final build used nonincremental Kotlin compilation in-process with a 2 GiB Gradle heap while the emulator was present. Build logs and unit XML are included in `../android/build-logs` and `../validation/unit`.
+## Verification
 
-Both final suites reported OK (32 tests), zero failures. Outcomes are recorded in the accompanying logs. Each suite declares 32 cases; physical Fire credential confirmation is skipped because that case requires a test-owned emulator credential. Android-generated labels contain 20 decodable QR instances over 11 pages. The report fixture contains 80 distinct rows over six pages; independent PDF inspection checks bounds and completeness.
+The final local build compiled debug, instrumentation and unsigned release APKs with JDK 17. **39 JVM tests passed**, with zero failures/errors/skips. **Five Python localization-validator regressions passed**. Android lint reports **zero errors and 151 warnings**, including zero MissingQuantity warnings; warning cleanup remains work. The final resource rebuild completed in 1m 28s after the preceding source build. Logs and unit XML are included.
 
-## Localization and assets
+Both final native suites reported **OK (51 tests)** with zero failures: Fire API 28 in 441.381 seconds and owned AOSP API 36 in 388.899 seconds. These are declared-case counts; physical Fire credential confirmation is conditionally skipped, while the emulator completes the real system credential flow. Both devices verify generic private notification posting and 24-hour snooze. The temporary emulator PIN was cleared after verification and the owned AVD stopped.
 
-**324/324 interface keys**, four plural resources and placeholder validation cover 22 variants: en-GB, en-US, en-AU, es-ES, es-419, fr-FR, fr-CA, de-DE, it-IT, pt-BR, pt-PT, nl-NL, pl-PL, sv-SE, ja-JP, hi-IN, ar, tr-TR, id-ID, ko-KR, zh-Hans and zh-Hant. Translations are machine drafts with selected terminology corrections; **native-language approval remains outstanding**. Regional variants can share base-language copy. Structural coverage is not linguistic approval. Lint still flags 24 MissingQuantity warnings in regional plural resources (including million-count forms); those grammatical cases require correction/review before release.
+Android label fixtures contain 20 decodable QR instances across 11 pages and four layouts. The report fixture contains 80 distinct rows over six pages. Independent PyMuPDF inspection checks page/text bounds, completeness and default private-field exclusions; rendered contact sheets cover every page. Poppler also rendered all 17 Fire label/report pages for a separate visual check. This evidence does not certify physical stock, printers or optical scans.
 
-Eight real native scenes per variant are captured on each tested configuration. Fire listing candidates include 176 screenshots, 22 metadata/headline drafts and original 114/512-pixel square icons. Packaging checks enforce dimensions and metadata length limits. No Amazon acceptance or final commercial-copy approval is claimed.
+A separate 1,000-box/10,000-belonging fixture records correctness, rebuild duration and ten query timings per device. Read the benchmark JSON for measured values; these configurations do not establish a universal performance or capacity guarantee.
+
+## Localization and screenshot handover
+
+**528/528 interface keys**, exact placeholders and four plural resources with required quantities cover 22 variants: en-GB, en-US, en-AU, es-ES, es-419, fr-FR, fr-CA, de-DE, it-IT, pt-BR, pt-PT, nl-NL, pl-PL, sv-SE, ja-JP, hi-IN, ar, tr-TR, id-ID, ko-KR, zh-Hans and zh-Hant. Device detection, manual selection, English fallback, local digits/Indian grouping, ISO date/time storage and Arabic RTL are implemented. Regional terminology and sampled Japanese/Hindi corrections are reproducible editorial overrides. All human_reviewed flags remain false; technical coverage is not language approval.
+
+Nine real scenes per variant produce 198 worldwide captures per configuration, plus 15 focused images. The Fire pack contains 198 native screenshots, 22 listing drafts and original 114/512-pixel icons. The separate premium pack contains 198 compositions with native-rendered localized headlines, source capture/APK/test-APK hashes and crop bounds. Only system chrome is cropped; untouched app-only alternatives are retained. Use docs/SCREENSHOT_SUBMISSION_GUIDE.md when filling forms. Assets and copy remain candidates requiring language, visual and account-specific review; nothing has been uploaded or submitted.
 
 ## Release gates
 
-- Complete detailed workflows in the master-brief coverage matrix.
-- Implement and sandbox-test Amazon purchasing, server receipt verification, entitlements and restore; approve commercial terms and SKU.
-- Test physical print alignment, adhesive stock and optical scans, full document-provider journeys, actual reminder delivery and supported speech/TTS engines.
-- Obtain native-language, accessibility, larger-data performance, security/privacy and broader Fire-device reviews.
-- Complete promotional assets, privacy/support information, trademark/demand checks and account-specific store requirements.
-- Configure an owner-held production signing key, verify the signed release and obtain submission authorization.
+- Finish remaining detailed assistant, household/loose-storage and broader workflow acceptance cases in the coverage matrix.
+- Implement Amazon purchasing, server receipt verification, entitlement persistence and restore; approve SKU/offer and run purchase/error/refund sandbox tests. SDK/backend engineering is still required, beyond supplying credentials.
+- Verify physical printing/adhesive alignment/optical scans, camera/gallery/document-provider journeys, supported speech/TTS engines and background reminder/battery behavior.
+- Complete native-language, regional, accessibility/assistive-technology, security/privacy/dependency and broader Fire-model reviews. Resolve lint debt as appropriate.
+- Complete privacy/support information, final promotional copy, trademark/demand checks and current account-specific store requirements.
+- Configure an owner-held signing key, independently verify a signed release and obtain store-submission authorization.
 
-The app has no INTERNET permission or configured remote AI/analytics. Room metadata is not separately encrypted. Reminders use approximate WorkManager scheduling with fixed quiet hours. External viewers and exported/printed copies have separate privacy implications. Production signing and purchases have not been tested. Do not submit this development build as production-ready.
+No INTERNET permission, remote AI or analytics is configured. Room metadata/preferences are not separately encrypted. Cloud/device-transfer backup domains are excluded in configuration, but actual OEM transfer is untested. Notifications use generic private copy and approximate scheduling. External viewers, exports and printed copies have separate privacy implications. Production signing, purchases and store approval have not been tested; do not submit this build as production-ready.
 
-## Clean CI confirmation
+## Clean CI
 
-[GitHub Actions run 47643916457](https://github.com/lanray07/Moveventory/actions/runs/47643916457) passed for source commit `20397717a69882431b3ecd9c172aad64905b3ee4`. The clean Linux run validated localization, ran JVM tests/lint and compiled debug, instrumentation and unsigned release APKs. Subsequent delivery-only commits do not change the application source. The corrected worldwide capture test also passed separately on both devices (one complete 22-variant journey each).
+[GitHub Actions run 47661811204](https://github.com/lanray07/Moveventory/actions/runs/47661811204) passed for source commit `6b55aafe56eaca904cec225e47a2af2521c915bf`. It validated localization and Python regressions, ran JVM tests/lint and compiled debug, instrumentation and unsigned release APKs on a clean Linux runner. Subsequent evidence-only commits do not change application source.

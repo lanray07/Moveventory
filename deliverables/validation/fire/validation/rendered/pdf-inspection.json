@@ -4,7 +4,7 @@
     "pages": 2,
     "width_pt": 595.0,
     "height_pt": 842.0,
-    "sha256": "d195d17630c3417f053d0438ad4f3f0a9a7350b92f1b06aa788a0b8d0e4aebc2",
+    "sha256": "d21058c1966b7872ab5f77de215ed57acf7cda0bd0a5af5b322bf398706d0fa6",
     "private_summary_excluded": true,
     "status": "PASS"
   },
@@ -13,7 +13,7 @@
     "pages": 2,
     "width_pt": 612.0,
     "height_pt": 792.0,
-    "sha256": "d9dd362747db6f498ac8a5282256afe1600084399255e38a15ac11fefd620fae",
+    "sha256": "eb12364c878af361212b801fec69678bb45c1837b3d3dd24aacbb63b82eb2e89",
     "private_summary_excluded": true,
     "status": "PASS"
   },
@@ -22,7 +22,7 @@
     "pages": 5,
     "width_pt": 425.0,
     "height_pt": 312.0,
-    "sha256": "e65b6143c8aee18de9a81ea71c4ce05e7d027260e02653b6e24c754dca832180",
+    "sha256": "84ba176b035e0295d1b1243bf93c9d67c99537903a02a37418eabd93ea9c0306",
     "private_summary_excluded": true,
     "status": "PASS"
   },
@@ -31,7 +31,7 @@
     "pages": 2,
     "width_pt": 595.0,
     "height_pt": 842.0,
-    "sha256": "4e68acd2b130144825bbb9d8936197ed1618158148119eebdedee5498ce6878d",
+    "sha256": "4271547cfd09e7ec5f64b597b52b41fe6016e1f3a2b0993ab010566a9b0fbaf6",
     "private_summary_excluded": true,
     "status": "PASS"
   }

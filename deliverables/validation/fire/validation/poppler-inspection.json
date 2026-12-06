@@ -1,0 +1,42 @@
+[
+  {
+    "file": "deliverables/validation/fire/validation/Moveventory-A4.pdf",
+    "sha256": "d21058c1966b7872ab5f77de215ed57acf7cda0bd0a5af5b322bf398706d0fa6",
+    "renderer": "Poppler pdftoppm",
+    "pages": 2,
+    "rasterization": "PASS",
+    "visual_review": "contact sheet; not physical print approval"
+  },
+  {
+    "file": "deliverables/validation/fire/validation/Moveventory-Letter.pdf",
+    "sha256": "eb12364c878af361212b801fec69678bb45c1837b3d3dd24aacbb63b82eb2e89",
+    "renderer": "Poppler pdftoppm",
+    "pages": 2,
+    "rasterization": "PASS",
+    "visual_review": "contact sheet; not physical print approval"
+  },
+  {
+    "file": "deliverables/validation/fire/validation/Moveventory-Single.pdf",
+    "sha256": "84ba176b035e0295d1b1243bf93c9d67c99537903a02a37418eabd93ea9c0306",
+    "renderer": "Poppler pdftoppm",
+    "pages": 5,
+    "rasterization": "PASS",
+    "visual_review": "contact sheet; not physical print approval"
+  },
+  {
+    "file": "deliverables/validation/fire/validation/Moveventory-Used-sheet.pdf",
+    "sha256": "4271547cfd09e7ec5f64b597b52b41fe6016e1f3a2b0993ab010566a9b0fbaf6",
+    "renderer": "Poppler pdftoppm",
+    "pages": 2,
+    "rasterization": "PASS",
+    "visual_review": "contact sheet; not physical print approval"
+  },
+  {
+    "file": "deliverables/validation/fire/validation/reports/Moving-inventory.pdf",
+    "sha256": "04e59aa46912532fe952fdb075df24b353d92b44adeea5e2d5316458b62c5789",
+    "renderer": "Poppler pdftoppm",
+    "pages": 6,
+    "rasterization": "PASS",
+    "visual_review": "contact sheet; not physical print approval"
+  }
+]

@@ -1,7 +1,7 @@
 # Financial validation
 
-JVM tests cover decimal-exact subtraction, 68% progress, unknown-total handling, separate currency totals, quote differences, currency-specific precision and formatting (including JPY and KWD). Locale-aware entry accepts local digits and separators; financial repository calls validate currency precision.
+JVM tests cover decimal-exact balances/progress, unknown totals, separate currencies, quote differences and currency precision/formatting. Planning policy tests cover local digits/Indian grouping, comparable recorded service scopes, storage calendar-month estimates and before/after moving-date offsets.
 
-Native operations tests persist quote payments/refunds, enforce net balances between zero and quote total, reject currency mismatch and distinguish idempotent repeats from conflicting IDs. Unknown item value remains absent rather than becoming an invented zero. Reports include private/value fields only when selected.
+Native tests persist quote payments/refunds, enforce net balances, reject currency mismatches and distinguish idempotent repeats from conflicting IDs. Quote editing cannot undercut payments or change currency after payment history; deletion cannot erase that history. Planning deposits cannot exceed quote totals. Unknown item values remain absent.
 
-Full expense/quotation form journeys, all localized keyboards, comparable-service pricing and payment-history editing policy remain incomplete or untested. No real payments or purchases are taken.
+Insights use recorded expenses and net payments; they are not financial advice or independent quotations. Full financial form/provider journeys, localized keyboard coverage and comparable-service UI review remain outstanding. No real payments or purchases are taken.

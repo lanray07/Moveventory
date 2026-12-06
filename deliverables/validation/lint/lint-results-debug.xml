@@ -13,7 +13,7 @@
         errorLine2="                                                                                                                ~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\java\com\moveventory\app\AppViewModel.kt"
-            line="101"
+            line="104"
             column="113"/>
     </issue>
 
@@ -239,440 +239,8 @@
         errorLine2="                                                                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\AndroidManifest.xml"
-            line="12"
+            line="14"
             column="85"/>
-    </issue>
-
-    <issue
-        id="MissingQuantity"
-        severity="Warning"
-        message="For locale &quot;es&quot; (Spanish) the following quantity should also be defined: `many`"
-        category="Correctness:Messages"
-        priority="8"
-        summary="Missing quantity translation"
-        explanation="Different languages have different rules for grammatical agreement with quantity. In English, for example, the quantity 1 is a special case. We write &quot;1 book&quot;, but for any other quantity we&apos;d write &quot;n books&quot;. This distinction between singular and plural is very common, but other languages make finer distinctions.&#xA;&#xA;This lint check looks at each translation of a `&lt;plural>` and makes sure that all the quantity strings considered by the given language are provided by this translation.&#xA;&#xA;For example, an English translation must provide a string for `quantity=&quot;one&quot;`. Similarly, a Czech translation must provide a string for `quantity=&quot;few&quot;`."
-        url="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
-        urls="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
-        errorLine1="  &lt;plurals name=&quot;days_until_count&quot;>"
-        errorLine2="  ^">
-        <location
-            file="D:\App Projects\Moveventory\app\src\main\res\values-b+es+419\plurals.xml"
-            line="3"
-            column="3"/>
-    </issue>
-
-    <issue
-        id="MissingQuantity"
-        severity="Warning"
-        message="For locale &quot;es&quot; (Spanish) the following quantity should also be defined: `many`"
-        category="Correctness:Messages"
-        priority="8"
-        summary="Missing quantity translation"
-        explanation="Different languages have different rules for grammatical agreement with quantity. In English, for example, the quantity 1 is a special case. We write &quot;1 book&quot;, but for any other quantity we&apos;d write &quot;n books&quot;. This distinction between singular and plural is very common, but other languages make finer distinctions.&#xA;&#xA;This lint check looks at each translation of a `&lt;plural>` and makes sure that all the quantity strings considered by the given language are provided by this translation.&#xA;&#xA;For example, an English translation must provide a string for `quantity=&quot;one&quot;`. Similarly, a Czech translation must provide a string for `quantity=&quot;few&quot;`."
-        url="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
-        urls="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
-        errorLine1="  &lt;plurals name=&quot;days_until_count&quot;>"
-        errorLine2="  ^">
-        <location
-            file="D:\App Projects\Moveventory\app\src\main\res\values-b+es+ES\plurals.xml"
-            line="3"
-            column="3"/>
-    </issue>
-
-    <issue
-        id="MissingQuantity"
-        severity="Warning"
-        message="For locale &quot;es&quot; (Spanish) the following quantity should also be defined: `many`"
-        category="Correctness:Messages"
-        priority="8"
-        summary="Missing quantity translation"
-        explanation="Different languages have different rules for grammatical agreement with quantity. In English, for example, the quantity 1 is a special case. We write &quot;1 book&quot;, but for any other quantity we&apos;d write &quot;n books&quot;. This distinction between singular and plural is very common, but other languages make finer distinctions.&#xA;&#xA;This lint check looks at each translation of a `&lt;plural>` and makes sure that all the quantity strings considered by the given language are provided by this translation.&#xA;&#xA;For example, an English translation must provide a string for `quantity=&quot;one&quot;`. Similarly, a Czech translation must provide a string for `quantity=&quot;few&quot;`."
-        url="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
-        urls="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
-        errorLine1="  &lt;plurals name=&quot;days_until_count&quot;>"
-        errorLine2="  ^">
-        <location
-            file="D:\App Projects\Moveventory\app\src\main\res\values-es\plurals.xml"
-            line="3"
-            column="3"/>
-    </issue>
-
-    <issue
-        id="MissingQuantity"
-        severity="Warning"
-        message="For locale &quot;fr&quot; (French) the following quantity should also be defined: `many` (e.g. &quot;1000000 de jours&quot;)"
-        category="Correctness:Messages"
-        priority="8"
-        summary="Missing quantity translation"
-        explanation="Different languages have different rules for grammatical agreement with quantity. In English, for example, the quantity 1 is a special case. We write &quot;1 book&quot;, but for any other quantity we&apos;d write &quot;n books&quot;. This distinction between singular and plural is very common, but other languages make finer distinctions.&#xA;&#xA;This lint check looks at each translation of a `&lt;plural>` and makes sure that all the quantity strings considered by the given language are provided by this translation.&#xA;&#xA;For example, an English translation must provide a string for `quantity=&quot;one&quot;`. Similarly, a Czech translation must provide a string for `quantity=&quot;few&quot;`."
-        url="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
-        urls="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
-        errorLine1="  &lt;plurals name=&quot;days_until_count&quot;>"
-        errorLine2="  ^">
-        <location
-            file="D:\App Projects\Moveventory\app\src\main\res\values-b+fr+CA\plurals.xml"
-            line="3"
-            column="3"/>
-    </issue>
-
-    <issue
-        id="MissingQuantity"
-        severity="Warning"
-        message="For locale &quot;fr&quot; (French) the following quantity should also be defined: `many` (e.g. &quot;1000000 de jours&quot;)"
-        category="Correctness:Messages"
-        priority="8"
-        summary="Missing quantity translation"
-        explanation="Different languages have different rules for grammatical agreement with quantity. In English, for example, the quantity 1 is a special case. We write &quot;1 book&quot;, but for any other quantity we&apos;d write &quot;n books&quot;. This distinction between singular and plural is very common, but other languages make finer distinctions.&#xA;&#xA;This lint check looks at each translation of a `&lt;plural>` and makes sure that all the quantity strings considered by the given language are provided by this translation.&#xA;&#xA;For example, an English translation must provide a string for `quantity=&quot;one&quot;`. Similarly, a Czech translation must provide a string for `quantity=&quot;few&quot;`."
-        url="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
-        urls="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
-        errorLine1="  &lt;plurals name=&quot;days_until_count&quot;>"
-        errorLine2="  ^">
-        <location
-            file="D:\App Projects\Moveventory\app\src\main\res\values-b+fr+FR\plurals.xml"
-            line="3"
-            column="3"/>
-    </issue>
-
-    <issue
-        id="MissingQuantity"
-        severity="Warning"
-        message="For locale &quot;fr&quot; (French) the following quantity should also be defined: `many` (e.g. &quot;1000000 de jours&quot;)"
-        category="Correctness:Messages"
-        priority="8"
-        summary="Missing quantity translation"
-        explanation="Different languages have different rules for grammatical agreement with quantity. In English, for example, the quantity 1 is a special case. We write &quot;1 book&quot;, but for any other quantity we&apos;d write &quot;n books&quot;. This distinction between singular and plural is very common, but other languages make finer distinctions.&#xA;&#xA;This lint check looks at each translation of a `&lt;plural>` and makes sure that all the quantity strings considered by the given language are provided by this translation.&#xA;&#xA;For example, an English translation must provide a string for `quantity=&quot;one&quot;`. Similarly, a Czech translation must provide a string for `quantity=&quot;few&quot;`."
-        url="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
-        urls="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
-        errorLine1="  &lt;plurals name=&quot;days_until_count&quot;>"
-        errorLine2="  ^">
-        <location
-            file="D:\App Projects\Moveventory\app\src\main\res\values-fr\plurals.xml"
-            line="3"
-            column="3"/>
-    </issue>
-
-    <issue
-        id="MissingQuantity"
-        severity="Warning"
-        message="For locale &quot;es&quot; (Spanish) the following quantity should also be defined: `many`"
-        category="Correctness:Messages"
-        priority="8"
-        summary="Missing quantity translation"
-        explanation="Different languages have different rules for grammatical agreement with quantity. In English, for example, the quantity 1 is a special case. We write &quot;1 book&quot;, but for any other quantity we&apos;d write &quot;n books&quot;. This distinction between singular and plural is very common, but other languages make finer distinctions.&#xA;&#xA;This lint check looks at each translation of a `&lt;plural>` and makes sure that all the quantity strings considered by the given language are provided by this translation.&#xA;&#xA;For example, an English translation must provide a string for `quantity=&quot;one&quot;`. Similarly, a Czech translation must provide a string for `quantity=&quot;few&quot;`."
-        url="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
-        urls="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
-        errorLine1="  &lt;plurals name=&quot;days_since_count&quot;>"
-        errorLine2="  ^">
-        <location
-            file="D:\App Projects\Moveventory\app\src\main\res\values-b+es+419\plurals.xml"
-            line="7"
-            column="3"/>
-    </issue>
-
-    <issue
-        id="MissingQuantity"
-        severity="Warning"
-        message="For locale &quot;es&quot; (Spanish) the following quantity should also be defined: `many`"
-        category="Correctness:Messages"
-        priority="8"
-        summary="Missing quantity translation"
-        explanation="Different languages have different rules for grammatical agreement with quantity. In English, for example, the quantity 1 is a special case. We write &quot;1 book&quot;, but for any other quantity we&apos;d write &quot;n books&quot;. This distinction between singular and plural is very common, but other languages make finer distinctions.&#xA;&#xA;This lint check looks at each translation of a `&lt;plural>` and makes sure that all the quantity strings considered by the given language are provided by this translation.&#xA;&#xA;For example, an English translation must provide a string for `quantity=&quot;one&quot;`. Similarly, a Czech translation must provide a string for `quantity=&quot;few&quot;`."
-        url="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
-        urls="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
-        errorLine1="  &lt;plurals name=&quot;days_since_count&quot;>"
-        errorLine2="  ^">
-        <location
-            file="D:\App Projects\Moveventory\app\src\main\res\values-b+es+ES\plurals.xml"
-            line="7"
-            column="3"/>
-    </issue>
-
-    <issue
-        id="MissingQuantity"
-        severity="Warning"
-        message="For locale &quot;es&quot; (Spanish) the following quantity should also be defined: `many`"
-        category="Correctness:Messages"
-        priority="8"
-        summary="Missing quantity translation"
-        explanation="Different languages have different rules for grammatical agreement with quantity. In English, for example, the quantity 1 is a special case. We write &quot;1 book&quot;, but for any other quantity we&apos;d write &quot;n books&quot;. This distinction between singular and plural is very common, but other languages make finer distinctions.&#xA;&#xA;This lint check looks at each translation of a `&lt;plural>` and makes sure that all the quantity strings considered by the given language are provided by this translation.&#xA;&#xA;For example, an English translation must provide a string for `quantity=&quot;one&quot;`. Similarly, a Czech translation must provide a string for `quantity=&quot;few&quot;`."
-        url="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
-        urls="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
-        errorLine1="  &lt;plurals name=&quot;days_since_count&quot;>"
-        errorLine2="  ^">
-        <location
-            file="D:\App Projects\Moveventory\app\src\main\res\values-es\plurals.xml"
-            line="7"
-            column="3"/>
-    </issue>
-
-    <issue
-        id="MissingQuantity"
-        severity="Warning"
-        message="For locale &quot;fr&quot; (French) the following quantity should also be defined: `many` (e.g. &quot;1000000 de jours&quot;)"
-        category="Correctness:Messages"
-        priority="8"
-        summary="Missing quantity translation"
-        explanation="Different languages have different rules for grammatical agreement with quantity. In English, for example, the quantity 1 is a special case. We write &quot;1 book&quot;, but for any other quantity we&apos;d write &quot;n books&quot;. This distinction between singular and plural is very common, but other languages make finer distinctions.&#xA;&#xA;This lint check looks at each translation of a `&lt;plural>` and makes sure that all the quantity strings considered by the given language are provided by this translation.&#xA;&#xA;For example, an English translation must provide a string for `quantity=&quot;one&quot;`. Similarly, a Czech translation must provide a string for `quantity=&quot;few&quot;`."
-        url="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
-        urls="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
-        errorLine1="  &lt;plurals name=&quot;days_since_count&quot;>"
-        errorLine2="  ^">
-        <location
-            file="D:\App Projects\Moveventory\app\src\main\res\values-b+fr+CA\plurals.xml"
-            line="7"
-            column="3"/>
-    </issue>
-
-    <issue
-        id="MissingQuantity"
-        severity="Warning"
-        message="For locale &quot;fr&quot; (French) the following quantity should also be defined: `many` (e.g. &quot;1000000 de jours&quot;)"
-        category="Correctness:Messages"
-        priority="8"
-        summary="Missing quantity translation"
-        explanation="Different languages have different rules for grammatical agreement with quantity. In English, for example, the quantity 1 is a special case. We write &quot;1 book&quot;, but for any other quantity we&apos;d write &quot;n books&quot;. This distinction between singular and plural is very common, but other languages make finer distinctions.&#xA;&#xA;This lint check looks at each translation of a `&lt;plural>` and makes sure that all the quantity strings considered by the given language are provided by this translation.&#xA;&#xA;For example, an English translation must provide a string for `quantity=&quot;one&quot;`. Similarly, a Czech translation must provide a string for `quantity=&quot;few&quot;`."
-        url="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
-        urls="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
-        errorLine1="  &lt;plurals name=&quot;days_since_count&quot;>"
-        errorLine2="  ^">
-        <location
-            file="D:\App Projects\Moveventory\app\src\main\res\values-b+fr+FR\plurals.xml"
-            line="7"
-            column="3"/>
-    </issue>
-
-    <issue
-        id="MissingQuantity"
-        severity="Warning"
-        message="For locale &quot;fr&quot; (French) the following quantity should also be defined: `many` (e.g. &quot;1000000 de jours&quot;)"
-        category="Correctness:Messages"
-        priority="8"
-        summary="Missing quantity translation"
-        explanation="Different languages have different rules for grammatical agreement with quantity. In English, for example, the quantity 1 is a special case. We write &quot;1 book&quot;, but for any other quantity we&apos;d write &quot;n books&quot;. This distinction between singular and plural is very common, but other languages make finer distinctions.&#xA;&#xA;This lint check looks at each translation of a `&lt;plural>` and makes sure that all the quantity strings considered by the given language are provided by this translation.&#xA;&#xA;For example, an English translation must provide a string for `quantity=&quot;one&quot;`. Similarly, a Czech translation must provide a string for `quantity=&quot;few&quot;`."
-        url="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
-        urls="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
-        errorLine1="  &lt;plurals name=&quot;days_since_count&quot;>"
-        errorLine2="  ^">
-        <location
-            file="D:\App Projects\Moveventory\app\src\main\res\values-fr\plurals.xml"
-            line="7"
-            column="3"/>
-    </issue>
-
-    <issue
-        id="MissingQuantity"
-        severity="Warning"
-        message="For locale &quot;es&quot; (Spanish) the following quantity should also be defined: `many`"
-        category="Correctness:Messages"
-        priority="8"
-        summary="Missing quantity translation"
-        explanation="Different languages have different rules for grammatical agreement with quantity. In English, for example, the quantity 1 is a special case. We write &quot;1 book&quot;, but for any other quantity we&apos;d write &quot;n books&quot;. This distinction between singular and plural is very common, but other languages make finer distinctions.&#xA;&#xA;This lint check looks at each translation of a `&lt;plural>` and makes sure that all the quantity strings considered by the given language are provided by this translation.&#xA;&#xA;For example, an English translation must provide a string for `quantity=&quot;one&quot;`. Similarly, a Czech translation must provide a string for `quantity=&quot;few&quot;`."
-        url="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
-        urls="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
-        errorLine1="  &lt;plurals name=&quot;boxes_count&quot;>"
-        errorLine2="  ^">
-        <location
-            file="D:\App Projects\Moveventory\app\src\main\res\values-b+es+419\plurals.xml"
-            line="11"
-            column="3"/>
-    </issue>
-
-    <issue
-        id="MissingQuantity"
-        severity="Warning"
-        message="For locale &quot;es&quot; (Spanish) the following quantity should also be defined: `many`"
-        category="Correctness:Messages"
-        priority="8"
-        summary="Missing quantity translation"
-        explanation="Different languages have different rules for grammatical agreement with quantity. In English, for example, the quantity 1 is a special case. We write &quot;1 book&quot;, but for any other quantity we&apos;d write &quot;n books&quot;. This distinction between singular and plural is very common, but other languages make finer distinctions.&#xA;&#xA;This lint check looks at each translation of a `&lt;plural>` and makes sure that all the quantity strings considered by the given language are provided by this translation.&#xA;&#xA;For example, an English translation must provide a string for `quantity=&quot;one&quot;`. Similarly, a Czech translation must provide a string for `quantity=&quot;few&quot;`."
-        url="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
-        urls="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
-        errorLine1="  &lt;plurals name=&quot;boxes_count&quot;>"
-        errorLine2="  ^">
-        <location
-            file="D:\App Projects\Moveventory\app\src\main\res\values-b+es+ES\plurals.xml"
-            line="11"
-            column="3"/>
-    </issue>
-
-    <issue
-        id="MissingQuantity"
-        severity="Warning"
-        message="For locale &quot;es&quot; (Spanish) the following quantity should also be defined: `many`"
-        category="Correctness:Messages"
-        priority="8"
-        summary="Missing quantity translation"
-        explanation="Different languages have different rules for grammatical agreement with quantity. In English, for example, the quantity 1 is a special case. We write &quot;1 book&quot;, but for any other quantity we&apos;d write &quot;n books&quot;. This distinction between singular and plural is very common, but other languages make finer distinctions.&#xA;&#xA;This lint check looks at each translation of a `&lt;plural>` and makes sure that all the quantity strings considered by the given language are provided by this translation.&#xA;&#xA;For example, an English translation must provide a string for `quantity=&quot;one&quot;`. Similarly, a Czech translation must provide a string for `quantity=&quot;few&quot;`."
-        url="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
-        urls="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
-        errorLine1="  &lt;plurals name=&quot;boxes_count&quot;>"
-        errorLine2="  ^">
-        <location
-            file="D:\App Projects\Moveventory\app\src\main\res\values-es\plurals.xml"
-            line="11"
-            column="3"/>
-    </issue>
-
-    <issue
-        id="MissingQuantity"
-        severity="Warning"
-        message="For locale &quot;fr&quot; (French) the following quantity should also be defined: `many` (e.g. &quot;1000000 de jours&quot;)"
-        category="Correctness:Messages"
-        priority="8"
-        summary="Missing quantity translation"
-        explanation="Different languages have different rules for grammatical agreement with quantity. In English, for example, the quantity 1 is a special case. We write &quot;1 book&quot;, but for any other quantity we&apos;d write &quot;n books&quot;. This distinction between singular and plural is very common, but other languages make finer distinctions.&#xA;&#xA;This lint check looks at each translation of a `&lt;plural>` and makes sure that all the quantity strings considered by the given language are provided by this translation.&#xA;&#xA;For example, an English translation must provide a string for `quantity=&quot;one&quot;`. Similarly, a Czech translation must provide a string for `quantity=&quot;few&quot;`."
-        url="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
-        urls="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
-        errorLine1="  &lt;plurals name=&quot;boxes_count&quot;>"
-        errorLine2="  ^">
-        <location
-            file="D:\App Projects\Moveventory\app\src\main\res\values-b+fr+CA\plurals.xml"
-            line="11"
-            column="3"/>
-    </issue>
-
-    <issue
-        id="MissingQuantity"
-        severity="Warning"
-        message="For locale &quot;fr&quot; (French) the following quantity should also be defined: `many` (e.g. &quot;1000000 de jours&quot;)"
-        category="Correctness:Messages"
-        priority="8"
-        summary="Missing quantity translation"
-        explanation="Different languages have different rules for grammatical agreement with quantity. In English, for example, the quantity 1 is a special case. We write &quot;1 book&quot;, but for any other quantity we&apos;d write &quot;n books&quot;. This distinction between singular and plural is very common, but other languages make finer distinctions.&#xA;&#xA;This lint check looks at each translation of a `&lt;plural>` and makes sure that all the quantity strings considered by the given language are provided by this translation.&#xA;&#xA;For example, an English translation must provide a string for `quantity=&quot;one&quot;`. Similarly, a Czech translation must provide a string for `quantity=&quot;few&quot;`."
-        url="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
-        urls="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
-        errorLine1="  &lt;plurals name=&quot;boxes_count&quot;>"
-        errorLine2="  ^">
-        <location
-            file="D:\App Projects\Moveventory\app\src\main\res\values-b+fr+FR\plurals.xml"
-            line="11"
-            column="3"/>
-    </issue>
-
-    <issue
-        id="MissingQuantity"
-        severity="Warning"
-        message="For locale &quot;fr&quot; (French) the following quantity should also be defined: `many` (e.g. &quot;1000000 de jours&quot;)"
-        category="Correctness:Messages"
-        priority="8"
-        summary="Missing quantity translation"
-        explanation="Different languages have different rules for grammatical agreement with quantity. In English, for example, the quantity 1 is a special case. We write &quot;1 book&quot;, but for any other quantity we&apos;d write &quot;n books&quot;. This distinction between singular and plural is very common, but other languages make finer distinctions.&#xA;&#xA;This lint check looks at each translation of a `&lt;plural>` and makes sure that all the quantity strings considered by the given language are provided by this translation.&#xA;&#xA;For example, an English translation must provide a string for `quantity=&quot;one&quot;`. Similarly, a Czech translation must provide a string for `quantity=&quot;few&quot;`."
-        url="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
-        urls="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
-        errorLine1="  &lt;plurals name=&quot;boxes_count&quot;>"
-        errorLine2="  ^">
-        <location
-            file="D:\App Projects\Moveventory\app\src\main\res\values-fr\plurals.xml"
-            line="11"
-            column="3"/>
-    </issue>
-
-    <issue
-        id="MissingQuantity"
-        severity="Warning"
-        message="For locale &quot;es&quot; (Spanish) the following quantity should also be defined: `many`"
-        category="Correctness:Messages"
-        priority="8"
-        summary="Missing quantity translation"
-        explanation="Different languages have different rules for grammatical agreement with quantity. In English, for example, the quantity 1 is a special case. We write &quot;1 book&quot;, but for any other quantity we&apos;d write &quot;n books&quot;. This distinction between singular and plural is very common, but other languages make finer distinctions.&#xA;&#xA;This lint check looks at each translation of a `&lt;plural>` and makes sure that all the quantity strings considered by the given language are provided by this translation.&#xA;&#xA;For example, an English translation must provide a string for `quantity=&quot;one&quot;`. Similarly, a Czech translation must provide a string for `quantity=&quot;few&quot;`."
-        url="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
-        urls="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
-        errorLine1="  &lt;plurals name=&quot;selected_boxes_count&quot;>"
-        errorLine2="  ^">
-        <location
-            file="D:\App Projects\Moveventory\app\src\main\res\values-b+es+419\plurals.xml"
-            line="15"
-            column="3"/>
-    </issue>
-
-    <issue
-        id="MissingQuantity"
-        severity="Warning"
-        message="For locale &quot;es&quot; (Spanish) the following quantity should also be defined: `many`"
-        category="Correctness:Messages"
-        priority="8"
-        summary="Missing quantity translation"
-        explanation="Different languages have different rules for grammatical agreement with quantity. In English, for example, the quantity 1 is a special case. We write &quot;1 book&quot;, but for any other quantity we&apos;d write &quot;n books&quot;. This distinction between singular and plural is very common, but other languages make finer distinctions.&#xA;&#xA;This lint check looks at each translation of a `&lt;plural>` and makes sure that all the quantity strings considered by the given language are provided by this translation.&#xA;&#xA;For example, an English translation must provide a string for `quantity=&quot;one&quot;`. Similarly, a Czech translation must provide a string for `quantity=&quot;few&quot;`."
-        url="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
-        urls="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
-        errorLine1="  &lt;plurals name=&quot;selected_boxes_count&quot;>"
-        errorLine2="  ^">
-        <location
-            file="D:\App Projects\Moveventory\app\src\main\res\values-b+es+ES\plurals.xml"
-            line="15"
-            column="3"/>
-    </issue>
-
-    <issue
-        id="MissingQuantity"
-        severity="Warning"
-        message="For locale &quot;es&quot; (Spanish) the following quantity should also be defined: `many`"
-        category="Correctness:Messages"
-        priority="8"
-        summary="Missing quantity translation"
-        explanation="Different languages have different rules for grammatical agreement with quantity. In English, for example, the quantity 1 is a special case. We write &quot;1 book&quot;, but for any other quantity we&apos;d write &quot;n books&quot;. This distinction between singular and plural is very common, but other languages make finer distinctions.&#xA;&#xA;This lint check looks at each translation of a `&lt;plural>` and makes sure that all the quantity strings considered by the given language are provided by this translation.&#xA;&#xA;For example, an English translation must provide a string for `quantity=&quot;one&quot;`. Similarly, a Czech translation must provide a string for `quantity=&quot;few&quot;`."
-        url="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
-        urls="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
-        errorLine1="  &lt;plurals name=&quot;selected_boxes_count&quot;>"
-        errorLine2="  ^">
-        <location
-            file="D:\App Projects\Moveventory\app\src\main\res\values-es\plurals.xml"
-            line="15"
-            column="3"/>
-    </issue>
-
-    <issue
-        id="MissingQuantity"
-        severity="Warning"
-        message="For locale &quot;fr&quot; (French) the following quantity should also be defined: `many` (e.g. &quot;1000000 de jours&quot;)"
-        category="Correctness:Messages"
-        priority="8"
-        summary="Missing quantity translation"
-        explanation="Different languages have different rules for grammatical agreement with quantity. In English, for example, the quantity 1 is a special case. We write &quot;1 book&quot;, but for any other quantity we&apos;d write &quot;n books&quot;. This distinction between singular and plural is very common, but other languages make finer distinctions.&#xA;&#xA;This lint check looks at each translation of a `&lt;plural>` and makes sure that all the quantity strings considered by the given language are provided by this translation.&#xA;&#xA;For example, an English translation must provide a string for `quantity=&quot;one&quot;`. Similarly, a Czech translation must provide a string for `quantity=&quot;few&quot;`."
-        url="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
-        urls="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
-        errorLine1="  &lt;plurals name=&quot;selected_boxes_count&quot;>"
-        errorLine2="  ^">
-        <location
-            file="D:\App Projects\Moveventory\app\src\main\res\values-b+fr+CA\plurals.xml"
-            line="15"
-            column="3"/>
-    </issue>
-
-    <issue
-        id="MissingQuantity"
-        severity="Warning"
-        message="For locale &quot;fr&quot; (French) the following quantity should also be defined: `many` (e.g. &quot;1000000 de jours&quot;)"
-        category="Correctness:Messages"
-        priority="8"
-        summary="Missing quantity translation"
-        explanation="Different languages have different rules for grammatical agreement with quantity. In English, for example, the quantity 1 is a special case. We write &quot;1 book&quot;, but for any other quantity we&apos;d write &quot;n books&quot;. This distinction between singular and plural is very common, but other languages make finer distinctions.&#xA;&#xA;This lint check looks at each translation of a `&lt;plural>` and makes sure that all the quantity strings considered by the given language are provided by this translation.&#xA;&#xA;For example, an English translation must provide a string for `quantity=&quot;one&quot;`. Similarly, a Czech translation must provide a string for `quantity=&quot;few&quot;`."
-        url="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
-        urls="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
-        errorLine1="  &lt;plurals name=&quot;selected_boxes_count&quot;>"
-        errorLine2="  ^">
-        <location
-            file="D:\App Projects\Moveventory\app\src\main\res\values-b+fr+FR\plurals.xml"
-            line="15"
-            column="3"/>
-    </issue>
-
-    <issue
-        id="MissingQuantity"
-        severity="Warning"
-        message="For locale &quot;fr&quot; (French) the following quantity should also be defined: `many` (e.g. &quot;1000000 de jours&quot;)"
-        category="Correctness:Messages"
-        priority="8"
-        summary="Missing quantity translation"
-        explanation="Different languages have different rules for grammatical agreement with quantity. In English, for example, the quantity 1 is a special case. We write &quot;1 book&quot;, but for any other quantity we&apos;d write &quot;n books&quot;. This distinction between singular and plural is very common, but other languages make finer distinctions.&#xA;&#xA;This lint check looks at each translation of a `&lt;plural>` and makes sure that all the quantity strings considered by the given language are provided by this translation.&#xA;&#xA;For example, an English translation must provide a string for `quantity=&quot;one&quot;`. Similarly, a Czech translation must provide a string for `quantity=&quot;few&quot;`."
-        url="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
-        urls="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
-        errorLine1="  &lt;plurals name=&quot;selected_boxes_count&quot;>"
-        errorLine2="  ^">
-        <location
-            file="D:\App Projects\Moveventory\app\src\main\res\values-fr\plurals.xml"
-            line="15"
-            column="3"/>
     </issue>
 
     <issue
@@ -751,7 +319,7 @@
         errorLine2="                       ^">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-b+tr+TR\strings.xml"
-            line="75"
+            line="76"
             column="24"/>
     </issue>
 
@@ -767,7 +335,7 @@
         errorLine2="                       ^">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-tr\strings.xml"
-            line="75"
+            line="76"
             column="24"/>
     </issue>
 
@@ -783,7 +351,7 @@
         errorLine2="                             ^">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-b+tr+TR\strings.xml"
-            line="80"
+            line="81"
             column="30"/>
     </issue>
 
@@ -799,7 +367,7 @@
         errorLine2="                             ^">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-tr\strings.xml"
-            line="80"
+            line="81"
             column="30"/>
     </issue>
 
@@ -815,7 +383,7 @@
         errorLine2="                              ^">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-b+tr+TR\strings.xml"
-            line="81"
+            line="82"
             column="31"/>
     </issue>
 
@@ -831,7 +399,7 @@
         errorLine2="                              ^">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-tr\strings.xml"
-            line="81"
+            line="82"
             column="31"/>
     </issue>
 
@@ -847,7 +415,7 @@
         errorLine2="                                                                                                                                             ^">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-b+tr+TR\strings.xml"
-            line="92"
+            line="93"
             column="142"/>
     </issue>
 
@@ -863,7 +431,7 @@
         errorLine2="                                                                                                                                             ^">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-tr\strings.xml"
-            line="92"
+            line="93"
             column="142"/>
     </issue>
 
@@ -911,7 +479,7 @@
         errorLine2="                                                                                 ^">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-b+tr+TR\strings.xml"
-            line="270"
+            line="271"
             column="82"/>
     </issue>
 
@@ -927,7 +495,7 @@
         errorLine2="                                                                                 ^">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-tr\strings.xml"
-            line="270"
+            line="271"
             column="82"/>
     </issue>
 
@@ -943,7 +511,7 @@
         errorLine2="                                                                 ^">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-b+tr+TR\strings.xml"
-            line="304"
+            line="306"
             column="66"/>
     </issue>
 
@@ -959,11 +527,43 @@
         errorLine2="                                                                 ^">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-tr\strings.xml"
-            line="304"
+            line="306"
             column="66"/>
     </issue>
 
     <issue
+        id="Typos"
+        severity="Warning"
+        message="Repeated word &quot;ayrı&quot; in message: possible typo"
+        category="Correctness:Messages"
+        priority="7"
+        summary="Spelling error"
+        explanation="This check looks through the string definitions, and if it finds any words that look like likely misspellings, they are flagged."
+        errorLine1="  &lt;string name=&quot;document_export_note&quot;>Bu kopya şifrelenir ve Moveventory dışında kaydedilir. ayrı ayrı koruyun.&lt;/string>"
+        errorLine2="                                                                                             ^">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-b+tr+TR\strings.xml"
+            line="359"
+            column="94"/>
+    </issue>
+
+    <issue
+        id="Typos"
+        severity="Warning"
+        message="Repeated word &quot;ayrı&quot; in message: possible typo"
+        category="Correctness:Messages"
+        priority="7"
+        summary="Spelling error"
+        explanation="This check looks through the string definitions, and if it finds any words that look like likely misspellings, they are flagged."
+        errorLine1="  &lt;string name=&quot;document_export_note&quot;>Bu kopya şifrelenir ve Moveventory dışında kaydedilir. ayrı ayrı koruyun.&lt;/string>"
+        errorLine2="                                                                                             ^">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-tr\strings.xml"
+            line="359"
+            column="94"/>
+    </issue>
+
+    <issue
         id="PluralsCandidate"
         severity="Warning"
         message="Formatting %d followed by words (&quot;boxes&quot;): This should probably be a plural rather than a string"
@@ -1360,21 +960,75 @@
     </issue>
 
     <issue
-        id="DataExtractionRules"
+        id="PluralsCandidate"
         severity="Warning"
-        message="The attribute `android:allowBackup` is deprecated from Android 12 and higher and may be removed in future versions. Consider adding the attribute `android:dataExtractionRules` specifying an `@xml` resource which configures cloud backups and device transfers on Android 12 and higher."
-        category="Security"
-        priority="3"
-        summary="Missing data extraction rules"
-        explanation="Before Android 12, the attributes `android:allowBackup` and `android:fullBackupContent` were used to configure all forms of backup, including cloud backups, device-to-device transfers and adb backup.&#xA;&#xA;In Android 12 and higher, these attributes have been deprecated and will only apply to cloud backups. You should instead use the attribute `android:dataExtractionRules`, specifying an `@xml` resource that configures which files to back up, for cloud backups and for device-to-device transfers, separately. If your `minSdkVersion` supports older versions, you&apos;ll still want to specify an `android:fullBackupContent` resource if the default behavior is not right for your app."
-        url="https://developer.android.com/about/versions/12/backup-restore#xml-changes"
-        urls="https://developer.android.com/about/versions/12/backup-restore#xml-changes,https://goo.gle/DataExtractionRules"
-        errorLine1="    &lt;application android:label=&quot;@string/app_name&quot; android:icon=&quot;@mipmap/ic_launcher&quot; android:theme=&quot;@style/AppTheme&quot; android:allowBackup=&quot;false&quot; android:supportsRtl=&quot;true&quot;>"
-        errorLine2="                                                                                                                                          ~~~~~">
+        message="Formatting %d followed by words (&quot;service&quot;): This should probably be a plural rather than a string"
+        category="Correctness:Messages"
+        priority="5"
+        summary="Potential Plurals"
+        explanation="This lint check looks for potential errors in internationalization where you have translated a message which involves a quantity and it looks like other parts of the string may need grammatical changes.&#xA;&#xA;For example, rather than something like this:&#xA;```xml&#xA;  &lt;string name=&quot;try_again&quot;>Try again in %d seconds.&lt;/string>&#xA;```&#xA;you should be using a plural:&#xA;```xml&#xA;   &lt;plurals name=&quot;try_again&quot;>&#xA;        &lt;item quantity=&quot;one&quot;>Try again in %d second&lt;/item>&#xA;        &lt;item quantity=&quot;other&quot;>Try again in %d seconds&lt;/item>&#xA;    &lt;/plurals>&#xA;```&#xA;This will ensure that in other languages the right set of translations are provided for the different quantity classes.&#xA;&#xA;(This check depends on some heuristics, so it may not accurately determine whether a string really should be a quantity. You can use tools:ignore to filter out false positives."
+        url="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
+        urls="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
+        errorLine1="  &lt;string name=&quot;missing_services&quot;>%1$d service inclusions not recorded&lt;/string>"
+        errorLine2="  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
-            file="D:\App Projects\Moveventory\app\src\main\AndroidManifest.xml"
-            line="10"
-            column="139"/>
+            file="D:\App Projects\Moveventory\app\src\main\res\values-b+en+US\strings.xml"
+            line="331"
+            column="3"/>
+    </issue>
+
+    <issue
+        id="PluralsCandidate"
+        severity="Warning"
+        message="Formatting %d followed by words (&quot;service&quot;): This should probably be a plural rather than a string"
+        category="Correctness:Messages"
+        priority="5"
+        summary="Potential Plurals"
+        explanation="This lint check looks for potential errors in internationalization where you have translated a message which involves a quantity and it looks like other parts of the string may need grammatical changes.&#xA;&#xA;For example, rather than something like this:&#xA;```xml&#xA;  &lt;string name=&quot;try_again&quot;>Try again in %d seconds.&lt;/string>&#xA;```&#xA;you should be using a plural:&#xA;```xml&#xA;   &lt;plurals name=&quot;try_again&quot;>&#xA;        &lt;item quantity=&quot;one&quot;>Try again in %d second&lt;/item>&#xA;        &lt;item quantity=&quot;other&quot;>Try again in %d seconds&lt;/item>&#xA;    &lt;/plurals>&#xA;```&#xA;This will ensure that in other languages the right set of translations are provided for the different quantity classes.&#xA;&#xA;(This check depends on some heuristics, so it may not accurately determine whether a string really should be a quantity. You can use tools:ignore to filter out false positives."
+        url="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
+        urls="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
+        errorLine1="  &lt;string name=&quot;missing_services&quot;>%1$d service inclusions not recorded&lt;/string>"
+        errorLine2="  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values\strings.xml"
+            line="331"
+            column="3"/>
+    </issue>
+
+    <issue
+        id="PluralsCandidate"
+        severity="Warning"
+        message="Formatting %d followed by words (&quot;recorded&quot;): This should probably be a plural rather than a string"
+        category="Correctness:Messages"
+        priority="5"
+        summary="Potential Plurals"
+        explanation="This lint check looks for potential errors in internationalization where you have translated a message which involves a quantity and it looks like other parts of the string may need grammatical changes.&#xA;&#xA;For example, rather than something like this:&#xA;```xml&#xA;  &lt;string name=&quot;try_again&quot;>Try again in %d seconds.&lt;/string>&#xA;```&#xA;you should be using a plural:&#xA;```xml&#xA;   &lt;plurals name=&quot;try_again&quot;>&#xA;        &lt;item quantity=&quot;one&quot;>Try again in %d second&lt;/item>&#xA;        &lt;item quantity=&quot;other&quot;>Try again in %d seconds&lt;/item>&#xA;    &lt;/plurals>&#xA;```&#xA;This will ensure that in other languages the right set of translations are provided for the different quantity classes.&#xA;&#xA;(This check depends on some heuristics, so it may not accurately determine whether a string really should be a quantity. You can use tools:ignore to filter out false positives."
+        url="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
+        urls="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
+        errorLine1="  &lt;string name=&quot;room_counts&quot;>%1$d recorded · %2$d packed · %3$d delivered · %4$d unpacked&lt;/string>"
+        errorLine2="  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-b+en+US\strings.xml"
+            line="529"
+            column="3"/>
+    </issue>
+
+    <issue
+        id="PluralsCandidate"
+        severity="Warning"
+        message="Formatting %d followed by words (&quot;recorded&quot;): This should probably be a plural rather than a string"
+        category="Correctness:Messages"
+        priority="5"
+        summary="Potential Plurals"
+        explanation="This lint check looks for potential errors in internationalization where you have translated a message which involves a quantity and it looks like other parts of the string may need grammatical changes.&#xA;&#xA;For example, rather than something like this:&#xA;```xml&#xA;  &lt;string name=&quot;try_again&quot;>Try again in %d seconds.&lt;/string>&#xA;```&#xA;you should be using a plural:&#xA;```xml&#xA;   &lt;plurals name=&quot;try_again&quot;>&#xA;        &lt;item quantity=&quot;one&quot;>Try again in %d second&lt;/item>&#xA;        &lt;item quantity=&quot;other&quot;>Try again in %d seconds&lt;/item>&#xA;    &lt;/plurals>&#xA;```&#xA;This will ensure that in other languages the right set of translations are provided for the different quantity classes.&#xA;&#xA;(This check depends on some heuristics, so it may not accurately determine whether a string really should be a quantity. You can use tools:ignore to filter out false positives."
+        url="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
+        urls="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
+        errorLine1="  &lt;string name=&quot;room_counts&quot;>%1$d recorded · %2$d packed · %3$d delivered · %4$d unpacked&lt;/string>"
+        errorLine2="  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values\strings.xml"
+            line="529"
+            column="3"/>
     </issue>
 
     <issue
@@ -1568,6 +1222,22 @@
     <issue
         id="UnusedResources"
         severity="Warning"
+        message="The resource `R.string.room_progress` appears to be unused"
+        category="Performance"
+        priority="3"
+        summary="Unused resources"
+        explanation="Unused resources make applications larger and slow down builds.&#xA;&#xA;&#xA;The unused resource check can ignore tests. If you want to include resources that are only referenced from tests, consider packaging them in a test source set instead.&#xA;&#xA;You can include test sources in the unused resource check by setting the system property lint.unused-resources.include-tests =true, and to exclude them (usually for performance reasons), use lint.unused-resources.exclude-tests =true.&#xA;,"
+        errorLine1="  &lt;string name=&quot;room_progress&quot;>%1$d packed · %2$d recorded boxes&lt;/string>"
+        errorLine2="          ~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values\strings.xml"
+            line="135"
+            column="11"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        severity="Warning"
         message="The resource `R.string.working` appears to be unused"
         category="Performance"
         priority="3"
@@ -1726,6 +1396,86 @@
     </issue>
 
     <issue
+        id="UnusedResources"
+        severity="Warning"
+        message="The resource `R.string.template_review` appears to be unused"
+        category="Performance"
+        priority="3"
+        summary="Unused resources"
+        explanation="Unused resources make applications larger and slow down builds.&#xA;&#xA;&#xA;The unused resource check can ignore tests. If you want to include resources that are only referenced from tests, consider packaging them in a test source set instead.&#xA;&#xA;You can include test sources in the unused resource check by setting the system property lint.unused-resources.include-tests =true, and to exclude them (usually for performance reasons), use lint.unused-resources.exclude-tests =true.&#xA;,"
+        errorLine1="  &lt;string name=&quot;template_review&quot;>Review your moving checklist&lt;/string>"
+        errorLine2="          ~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values\strings.xml"
+            line="373"
+            column="11"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        severity="Warning"
+        message="The resource `R.string.project_details` appears to be unused"
+        category="Performance"
+        priority="3"
+        summary="Unused resources"
+        explanation="Unused resources make applications larger and slow down builds.&#xA;&#xA;&#xA;The unused resource check can ignore tests. If you want to include resources that are only referenced from tests, consider packaging them in a test source set instead.&#xA;&#xA;You can include test sources in the unused resource check by setting the system property lint.unused-resources.include-tests =true, and to exclude them (usually for performance reasons), use lint.unused-resources.exclude-tests =true.&#xA;,"
+        errorLine1="  &lt;string name=&quot;project_details&quot;>Project details&lt;/string>"
+        errorLine2="          ~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values\strings.xml"
+            line="376"
+            column="11"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        severity="Warning"
+        message="The resource `R.string.scope_unknown` appears to be unused"
+        category="Performance"
+        priority="3"
+        summary="Unused resources"
+        explanation="Unused resources make applications larger and slow down builds.&#xA;&#xA;&#xA;The unused resource check can ignore tests. If you want to include resources that are only referenced from tests, consider packaging them in a test source set instead.&#xA;&#xA;You can include test sources in the unused resource check by setting the system property lint.unused-resources.include-tests =true, and to exclude them (usually for performance reasons), use lint.unused-resources.exclude-tests =true.&#xA;,"
+        errorLine1="  &lt;string name=&quot;scope_unknown&quot;>Record all service inclusions before comparing prices.&lt;/string>"
+        errorLine2="          ~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values\strings.xml"
+            line="380"
+            column="11"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        severity="Warning"
+        message="The resource `R.string.retake_photo_note` appears to be unused"
+        category="Performance"
+        priority="3"
+        summary="Unused resources"
+        explanation="Unused resources make applications larger and slow down builds.&#xA;&#xA;&#xA;The unused resource check can ignore tests. If you want to include resources that are only referenced from tests, consider packaging them in a test source set instead.&#xA;&#xA;You can include test sources in the unused resource check by setting the system property lint.unused-resources.include-tests =true, and to exclude them (usually for performance reasons), use lint.unused-resources.exclude-tests =true.&#xA;,"
+        errorLine1="  &lt;string name=&quot;retake_photo_note&quot;>Retaking opens the camera. You can also cancel and import another image.&lt;/string>"
+        errorLine2="          ~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values\strings.xml"
+            line="527"
+            column="11"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        severity="Warning"
+        message="The resource `R.string.photo_retention_note` appears to be unused"
+        category="Performance"
+        priority="3"
+        summary="Unused resources"
+        explanation="Unused resources make applications larger and slow down builds.&#xA;&#xA;&#xA;The unused resource check can ignore tests. If you want to include resources that are only referenced from tests, consider packaging them in a test source set instead.&#xA;&#xA;You can include test sources in the unused resource check by setting the system property lint.unused-resources.include-tests =true, and to exclude them (usually for performance reasons), use lint.unused-resources.exclude-tests =true.&#xA;,"
+        errorLine1="  &lt;string name=&quot;photo_retention_note&quot;>Captured/imported images are resized for local storage. Review orientation before saving.&lt;/string>"
+        errorLine2="          ~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values\strings.xml"
+            line="528"
+            column="11"/>
+    </issue>
+
+    <issue
         id="TypographyDashes"
         severity="Warning"
         message="Replace &quot;-&quot; with an &quot;en dash&quot; character (–, &amp;#8211;) ?"
@@ -1739,7 +1489,7 @@
         errorLine2="                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-b+de+DE\strings.xml"
-            line="300"
+            line="302"
             column="32"/>
     </issue>
 
@@ -1757,7 +1507,7 @@
         errorLine2="                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-b+nl+NL\strings.xml"
-            line="300"
+            line="302"
             column="32"/>
     </issue>
 
@@ -1775,7 +1525,7 @@
         errorLine2="                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-b+tr+TR\strings.xml"
-            line="300"
+            line="302"
             column="32"/>
     </issue>
 
@@ -1793,7 +1543,7 @@
         errorLine2="                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-de\strings.xml"
-            line="300"
+            line="302"
             column="32"/>
     </issue>
 
@@ -1811,7 +1561,7 @@
         errorLine2="                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-nl\strings.xml"
-            line="300"
+            line="302"
             column="32"/>
     </issue>
 
@@ -1829,7 +1579,7 @@
         errorLine2="                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-tr\strings.xml"
-            line="300"
+            line="302"
             column="32"/>
     </issue>
 
@@ -1847,7 +1597,7 @@
         errorLine2="                           ~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-b+hi+IN\strings.xml"
-            line="108"
+            line="109"
             column="28"/>
     </issue>
 
@@ -1865,7 +1615,7 @@
         errorLine2="                           ~~~~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-b+it+IT\strings.xml"
-            line="108"
+            line="109"
             column="28"/>
     </issue>
 
@@ -1883,7 +1633,7 @@
         errorLine2="                           ~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-b+ja+JP\strings.xml"
-            line="108"
+            line="109"
             column="28"/>
     </issue>
 
@@ -1901,7 +1651,7 @@
         errorLine2="                           ~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-b+ko+KR\strings.xml"
-            line="108"
+            line="109"
             column="28"/>
     </issue>
 
@@ -1919,7 +1669,7 @@
         errorLine2="                           ~~~~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-b+nl+NL\strings.xml"
-            line="108"
+            line="109"
             column="28"/>
     </issue>
 
@@ -1937,7 +1687,7 @@
         errorLine2="                           ~~~~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-b+pl+PL\strings.xml"
-            line="108"
+            line="109"
             column="28"/>
     </issue>
 
@@ -1955,7 +1705,7 @@
         errorLine2="                           ~~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-b+pt+BR\strings.xml"
-            line="108"
+            line="109"
             column="28"/>
     </issue>
 
@@ -1973,7 +1723,7 @@
         errorLine2="                           ~~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-b+pt+PT\strings.xml"
-            line="108"
+            line="109"
             column="28"/>
     </issue>
 
@@ -1991,7 +1741,7 @@
         errorLine2="                           ~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-b+sv+SE\strings.xml"
-            line="108"
+            line="109"
             column="28"/>
     </issue>
 
@@ -2009,7 +1759,7 @@
         errorLine2="                           ~~~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-b+tr+TR\strings.xml"
-            line="108"
+            line="109"
             column="28"/>
     </issue>
 
@@ -2027,7 +1777,7 @@
         errorLine2="                           ~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-b+zh+Hans\strings.xml"
-            line="108"
+            line="109"
             column="28"/>
     </issue>
 
@@ -2045,7 +1795,7 @@
         errorLine2="                           ~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-b+zh+Hant\strings.xml"
-            line="108"
+            line="109"
             column="28"/>
     </issue>
 
@@ -2063,7 +1813,7 @@
         errorLine2="                           ~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-hi\strings.xml"
-            line="108"
+            line="109"
             column="28"/>
     </issue>
 
@@ -2081,7 +1831,7 @@
         errorLine2="                           ~~~~~~~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-in-rID\strings.xml"
-            line="108"
+            line="109"
             column="28"/>
     </issue>
 
@@ -2099,7 +1849,7 @@
         errorLine2="                           ~~~~~~~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-in\strings.xml"
-            line="108"
+            line="109"
             column="28"/>
     </issue>
 
@@ -2117,7 +1867,7 @@
         errorLine2="                           ~~~~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-it\strings.xml"
-            line="108"
+            line="109"
             column="28"/>
     </issue>
 
@@ -2135,7 +1885,7 @@
         errorLine2="                           ~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-ja\strings.xml"
-            line="108"
+            line="109"
             column="28"/>
     </issue>
 
@@ -2153,7 +1903,7 @@
         errorLine2="                           ~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-ko\strings.xml"
-            line="108"
+            line="109"
             column="28"/>
     </issue>
 
@@ -2171,7 +1921,7 @@
         errorLine2="                           ~~~~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-nl\strings.xml"
-            line="108"
+            line="109"
             column="28"/>
     </issue>
 
@@ -2189,7 +1939,7 @@
         errorLine2="                           ~~~~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-pl\strings.xml"
-            line="108"
+            line="109"
             column="28"/>
     </issue>
 
@@ -2207,7 +1957,7 @@
         errorLine2="                           ~~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-pt\strings.xml"
-            line="108"
+            line="109"
             column="28"/>
     </issue>
 
@@ -2225,7 +1975,7 @@
         errorLine2="                           ~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-sv\strings.xml"
-            line="108"
+            line="109"
             column="28"/>
     </issue>
 
@@ -2243,7 +1993,7 @@
         errorLine2="                           ~~~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-tr\strings.xml"
-            line="108"
+            line="109"
             column="28"/>
     </issue>
 
@@ -2261,7 +2011,7 @@
         errorLine2="                           ~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-zh\strings.xml"
-            line="108"
+            line="109"
             column="28"/>
     </issue>
 
@@ -2279,7 +2029,7 @@
         errorLine2="                         ~~~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-b+hi+IN\strings.xml"
-            line="173"
+            line="174"
             column="26"/>
     </issue>
 
@@ -2297,7 +2047,7 @@
         errorLine2="                         ~~~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-b+it+IT\strings.xml"
-            line="173"
+            line="174"
             column="26"/>
     </issue>
 
@@ -2315,7 +2065,7 @@
         errorLine2="                         ~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-b+ja+JP\strings.xml"
-            line="173"
+            line="174"
             column="26"/>
     </issue>
 
@@ -2333,7 +2083,7 @@
         errorLine2="                         ~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-b+ko+KR\strings.xml"
-            line="173"
+            line="174"
             column="26"/>
     </issue>
 
@@ -2351,7 +2101,7 @@
         errorLine2="                         ~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-b+nl+NL\strings.xml"
-            line="173"
+            line="174"
             column="26"/>
     </issue>
 
@@ -2369,7 +2119,7 @@
         errorLine2="                         ~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-b+pl+PL\strings.xml"
-            line="173"
+            line="174"
             column="26"/>
     </issue>
 
@@ -2387,7 +2137,7 @@
         errorLine2="                         ~~~~~~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-b+pt+BR\strings.xml"
-            line="173"
+            line="174"
             column="26"/>
     </issue>
 
@@ -2405,7 +2155,7 @@
         errorLine2="                         ~~~~~~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-b+pt+PT\strings.xml"
-            line="173"
+            line="174"
             column="26"/>
     </issue>
 
@@ -2423,7 +2173,7 @@
         errorLine2="                         ~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-b+sv+SE\strings.xml"
-            line="173"
+            line="174"
             column="26"/>
     </issue>
 
@@ -2441,7 +2191,7 @@
         errorLine2="                         ~~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-b+tr+TR\strings.xml"
-            line="173"
+            line="174"
             column="26"/>
     </issue>
 
@@ -2459,7 +2209,7 @@
         errorLine2="                         ~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-b+zh+Hans\strings.xml"
-            line="173"
+            line="174"
             column="26"/>
     </issue>
 
@@ -2477,7 +2227,7 @@
         errorLine2="                         ~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-b+zh+Hant\strings.xml"
-            line="173"
+            line="174"
             column="26"/>
     </issue>
 
@@ -2495,7 +2245,7 @@
         errorLine2="                         ~~~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-hi\strings.xml"
-            line="173"
+            line="174"
             column="26"/>
     </issue>
 
@@ -2513,7 +2263,7 @@
         errorLine2="                         ~~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-in-rID\strings.xml"
-            line="173"
+            line="174"
             column="26"/>
     </issue>
 
@@ -2531,7 +2281,7 @@
         errorLine2="                         ~~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-in\strings.xml"
-            line="173"
+            line="174"
             column="26"/>
     </issue>
 
@@ -2549,7 +2299,7 @@
         errorLine2="                         ~~~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-it\strings.xml"
-            line="173"
+            line="174"
             column="26"/>
     </issue>
 
@@ -2567,7 +2317,7 @@
         errorLine2="                         ~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-ja\strings.xml"
-            line="173"
+            line="174"
             column="26"/>
     </issue>
 
@@ -2585,7 +2335,7 @@
         errorLine2="                         ~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-ko\strings.xml"
-            line="173"
+            line="174"
             column="26"/>
     </issue>
 
@@ -2603,7 +2353,7 @@
         errorLine2="                         ~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-nl\strings.xml"
-            line="173"
+            line="174"
             column="26"/>
     </issue>
 
@@ -2621,7 +2371,7 @@
         errorLine2="                         ~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-pl\strings.xml"
-            line="173"
+            line="174"
             column="26"/>
     </issue>
 
@@ -2639,7 +2389,7 @@
         errorLine2="                         ~~~~~~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-pt\strings.xml"
-            line="173"
+            line="174"
             column="26"/>
     </issue>
 
@@ -2657,7 +2407,7 @@
         errorLine2="                         ~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-sv\strings.xml"
-            line="173"
+            line="174"
             column="26"/>
     </issue>
 
@@ -2675,7 +2425,7 @@
         errorLine2="                         ~~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-tr\strings.xml"
-            line="173"
+            line="174"
             column="26"/>
     </issue>
 
@@ -2693,7 +2443,7 @@
         errorLine2="                         ~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-zh\strings.xml"
-            line="173"
+            line="174"
             column="26"/>
     </issue>
 
@@ -2725,7 +2475,7 @@
         errorLine2="        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\java\com\moveventory\app\AppViewModel.kt"
-            line="101"
+            line="104"
             column="9"/>
     </issue>
 
@@ -2805,8 +2555,24 @@
         errorLine2="            ~~~~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\java\com\moveventory\app\TaskReminders.kt"
-            line="63"
+            line="90"
             column="13"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        severity="Warning"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        category="Productivity"
+        priority="6"
+        summary="Use KTX extension function"
+        explanation="The Android KTX libraries decorates the Android platform SDK as well as various libraries with more convenient extension functions available from Kotlin, allowing you to use default parameters, named parameters, and more."
+        errorLine1="        context.getSharedPreferences(&quot;reminder-deliveries&quot;,Context.MODE_PRIVATE).edit().clear().putLong(&quot;snoozeUntil&quot;,System.currentTimeMillis()+24*60*60*1000L).apply()"
+        errorLine2="        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\java\com\moveventory\app\TaskReminders.kt"
+            line="98"
+            column="9"/>
     </issue>
 
 </issues>

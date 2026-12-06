@@ -6,6 +6,6 @@
   "speechRecognitionServiceAvailable": false,
   "printingFrameworkAvailable": true,
   "microphonePermissionGranted": false,
-  "cameraPermissionGranted": false,
+  "cameraPermissionGranted": true,
   "cameraScanPhysicalPrintAndSpokenLanguageTests": "NOT TESTED"
 }

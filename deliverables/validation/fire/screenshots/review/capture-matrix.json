@@ -72,6 +72,15 @@
     "human_reviewed": false
   },
   {
+    "locale": "en-GB",
+    "screen": "quotes",
+    "width": 1920,
+    "height": 1200,
+    "file": "en-GB-worldwide-quotes.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
     "locale": "en-US",
     "screen": "dashboard",
     "width": 1920,
@@ -140,6 +149,15 @@
     "width": 1920,
     "height": 1200,
     "file": "en-US-worldwide-budget.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "en-US",
+    "screen": "quotes",
+    "width": 1920,
+    "height": 1200,
+    "file": "en-US-worldwide-quotes.png",
     "technical_status": "PASS",
     "human_reviewed": false
   },
@@ -216,6 +234,15 @@
     "human_reviewed": false
   },
   {
+    "locale": "en-AU",
+    "screen": "quotes",
+    "width": 1920,
+    "height": 1200,
+    "file": "en-AU-worldwide-quotes.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
     "locale": "es-ES",
     "screen": "dashboard",
     "width": 1920,
@@ -284,6 +311,15 @@
     "width": 1920,
     "height": 1200,
     "file": "es-ES-worldwide-budget.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "es-ES",
+    "screen": "quotes",
+    "width": 1920,
+    "height": 1200,
+    "file": "es-ES-worldwide-quotes.png",
     "technical_status": "PASS",
     "human_reviewed": false
   },
@@ -360,6 +396,15 @@
     "human_reviewed": false
   },
   {
+    "locale": "es-419",
+    "screen": "quotes",
+    "width": 1920,
+    "height": 1200,
+    "file": "es-419-worldwide-quotes.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
     "locale": "fr-FR",
     "screen": "dashboard",
     "width": 1920,
@@ -428,6 +473,15 @@
     "width": 1920,
     "height": 1200,
     "file": "fr-FR-worldwide-budget.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "fr-FR",
+    "screen": "quotes",
+    "width": 1920,
+    "height": 1200,
+    "file": "fr-FR-worldwide-quotes.png",
     "technical_status": "PASS",
     "human_reviewed": false
   },
@@ -504,6 +558,15 @@
     "human_reviewed": false
   },
   {
+    "locale": "fr-CA",
+    "screen": "quotes",
+    "width": 1920,
+    "height": 1200,
+    "file": "fr-CA-worldwide-quotes.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
     "locale": "de-DE",
     "screen": "dashboard",
     "width": 1920,
@@ -572,6 +635,15 @@
     "width": 1920,
     "height": 1200,
     "file": "de-DE-worldwide-budget.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "de-DE",
+    "screen": "quotes",
+    "width": 1920,
+    "height": 1200,
+    "file": "de-DE-worldwide-quotes.png",
     "technical_status": "PASS",
     "human_reviewed": false
   },
@@ -648,6 +720,15 @@
     "human_reviewed": false
   },
   {
+    "locale": "it-IT",
+    "screen": "quotes",
+    "width": 1920,
+    "height": 1200,
+    "file": "it-IT-worldwide-quotes.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
     "locale": "pt-BR",
     "screen": "dashboard",
     "width": 1920,
@@ -716,6 +797,15 @@
     "width": 1920,
     "height": 1200,
     "file": "pt-BR-worldwide-budget.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "pt-BR",
+    "screen": "quotes",
+    "width": 1920,
+    "height": 1200,
+    "file": "pt-BR-worldwide-quotes.png",
     "technical_status": "PASS",
     "human_reviewed": false
   },
@@ -792,6 +882,15 @@
     "human_reviewed": false
   },
   {
+    "locale": "pt-PT",
+    "screen": "quotes",
+    "width": 1920,
+    "height": 1200,
+    "file": "pt-PT-worldwide-quotes.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
     "locale": "nl-NL",
     "screen": "dashboard",
     "width": 1920,
@@ -860,6 +959,15 @@
     "width": 1920,
     "height": 1200,
     "file": "nl-NL-worldwide-budget.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "nl-NL",
+    "screen": "quotes",
+    "width": 1920,
+    "height": 1200,
+    "file": "nl-NL-worldwide-quotes.png",
     "technical_status": "PASS",
     "human_reviewed": false
   },
@@ -936,6 +1044,15 @@
     "human_reviewed": false
   },
   {
+    "locale": "pl-PL",
+    "screen": "quotes",
+    "width": 1920,
+    "height": 1200,
+    "file": "pl-PL-worldwide-quotes.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
     "locale": "sv-SE",
     "screen": "dashboard",
     "width": 1920,
@@ -1004,6 +1121,15 @@
     "width": 1920,
     "height": 1200,
     "file": "sv-SE-worldwide-budget.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "sv-SE",
+    "screen": "quotes",
+    "width": 1920,
+    "height": 1200,
+    "file": "sv-SE-worldwide-quotes.png",
     "technical_status": "PASS",
     "human_reviewed": false
   },
@@ -1080,6 +1206,15 @@
     "human_reviewed": false
   },
   {
+    "locale": "ja-JP",
+    "screen": "quotes",
+    "width": 1920,
+    "height": 1200,
+    "file": "ja-JP-worldwide-quotes.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
     "locale": "hi-IN",
     "screen": "dashboard",
     "width": 1920,
@@ -1148,6 +1283,15 @@
     "width": 1920,
     "height": 1200,
     "file": "hi-IN-worldwide-budget.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "hi-IN",
+    "screen": "quotes",
+    "width": 1920,
+    "height": 1200,
+    "file": "hi-IN-worldwide-quotes.png",
     "technical_status": "PASS",
     "human_reviewed": false
   },
@@ -1224,6 +1368,15 @@
     "human_reviewed": false
   },
   {
+    "locale": "ar",
+    "screen": "quotes",
+    "width": 1920,
+    "height": 1200,
+    "file": "ar-worldwide-quotes.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
     "locale": "tr-TR",
     "screen": "dashboard",
     "width": 1920,
@@ -1292,6 +1445,15 @@
     "width": 1920,
     "height": 1200,
     "file": "tr-TR-worldwide-budget.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "tr-TR",
+    "screen": "quotes",
+    "width": 1920,
+    "height": 1200,
+    "file": "tr-TR-worldwide-quotes.png",
     "technical_status": "PASS",
     "human_reviewed": false
   },
@@ -1368,6 +1530,15 @@
     "human_reviewed": false
   },
   {
+    "locale": "id-ID",
+    "screen": "quotes",
+    "width": 1920,
+    "height": 1200,
+    "file": "id-ID-worldwide-quotes.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
     "locale": "ko-KR",
     "screen": "dashboard",
     "width": 1920,
@@ -1436,6 +1607,15 @@
     "width": 1920,
     "height": 1200,
     "file": "ko-KR-worldwide-budget.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "ko-KR",
+    "screen": "quotes",
+    "width": 1920,
+    "height": 1200,
+    "file": "ko-KR-worldwide-quotes.png",
     "technical_status": "PASS",
     "human_reviewed": false
   },
@@ -1512,6 +1692,15 @@
     "human_reviewed": false
   },
   {
+    "locale": "zh-Hans",
+    "screen": "quotes",
+    "width": 1920,
+    "height": 1200,
+    "file": "zh-Hans-worldwide-quotes.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
     "locale": "zh-Hant",
     "screen": "dashboard",
     "width": 1920,
@@ -1580,6 +1769,15 @@
     "width": 1920,
     "height": 1200,
     "file": "zh-Hant-worldwide-budget.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "zh-Hant",
+    "screen": "quotes",
+    "width": 1920,
+    "height": 1200,
+    "file": "zh-Hant-worldwide-quotes.png",
     "technical_status": "PASS",
     "human_reviewed": false
   }

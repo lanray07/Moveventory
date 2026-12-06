@@ -1,27 +1,27 @@
 <?xml version='1.0' encoding='utf-8'?>
-<testsuite name="com.moveventory.app.DomainTest" tests="21" skipped="0" failures="0" errors="0" timestamp="2026-12-06T11:15:36.438Z" hostname="local-build-host" time="0.071">
+<testsuite name="com.moveventory.app.DomainTest" tests="21" skipped="0" failures="0" errors="0" timestamp="2026-12-06T14:30:41.249Z" hostname="local-build-host" time="0.083">
   <properties />
-  <testcase name="ftsSyntaxIsNeverPassedThrough" classname="com.moveventory.app.DomainTest" time="0.029" />
-  <testcase name="unknownPlanDoesNotInventPercentage" classname="com.moveventory.app.DomainTest" time="0.008" />
+  <testcase name="ftsSyntaxIsNeverPassedThrough" classname="com.moveventory.app.DomainTest" time="0.03" />
+  <testcase name="unknownPlanDoesNotInventPercentage" classname="com.moveventory.app.DomainTest" time="0.011" />
   <testcase name="ngramsIncludePartialTerms" classname="com.moveventory.app.DomainTest" time="0.002" />
-  <testcase name="accentCaseAndPartialMatching" classname="com.moveventory.app.DomainTest" time="0.001" />
-  <testcase name="progressDoesNotOverflow" classname="com.moveventory.app.DomainTest" time="0.001" />
-  <testcase name="urlsCommandsAndFutureVersionsAreRejected" classname="com.moveventory.app.DomainTest" time="0.002" />
+  <testcase name="accentCaseAndPartialMatching" classname="com.moveventory.app.DomainTest" time="0.002" />
+  <testcase name="progressDoesNotOverflow" classname="com.moveventory.app.DomainTest" time="0.0" />
+  <testcase name="urlsCommandsAndFutureVersionsAreRejected" classname="com.moveventory.app.DomainTest" time="0.001" />
   <testcase name="allQueryWordsMustMatch" classname="com.moveventory.app.DomainTest" time="0.001" />
   <testcase name="packingProgress" classname="com.moveventory.app.DomainTest" time="0.0" />
-  <testcase name="qrRoundTripAndPrivacy" classname="com.moveventory.app.DomainTest" time="0.003" />
+  <testcase name="qrRoundTripAndPrivacy" classname="com.moveventory.app.DomainTest" time="0.006" />
   <testcase name="backwardStatusesNeedExplicitCorrection" classname="com.moveventory.app.DomainTest" time="0.002" />
   <testcase name="depositNotDoubleCounted" classname="com.moveventory.app.DomainTest" time="0.002" />
   <testcase name="qrMustBeRandomUuidV4" classname="com.moveventory.app.DomainTest" time="0.0" />
   <testcase name="multilingualSearch" classname="com.moveventory.app.DomainTest" time="0.002" />
-  <testcase name="budgetIsDecimalSafe" classname="com.moveventory.app.DomainTest" time="0.001" />
+  <testcase name="budgetIsDecimalSafe" classname="com.moveventory.app.DomainTest" time="0.003" />
   <testcase name="invalidMoneyRejected" classname="com.moveventory.app.DomainTest" time="0.004" />
   <testcase name="a4AndLetterGeometry" classname="com.moveventory.app.DomainTest" time="0.003" />
   <testcase name="taskProgress" classname="com.moveventory.app.DomainTest" time="0.0" />
-  <testcase name="quoteDifference" classname="com.moveventory.app.DomainTest" time="0.0" />
+  <testcase name="quoteDifference" classname="com.moveventory.app.DomainTest" time="0.001" />
   <testcase name="exactNameRanksAboveDescription" classname="com.moveventory.app.DomainTest" time="0.002" />
   <testcase name="currenciesRemainSeparate" classname="com.moveventory.app.DomainTest" time="0.004" />
-  <testcase name="invalidDimensionsRejected" classname="com.moveventory.app.DomainTest" time="0.0" />
+  <testcase name="invalidDimensionsRejected" classname="com.moveventory.app.DomainTest" time="0.001" />
   <system-out />
   <system-err />
 </testsuite>

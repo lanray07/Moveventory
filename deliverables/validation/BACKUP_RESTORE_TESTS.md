@@ -1,7 +1,7 @@
 # Backup and restore validation
 
-Native regressions exercise AES-GCM round-trip, wrong-password/tamper rejection, UUID/history/search preservation, relational rollback, legacy v1-to-v2 database migration, encrypted attachment restore under independent keys, private file-reference rejection and attachment lifecycle cleanup. Attachment boundary regressions cover up to 5 MiB.
+Native regressions exercise AES-GCM round-trip, wrong-password/tamper rejection, identity/history/search preservation, relational rollback, v1/v2-to-v3 schema migration, planning metadata preservation, encrypted attachment restore under independent keys and private file-reference rejection. Attachment boundary regressions reach 5 MiB; replaced/deleted document grants are rejected.
 
-The password backup envelope is capped at 30 MiB on import/export; passwords require at least 12 characters. Portable backups contain attachment bytes inside the password-encrypted envelope; destination files are re-encrypted with the local Keystore key. Source-private file references are not portable backup content.
+The password backup envelope is capped at 30 MiB; passwords require at least 12 characters. Portable backups carry attachment bytes inside the password-encrypted envelope and restore under destination Keystore encryption. All planning links are validated before confirmed transactional replacement. Legacy backups receive empty optional planning metadata.
 
-Complete document-provider selection/cancel/overwrite journeys, huge/adversarial backups, actual manual cross-device transfer and future migrations remain untested. Room metadata is not separately encrypted. There is no automatic cloud sync.
+Cloud/device-transfer configuration excludes app backup domains. Actual OEM transfer, provider selection/cancel/overwrite, huge/adversarial backups, manual cross-device transfer and future migrations remain untested. Room metadata is not separately encrypted; there is no automatic cloud sync.

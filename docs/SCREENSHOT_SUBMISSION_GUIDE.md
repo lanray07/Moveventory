@@ -15,7 +15,7 @@ The Fire exports are opaque 1920 × 1200 PNGs. Portrait emulator captures are se
 ## Before filling a submission form
 
 1. Confirm the intended store, device family, approved listing locale and current requirements in the account.
-2. Review the matching locale contact sheet at full resolution. Check headline grammar, app text, glyphs/RTL, clipping and readability. Machine-drafted copy is not human-approved.
+2. Read deliverables/localization/VISUAL_REVIEW_NOTES.md for known draft terminology issues, then review the matching locale contact sheet at full resolution. Check headline grammar, app text, glyphs/RTL, clipping and readability. Machine-drafted copy is not human-approved.
 3. Select the composed set only when it is appropriate for the actual field and has passed review; otherwise use its native-only alternative. Preserve the source-to-export manifest.
 4. Match the metadata locale and screenshot order. Do not silently substitute another regional variant.
 5. Verify that the submitted binary matches the screens. Production signing, purchasing, privacy/support details and submission authorization are separate gates.

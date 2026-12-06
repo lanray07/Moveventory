@@ -17,11 +17,17 @@ Signer #1 public key SHA-1 digest: 5dabac7471138d5e95ba4bae8c013617b83dcf69
 Signer #1 public key MD5 digest: 84119ae56830eba2508a23a1dd67b6e3
 
 Algorithm : SHA256
-Hash      : BE98FB0FC8F2D6B4534B2A07E03DB93BDB3CC0A5A4AF569EF5D8BE77BA1EEBE8
+Hash      : A4BAAB485BB1639563DB924EEC3D00D16E114DFFF68C95DD140440209651394F
 Path      : D:\App Projects\Moveventory\app\build\outputs\apk\debug\app-debug.apk
 
 Algorithm : SHA256
-Hash      : 19DA5CCA5FCFA22B9E03263BC479F490FE8AE04308640EBB83FB09FC4F80A868
+Hash      : 19EB94938D715837747381C73C26A03313AB0DFACAB9A56EC02BD4CBF36A68A2
+Path      : D:\App Projects\Moveventory\app\build\outputs\apk\androidTest\debug\app-debug-androidTest.apk
+
+Algorithm : SHA256
+Hash      : FC447714E3F8A6110F19EE4C96FF2C48B452D0B9A2067C51A8941D6806D04B00
 Path      : D:\App Projects\Moveventory\app\build\outputs\apk\release\app-release-unsigned.apk
 
-Release artifact is unsigned; owner signing remains untested.
+DOES NOT VERIFY
+ERROR: Missing META-INF/MANIFEST.MF
+Unsigned release verification rejection is expected; production signing remains untested.

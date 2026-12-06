@@ -9,3 +9,5 @@
 **NOT TESTED** — Physical paper/adhesive alignment, printer scaling, ink quality, native print-spooler completion, specific commercial label products and very large batches. Individual PNG/PDF document-picker UI selection needs further end-to-end testing.
 
 Print at 100% / actual size with fit-to-page disabled. Test one sheet, measure label placement and margins, and scan the physical QR on the intended device. Record printer, driver, stock dimensions, orientation, scaling, scan distance and lighting. PDF export is the fallback when printing services are unavailable. Do not claim physical printing approval from the digital results.
+
+The final Fire label/report exports were also rendered by Poppler: 17 pages from five PDFs. The full contact sheet was inspected separately from Android/PyMuPDF rendering. This is an additional digital rendering check, not physical printing approval.

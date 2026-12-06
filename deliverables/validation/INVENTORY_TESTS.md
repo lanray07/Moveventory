@@ -1,9 +1,9 @@
 # Inventory and finder validation
 
-Native tests cover unique UUIDs/project codes, persistent reopen, partial/full quantity transfers, atomic search updates, duplicate names in distinct boxes, accent/partial/CJK/Arabic search, portable FTS intersection, status history and invalid restore rollback.
+Native tests cover unique UUIDs/project codes, persistent reopen, partial/full transfers, atomic search updates, duplicate names, Unicode/partial matching, portable FTS intersection, status history and invalid restore rollback. Planning tests cover project structure duplication/deletion, room links, strict compatible merges, unboxing quantities/history, encrypted planning backups and schema migration.
 
-Compose journeys exercise real Finder results, duplicate remotes, unknown search, box contents/label preview, trip creation/loading/delivery, relative task dates, data erasure and missing-speech fallback. Worldwide journeys capture eight native scenes in 22 locale variants using localized fictional fixtures. The emulator additionally exercises actual system credential confirmation.
+Compose journeys exercise Finder results, duplicate remotes, empty searches, scrollable box contents/label preview, trip loading/delivery confirmation, room planning forms, relative task dates, configurable quiet hours, notification snooze, data erasure and missing-speech fallback. Worldwide journeys capture nine scenes in 22 variants. The owned emulator additionally exercises system credential confirmation.
 
-Operations tests cover expected shipment reconciliation/idempotency, storage propagation, room rename, member assignments, unpacked quantity preservation and encrypted attachments. Recorded locations and delivery confirmations are user-entered; there is no physical locating or independent arrival verification.
+The large fixture contains 1,000 boxes and 10,000 belongings; per-device benchmark JSON separates index rebuild from query latency. It does not establish a sustained-load or maximum-capacity guarantee. Locations and delivery confirmations remain user-entered.
 
-Every CRUD branch, camera capture, notification delivery, all large-inventory/concurrency and accessibility scenarios remain untested. Consult MASTER_BRIEF_COVERAGE.md for incomplete detailed workflows.
+All CRUD branches, physical optical scans/camera/printers, external providers, background timing, concurrency and accessibility scenarios are not comprehensively tested. See MASTER_BRIEF_COVERAGE.md for remaining scope.
