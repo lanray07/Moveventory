@@ -1,0 +1,29 @@
+{
+  "locale": "ko-KR",
+  "status": "DRAFT_NOT_APPROVED",
+  "human_reviewed": false,
+  "validation": "Functional copy only. Native-language review, commercial approval and current account-specific metadata requirements remain outstanding. Search intents are hypotheses, not measured keyword volumes.",
+  "fields": {
+    "title": "Moveventory 움직이는 박스 인벤토리",
+    "short_description": "기록된 물품을 찾고, 움직이는 상자를 추적하고, 개인 인쇄 QR 라벨을",
+    "description_1": "계획으로 패키지를 써보세요. Moveventory 귀하의 이동 상자 및 소유물에 대한 지역 기록을 보관하고, 의무적 인 계정 없이.",
+    "description_2": "검색 항목 이름, 설명, 카테고리, 태그, 방 및 상자 코드. 기록된 상자와 마지막 저장된 위치를 찾으십시오. 다른 상자에있는 유사한 속성은 검색 결과에서 별도로 남아 있습니다.",
+    "description_3": "상자 코드, 이름, 목적지 방 및 관리 깃발을 가진 읽을 수있는 라벨을 인쇄합니다. PDF 배치 또는 개별 PNG 라벨: 콘텐츠는 기본적으로 제외됩니다. QR 코드는 우연한 식별자를 포함하고 다른 장치는 복구 된 데이터베이스가 필요합니다.",
+    "description_4": "이동 작업, 객실, 여행, 저장, 실제 비용 및 회사 인증을 함께 유지합니다. 예상 상자 각에 대한 충전 및 배달 확인을 기록합니다. 예상 상자 지불 및 환불을 기록하지 않고 입금을 두 번 계산합니다.",
+    "description_5": "수출 이동 보고서 및 기록. 포함하는 개인 정보를 선택합니다. 수출 보고서는 암호화되지 않습니다. 사진 및 문서는 장치에 암호화되어 암호화 된 백업에 포함되어 있습니다.",
+    "description_6": "Moveventory 당신이 입력하는 것을 기록합니다. 그것은 물리적으로 상자를 찾거나 라이브 차량 추적을 제공하지 않습니다. 음성 검색 및 언어 재구성은 호환되는 장치 서비스 및 언어에 달려 있습니다. 인쇄는 호환되는 안드로이드 서비스와 프린터에 달려 있습니다.",
+    "headline_1": "움직이는 날을 위한 준비",
+    "headline_2": "올바른 상자를 더 빨리 찾으십시오.",
+    "headline_3": "내부에 무엇이 있는지 알아",
+    "headline_4": "프린트 개인 QR 라벨",
+    "headline_5": "한 번에 하나의 방을 포장합니다.",
+    "headline_6": "작업을 함께 움직이게 하라",
+    "headline_7": "각 상자에 도착할 때 확인하십시오.",
+    "headline_8": "기록 비용 및 인용을 비교",
+    "intent_1": "움직이는 상자 인벤토리",
+    "intent_2": "패키지 트레이커",
+    "intent_3": "상자 콘텐츠 찾기",
+    "intent_4": "이동 체크리스트",
+    "intent_5": "인쇄 QR 상자 라벨"
+  }
+}

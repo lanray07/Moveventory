@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <plurals name="days_until_count">
+    <item quantity="one">%1$d Il giorno per muoversi</item>
+    <item quantity="many">%1$d giorni per muoversi giorno</item>
+    <item quantity="other">%1$d giorni per muoversi giorno</item>
+  </plurals>
+  <plurals name="days_since_count">
+    <item quantity="one">%1$d Il giorno dopo il giorno in movimento</item>
+    <item quantity="many">%1$d Giorni dal giorno in cui si muove</item>
+    <item quantity="other">%1$d Giorni dal giorno in cui si muove</item>
+  </plurals>
+  <plurals name="boxes_count">
+    <item quantity="one">%1$d La scatola registrata</item>
+    <item quantity="many">%1$d Le scatole registrate</item>
+    <item quantity="other">%1$d Le scatole registrate</item>
+  </plurals>
+  <plurals name="selected_boxes_count">
+    <item quantity="one">%1$d La scatola selezionata</item>
+    <item quantity="many">%1$d Le scatole selezionate</item>
+    <item quantity="other">%1$d Le scatole selezionate</item>
+  </plurals>
+</resources>

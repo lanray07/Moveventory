@@ -1,0 +1,13 @@
+{
+  "it": ["Il tuo trasloco", "Scatole", "Stanze", "Attività", "Altro", "Trova scatole", "Cerca oggetti, scatole, stanze o tag", "Salva", "Annulla"],
+  "pt": ["Sua mudança", "Caixas", "Cômodos", "Tarefas", "Mais", "Encontrar caixas", "Busque itens, caixas, cômodos ou etiquetas", "Salvar", "Cancelar"],
+  "nl": ["Je verhuizing", "Dozen", "Kamers", "Taken", "Meer", "Dozen zoeken", "Zoek voorwerpen, dozen, kamers of tags", "Opslaan", "Annuleren"],
+  "pl": ["Twoja przeprowadzka", "Pudła", "Pokoje", "Zadania", "Więcej", "Znajdź pudło", "Szukaj przedmiotów, pudeł, pokoi lub tagów", "Zapisz", "Anuluj"],
+  "sv": ["Din flytt", "Flyttlådor", "Rum", "Uppgifter", "Mer", "Hitta flyttlådor", "Sök efter saker, lådor, rum eller taggar", "Spara", "Avbryt"],
+  "ja": ["引っ越し", "箱", "部屋", "タスク", "その他", "箱を探す", "品物、箱、部屋、タグを検索", "保存", "キャンセル"],
+  "hi": ["आपका घर बदलना", "डिब्बे", "कमरे", "कार्य", "और", "डिब्बा खोजें", "सामान, डिब्बे, कमरे या टैग खोजें", "सहेजें", "रद्द करें"],
+  "tr": ["Taşınmanız", "Kutular", "Odalar", "Görevler", "Diğer", "Kutu bul", "Eşya, kutu, oda veya etiket ara", "Kaydet", "İptal"],
+  "id": ["Pindahan Anda", "Kardus", "Ruangan", "Tugas", "Lainnya", "Cari kardus", "Cari barang, kardus, ruangan, atau tag", "Simpan", "Batal"],
+  "ko": ["나의 이사", "상자", "방", "할 일", "더 보기", "상자 찾기", "물품, 상자, 방 또는 태그 검색", "저장", "취소"],
+  "zh": ["我的搬家", "箱子", "房间", "任务", "更多", "查找箱子", "搜索物品、箱子、房间或标签", "保存", "取消"]
+}

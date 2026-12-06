@@ -1,20 +1,11 @@
-# Privacy and security checks
+# Scoped privacy and security evidence
 
-Date: 6 December 2026. This is a scoped engineering report, not a comprehensive security audit or legal compliance assessment.
+Date: 6 December 2026. This is engineering evidence, not a full audit or legal assessment.
 
-| Control / check | Status | Evidence |
-|---|---|---|
-| No app network permission | PASS | Instrumentation inspects the packaged permission list and rejects INTERNET. No remote AI, ad or analytics integration is configured. |
-| QR payload restriction | PASS | Strict version/canonical UUID-v4 parser; tests reject external links, commands, malformed IDs and future versions. No inventory is embedded. |
-| Input/relationship integrity | PASS | Room foreign keys, unique project box-code constraint, validated quantities and atomic full/partial transfers; invalid operations leave records intact. |
-| Search input isolation | PASS | User text becomes encoded n-grams passed as a bound MATCH parameter. FTS operators and punctuation are not passed through. |
-| Backup encryption and integrity | PASS | AES-256-GCM, random salt/IV, PBKDF2-HMAC-SHA256 with 210,000 iterations, authenticated version header; wrong-password/tamper and invalid-restore tests. Import/export capped at 30 MiB. |
-| Private Android storage / backup flag | PASS | Local Room storage and preferences; manifest disables automatic app backup. No broad storage/location permission is requested. |
-| Sensitive exports | PASS | Contents/notes opt-in, UUID-only QR, export confirmation, private-summary exclusion verified in PDF output. |
-| Permission-free fallback | PASS | Finder UI and missing-speech fallback tested while camera/microphone grants remain absent. |
-| Comprehensive secret/dependency audit | NOT TESTED | No production credentials were configured or added. A full dependency/security scan and release artifact assessment are still required. |
-| Secure attachments and app lock | NOT TESTED | Not implemented. Do not advertise encrypted document/photo management or biometric lock. |
-| Complete deletion and export UI | NOT TESTED | Data deletion and document-picker flows exist; all provider, cancellation and sensitive-file journeys need end-to-end review. |
-| Privacy/legal assessment | NOT TESTED | GDPR/international/store assessments, real developer contact/privacy policy and final disclosures remain outstanding. |
+Tested controls include no packaged INTERNET permission; canonical versioned UUID-only QR payloads; bound search parameters; transactional transfers and relational restore validation; password-encrypted AES-256-GCM backups with PBKDF2-HMAC-SHA256 (210,000 iterations), wrong-password and tamper rejection; CSV formula protection; private-field export defaults; and inventory/search/reminder-marker erasure through the actual UI.
 
-The database itself is not separately encrypted. Device compromise, screenshots, exported copies and printed label text have different risks from password-encrypted backups. Device speech services operate under their own policies and may use network access outside the app. Explicit speech consent precedes any microphone request; no audio files are stored by this app. No end-to-end encryption or legal compliance claim is made.
+Attachment bodies use Android Keystore AES-256-GCM in private files, with MIME/signature validation and a 5 MiB per-file limit. Streaming regressions cover 1 KiB through 5 MiB and restore under an independent key. A nonexported provider supplies temporary read-only grants; native tests verify reads, metadata, write rejection and denial after deletion. Backup export decrypts bodies only into the password-encrypted snapshot, caps the complete envelope at 30 MiB, and restore re-encrypts with the destination key. Private file references are rejected in external backups. Staged/orphan cleanup is implemented.
+
+Optional app lock uses system device credentials and secure-window flags. Successful confirmation is tested on the owned API 36 emulator; physical Fire confirmation and all background/race/accessibility cases remain unverified. Notification text is generic. Deletion clears markers, cancels work and notifications; actual delivery timing and concurrency stress remain untested.
+
+Room metadata and preferences are not separately encrypted. Unlocked-device compromise, external viewers, screenshots, exported copies and printed text require separate consideration. Device speech services have their own policies; this app stores no voice recordings. Comprehensive dependency/secret review, adversarial/stress tests, document-provider/viewer matrix, final privacy policy/contact details and international legal/store assessments remain outstanding. No production secrets, remote AI, billing or tracking services are configured.

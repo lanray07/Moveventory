@@ -4,6 +4,8 @@ plugins {
     id("org.jetbrains.kotlin.plugin.compose")
     id("com.google.devtools.ksp")
 }
+val ownerSigning=listOf("MOVEVENTORY_SIGNING_STORE","MOVEVENTORY_SIGNING_STORE_PASSWORD","MOVEVENTORY_SIGNING_ALIAS","MOVEVENTORY_SIGNING_KEY_PASSWORD").map { providers.environmentVariable(it).orNull }
+require(ownerSigning.all { it.isNullOrEmpty() } || ownerSigning.all { !it.isNullOrEmpty() }) { "Provide all four MOVEVENTORY_SIGNING variables, or leave all four unset for an unsigned release." }
 android {
     namespace = "com.moveventory.app"
     compileSdk = 35
@@ -11,17 +13,24 @@ android {
         applicationId = "com.moveventory.app"
         minSdk = 26
         targetSdk = 35
-        versionCode = 1
-        versionName = "0.1.0"
+        versionCode = 2
+        versionName = "0.2.0"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
     buildFeatures { compose = true; buildConfig = true }
+    signingConfigs {
+        if(ownerSigning.all { !it.isNullOrEmpty() }) create("ownerRelease") {
+            storeFile=file(ownerSigning[0]!!); storePassword=ownerSigning[1]; keyAlias=ownerSigning[2]; keyPassword=ownerSigning[3]
+        }
+    }
+    bundle { language { enableSplit=false } }
     buildTypes {
         debug { applicationIdSuffix = ".debug"; versionNameSuffix = "-dev" }
-        release { isMinifyEnabled = false }
+        release { isMinifyEnabled = false; signingConfig=signingConfigs.findByName("ownerRelease") }
     }
     compileOptions { sourceCompatibility = JavaVersion.VERSION_17; targetCompatibility = JavaVersion.VERSION_17 }
     kotlinOptions { jvmTarget = "17" }
+    sourceSets.getByName("androidTest").assets.srcDir("$projectDir/schemas")
 }
 ksp { arg("room.schemaLocation", "$projectDir/schemas") }
 dependencies {
@@ -38,6 +47,7 @@ dependencies {
     implementation("androidx.room:room-ktx:2.6.1")
     ksp("androidx.room:room-compiler:2.6.1")
     implementation("androidx.datastore:datastore-preferences:1.1.1")
+    implementation("androidx.work:work-runtime-ktx:2.9.1")
     implementation("com.journeyapps:zxing-android-embedded:4.3.0")
     implementation("com.google.zxing:core:3.5.3")
     implementation("com.google.code.gson:gson:2.11.0")

@@ -10,10 +10,10 @@ import java.time.LocalDate
 
 @Composable fun ProjectForm(project: Project? = null, onDismiss: () -> Unit, save: (String,String,String,String,String) -> Unit) {
     var name by remember { mutableStateOf(project?.name ?: "") }; var date by remember { mutableStateOf(project?.movingDate ?: "") }
-    var planned by remember { mutableStateOf(project?.plannedBoxes?.toString() ?: "") }; var currency by remember { mutableStateOf(project?.currency ?: "GBP") }
+    var planned by remember { mutableStateOf(project?.plannedBoxes?.toString() ?: "") }; var currency by remember { mutableStateOf(project?.currency ?: runCatching { java.util.Currency.getInstance(java.util.Locale.getDefault()).currencyCode }.getOrDefault("GBP")) }
     var budget by remember { mutableStateOf(project?.budget ?: "0.00") }
     val valid = name.isNotBlank() && (date.isBlank() || runCatching { LocalDate.parse(date) }.isSuccess) &&
-        (planned.isBlank() || (planned.toIntOrNull() ?: 0) > 0) && runCatching { Money.parse(budget); java.util.Currency.getInstance(currency) }.isSuccess
+        (planned.isBlank() || (planned.toIntOrNull() ?: 0) > 0) && runCatching { Money.parse(budget,currency); java.util.Currency.getInstance(currency) }.isSuccess
     FormDialog(tr(if(project == null) R.string.new_project else R.string.edit_project), onDismiss, { save(name.trim(), date, planned, currency, budget) }, valid = valid) {
         Field(tr(R.string.project_name), name, { name = it.take(100) }); Field(tr(R.string.moving_date), date, { date = it })
         Field(tr(R.string.planned_boxes), planned, { planned = it }, true); Field(tr(R.string.currency), currency, { currency = it.uppercase(java.util.Locale.ROOT) })

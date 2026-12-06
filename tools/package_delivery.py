@@ -1,9 +1,11 @@
 """Copy verified local artifacts and produce a hash manifest. Does not build or publish."""
 import csv
 import hashlib
+import json
 from pathlib import Path
 import shutil
 import xml.etree.ElementTree as ET
+from localization import TARGETS
 
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/'deliverables'
@@ -14,7 +16,16 @@ def copy(source, target):
         target.parent.mkdir(parents=True,exist_ok=True); shutil.copy2(source,target)
 
 copy('app/build/outputs/apk/debug/app-debug.apk','android/debug/Moveventory-debug.apk')
-copy('app/build/outputs/apk/release/app-release-unsigned.apk','android/release/Moveventory-release-unsigned.apk')
+metadata=ROOT/'app/build/outputs/apk/release/output-metadata.json'
+if metadata.is_file():
+    apk_dir=metadata.parent.resolve()
+    actual=(apk_dir/json.loads(metadata.read_text(encoding='utf-8'))['elements'][0]['outputFile']).resolve()
+    assert actual.parent==apk_dir and actual.suffix=='.apk'
+    name='Moveventory-release-unsigned.apk' if '-unsigned' in actual.name else 'Moveventory-release.apk'
+    for old_name in ['Moveventory-release-unsigned.apk','Moveventory-release.apk']:
+        old=OUT/'android/release'/old_name
+        if old_name!=name and old.is_file(): old.unlink()
+    copy(actual.relative_to(ROOT),'android/release/'+name)
 sample_source='deliverables/validation/fire/validation/'
 for name in ['A4','Letter','Single','Used-sheet']:
     copy(sample_source+f'Moveventory-{name}.pdf',f'qr-labels/sample-pdf-sheets/Moveventory-{name}.pdf')
@@ -23,12 +34,12 @@ screenshots=[]
 for device in ['fire','emulator']:
     folder=OUT/'validation'/device/'screenshots'
     for file in sorted(folder.glob('*.png')):
-        locale=next((tag for tag in ['fr-FR','es-ES','de-DE','ar'] if file.name.startswith(tag+'-')),'en-GB')
+        locale=next((tag for tag in TARGETS if file.name.startswith(tag+'-')),'en-GB')
         screenshots.append({'device':device,'locale':locale,'file':file.relative_to(OUT).as_posix(),'use':'raw validation capture; not submission-approved'})
 folder=OUT/'store-assets/screenshots'; folder.mkdir(parents=True,exist_ok=True)
 with (folder/'SCREENSHOT_MANIFEST.csv').open('w',encoding='utf-8',newline='') as file:
     writer=csv.DictWriter(file,fieldnames=['device','locale','file','use']); writer.writeheader(); writer.writerows(screenshots)
-for name in ['final-build.log','release-checks.log','capture-check-build.log','fire-tests.log','emulator-tests.log','localization-check.log']:
+for name in ['final-build.log','release-checks.log','capture-check-build.log','fire-tests.log','emulator-tests.log','fire-capture-tests.log','emulator-capture-tests.log','localization-check.log']:
     file=ROOT/name
     if file.is_file():
         raw=file.read_bytes()

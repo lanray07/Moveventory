@@ -1,0 +1,29 @@
+{
+  "locale": "tr-TR",
+  "status": "DRAFT_NOT_APPROVED",
+  "human_reviewed": false,
+  "validation": "Functional copy only. Native-language review, commercial approval and current account-specific metadata requirements remain outstanding. Search intents are hypotheses, not measured keyword volumes.",
+  "fields": {
+    "title": "Moveventory - Hareketli kutu inventörü",
+    "short_description": "Kayıtlı eşyaları bulun, hareketli kutularınızı izleyin ve özel yazdırın QR etiketleri için",
+    "description_1": "Bir planla paketleme yapın. Moveventory Taşınan kutularınızın ve mülklerinizin yerel bir kaydını, zorunlu bir hesap olmadan tutar.",
+    "description_2": "Arama öğeleri isimleri, açıklamaları, kategorileri, etiketleri, odaları ve kutu kodları. kaydedilen kutuyu ve son kaydedilen konumu bulun. farklı kutulardaki benzer özellikler arama sonuçlarında ayrı kalır.",
+    "description_3": "Okunabilir etiketleri kutu kodları, isimleri, hedef odaları ve işleme bayrakları ile yazdırın. PDF Battles veya bireysel PNG Etiketler. içerikler varsayılan olarak hariç tutulur. QR Kodlar rastgele tanımlayıcılar içerir ve bunları çözmek için başka bir cihazın kurtarılmış bir veritabanına ihtiyacı vardır.",
+    "description_4": "Görevleri, odaları, seyahatleri, depolama, gerçek maliyetleri ve şirket alıntılarını bir araya getirin. her beklenen kutu için yükleme ve teslimat onaylarını kaydedin. bir para yatırma saymadan alıntı ödemeleri ve iadeyi kaydedin.",
+    "description_5": "İhracat hareketli raporlar ve kayıtlar. hangi özel ayrıntıları içereceğini seçin. İhracat raporları şifrelenmiyor. Fotoğraflar ve belgeler cihazda şifrelenir ve şifre korumalı yedekleme içerir.",
+    "description_6": "Moveventory girdiğiniz şeyi kaydeder. fiziksel olarak kutuları bulamaz veya canlı araç izlemeyi sağlar. ses arama ve konuşulan readout uyumlu cihaz hizmetlerine ve dillere bağlıdır. baskı uyumlu Android hizmetlerine ve yazıcıya bağlıdır.",
+    "headline_1": "Hareketli gün için hazırlıklar",
+    "headline_2": "Doğru kutuyu daha hızlı bul",
+    "headline_3": "İçeride neler olduğunu bilmek",
+    "headline_4": "Özel baskı QR etiketleri",
+    "headline_5": "Tek seferde bir oda paketleme",
+    "headline_6": "Görevleri bir araya getirmeye devam edin",
+    "headline_7": "Her kutuyu geldiğinde kontrol edin.",
+    "headline_8": "Kayıt maliyetleri ve referansları karşılaştırın",
+    "intent_1": "hareket kutusu inventory",
+    "intent_2": "Paketleme Tracker",
+    "intent_3": "kutu içeriği bul",
+    "intent_4": "hareketli kontrol listesi",
+    "intent_5": "baskı QR Box etiketleri"
+  }
+}

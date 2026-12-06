@@ -23,7 +23,7 @@ import kotlinx.coroutines.withContext
 private data class LabelPreviewResult(val bitmap: android.graphics.Bitmap? = null, val loading: Boolean = false)
 
 @Composable fun labelCopy() = LabelCopy(tr(R.string.label_destination), tr(R.string.label_fragile), tr(R.string.label_heavy),
-    tr(R.string.label_open_first), tr(R.string.label_private), tr(R.string.contents))
+    tr(R.string.label_open_first), tr(R.string.label_private), tr(R.string.contents),tr(R.string.print_paper_mismatch),tr(R.string.print_failed))
 
 @Composable fun LabelStudio(data: Snapshot, project: Project, back: () -> Unit, activity: MainActivity, initialBoxId: String? = null) {
     val boxes = data.boxes.filter { it.projectId == project.id && it.status != "ARCHIVED" }

@@ -48,9 +48,13 @@ import kotlinx.coroutines.flow.Flow
 }
 
 @Database(entities = [Project::class, RoomRecord::class, Box::class, Item::class, Movement::class, ItemTransfer::class,
-    MovingTask::class, Expense::class, Quote::class, SearchDocument::class], version = 1, exportSchema = true)
+    MovingTask::class, Expense::class, Quote::class, SearchDocument::class,PropertyProfile::class,HouseholdMember::class,
+    StoragePlace::class,Shipment::class,ShipmentBox::class,RemovalCompany::class,QuotePayment::class,Attachment::class,
+    LooseItem::class,TaskOptions::class,ItemOptions::class], version = 2, exportSchema = true,
+    autoMigrations=[AutoMigration(from=1,to=2)])
 abstract class InventoryDatabase : RoomDatabase() {
     abstract fun dao(): InventoryDao
+    abstract fun operations():OperationsDao
     companion object {
         fun open(context: Context) = Room.databaseBuilder(context, InventoryDatabase::class.java, "moveventory.db").build()
     }

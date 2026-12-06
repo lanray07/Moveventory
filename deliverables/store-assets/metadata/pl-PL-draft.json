@@ -1,0 +1,29 @@
+{
+  "locale": "pl-PL",
+  "status": "DRAFT_NOT_APPROVED",
+  "human_reviewed": false,
+  "validation": "Functional copy only. Native-language review, commercial approval and current account-specific metadata requirements remain outstanding. Search intents are hypotheses, not measured keyword volumes.",
+  "fields": {
+    "title": "Moveventory - Przenośne pudełko Inventory",
+    "short_description": "Znajdź zarejestrowane elementy, śledź swoje ruchome pudełka i drukuj prywatne QR z etykietami .",
+    "description_1": "Pakiet z planem. Moveventory Utrzymuje lokalny rekord Twoich przepływowych pudełek i nieruchomości, bez obowiązkowego konta.",
+    "description_2": "Nazwy elementów wyszukiwania, opisy, kategorie, etykiety, pokoje i kody pudełka. Znajdź zarejestrowane pudełko i jego ostatnie zapisane miejsce. Podobne elementy w różnych pudełkach pozostają oddzielone w wynikach wyszukiwania.",
+    "description_3": "Drukuj czytelne etykiety z kodami pudełka, nazwami, pokoiami docelowymi i flagi obsługi. PDF Baterie lub indywidualne PNG Zawartość jest wykluczona w oparciu o standard. QR kody zawierają identyfikatory przypadkowe, a inne urządzenie potrzebuje odzyskiwanej bazy danych, aby je rozwiązać.",
+    "description_4": "Utrzymuj ruchowe zadania, pokoje, podróże, przechowywanie, rzeczywiste wydatki i cytaty firmy razem. Zapisz załadunek i potwierdzenia dostawy dla każdego oczekiwanego pudełka. Zapisz cytaty płatności i zwrotów bez liczenia depozytu dwa razy.",
+    "description_5": "Eksportowanie raportów i zapasów. Wybierz, które dane prywatne do uwzględnienia. Eksportowane raporty nie są szyfrowane. Zdjęcia i dokumenty są szyfrowane na urządzeniu i są zawarte w zabezpieczonych kopiach zapasowych.",
+    "description_6": "Moveventory rejestruje to, co wprowadzasz. nie fizycznie lokalizuje pudełek ani nie zapewnia śledzenia pojazdu na żywo. wyszukiwanie głosowe i mówione odtwarzanie zależy od kompatybilnych usług urządzeń i języków. drukowanie zależy od kompatybilnych usług Android i drukarki.",
+    "headline_1": "Przygotuj się na ruchliwy dzień",
+    "headline_2": "Znajdź odpowiednią skrzynkę szybciej",
+    "headline_3": "Znajomość tego, co jest wewnątrz",
+    "headline_4": "druk prywatny QR Etykiety",
+    "headline_5": "Pakiet 1 pomieszczenia w jednym czasie",
+    "headline_6": "Trzymaj się wspólnych zadań",
+    "headline_7": "Sprawdź każdą skrzynkę, kiedy przychodzi",
+    "headline_8": "Rekordowe koszty i porównanie cytatów",
+    "intent_1": "Inwentaryzacja pudełka",
+    "intent_2": "Pakiet tracker",
+    "intent_3": "Znajdź zawartość pudełka",
+    "intent_4": "Przenoszenie listy kontrolnej",
+    "intent_5": "drukowane QR Pudełko etykiet"
+  }
+}

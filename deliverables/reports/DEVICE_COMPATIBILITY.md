@@ -1,12 +1,14 @@
 # Device compatibility evidence
 
-| Configuration | Core tests | Camera | Speech recognition | Printing |
-|---|---|---|---|---|
-| Amazon KFTRWI, API 28; landscape 1920 × 1200, density 240 | PASS — 17 tests | Hardware detected; optical scanning NOT TESTED | Service absent; typed-search fallback PASS | Framework detected; physical print/spooler NOT TESTED |
-| Android SDK x86_64 emulator, API 36; 1080 × 1920, density 420; airplane mode on | PASS — 17 tests | Emulated capability only; optical scanning NOT TESTED | Service absent; typed-search fallback PASS | Framework detected; physical printing NOT TESTED |
+Version 0.2.0 configurations:
 
-The emulator initially displayed a System UI ANR overlay after resource pressure during boot. App semantics tests passed underneath it, so those first captures were not accepted as clean visual evidence. The environment was recovered and the capture helper now requires the app window to have foreground focus. A Fire OS accessibility-root cache was unsuitable for this check after locale changes, so live window focus is used. Both configurations then passed all 17 tests again, and clean captures replaced the earlier files. This is not evidence of a Moveventory process ANR.
+| Configuration | Validation scope | Remaining checks |
+|---|---|---|
+| Amazon KFTRWI, API 28, 1920 × 1200 landscape, density 240 | Native inventory/operations/attachment/report/UI suite; 22 locale capture journeys | Physical credential confirmation, optical scan, actual printer, notification delivery and speech/TTS |
+| Owned AOSP x86_64 emulator, API 36, 1080 × 1920 portrait, density 420, airplane mode enabled | Same suite plus successful system credential confirmation | Real hardware camera/printer/speech and broader device behavior |
 
-The Fire document-creation intent resolves to `com.android.documentsui/.picker.PickActivity` for PDF. This confirms an installed picker, not a completed provider write/print job. Actual Android PDF generation/rendering/decoding is tested independently.
+Final counts/outcomes are in `../android/build-logs/fire-tests.log` and `emulator-tests.log`. Each suite declares 32 cases; the credential case requires a test-owned emulator PIN and is skipped on the physical Fire. No personal device credential is requested or injected.
 
-Minimum API is 26; compile/target API is 35. Other device models, Fire OS builds, orientations, accessibility settings, native speech/TTS engines and printer services are NOT TESTED. Fire TV and non-Android Vega compatibility are not claimed. Amazon ended Appstore distribution on non-Amazon Android devices; the emulator test does not imply an available Amazon phone distribution route.
+Both devices report no speech-recognition service; the actual typed-search fallback is tested. Camera hardware/printing-framework detection is capability evidence only. Fire PDF document creation resolves to DocumentsUI; provider selection/write/cancel and print-spooler completion are not proven by resolution. Native PDF generation/rasterization/QR decoding is tested separately.
+
+Minimum API 26, compile/target 35. Other Fire models/OS versions, rotations, accessibility settings, speech engines and printer services remain untested. No Fire TV, Vega or Amazon non-Fire-phone distribution compatibility is claimed.

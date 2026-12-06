@@ -1,0 +1,29 @@
+{
+  "locale": "es-ES",
+  "status": "DRAFT_NOT_APPROVED",
+  "human_reviewed": false,
+  "validation": "Functional copy only. Native-language review, commercial approval and current account-specific metadata requirements remain outstanding. Search intents are hypotheses, not measured keyword volumes.",
+  "fields": {
+    "title": "Moveventory - Moving Box Inventory",
+    "short_description": "Encuentra los objetos registrados, rastrea sus cuadros en movimiento y imprime privado QR Las etiquetas.",
+    "description_1": "Pacote con un plan. Moveventory Mantener un registro local de sus cuentas y bienes en movimiento, sin una cuenta obligatoria.",
+    "description_2": "Busca los nombres de los artículos, las descripciones, las categorías, las etiquetas, las habitaciones y los códigos de la caja. Busca la caja registrada y su última ubicación salvada. Propiedades similares en diferentes cajas permanecen separadas en los resultados de búsqueda.",
+    "description_3": "Imprimir etiquetas leibles con códigos de cuadro, nombres, salas de destino y banderas de manejo. PDF Batches o individuales PNG Los contenidos están excluidos por defecto. QR Los códigos contienen identificadores aleatorios, y otro dispositivo necesita una base de datos restaurada para resolverlos.",
+    "description_4": "Mantenga tareas, habitaciones, viajes, almacenamiento, gastos reales y cuotaciones de la compañía juntos. Recuerda las confirmaciones de carga y entrega para cada cuadro esperado. Recuerda los pagos de cuotación y los reembolsos sin contar un depósito dos veces.",
+    "description_5": "Exporta los informes y inventarios que se mueven. Seleccione qué detalles privados para incluir. Los informes exportados no se cifran. Las fotos y los documentos se cifran en el dispositivo y se incluyen en las backups protegidas por contraseña.",
+    "description_6": "Moveventory registrar lo que usted entra. no localizan físicamente las cuerdas o proporcionan rastreamiento del vehículo en vivo. búsqueda de voz y readout hablado depende de los servicios y idiomas de dispositivos compatibles. la impresión depende de los servicios Android compatibles y su impresora.",
+    "headline_1": "Preparación para el día de movimiento",
+    "headline_2": "Encuentra la caja correcta más rápido",
+    "headline_3": "Saber lo que está dentro",
+    "headline_4": "Impresión privada QR Etiquetas",
+    "headline_5": "Paga una habitación a la vez",
+    "headline_6": "Mantener las tareas movidas juntos",
+    "headline_7": "Verifique cada cuadro cuando llegue",
+    "headline_8": "Recuerda los costes y compara las cuotas",
+    "intent_1": "Inventario de la caja de movimiento",
+    "intent_2": "El paquete tracker",
+    "intent_3": "Encuentra contenidos de cuadro",
+    "intent_4": "Movimiento Checklist",
+    "intent_5": "impresión QR etiquetas de boxeo"
+  }
+}

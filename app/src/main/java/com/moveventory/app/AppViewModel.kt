@@ -16,10 +16,10 @@ val android.content.Context.preferences by preferencesDataStore("settings")
 data class FinderFilter(val fragile: Boolean = false, val openFirst: Boolean = false, val outstanding: Boolean = false,
     val room: String = "", val status: String = "")
 data class UserSettings(val locale: String = "", val dark: Boolean = false, val spoken: Boolean = false,
-    val recent: List<String> = emptyList(), val saved: List<String> = emptyList())
+    val recent: List<String> = emptyList(), val saved: List<String> = emptyList(),val appLock:Boolean=false)
 
 class AppViewModel(application: Application) : AndroidViewModel(application) {
-    val repository = InventoryRepository(InventoryDatabase.open(application))
+    val repository = InventoryRepository(InventoryDatabase.open(application),AttachmentCipher(application))
     private val dao = repository.dao
     val selectedProject = MutableStateFlow("")
     val query = MutableStateFlow("")
@@ -34,25 +34,34 @@ class AppViewModel(application: Application) : AndroidViewModel(application) {
         if (box == null) scanIssue.value = true else { selectedProject.value = box.projectId; openedBox.value = box.id }
     }
     @Suppress("UNCHECKED_CAST")
-    val snapshot = combine(listOf<Flow<Any>>(dao.projects(), dao.rooms(), dao.boxes(), dao.items(), dao.movements(), dao.transfers(), dao.tasks(), dao.expenses(), dao.quotes())) { v ->
+    val snapshot = combine(listOf<Flow<Any>>(dao.projects(), dao.rooms(), dao.boxes(), dao.items(), dao.movements(), dao.transfers(), dao.tasks(), dao.expenses(), dao.quotes(),
+        repository.database.operations().watch(androidx.sqlite.db.SimpleSQLiteQuery("SELECT 1")).map { repository.database.operations().readAll() })) { v ->
         Snapshot(v[0] as List<Project>, v[1] as List<RoomRecord>, v[2] as List<Box>, v[3] as List<Item>, v[4] as List<Movement>,
-            v[5] as List<ItemTransfer>, v[6] as List<MovingTask>, v[7] as List<Expense>, v[8] as List<Quote>)
+            v[5] as List<ItemTransfer>, v[6] as List<MovingTask>, v[7] as List<Expense>, v[8] as List<Quote>,v[9] as Operations)
     }.stateIn(viewModelScope, SharingStarted.Eagerly, Snapshot())
     val project = combine(snapshot, selectedProject) { data, id -> data.projects.find { it.id == id } ?: data.projects.firstOrNull() }
         .stateIn(viewModelScope, SharingStarted.Eagerly, null)
+
+    init { viewModelScope.launch(Dispatchers.IO) {
+        repository.cleanAttachmentVault()
+        snapshot.map { data->data.operations.taskOptions.any { option->option.reminder && data.tasks.any { it.id==option.taskId && !it.done } } }
+            .distinctUntilChanged().collect { TaskReminders.configure(application,it) }
+    } }
 
     @OptIn(kotlinx.coroutines.ExperimentalCoroutinesApi::class, kotlinx.coroutines.FlowPreview::class)
     val results = combine(snapshot, project, query.debounce(120), filter) { s, p, q, f -> arrayOf(s, p, q, f) }
         .mapLatest { values ->
             val s = values[0] as Snapshot; val p = values[1] as Project?; val q = values[2] as String; val f = values[3] as FinderFilter
             val indexed = if (SearchText.query(q).isNotEmpty()) dao.search(SearchText.query(q)).toSet() else null
+            val contents=s.items.groupBy { it.boxId }; val itemOptions=s.operations.itemOptions.associateBy { it.itemId }
             s.boxes.filter { b -> b.projectId == p?.id && (indexed == null || b.id in indexed) &&
-                (!f.fragile || b.fragile) && (!f.openFirst || b.openFirst) &&
+                (!f.fragile || b.fragile || contents[b.id].orEmpty().any { itemOptions[it.id]?.fragile==true }) &&
+                (!f.openFirst || b.openFirst || contents[b.id].orEmpty().any { itemOptions[it.id]?.priority==true }) &&
                 (!f.outstanding || b.status in listOf("LOADED", "IN_TRANSIT", "READY")) &&
                 (f.room.isEmpty() || b.destination == f.room) && (f.status.isEmpty() || b.status == f.status) }
                 .mapNotNull { b ->
                     val base = "${b.name} ${b.code} ${b.sourceRoom} ${b.destination} ${b.location} ${b.status} ${b.notes}"
-                    val items = s.items.filter { it.boxId == b.id && SearchText.matches(q, "$base ${it.name} ${it.category} ${it.tags} ${it.description}") }
+                    val items = contents[b.id].orEmpty().filter { item->SearchText.matches(q, "$base ${item.name} ${item.category} ${item.tags} ${item.description} ${itemOptions[item.id]?.condition.orEmpty()}") }
                     if (q.isNotBlank() && !SearchText.matches(q, base) && items.isEmpty()) null
                     else FinderHit(b, items, maxOf(SearchText.score(q, b.name, b.code, base), items.maxOfOrNull { SearchText.score(q, it.name, b.code, base) } ?: 0))
                 }.sortedWith(compareByDescending<FinderHit> { it.score }.thenBy { it.box.code })
@@ -60,7 +69,7 @@ class AppViewModel(application: Application) : AndroidViewModel(application) {
 
     val settings = application.preferences.data.map { p ->
         UserSettings(p[stringPreferencesKey("locale")] ?: "", p[booleanPreferencesKey("dark")] ?: false,
-            p[booleanPreferencesKey("spoken")] ?: false, split(p[stringPreferencesKey("recent")]), split(p[stringPreferencesKey("saved")]))
+            p[booleanPreferencesKey("spoken")] ?: false, split(p[stringPreferencesKey("recent")]), split(p[stringPreferencesKey("saved")]),p[booleanPreferencesKey("app_lock")] ?: false)
     }.stateIn(viewModelScope, SharingStarted.Eagerly, UserSettings())
 
     fun run(action: suspend () -> Unit) { viewModelScope.launch(Dispatchers.IO) {
@@ -81,13 +90,26 @@ class AppViewModel(application: Application) : AndroidViewModel(application) {
         val json = getApplication<Application>().preferences.data.first()[stringPreferencesKey("filter")]
         if (json != null) filter.value = com.google.gson.Gson().fromJson(json, FinderFilter::class.java)
     }
-    fun clearSearches() = run { getApplication<Application>().preferences.edit { it.remove(stringPreferencesKey("recent")); it.remove(stringPreferencesKey("saved")) } }
+    private suspend fun clearSearchState() {
+        getApplication<Application>().preferences.edit { it.remove(stringPreferencesKey("recent")); it.remove(stringPreferencesKey("saved")); it.remove(stringPreferencesKey("filter")) }
+        query.value=""; filter.value=FinderFilter()
+    }
+    fun clearSearches() = run { clearSearchState() }
+    fun eraseData() = run {
+        repository.deleteAll(); clearSearchState()
+        val context=getApplication<Application>()
+        context.getSharedPreferences("reminder-deliveries",android.content.Context.MODE_PRIVATE).edit().clear().commit()
+        TaskReminders.configure(context,false)
+        (context.getSystemService(android.content.Context.NOTIFICATION_SERVICE) as android.app.NotificationManager).cancel(1701)
+        selectedProject.value=""; openedBox.value=null
+    }
     fun createProject(name: String, date: String, planned: String, currency: String, budget: String) = run {
         require(name.isNotBlank()); if (date.isNotBlank()) java.time.LocalDate.parse(date)
-        java.util.Currency.getInstance(currency.uppercase(Locale.ROOT)); com.moveventory.app.domain.Money.parse(budget)
+        java.util.Currency.getInstance(currency.uppercase(Locale.ROOT)); com.moveventory.app.domain.Money.parse(budget,currency)
         val total = planned.takeIf { it.isNotBlank() }?.toInt(); require(total == null || total > 0)
         val p = Project(name = name.trim(), movingDate = date, plannedBoxes = total, currency = currency.uppercase(Locale.ROOT), budget = budget)
         dao.project(p); selectedProject.value = p.id
     }
     private fun split(value: String?) = value?.split('\u001f')?.filter { it.isNotBlank() } ?: emptyList()
+    override fun onCleared() { repository.database.close(); super.onCleared() }
 }

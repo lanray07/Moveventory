@@ -202,7 +202,7 @@ recorded_location_unknown|Emplacement non enregistré|Ubicación no registrada|S
 room_unknown|Pièce non attribuée|Habitación sin asignar|Kein Raum zugewiesen|الغرفة غير محددة
 duplicate_hint|Des objets similaires peuvent se trouver dans plusieurs cartons. Chaque résultat indique son carton.|Los nombres similares pueden estar en varias cajas. Cada resultado muestra su caja.|Ähnliche Namen können in mehreren Kartons vorkommen. Jeder Treffer zeigt seinen Karton.|قد تتكرر الأسماء في عدة صناديق. تعرض كل نتيجة صندوقها المسجل.
 sort_relevance|Résultats les plus pertinents d’abord|Mejores coincidencias primero|Beste Treffer zuerst|النتائج الأقرب أولًا
-legal_note|Version de développement · Appareils Fire, achats et impression physique non encore validés.|Versión de desarrollo · Hardware Fire, compras e impresión física aún sin verificar.|Entwicklungsversion · Fire-Geräte, Käufe und physischer Druck noch nicht verifiziert.|نسخة تطوير · لم يُتحقق بعد من أجهزة Fire والشراء والطباعة الفعلية.
+legal_note|Version de développement · Les achats et l’impression physique restent à vérifier.|Versión de desarrollo · Las compras y la impresión física siguen sin verificar.|Entwicklungsbuild · Käufe und physisches Drucken sind noch nicht verifiziert.|نسخة تطوير · لم يتم التحقق بعد من عمليات الشراء والطباعة الفعلية.
 copy_structure|Dupliquer le carton vide|Duplicar caja vacía|Leeren Karton duplizieren|تكرار الصندوق فارغًا
 confirm_transfer|Confirmer le déplacement|Confirmar traslado|Verschieben bestätigen|تأكيد نقل الأغراض
 move_date_invalid|Saisissez une date valide au format AAAA-MM-JJ.|Introduce una fecha válida en formato AAAA-MM-DD.|Gültiges Datum im Format JJJJ-MM-TT eingeben.|استخدم تاريخًا صالحًا بتنسيق YYYY-MM-DD.

@@ -1,0 +1,29 @@
+{
+  "locale": "de-DE",
+  "status": "DRAFT_NOT_APPROVED",
+  "human_reviewed": false,
+  "validation": "Functional copy only. Native-language review, commercial approval and current account-specific metadata requirements remain outstanding. Search intents are hypotheses, not measured keyword volumes.",
+  "fields": {
+    "title": "Moveventory - Bewegung Box Inventory",
+    "short_description": "Finden Sie aufgezeichneten Bestandteile, verfolgen Sie Ihre bewegenden Kisten und Drucken Sie private QR und Label.",
+    "description_1": "Packung mit einem Plan. Moveventory bewahren Sie eine lokale Aufzeichnung Ihrer bewegenden Kisten und Eigentümer, ohne ein obligatorisches Konto.",
+    "description_2": "Suche nach Artikelnamen, Beschreibungen, Kategorien, Tags, Räume und Box-Codes. Finden Sie die gespeicherte Box und ihre letzte gespeicherte Lage. Ähnliche Bestandteile in verschiedenen Boxen bleiben in Suchergebnissen getrennt.",
+    "description_3": "Drucken Sie Lesbare Etiketten mit Box-Codes, Namen, Zielräumen und Handlungsflaggen. PDF Battchen oder Einzel PNG Inhalte sind durch Default ausgeschlossen. QR Codes enthalten zufällige Identifikatoren, und ein anderes Gerät braucht eine restaurierte Datenbank, um sie zu lösen.",
+    "description_4": "Halten Sie sich bewegen Aufgaben, Zimmer, Reisen, Lagerung, tatsächliche Kosten und Unternehmen Quoten zusammen. Aufzeichnen Laden und Lieferung Bestätigungen für jede erwartete Box. Aufzeichnen Quoten Zahlungen und Rückerstattungen ohne eine Einzahlung zweimal.",
+    "description_5": "Exportieren bewegende Berichte und Inhalte. Wählen Sie, welche privaten Details enthalten. Exportierte Berichte sind nicht verschlüsselt. Fotos und Dokumente sind auf dem Gerät verschlüsselt und in Passwortschutz-Backups enthalten.",
+    "description_6": "Moveventory registrieren Sie, was Sie eingeben. Es lokalisiert nicht physisch Kisten oder bietet Live-Fahrzeug-Tracking. Voice-Suche und sprachliche Readout hängen von kompatiblen Geräte-Diensten und Sprachen ab. Druck hängt von kompatiblen Android-Diensten und Ihrem Drucker ab.",
+    "headline_1": "Bereiten Sie sich auf den Tag vor",
+    "headline_2": "Die richtige Box schneller finden",
+    "headline_3": "Wissen Sie, was im Inneren ist",
+    "headline_4": "Druck privat QR Etiketten",
+    "headline_5": "Ein Zimmer zu einer Zeit",
+    "headline_6": "Machen Sie Aufgaben zusammen",
+    "headline_7": "Überprüfen Sie jede Kiste, wenn sie kommt",
+    "headline_8": "Rekordkosten und Vergleich von Zitaten",
+    "intent_1": "Bewegung Box Inventory",
+    "intent_2": "Verpackung Tracker",
+    "intent_3": "Finden Sie Box-Inhalte",
+    "intent_4": "Bewegung Checklist",
+    "intent_5": "Druckbar QR Box Etiketten"
+  }
+}

@@ -5,6 +5,8 @@ import java.text.Normalizer
 import java.util.Locale
 import java.util.UUID
 
+val packedStatuses=setOf("PACKED","SEALED","READY","LOADED","IN_TRANSIT","DELIVERED","STORAGE","UNPACKING","UNPACKED")
+
 object SearchText {
     fun normalize(value: String): String = Normalizer.normalize(value, Normalizer.Form.NFKD)
         .replace(Regex("\\p{M}+"), "").lowercase(Locale.ROOT)
@@ -59,13 +61,22 @@ object MovementPolicy {
 }
 
 object Money {
-    fun parse(value: String): BigDecimal {
-        require(Regex("[0-9]{1,12}(\\.[0-9]{1,2})?").matches(value)) { "Enter a non-negative amount with up to two decimal places" }
-        return BigDecimal(value).setScale(2)
+    fun format(value:String,currency:String,locale:Locale):String = java.text.NumberFormat.getCurrencyInstance(locale).apply {
+        val unit=java.util.Currency.getInstance(currency)
+        this.currency=unit
+        val digits=unit.defaultFractionDigits.coerceIn(0,4)
+        minimumFractionDigits=digits; maximumFractionDigits=digits
+    }.format(BigDecimal(value))
+    fun parse(value: String,currency:String?=null): BigDecimal {
+        val precision=currency?.let { java.util.Currency.getInstance(it).defaultFractionDigits.coerceIn(0,4) } ?: 2
+        require(Regex("[0-9]{1,12}(\\.[0-9]{1,4})?").matches(value))
+        val amount=BigDecimal(value)
+        require(amount.stripTrailingZeros().scale()<=precision)
+        return amount.setScale(maxOf(2,precision))
     }
     fun remaining(budget: String, actual: List<String>) = parse(budget).subtract(actual.fold(BigDecimal.ZERO) { a, b -> a + parse(b) })
     fun outstanding(quote: String, payments: List<String>) = remaining(quote, payments)
-    fun totals(values: List<Pair<String, String>>): Map<String, BigDecimal> = values.groupBy { it.first }.mapValues { (_, v) -> v.fold(BigDecimal.ZERO) { a, p -> a + parse(p.second) } }
+    fun totals(values: List<Pair<String, String>>): Map<String, BigDecimal> = values.groupBy { it.first }.mapValues { (_, v) -> v.fold(BigDecimal.ZERO) { a, p -> a + parse(p.second,p.first) } }
 }
 
 fun percentage(done: Int, total: Int?): Int? = if (total == null || total <= 0) null else ((done.toLong() * 100) / total).coerceIn(0, 100).toInt()

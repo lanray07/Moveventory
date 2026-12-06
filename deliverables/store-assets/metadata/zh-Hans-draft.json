@@ -1,0 +1,29 @@
+{
+  "locale": "zh-Hans",
+  "status": "DRAFT_NOT_APPROVED",
+  "human_reviewed": false,
+  "validation": "Functional copy only. Native-language review, commercial approval and current account-specific metadata requirements remain outstanding. Search intents are hypotheses, not measured keyword volumes.",
+  "fields": {
+    "title": "Moveventory 移动盒子探测器",
+    "short_description": "查找记录的属性,跟踪移动盒子,并印刷私人 QR 标签",
+    "description_1": "包装一个计划。 Moveventory 保留您的移动盒子和属品的本地记录,没有强制性账户。",
+    "description_2": "搜索项目名称、描述、类别、标签、房间和框代码 查找记录的框及其最后保存位置 不同框中的类似属性在搜索结果中分开。",
+    "description_3": "打印可读的标签与盒子代码,名称,目的地房间和处理旗帜。 PDF 单人或单人 PNG 标签: 内容默认排除。 QR 代码包含随机识别器,另一个设备需要恢复的数据库来解决它们。",
+    "description_4": "保持移动任务、房间、旅行、存储、实际支出和公司引用相结合。记录每个预期盒子的充电和交付确认。记录引用支付和退款,无需计算存款两次。",
+    "description_5": "出口移动报告和存档. 选择哪些私人详细信息要包含. 出口报告不加密. 照片和文件在设备上加密并包含在密码保护的备份中。",
+    "description_6": "Moveventory 记录您输入的内容. 它不会物理地找到盒子或提供现场车辆跟踪. 语音搜索和语音重复取决于兼容的设备服务和语言. 打印取决于兼容的Android服务和您的打印机。",
+    "headline_1": "准备好移动日",
+    "headline_2": "快速找到正确的盒子",
+    "headline_3": "知道里面有什么",
+    "headline_4": "印刷私人 QR 标签",
+    "headline_5": "同时包装一间房间",
+    "headline_6": "保持任务一起移动",
+    "headline_7": "每次到达时,检查每个盒子。",
+    "headline_8": "记录成本和比较引用",
+    "intent_1": "移动盒子存储",
+    "intent_2": "包装Tracker",
+    "intent_3": "查找盒子内容",
+    "intent_4": "移动检查列表",
+    "intent_5": "印刷 QR 盒子标签"
+  }
+}

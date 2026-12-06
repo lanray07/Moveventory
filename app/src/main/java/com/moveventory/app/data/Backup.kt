@@ -18,6 +18,7 @@ object Backup {
     }
     fun encrypt(snapshot: Snapshot, password: CharArray): ByteArray {
         require(password.size >= 12)
+        require(snapshot.operations.attachments.none { AttachmentCipher().local(it.payload) }) { "Export portable attachment data before encryption" }
         InventoryRepository.validateSnapshot(snapshot)
         val plaintext = Gson().toJson(snapshot).toByteArray(Charsets.UTF_8)
         require(plaintext.size <= MAX_BYTES - 52) { "Backup exceeds the supported size" }
@@ -31,7 +32,10 @@ object Backup {
         val cipher = Cipher.getInstance("AES/GCM/NoPadding")
         cipher.init(Cipher.DECRYPT_MODE, key(password, bytes.copyOfRange(8, 24)), GCMParameterSpec(128, bytes.copyOfRange(24, 36)))
         cipher.updateAAD(magic)
-        val snapshot = Gson().fromJson(String(cipher.doFinal(bytes.copyOfRange(36, bytes.size)), Charsets.UTF_8), Snapshot::class.java)
+        val json=com.google.gson.JsonParser.parseString(String(cipher.doFinal(bytes.copyOfRange(36, bytes.size)), Charsets.UTF_8)).asJsonObject
+        if(!json.has("operations")) json.add("operations",Gson().toJsonTree(Operations()))
+        val snapshot = Gson().fromJson(json, Snapshot::class.java)
+        require(snapshot.operations.attachments.none { AttachmentCipher().local(it.payload) })
         InventoryRepository.validateSnapshot(snapshot)
         return snapshot
     }

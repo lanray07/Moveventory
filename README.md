@@ -38,13 +38,29 @@ Print studio offers A4, US Letter, individual and custom layouts, partial-sheet 
 
 Records remain in private Android storage, with automatic Android backups disabled. Password-encrypted local backups preserve IDs and are validated before a confirmed transactional replacement. The database itself is not separately encrypted. No app INTERNET permission, analytics or remote AI is configured.
 
-English plus agent-drafted French, Spanish, German and Arabic resources are included. The validator reports effective key coverage, regional fallbacks and outstanding locales. Human linguistic review remains outstanding. Arabic uses RTL layout. Users can select the language or use device defaults; unsupported device languages fall back to English.
+The requested 22 locale variants are included: en-GB, en-US, en-AU, es-ES, es-419, fr-FR, fr-CA, de-DE, it-IT, pt-BR, pt-PT, nl-NL, pl-PL, sv-SE, ja-JP, hi-IN, ar, tr-TR, id-ID, ko-KR, zh-Hans and zh-Hant. Translations are drafts awaiting native-language review. Arabic uses RTL layout. Users can select a language or use device defaults; unsupported languages fall back to English. Numeric fields accept local digits and separators; financial validation respects currency precision.
+
+Offline translation regeneration is optional: install `requirements-localization.txt`, run `python tools/prepare_translation_model.py`, then `python tools/translate_local.py`. The pinned development model processes public interface copy only. Model weights stay in ignored `tmp/` and are not bundled in the APK. No translation credentials or paid provider are required. Regional adaptation and grammar still need review.
+
+## Moving operations
+
+More → Moving operations contains trips, expected-box reconciliation, storage, properties, household members, removal contacts, loose items, quotation payments/refunds, and encrypted attachments. Loading and delivery are confirmed per box; recording a trip arrival does not mark its boxes delivered. Payment totals include net quotation payments once, alongside actual expenses; users must avoid also recording the same payment as an expense.
+
+Box details include unpacked quantities, condition/value metadata, item handling flags, storage placement, and photo/document import. PDF/JPEG/PNG/WebP attachments have a 5 MB per-file limit, are encrypted with Android Keystore, and open through temporary read grants. Password backups decrypt attachment envelopes within the encrypted backup and re-encrypt them under the receiving device's key. Optional device-credential locking requires an existing secure device screen lock.
+
+Tasks support household assignments, notes, fixed dates, moving-date offsets, and opt-in approximate reminders with 22:00–08:00 quiet hours. Device notification permission/settings and battery policies affect delivery. Notifications contain generic copy rather than household task details.
+
+The thirteen report categories export to PDF, CSV, or text through Android's document/share UI. Notes, addresses, values, member names and contacts are optional and excluded by default. Exports require confirmation and are not encrypted. CSV cells receive spreadsheet-formula protection. Inventory CSV interchange is also available.
 
 Voice provides push-to-talk search transcription for review and optional user-initiated box readout. Android speech/TTS availability depends on the device, engine and locale. The device speech service may use the internet; permission and privacy explanations precede microphone use. Text and touch remain available. Expanded voice command actions are not implemented.
 
 ## Commercial configuration & release
 
 Pricing, SKU and Premium limits remain proposals. This development build does not sell or simulate entitlements. Amazon purchasing, receipt verification, restore tests and approved commercial configuration are still required. Release builds are unsigned. Keep signing keys outside this repository; use a user-owned key before any installation or submission of a release artifact.
+
+Optional owner signing is wired through the four `MOVEVENTORY_SIGNING_*` variables in `.env.example`. Gradle reads process environment variables; it does not automatically load that file. All four must be supplied together, with the keystore kept outside the checkout. With none configured, release output remains unsigned. No production key has been created or tested in this task.
+
+The Fire candidate asset pack is generated with `python tools/package_store_assets.py` after device captures exist. It contains eight native screens per locale, candidate listing copy, and 114/512 px store icon variants. Native-language review, final commercial approval and account-specific submission checks remain required; the script never uploads anything.
 
 The Amazon Appstore no longer distributes to non-Amazon Android devices. Fire tablet testing is recorded by exact model and API, with untested configurations explicitly separated. No store submission, account changes, production service provisioning or publication is performed by the build scripts.
 

@@ -1,0 +1,19 @@
+{
+  "en": ["Kitchen appliances", "New kitchen", "Coffee machine", "Mugs", "The next chapter"],
+  "fr": ["Appareils de cuisine", "Nouvelle cuisine", "Machine à café", "Tasses", "Un nouveau départ"],
+  "es": ["Electrodomésticos de cocina", "Nueva cocina", "Cafetera", "Tazas", "Un nuevo comienzo"],
+  "de": ["Küchengeräte", "Neue Küche", "Kaffeemaschine", "Tassen", "Ein neuer Anfang"],
+  "it": ["Elettrodomestici da cucina", "Nuova cucina", "Macchina da caffè", "Tazze", "Un nuovo inizio"],
+  "pt": ["Eletrodomésticos da cozinha", "Nova cozinha", "Cafeteira", "Canecas", "Um novo começo"],
+  "nl": ["Keukenapparaten", "Nieuwe keuken", "Koffiezetapparaat", "Mokken", "Een nieuw begin"],
+  "pl": ["Sprzęt kuchenny", "Nowa kuchnia", "Ekspres do kawy", "Kubki", "Nowy początek"],
+  "sv": ["Köksapparater", "Nya köket", "Kaffemaskin", "Muggar", "En ny början"],
+  "ja": ["キッチン家電", "新居のキッチン", "コーヒーメーカー", "マグカップ", "新しい暮らし"],
+  "hi": ["रसोई के उपकरण", "नई रसोई", "कॉफी मशीन", "मग", "एक नई शुरुआत"],
+  "ar": ["أجهزة المطبخ", "المطبخ الجديد", "ماكينة قهوة", "أكواب", "بداية جديدة"],
+  "tr": ["Mutfak aletleri", "Yeni mutfak", "Kahve makinesi", "Kupalar", "Yeni bir başlangıç"],
+  "id": ["Peralatan dapur", "Dapur baru", "Mesin kopi", "Cangkir", "Awal yang baru"],
+  "ko": ["주방 가전", "새집 주방", "커피 머신", "머그잔", "새로운 시작"],
+  "zh": ["厨房电器", "新家厨房", "咖啡机", "马克杯", "新的开始"],
+  "zh-Hant": ["廚房電器", "新家廚房", "咖啡機", "馬克杯", "新的開始"]
+}

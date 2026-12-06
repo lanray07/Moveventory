@@ -16,7 +16,7 @@ import java.io.OutputStream
 import kotlin.math.roundToInt
 
 data class LabelCopy(val destination: String, val fragile: String, val heavy: String, val openFirst: String,
-    val privateRecord: String, val contents: String)
+    val privateRecord: String, val contents: String,val paperMismatch:String="Choose the same paper size as the label preview.",val printFailed:String="Unable to print. Export the PDF instead.")
 data class LabelOptions(val branding: Boolean = true, val includeContents: Boolean = false,
     val includeNotes: Boolean = false, val roomColour: Boolean = true)
 data class LabelRecord(val box: Box, val summary: String = "")

@@ -3,6 +3,7 @@ package com.moveventory.app
 
 import android.content.res.Configuration
 import androidx.annotation.StringRes
+import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.*
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
@@ -32,6 +33,7 @@ import androidx.compose.ui.unit.*
 import androidx.compose.ui.window.Dialog
 import androidx.compose.ui.window.DialogProperties
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import androidx.room.withTransaction
 import com.moveventory.app.data.*
 import com.moveventory.app.domain.*
 import com.moveventory.app.labels.*
@@ -66,6 +68,10 @@ val Ivory = Color(0xFFFAF8F3)
 
 @Composable fun MoveventoryApp(vm: AppViewModel, activity: MainActivity) {
     val settings by vm.settings.collectAsStateWithLifecycle()
+    LaunchedEffect(settings.appLock) {
+        if(settings.appLock) activity.window.addFlags(android.view.WindowManager.LayoutParams.FLAG_SECURE)
+        else activity.window.clearFlags(android.view.WindowManager.LayoutParams.FLAG_SECURE)
+    }
     val original = LocalContext.current
     val configuration = Configuration(LocalConfiguration.current).apply { if (settings.locale.isNotBlank()) setLocale(Locale.forLanguageTag(settings.locale)) }
     val context = remember(original, settings.locale) { original.createConfigurationContext(configuration) }
@@ -77,7 +83,14 @@ val Ivory = Color(0xFFFAF8F3)
         LocalLayoutDirection provides if (configuration.layoutDirection == android.view.View.LAYOUT_DIRECTION_RTL) LayoutDirection.Rtl else LayoutDirection.Ltr) {
         MaterialTheme(colorScheme = scheme, typography = Typography()) {
             Surface(Modifier.fillMaxSize(), color = MaterialTheme.colorScheme.background) {
-                AppContent(vm, activity)
+                if(!activity.settingsLoaded) Box(Modifier.fillMaxSize(),contentAlignment=Alignment.Center) { CircularProgressIndicator() }
+                else if(!activity.unlocked) Column(Modifier.fillMaxSize().padding(32.dp),verticalArrangement=Arrangement.Center,horizontalAlignment=Alignment.CenterHorizontally) {
+                    Text(tr(R.string.locked)); Text(tr(R.string.app_lock_note))
+                    if(activity.lockAvailable()) Button({ activity.unlock() }) { Text(tr(R.string.unlock)) }
+                    else Button({ activity.openLockSettings() }) { Text(tr(R.string.app_lock)) }
+                    val failed by vm.error.collectAsStateWithLifecycle()
+                    if(failed) Notice(tr(R.string.error_title),tr(R.string.error_body)) { vm.error.value=false }
+                } else AppContent(vm, activity)
             }
         }
     }
@@ -93,6 +106,9 @@ val Ivory = Color(0xFFFAF8F3)
     val navIds = listOf(R.string.dashboard, R.string.boxes, R.string.rooms, R.string.tasks, R.string.more)
     val navIcons = listOf(Icons.Outlined.Home, Icons.Outlined.Inventory2, Icons.Outlined.GridView, Icons.Outlined.Checklist, Icons.Outlined.MoreHoriz)
     val openFinder = { vm.openedBox.value = null; labels = false; page = 1 }
+    BackHandler(enabled=labels || boxId!=null || page!=0) {
+        if(labels) labels=false else if(boxId!=null) vm.openedBox.value=null else page=0
+    }
     BoxWithConstraints(Modifier.fillMaxSize().systemBarsPadding()) {
         val wide = maxWidth >= 840.dp
         Row {
@@ -119,7 +135,7 @@ val Ivory = Color(0xFFFAF8F3)
                         0 -> Dashboard(data, project!!, openFinder, { createBox = true }, { labels = true }, { page = 3 }, vm)
                         1 -> FinderScreen(vm, data, project!!, { createBox = true }, { labels = true })
                         2 -> RoomsScreen(data, project!!, vm)
-                        3 -> TasksScreen(data, project!!, vm)
+                        3 -> TasksScreen(data, project!!, vm, activity)
                         4 -> MoreScreen(data, project!!, vm, activity)
                     }
                 }
@@ -186,7 +202,7 @@ val Ivory = Color(0xFFFAF8F3)
 }
 @Composable private fun Dashboard(data: Snapshot, project: Project, finder: () -> Unit, newBox: () -> Unit, labels: () -> Unit, tasks: () -> Unit, vm: AppViewModel) {
     val boxes = data.boxes.filter { it.projectId == project.id && it.status != "ARCHIVED" }
-    val packed = boxes.count { it.status in listOf("PACKED", "SEALED", "READY", "LOADED", "IN_TRANSIT", "DELIVERED", "STORAGE", "UNPACKING", "UNPACKED") }
+    val packed = boxes.count { it.status in packedStatuses }
     val taskList = data.tasks.filter { it.projectId == project.id }
     LazyColumn(Modifier.fillMaxSize(), contentPadding = PaddingValues(22.dp), verticalArrangement = Arrangement.spacedBy(18.dp)) {
         item {
@@ -278,6 +294,7 @@ val Ivory = Color(0xFFFAF8F3)
     }
 }
 @Composable fun BoxCard(box: Box, items: List<Item>, click: () -> Unit) {
+    val numbers=NumberFormat.getIntegerInstance(appLocale())
     Surface(onClick = click, shape = RoundedCornerShape(18.dp), color = MaterialTheme.colorScheme.surface, tonalElevation = 1.dp) {
         Row(Modifier.fillMaxWidth().padding(18.dp), horizontalArrangement = Arrangement.spacedBy(14.dp)) {
             Surface(shape = RoundedCornerShape(12.dp), color = MaterialTheme.colorScheme.secondaryContainer) { Icon(Icons.Outlined.Inventory2, null, Modifier.padding(12.dp).size(24.dp)) }
@@ -286,7 +303,7 @@ val Ivory = Color(0xFFFAF8F3)
                 Text(box.name, style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.SemiBold)
                 Text("${box.destination.ifBlank { tr(R.string.room_unknown) }} · ${statusText(box.status)}", style = MaterialTheme.typography.bodySmall)
                 Text("${tr(R.string.last_location)}: ${box.location.ifBlank { tr(R.string.recorded_location_unknown) }}", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
-                if(items.isNotEmpty()) Text(items.take(3).joinToString(" · ") { "${it.quantity} × ${it.name}" }, style = MaterialTheme.typography.bodyMedium)
+                if(items.isNotEmpty()) Text(items.take(3).joinToString(" · ") { "${numbers.format(it.quantity)} × ${it.name}" }, style = MaterialTheme.typography.bodyMedium)
                 FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                     if(box.fragile) Text(tr(R.string.fragile), style = MaterialTheme.typography.labelSmall)
                     if(box.heavy) Text(tr(R.string.heavy), style = MaterialTheme.typography.labelSmall)
@@ -302,6 +319,7 @@ val Ivory = Color(0xFFFAF8F3)
     var edit by remember { mutableStateOf(false) }; var newItem by remember { mutableStateOf(false) }; var editingItem by remember { mutableStateOf<Item?>(null) }
     var transferItem by remember { mutableStateOf<Item?>(null) }; var deleteItem by remember { mutableStateOf<Item?>(null) }
     var changeStatus by remember { mutableStateOf(false) }; var delete by remember { mutableStateOf(false) }
+    var unpack by remember { mutableStateOf<Item?>(null) }; var storage by remember { mutableStateOf(false) }; var attachment by remember { mutableStateOf<Attachment?>(null) }
     val contents = data.items.filter { it.boxId == box.id }; val settings by vm.settings.collectAsStateWithLifecycle()
     val privateCopy = labelCopy(); val preview = remember(box, privateCopy) { LabelRenderer.labelBitmap(LabelRecord(box), LabelLayout(), LabelOptions(), privateCopy, 100) }
     DisposableEffect(preview) { onDispose { preview.recycle() } }
@@ -316,6 +334,7 @@ val Ivory = Color(0xFFFAF8F3)
             FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 Button({ changeStatus = true }) { Text(tr(R.string.status_change)) }
                 OutlinedButton(onLabels) { Icon(Icons.Outlined.Print, null); Text(tr(R.string.labels)) }
+                OutlinedButton({ storage=true }) { Text(tr(R.string.store_box)) }
             }
             if(settings.spoken) { val spokenText = "${box.code}. ${box.name}. ${statusText(box.status)}. ${box.location}. " + contents.joinToString { "${it.quantity} ${it.name}" }
                 TextButton({ activity.speak(spokenText) }) { Icon(Icons.AutoMirrored.Outlined.VolumeUp, null); Text(tr(R.string.read_aloud)) }
@@ -333,6 +352,8 @@ val Ivory = Color(0xFFFAF8F3)
                     IconButton({ transferItem = item }) { Icon(Icons.AutoMirrored.Outlined.DriveFileMove, tr(R.string.transfer)) }
                     IconButton({ deleteItem = item }) { Icon(Icons.Outlined.DeleteOutline, tr(R.string.delete)) }
                 }
+                val unpacked=data.operations.itemOptions.find { it.itemId==item.id }?.unpacked ?: 0
+                TextButton({ unpack=item }) { Text("${tr(R.string.unpacked_quantity)}: $unpacked / ${item.quantity}") }
                 HorizontalDivider()
             }
             OutlinedButton({ newItem = true }) { Text(tr(R.string.new_item)) }
@@ -340,6 +361,10 @@ val Ivory = Color(0xFFFAF8F3)
         item { Panel { Text(tr(R.string.preview), style = MaterialTheme.typography.titleLarge)
             Image(preview.asImageBitmap(), tr(R.string.preview), Modifier.fillMaxWidth().heightIn(max = 340.dp))
             Text(tr(R.string.privacy_label), style = MaterialTheme.typography.bodySmall)
+        } }
+        item { Panel { Text(tr(R.string.attachments),style=MaterialTheme.typography.titleLarge); Text(tr(R.string.attachment_note))
+            data.operations.attachments.filter { it.boxId==box.id }.forEach { a->TextButton({ attachment=a }) { Text(a.name) } }
+            OutlinedButton({ activity.importAttachment(box.projectId,box.id) }) { Text(tr(R.string.add_attachment)) }
         } }
         item { Panel { Text(tr(R.string.history), style = MaterialTheme.typography.titleLarge)
             val events = data.movements.filter { it.boxId == box.id }
@@ -359,6 +384,26 @@ val Ivory = Color(0xFFFAF8F3)
         vm.run { vm.repository.saveItem(item) }; newItem = false; editingItem = null
     }
     if(changeStatus) StatusForm(box, { changeStatus = false }) { s, location, correction -> vm.run { vm.repository.saveBox(box.copy(status = s, location = location), correction = correction) }; changeStatus = false }
+    unpack?.let { item->
+        val options=data.operations.itemOptions.find { it.itemId==item.id } ?: ItemOptions(item.id,currency=data.projects.find { it.id==box.projectId }?.currency ?: "GBP")
+        var quantity by remember(item.id) { mutableStateOf(options.unpacked.toString()) }
+        var value by remember(item.id) { mutableStateOf(options.value) }; var currency by remember(item.id) { mutableStateOf(options.currency) }
+        var condition by remember(item.id) { mutableStateOf(options.condition) }; var fragile by remember(item.id) { mutableStateOf(options.fragile) }; var priority by remember(item.id) { mutableStateOf(options.priority) }
+        FormDialog(tr(R.string.unpack_item),{ unpack=null },{
+            vm.run { vm.repository.database.withTransaction { vm.repository.markUnpacked(item,quantity.toInt()); vm.repository.saveItemOptions(options.copy(unpacked=quantity.toInt(),value=value,currency=currency,condition=condition,fragile=fragile,priority=priority)) } }; unpack=null
+        },valid=quantity.toIntOrNull() in 0..item.quantity && runCatching { if(value.isNotBlank()) Money.parse(value,currency); java.util.Currency.getInstance(currency) }.isSuccess) {
+            Text(item.name); Field(tr(R.string.unpacked_quantity),quantity,{ quantity=it },true); Field(tr(R.string.item_value),value,{ value=it },true); Field(tr(R.string.currency),currency,{ currency=it.uppercase(java.util.Locale.ROOT) })
+            Field(tr(R.string.item_condition),condition,{ condition=it }); Toggle(tr(R.string.fragile),fragile,{ fragile=it }); Toggle(tr(R.string.open_first),priority,{ priority=it })
+        }
+    }
+    if(storage) {
+        val places=data.operations.storage.filter { it.projectId==box.projectId && !it.archived }
+        var selected by remember { mutableStateOf(places.firstOrNull()?.id ?: "") }
+        FormDialog(tr(R.string.store_box),{ storage=false },{ vm.run { vm.repository.placeInStorage(box,selected) }; storage=false },valid=places.any { it.id==selected }) {
+            Text(tr(R.string.storage_confirm)); if(places.isEmpty()) Text(tr(R.string.operations_empty)) else Choice(tr(R.string.storage_places),selected,places.map { it.id to it.label }) { selected=it }
+        }
+    }
+    attachment?.let { a->Confirm(tr(R.string.open_attachment),tr(R.string.open_attachment_note),{ attachment=null }) { activity.openAttachment(a); attachment=null } }
     if(delete) Confirm(tr(R.string.delete), tr(R.string.confirm_delete), { delete = false }) { vm.run { vm.repository.deleteBox(box); vm.openedBox.value = null }; delete = false }
     deleteItem?.let { item -> Confirm(tr(R.string.delete), tr(R.string.confirm_delete), { deleteItem = null }) { vm.run { vm.repository.deleteItem(item) }; deleteItem = null } }
     transferItem?.let { item -> TransferForm(item, data.boxes.filter { it.projectId == box.projectId && it.id != box.id }, { transferItem = null }) { target, n ->
@@ -374,7 +419,8 @@ val Ivory = Color(0xFFFAF8F3)
     }
 }
 @Composable fun Field(label: String, value: String, change: (String) -> Unit, numeric: Boolean = false, password: Boolean = false) {
-    OutlinedTextField(value, { change(it.take(500)) }, Modifier.fillMaxWidth(), label = { Text(label) }, singleLine = true,
+    val locale=appLocale()
+    OutlinedTextField(if(numeric) NumberInput.display(value,locale) else value, { change((if(numeric) NumberInput.canonical(it,locale) else it).take(500)) }, Modifier.fillMaxWidth(), label = { Text(label) }, singleLine = true,
         keyboardOptions = KeyboardOptions(keyboardType = if(password) KeyboardType.Password else if(numeric) KeyboardType.Decimal else KeyboardType.Text),
         visualTransformation = if(password) PasswordVisualTransformation() else VisualTransformation.None)
 }

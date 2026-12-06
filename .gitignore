@@ -6,7 +6,9 @@ local.properties
 *.keystore
 .idea/
 .env
+__pycache__/
 tmp/
 /*.log
 deliverables/android/debug/*.apk
 deliverables/android/release/*.apk
+deliverables/store-assets/Moveventory-Fire-listing-drafts.zip

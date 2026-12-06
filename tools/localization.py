@@ -76,18 +76,21 @@ def validate():
     report = []
     for locale in TARGETS:
         candidates = ['values-b+'+locale.replace('-','+'),'values-'+locale.split('-')[0]]
-        if locale.startswith('en'): translations = SOURCE
+        if locale=='id-ID': candidates=['values-in-rID','values-in']
+        if locale.startswith('en') and not (ROOT/'app/src/main/res'/candidates[0]/'strings.xml').exists(): translations = SOURCE
         else:
             file = next((ROOT/'app/src/main/res'/c/'strings.xml' for c in candidates if (ROOT/'app/src/main/res'/c/'strings.xml').exists()),None)
             translations = {e.attrib['name']:e.text or '' for e in ET.parse(file).getroot()} if file else {}
         missing = sorted(set(SOURCE)-set(translations))
         errors = [k for k,v in translations.items() if k in SOURCE and sorted(PLACEHOLDER.findall(v)) != sorted(PLACEHOLDER.findall(SOURCE[k]))]
-        report.append({'locale':locale,'translated':len(SOURCE)-len(missing),'total':len(SOURCE),'missing':missing,'placeholder_errors':errors,
-            'human_reviewed':False,'status':'PASS' if not missing and not errors else 'BLOCKED'})
+        plural_file=next((ROOT/'app/src/main/res'/c/'plurals.xml' for c in candidates if (ROOT/'app/src/main/res'/c/'plurals.xml').exists()),None)
+        plural_missing=[] if locale.startswith('en') else sorted(set(plural_source)-({e.attrib['name'] for e in ET.parse(plural_file).getroot()} if plural_file else set()))
+        report.append({'locale':locale,'translated':len(SOURCE)-len(missing),'total':len(SOURCE),'missing':missing,'placeholder_errors':errors,'missing_plurals':plural_missing,
+            'human_reviewed':False,'status':'PASS' if not missing and not errors and not plural_missing else 'BLOCKED'})
     folder = ROOT/'deliverables/localization/validation'; folder.mkdir(parents=True,exist_ok=True)
     (folder/'coverage.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')
     print('\n'.join(f"{r['locale']}: {r['translated']}/{r['total']} strings, {len(r['placeholder_errors'])} placeholder errors; {r['status']}; human review outstanding" for r in report))
-    if any(r['placeholder_errors'] for r in report): raise SystemExit(1)
+    if any(r['status']!='PASS' for r in report): raise SystemExit(1)
 
 if __name__ == '__main__':
     parser=argparse.ArgumentParser(); parser.add_argument('--generate',action='store_true'); parser.add_argument('--translate',choices=TARGETS); parser.add_argument('--validate',action='store_true'); args=parser.parse_args()

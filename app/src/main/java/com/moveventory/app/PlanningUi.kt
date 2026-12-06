@@ -13,30 +13,38 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import com.moveventory.app.data.*
 import com.moveventory.app.domain.Money
+import com.moveventory.app.domain.packedStatuses
 import java.text.NumberFormat
 import java.time.LocalDate
 import androidx.room.withTransaction
 
 @Composable fun RoomsScreen(data: Snapshot, project: Project, vm: AppViewModel) {
     var add by remember { mutableStateOf(false) }; var name by remember { mutableStateOf("") }
+    var editing by remember { mutableStateOf<RoomRecord?>(null) }
     val rooms = data.rooms.filter { it.projectId == project.id }
     LazyColumn(contentPadding = PaddingValues(22.dp), verticalArrangement = Arrangement.spacedBy(16.dp)) {
         item { PageTitle(tr(R.string.rooms), tr(R.string.empty_rooms)); Button({ add = true }) { Icon(Icons.Outlined.Add, null); Text(tr(R.string.new_room)) } }
         items(rooms, key = { it.id }) { room ->
             val boxes = data.boxes.filter { it.projectId == project.id && (it.sourceRoom == room.name || it.destination == room.name) }
-            val packed = boxes.count { it.status !in listOf("PLANNED", "PACKING", "ARCHIVED") }
-            Panel { Text(room.name, style = MaterialTheme.typography.titleLarge); Text(tr(R.string.room_progress, packed, boxes.size))
+            val packed = boxes.count { it.status in packedStatuses }
+            Panel { Text(room.name, style = MaterialTheme.typography.titleLarge); TextButton({ editing=room; name=room.name }) { Text(tr(R.string.rename_room)) }; Text(tr(R.string.room_progress, packed, boxes.size))
                 if(boxes.isNotEmpty()) LinearProgressIndicator(progress = { packed.toFloat() / boxes.size }, Modifier.fillMaxWidth())
                 boxes.take(4).forEach { box -> TextButton({ vm.openedBox.value = box.id }) { Text("${box.code} · ${box.name}") } }
             }
         }
     }
-    if(add) FormDialog(tr(R.string.new_room), { add = false }, { vm.run { vm.repository.dao.room(RoomRecord(projectId = project.id, name = name.trim())) }; name = ""; add = false }, valid = name.isNotBlank()) {
+    if(add || editing!=null) FormDialog(tr(if(editing==null) R.string.new_room else R.string.rename_room), { add = false; editing=null; name="" }, {
+        val old=editing; val renamed=name.trim()
+        vm.run { if(old==null) { require(data.rooms.none { it.projectId==project.id && it.name.equals(renamed,true) }); vm.repository.dao.room(RoomRecord(projectId = project.id, name = renamed)) } else vm.repository.renameRoom(old,renamed) }
+        name = ""; add = false; editing=null
+    }, valid = name.isNotBlank()) {
         Field(tr(R.string.room_name), name, { name = it })
+        if(editing!=null) Text(tr(R.string.room_rename_note))
     }
 }
 
-@Composable fun TasksScreen(data: Snapshot, project: Project, vm: AppViewModel) {
+@Composable fun TasksScreen(data: Snapshot, project: Project, vm: AppViewModel, activity:MainActivity) {
+    val locale=appLocale()
     var add by remember { mutableStateOf(false) }; var edit by remember { mutableStateOf<MovingTask?>(null) }
     var delete by remember { mutableStateOf<MovingTask?>(null) }
     val tasks = data.tasks.filter { it.projectId == project.id }
@@ -44,9 +52,15 @@ import androidx.room.withTransaction
         item { PageTitle(tr(R.string.tasks), tr(R.string.task_progress, tasks.count { it.done }, tasks.size)); Button({ add = true }) { Text(tr(R.string.new_task)) } }
         if(tasks.isEmpty()) item { Text(tr(R.string.empty_tasks)) }
         items(tasks, key = { it.id }) { task -> Panel {
+            val options=data.operations.taskOptions.find { it.taskId==task.id } ?: TaskOptions(task.id)
+            val effectiveDate=ReminderPolicy.due(task,options,project)
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Checkbox(task.done, { vm.run { vm.repository.dao.task(task.copy(done = it)) } })
-                Column(Modifier.weight(1f)) { Text(task.title); if(task.dueDate.isNotBlank()) Text(runCatching { java.time.format.DateTimeFormatter.ofLocalizedDate(java.time.format.FormatStyle.MEDIUM).format(LocalDate.parse(task.dueDate)) }.getOrDefault(task.dueDate), style = MaterialTheme.typography.bodySmall) }
+                Column(Modifier.weight(1f)) {
+                    Text(task.title)
+                    if(effectiveDate!=null) Text(java.time.format.DateTimeFormatter.ofLocalizedDate(java.time.format.FormatStyle.MEDIUM).withLocale(locale).format(effectiveDate),style=MaterialTheme.typography.bodySmall)
+                    data.operations.members.find { it.id==options.memberId }?.let { Text("${tr(R.string.task_owner)}: ${it.name}",style=MaterialTheme.typography.bodySmall) }
+                }
                 IconButton({ edit = task }) { Icon(Icons.Outlined.Edit, tr(R.string.edit)) }
                 IconButton({ delete = task }) { Icon(Icons.Outlined.DeleteOutline, tr(R.string.delete)) }
             }
@@ -54,11 +68,18 @@ import androidx.room.withTransaction
     }
     if(add || edit != null) {
         var title by remember(edit) { mutableStateOf(edit?.title ?: "") }; var due by remember(edit) { mutableStateOf(edit?.dueDate ?: "") }
+        val options=data.operations.taskOptions.find { it.taskId==edit?.id }
+        var owner by remember(edit) { mutableStateOf(options?.memberId ?: "") }; var notes by remember(edit) { mutableStateOf(options?.notes ?: "") }
+        var reminder by remember(edit) { mutableStateOf(options?.reminder ?: false) }; var relative by remember(edit) { mutableStateOf(options?.relativeDays?.toString() ?: "") }
         FormDialog(tr(R.string.new_task), { add = false; edit = null }, {
             val task = (edit ?: MovingTask(projectId = project.id, title = title)).copy(title = title.trim(), dueDate = due)
-            vm.run { vm.repository.dao.task(task) }; add = false; edit = null
-        }, valid = title.isNotBlank() && (due.isBlank() || runCatching { LocalDate.parse(due) }.isSuccess)) {
+            vm.run { vm.repository.database.withTransaction { vm.repository.dao.task(task); vm.repository.database.operations().taskOption((options ?: TaskOptions(task.id)).copy(memberId=owner.ifBlank { null },notes=notes,reminder=reminder,relativeDays=relative.toIntOrNull())) } }; add = false; edit = null
+        }, valid = title.isNotBlank() && (due.isBlank() || runCatching { LocalDate.parse(due) }.isSuccess) && (relative.isBlank() || relative.toIntOrNull() in 0..3650) && (!reminder || (relative.isNotBlank() && project.movingDate.isNotBlank()) || due.isNotBlank())) {
             Field(tr(R.string.task_title), title, { title = it }); Field(tr(R.string.due_date), due, { due = it })
+            Choice(tr(R.string.task_owner),owner,listOf("" to tr(R.string.unassigned))+data.operations.members.filter { it.projectId==project.id }.map { it.id to it.name }) { owner=it }
+            Field(tr(R.string.task_notes),notes,{ notes=it })
+            Field(tr(R.string.relative_days),relative,{ relative=it },true)
+            Toggle(tr(R.string.task_reminder),reminder,{ enabled->if(enabled) activity.enableReminder { reminder=true } else reminder=false }); Text(tr(R.string.reminder_note))
         }
     }
     delete?.let { task -> Confirm(tr(R.string.delete), tr(R.string.confirm_delete), { delete = null }) { vm.run { vm.repository.dao.deleteTask(task) }; delete = null } }
@@ -68,9 +89,12 @@ import androidx.room.withTransaction
     val settings by vm.settings.collectAsState()
     var expense by remember { mutableStateOf(false) }; var quote by remember { mutableStateOf(false) }; var backup by remember { mutableStateOf<Boolean?>(null) }
     var deleteAll by remember { mutableStateOf(false) }; var editProject by remember { mutableStateOf(false) }; var plan by remember { mutableStateOf(false) }
+    var operations by remember { mutableStateOf(false) }
+    if(operations) { OperationsScreen(data,project,vm,activity) { operations=false }; return }
     val expenses = data.expenses.filter { it.projectId == project.id }; val quotes = data.quotes.filter { it.projectId == project.id }
     LazyColumn(contentPadding = PaddingValues(22.dp), verticalArrangement = Arrangement.spacedBy(18.dp)) {
         item { PageTitle(tr(R.string.more), tr(R.string.offline)) }
+        item { Panel { Text(tr(R.string.operations),style=MaterialTheme.typography.titleLarge); Text(tr(R.string.operations_note)); Button({ operations=true }) { Text(tr(R.string.operations)) } } }
         item { Panel { Text(tr(R.string.project), style = MaterialTheme.typography.titleLarge)
             Text(project.name); FlowRow { TextButton({ editProject = true }) { Text(tr(R.string.edit_project)) }
                 TextButton({ vm.run { vm.repository.dao.project(project.copy(archived = !project.archived)) } }) { Text(tr(R.string.archive_project)) } }
@@ -79,9 +103,12 @@ import androidx.room.withTransaction
             Text(tr(R.string.budget_title), style = MaterialTheme.typography.titleLarge)
             Text("${tr(R.string.budget)}: ${moneyFormat(project.budget, project.currency)}")
             val actual = expenses.filter { !it.estimated }
-            Money.totals(actual.map { it.currency to it.amount }).forEach { (currency,total) -> Text("${tr(R.string.actual)}: ${moneyFormat(total.toPlainString(), currency)}") }
+            val payments=data.operations.payments.filter { p->quotes.any { it.id==p.quoteId } }
+            val totals=Money.totals(actual.map { it.currency to it.amount }).toMutableMap()
+            payments.forEach { p->totals[p.currency]=(totals[p.currency] ?: java.math.BigDecimal.ZERO)+(if(p.refund) Money.parse(p.amount,p.currency).negate() else Money.parse(p.amount,p.currency)) }
+            totals.forEach { (currency,total) -> Text("${tr(R.string.actual)}: ${moneyFormat(total.toPlainString(), currency)}") }
             Money.totals(expenses.filter { it.estimated }.map { it.currency to it.amount }).forEach { (currency,total) -> Text("${tr(R.string.estimate)}: ${moneyFormat(total.toPlainString(), currency)}") }
-            Text("${tr(R.string.remaining)}: ${moneyFormat(Money.remaining(project.budget, actual.filter { it.currency == project.currency }.map { it.amount }).toPlainString(), project.currency)}")
+            Text("${tr(R.string.remaining)}: ${moneyFormat((Money.parse(project.budget,project.currency)-(totals[project.currency] ?: java.math.BigDecimal.ZERO)).toPlainString(), project.currency)}")
             if(expenses.isEmpty()) Text(tr(R.string.no_expenses))
             expenses.forEach { e -> Text("${e.title} · ${moneyFormat(e.amount, e.currency)} · ${tr(if(e.estimated) R.string.estimate else R.string.actual)}") }
             OutlinedButton({ expense = true }) { Text(tr(R.string.new_expense)) }
@@ -94,8 +121,9 @@ import androidx.room.withTransaction
         } }
         item { Panel { Text(tr(R.string.local_assistant), style = MaterialTheme.typography.titleLarge); Text(tr(R.string.plan_note)); Button({ plan = true }) { Text(tr(R.string.local_assistant)) } } }
         item { Panel { Text(tr(R.string.settings), style = MaterialTheme.typography.titleLarge)
-            Choice(tr(R.string.language), settings.locale, listOf("" to tr(R.string.system_language), "en-GB" to "English (UK)", "en-US" to "English (US)", "fr-FR" to "Français", "es-ES" to "Español", "de-DE" to "Deutsch", "ar" to "العربية")) { vm.setting("locale", it) }
+            Choice(tr(R.string.language), settings.locale, listOf("" to tr(R.string.system_language))+supportedLocales.map { tag->tag to java.util.Locale.forLanguageTag(tag).getDisplayName(java.util.Locale.forLanguageTag(tag)) }) { vm.setting("locale", it) }
             Toggle(tr(R.string.dark_mode), settings.dark, { vm.setting("dark", it) }); Toggle(tr(R.string.speak_enabled), settings.spoken, { vm.setting("spoken", it) })
+            Text(tr(R.string.app_lock_note)); if(activity.lockAvailable()) Toggle(tr(R.string.app_lock),settings.appLock,{ enabled->activity.setAppLock(enabled) })
             TextButton({ vm.clearSearches() }) { Text(tr(R.string.clear_searches)) }
         } }
         item { Panel { Text(tr(R.string.backup), style = MaterialTheme.typography.titleLarge); Text(tr(R.string.backup_note), style = MaterialTheme.typography.bodySmall)
@@ -109,10 +137,10 @@ import androidx.room.withTransaction
         var title by remember { mutableStateOf("") }; var amount by remember { mutableStateOf("") }; var currency by remember { mutableStateOf(project.currency) }
         var services by remember { mutableStateOf("") }; var estimated by remember { mutableStateOf(false) }
         FormDialog(tr(if(quote) R.string.new_quote else R.string.new_expense), { expense = false; quote = false }, {
-            val isQuote = quote; vm.run { if(isQuote) vm.repository.dao.quote(Quote(projectId = project.id, company = title, amount = Money.parse(amount).toPlainString(), currency = currency, services = services))
-                else vm.repository.dao.expense(Expense(projectId = project.id, title = title, amount = Money.parse(amount).toPlainString(), currency = currency, estimated = estimated)) }
+            val isQuote = quote; vm.run { if(isQuote) vm.repository.dao.quote(Quote(projectId = project.id, company = title, amount = Money.parse(amount,currency).toPlainString(), currency = currency, services = services))
+                else vm.repository.dao.expense(Expense(projectId = project.id, title = title, amount = Money.parse(amount,currency).toPlainString(), currency = currency, estimated = estimated)) }
             expense = false; quote = false
-        }, valid = title.isNotBlank() && runCatching { Money.parse(amount); java.util.Currency.getInstance(currency) }.isSuccess) {
+        }, valid = title.isNotBlank() && runCatching { Money.parse(amount,currency); java.util.Currency.getInstance(currency) }.isSuccess) {
             Field(tr(if(quote) R.string.company else R.string.expense_title), title, { title = it }); Field(tr(R.string.amount), amount, { amount = it }, true)
             Field(tr(R.string.currency), currency, { currency = it.uppercase(java.util.Locale.ROOT) })
             if(quote) Field(tr(R.string.services), services, { services = it }) else Toggle(tr(R.string.estimate), estimated, { estimated = it })
@@ -121,11 +149,11 @@ import androidx.room.withTransaction
     backup?.let { restore ->
         var pass by remember { mutableStateOf("") }
         FormDialog(tr(if(restore) R.string.restore else R.string.backup), { backup = null }, { activity.backup(pass, restore); pass = ""; backup = null }, valid = pass.length >= 12) {
-            Text(tr(R.string.backup_note)); Field(tr(R.string.password), pass, { pass = it }, password = true)
+            Text(tr(R.string.backup_note)); Text(tr(R.string.backup_limit)); Field(tr(R.string.password), pass, { pass = it }, password = true)
         }
     }
     if(deleteAll) Confirm(tr(R.string.delete_all), tr(R.string.confirm_delete), { deleteAll = false }) {
-        vm.run { vm.repository.database.withTransactionDelete(); vm.clearSearches(); vm.openedBox.value = null }; deleteAll = false
+        vm.eraseData(); deleteAll = false
     }
     if(plan) {
         val suggestions = data.rooms.filter { it.projectId == project.id }.map { tr(R.string.plan_task, it.name) }
@@ -136,8 +164,7 @@ import androidx.room.withTransaction
     }
 }
 
-private suspend fun InventoryDatabase.withTransactionDelete() = withTransaction { dao().deleteAll(); dao().clearSearch() }
 @Composable fun moneyFormat(amount: String, currency: String): String {
     val locale = appLocale()
-    return runCatching { NumberFormat.getCurrencyInstance(locale).apply { this.currency = java.util.Currency.getInstance(currency) }.format(java.math.BigDecimal(amount)) }.getOrDefault("$currency $amount")
+    return runCatching { Money.format(amount,currency,locale) }.getOrDefault("$currency $amount")
 }

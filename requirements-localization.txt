@@ -1,0 +1,4 @@
+# Optional development-only offline translation. Never included in the APK.
+ctranslate2==4.9.0
+sentencepiece==0.2.3
+opencc-python-reimplemented==0.1.7
