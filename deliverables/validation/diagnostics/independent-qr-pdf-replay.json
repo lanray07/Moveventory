@@ -1,13 +1,13 @@
 {
   "renderer": "PyMuPDF 3x; Java ZXing 3.5.3 normal MultiFormatReader, HybridBinarizer, TRY_HARDER; no PURE_BARCODE",
   "source_pdf": "deliverables/validation/fire/validation/Moveventory-A4.pdf",
-  "source_sha256": "6dc8abc53767e96436124128d7ddd2d83d7fc5a1812cfd6399ad8e94618c5d04",
+  "source_sha256": "7cca1b088f4f07849cca8c35e0878c46a71b102811ec47c2d40e1dda15827eb7",
   "retained_payload": "MOVEVENTORY:V1:05906144-74fa-45e8-969e-a2ed5409c715",
   "outcome": [
     "slot 0 PASS MOVEVENTORY:V1:05906144-74fa-45e8-969e-a2ed5409c715",
-    "slot 1 PASS MOVEVENTORY:V1:8234795f-63e4-4d79-b934-7744d93b791c",
-    "slot 2 PASS MOVEVENTORY:V1:4e4bbf48-7369-4fe5-a753-df17c7bafc02",
-    "slot 3 PASS MOVEVENTORY:V1:9e9a58f4-99ac-4ea9-b56f-cceabe2b1ce4"
+    "slot 1 PASS MOVEVENTORY:V1:a0f6195d-49de-4887-b52d-0f3367acada8",
+    "slot 2 PASS MOVEVENTORY:V1:3b470e88-bbf4-430a-9e77-5200696ec9e7",
+    "slot 3 PASS MOVEVENTORY:V1:1db3746b-cba1-432b-8b6e-7a41ca2cf398"
   ],
   "status": "PASS"
 }

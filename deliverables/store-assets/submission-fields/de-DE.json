@@ -1,0 +1,139 @@
+{
+  "locale": "de-DE",
+  "status": "PREPARED_NOT_ENTERED_IN_CONSOLE",
+  "human_reviewed": false,
+  "submission_approved": false,
+  "store_locale_available": null,
+  "listing_fields": {
+    "display_title": "Moveventory - Bewegung Box Inventory",
+    "short_description": "Finden Sie aufgezeichneten Bestandteile, verfolgen Sie Ihre bewegenden Kisten und Drucken Sie private QR und Label.",
+    "long_description": "Packung mit einem Plan. Moveventory bewahren Sie eine lokale Aufzeichnung Ihrer bewegenden Kisten und Eigentümer, ohne ein obligatorisches Konto.\n\nSuche nach Artikelnamen, Beschreibungen, Kategorien, Tags, Räume und Box-Codes. Finden Sie die gespeicherte Box und ihre letzte gespeicherte Lage. Ähnliche Bestandteile in verschiedenen Boxen bleiben in Suchergebnissen getrennt.\n\nDrucken Sie Lesbare Etiketten mit Box-Codes, Namen, Zielräumen und Handlungsflaggen. PDF Battchen oder Einzel PNG Inhalte sind durch Default ausgeschlossen. QR Codes enthalten zufällige Identifikatoren, und ein anderes Gerät braucht eine restaurierte Datenbank, um sie zu lösen.\n\nOrganisieren Sie Räume, Umzugsaufgaben, Fahrten, Lagerung und Ausgaben. Erfassen Sie das Beladen und die Lieferung jeder Kiste sowie Zahlungen und Erstattungen zu Umzugsangeboten.\n\nExportieren bewegende Berichte und Inhalte. Wählen Sie, welche privaten Details enthalten. Exportierte Berichte sind nicht verschlüsselt. Fotos und Dokumente sind auf dem Gerät verschlüsselt und in Passwortschutz-Backups enthalten.\n\nMoveventory registrieren Sie, was Sie eingeben. Es lokalisiert nicht physisch Kisten oder bietet Live-Fahrzeug-Tracking. Voice-Suche und sprachliche Readout hängen von kompatiblen Geräte-Diensten und Sprachen ab. Druck hängt von kompatiblen Android-Diensten und Ihrem Drucker ab.",
+    "product_feature_bullets": [
+      "Finde Gegenstände in deinen Kartons",
+      "Wissen, was drin ist",
+      "Drucke QR-Etiketten für deine Kartons",
+      "Umzugsaufgaben im Blick behalten",
+      "Umzugskosten im Blick behalten"
+    ],
+    "keywords": "Bewegung Box Inventory, Verpackung Tracker, Finden Sie Box-Inhalte, Bewegung Checklist, Druckbar QR Box Etiketten"
+  },
+  "icons": [
+    {
+      "path": "deliverables/store-assets/icons/Moveventory-Amazon-114.png",
+      "sha256": "c9223c1229298c2d295421228e91413b3176078f9fb77369e57fdf3a3f2b3c3f",
+      "size": [
+        114,
+        114
+      ]
+    },
+    {
+      "path": "deliverables/store-assets/icons/Moveventory-Amazon-512.png",
+      "sha256": "b93e0cba30a2d1f347126d956b2d9fd0a932e844fe6a5e74dd11f1d849752bd8",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ],
+  "screenshots": [
+    {
+      "order": 1,
+      "scene": "dashboard",
+      "headline": "Bereit für den Umzug",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/de-DE-dashboard.png",
+      "premium_sha256": "ee0e7ba65d62d7212ff2d261ae6fe24dda761e61c2a7cc3b4a3791db3d6f4403",
+      "native_alternative": "deliverables/validation/fire/screenshots/de-DE-worldwide-dashboard.png",
+      "native_sha256": "9fb16715d0e98ad2f3148b63cf0c25610a95186ae366c259369ee74400f2b328"
+    },
+    {
+      "order": 2,
+      "scene": "finder",
+      "headline": "Finde Gegenstände in deinen Kartons",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/de-DE-finder.png",
+      "premium_sha256": "aa6c361a125aa14422390eceed8318d2c9bc912a2a5d3aca53601ce94e0997ba",
+      "native_alternative": "deliverables/validation/fire/screenshots/de-DE-worldwide-finder.png",
+      "native_sha256": "fbd255c37ffaf279fa451307689a76567977dbe4b8d714284a1668361982cce0"
+    },
+    {
+      "order": 3,
+      "scene": "label-preview",
+      "headline": "Drucke QR-Etiketten für deine Kartons",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/de-DE-label-preview.png",
+      "premium_sha256": "fa1d54ee707f1157589c23217c90a58d2ff0b66dc22d4e164b0bea75829f87f1",
+      "native_alternative": "deliverables/validation/fire/screenshots/de-DE-worldwide-label-preview.png",
+      "native_sha256": "c1dc88c6bcd756f4cb7029907c2e0a6ae454addbd1229225b705831e081dcc34"
+    },
+    {
+      "order": 4,
+      "scene": "contents",
+      "headline": "Wissen, was drin ist",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/de-DE-contents.png",
+      "premium_sha256": "d94cc4a7f680223bbd2401be5e6f4a847762c2c25b9e772b18714e8b1048fe0a",
+      "native_alternative": "deliverables/validation/fire/screenshots/de-DE-worldwide-contents.png",
+      "native_sha256": "fe157b55225c1fb5d8a544288b4dcdef251b22f4ea3771292563b5eb98fad0f9"
+    },
+    {
+      "order": 5,
+      "scene": "rooms",
+      "headline": "Zimmer für Zimmer packen",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/de-DE-rooms.png",
+      "premium_sha256": "eaf2a4cfd4012b408f8227e85d254c1ebb52cf60d66e0cf9cce5ac7c7dc3fcf8",
+      "native_alternative": "deliverables/validation/fire/screenshots/de-DE-worldwide-rooms.png",
+      "native_sha256": "51249057697511b1addba492fd820f8ff5fcdb640f3961aff53224becd3bb77a"
+    },
+    {
+      "order": 6,
+      "scene": "tasks",
+      "headline": "Umzugsaufgaben im Blick behalten",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/de-DE-tasks.png",
+      "premium_sha256": "c84972e6cc090e68c4ca896ada91eb58271fa67ce9e4ae31b5f918e9d1cfabd2",
+      "native_alternative": "deliverables/validation/fire/screenshots/de-DE-worldwide-tasks.png",
+      "native_sha256": "b318d62ece69fa9deeb3cc336c13248dfa17eb46f24eef0f5597b8281064e894"
+    },
+    {
+      "order": 7,
+      "scene": "trips",
+      "headline": "Kisten bei der Ankunft prüfen",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/de-DE-trips.png",
+      "premium_sha256": "777c0ce067b1e2052d581d6dc9d6bed61972cc7b602d834ecc679de65966eb91",
+      "native_alternative": "deliverables/validation/fire/screenshots/de-DE-worldwide-trips.png",
+      "native_sha256": "2cd2e0a8f1c0f804fbf9c079b205ed17005131329ba526ae9fd247e6e43c911a"
+    },
+    {
+      "order": 8,
+      "scene": "budget",
+      "headline": "Umzugskosten im Blick behalten",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/de-DE-budget.png",
+      "premium_sha256": "437b0e2faeecb91e1db069f8ca1da7ad926e0b50c430db263d97a8aa89168211",
+      "native_alternative": "deliverables/validation/fire/screenshots/de-DE-worldwide-budget.png",
+      "native_sha256": "63bea6a4791cd55f891a1d7cc8da53a7c44d65b508f95dcfcf0bb0ab2c015040"
+    },
+    {
+      "order": 9,
+      "scene": "quotes",
+      "headline": "Gespeicherte Umzugsangebote vergleichen",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/de-DE-quotes.png",
+      "premium_sha256": "89e60a3bcc515b4f65f75919d7df3dfffece3331a093ce44b4b85a5465e94973",
+      "native_alternative": "deliverables/validation/fire/screenshots/de-DE-worldwide-quotes.png",
+      "native_sha256": "7ad67bcbeaa197fd4e56669a63a2bcccf90a87b8ec2cd13c65f766016f89074d"
+    }
+  ],
+  "source_apk_sha256": "0bd12b01a953e0610859fd0db45a180ee9b3835abd41fbf05e8291141751d52f",
+  "source_test_apk_sha256": "d75f30548e95adb0a6836fad48ccd0b06d9459f68b563feecd0436678a72cb6f",
+  "limits_source": "https://developer.amazon.com/docs/app-submission/add-store-listing-information",
+  "recommended_category": "Productivity; confirm the actual console category",
+  "github_urls": {
+    "website": "https://github.com/lanray07/Moveventory",
+    "support_website": "https://github.com/lanray07/Moveventory/issues",
+    "privacy_policy_url": "https://github.com/lanray07/Moveventory/blob/codex/smart-finder-qr-labels/PRIVACY.md"
+  },
+  "unresolved_fields": {
+    "support_email": null,
+    "pricing_and_sku": null,
+    "distribution_countries": null,
+    "content_rating_questionnaire": null,
+    "user_data_privacy_questionnaire": null,
+    "owner_signed_release": null
+  },
+  "asset_note": "Premium compositions are the preferred candidates for review. Use native alternatives when the actual field requires app-only images. Console acceptance and native-language review remain unverified."
+}

@@ -1,0 +1,18 @@
+{
+  "version": "0.5.0",
+  "artifact": "unsigned release APK",
+  "sha256": "86f747d652950b9e99ad2369e23e100a827b0a45128e098fcb8556ab0d287454",
+  "permissions": [
+    "android.permission.CAMERA",
+    "android.permission.RECORD_AUDIO",
+    "android.permission.POST_NOTIFICATIONS",
+    "android.permission.WAKE_LOCK",
+    "android.permission.ACCESS_NETWORK_STATE",
+    "android.permission.RECEIVE_BOOT_COMPLETED",
+    "android.permission.FOREGROUND_SERVICE",
+    "com.moveventory.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+  ],
+  "internet_permission": false,
+  "location_permissions": false,
+  "scope": "Manifest evidence only; external services/exports have separate data implications"
+}

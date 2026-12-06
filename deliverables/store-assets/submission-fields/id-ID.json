@@ -1,0 +1,139 @@
+{
+  "locale": "id-ID",
+  "status": "PREPARED_NOT_ENTERED_IN_CONSOLE",
+  "human_reviewed": false,
+  "submission_approved": false,
+  "store_locale_available": null,
+  "listing_fields": {
+    "display_title": "Moveventory - Perangkat kotak inventory",
+    "short_description": "Temukan barang yang tercatat, ikuti kotak bergerak Anda, dan cetak pribadi QR dan label.",
+    "long_description": "Pakai dengan rencana. Moveventory menyimpan catatan lokal dari kotak bergerak dan kepemilikan Anda, tanpa akun wajib.\n\nMencari nama item, deskripsi, kategori, tag, kamar dan kode kotak. Temukan kotak yang tercatat dan lokasi terakhir yang disimpan. Properti yang sama dalam kotak yang berbeda tetap terpisah dalam hasil pencarian.\n\nCetak label yang dapat dibaca dengan kode kotak, nama, ruang tujuan dan bendera pengendalian. PDF Battles atau individu PNG Label. konten dikecualikan secara default. QR kode mengandung pengidentifikasi rahasia, dan perangkat lain membutuhkan database yang dipulihkan untuk memecahkannya.\n\nAtur ruangan, tugas pindahan, perjalanan, penyimpanan, dan pengeluaran di satu tempat. Catat pemuatan dan penyerahan setiap kotak, serta pembayaran dan pengembalian dana terkait penawaran biaya pindahan.\n\nEkspor laporan bergerak dan inventori. pilih yang detail pribadi untuk dimasukkan. laporan yang diekspor tidak disulitkan. foto dan dokumen disulitkan pada perangkat dan dimasukkan ke dalam sandaran yang dilindungi kata sandi.\n\nMoveventory mencatat apa yang Anda masukkan. tidak secara fisik menemukan kotak atau menyediakan tracking kendaraan secara langsung. pencarian suara dan readout berbicara tergantung pada layanan perangkat dan bahasa yang kompatibel. cetak tergantung pada layanan Android yang kompatibel dan pencetak Anda.",
+    "product_feature_bullets": [
+      "Temukan barang di dalam kotakmu",
+      "Lihat isi setiap kotak",
+      "Cetak label QR untuk kotakmu",
+      "Satukan tugas pindahan",
+      "Catat biaya pindahan"
+    ],
+    "keywords": "Inventor kotak bergerak, Paket Tracker, Temukan kotak konten, Langkah-langkah checklist, dicetak QR Kotak label"
+  },
+  "icons": [
+    {
+      "path": "deliverables/store-assets/icons/Moveventory-Amazon-114.png",
+      "sha256": "c9223c1229298c2d295421228e91413b3176078f9fb77369e57fdf3a3f2b3c3f",
+      "size": [
+        114,
+        114
+      ]
+    },
+    {
+      "path": "deliverables/store-assets/icons/Moveventory-Amazon-512.png",
+      "sha256": "b93e0cba30a2d1f347126d956b2d9fd0a932e844fe6a5e74dd11f1d849752bd8",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ],
+  "screenshots": [
+    {
+      "order": 1,
+      "scene": "dashboard",
+      "headline": "Bersiap untuk hari pindahan",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/id-ID-dashboard.png",
+      "premium_sha256": "e6e1cc526c2fa4e80f061cda0faf657b572d9923e7f25be70ba689dcaed1c860",
+      "native_alternative": "deliverables/validation/fire/screenshots/id-ID-worldwide-dashboard.png",
+      "native_sha256": "225ec82c8e77b167c6505aee5d4f5de5ad534bbe090911b90f78ff3f509c110c"
+    },
+    {
+      "order": 2,
+      "scene": "finder",
+      "headline": "Temukan barang di dalam kotakmu",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/id-ID-finder.png",
+      "premium_sha256": "b23ec376ff95a3cbe52c0f2cfd8134a356843db35fcf4848468067c83c03fa1b",
+      "native_alternative": "deliverables/validation/fire/screenshots/id-ID-worldwide-finder.png",
+      "native_sha256": "c0cce2eabd124c95618630c1e79faf1d868b0e2a09ccef9a79e00b035f690926"
+    },
+    {
+      "order": 3,
+      "scene": "label-preview",
+      "headline": "Cetak label QR untuk kotakmu",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/id-ID-label-preview.png",
+      "premium_sha256": "4f89a9b8066ea0d9c6ade0f75c8618074ce6e10bf716f4e1e8bda90153650c36",
+      "native_alternative": "deliverables/validation/fire/screenshots/id-ID-worldwide-label-preview.png",
+      "native_sha256": "e7a4f682df028042075dbae8cf792e7c495841317cbacf67ca64e56b53e9386a"
+    },
+    {
+      "order": 4,
+      "scene": "contents",
+      "headline": "Lihat isi setiap kotak",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/id-ID-contents.png",
+      "premium_sha256": "010e52384a62e5527927ac8f6f5f178325043163252fc3253e2f341597365bc0",
+      "native_alternative": "deliverables/validation/fire/screenshots/id-ID-worldwide-contents.png",
+      "native_sha256": "3426e976339195a94f1d0b45db9d1f3bfe3f77869ed93c0fee82e16c5d289f87"
+    },
+    {
+      "order": 5,
+      "scene": "rooms",
+      "headline": "Kemas satu ruangan setiap kali",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/id-ID-rooms.png",
+      "premium_sha256": "7b4c3c4fe6207cfb9307c36ab9a90e56a1819da501632a5b2363d2e44da09d26",
+      "native_alternative": "deliverables/validation/fire/screenshots/id-ID-worldwide-rooms.png",
+      "native_sha256": "65318f49c56455c78701e743d54689d92deddb9fb8c293a078cf3ca98f3e740d"
+    },
+    {
+      "order": 6,
+      "scene": "tasks",
+      "headline": "Satukan tugas pindahan",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/id-ID-tasks.png",
+      "premium_sha256": "8de08049af2af21ae79040a06a1f2af1b1aa3cf411d5540298c073cce6e293fb",
+      "native_alternative": "deliverables/validation/fire/screenshots/id-ID-worldwide-tasks.png",
+      "native_sha256": "6a8b208add9ac87ff6b34ef0afd51c64b2591dcc8ad9ef95e581fa0bd3b6277b"
+    },
+    {
+      "order": 7,
+      "scene": "trips",
+      "headline": "Periksa kotak saat tiba",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/id-ID-trips.png",
+      "premium_sha256": "3ec0afb8850789e003281fb6d6c2d21757c6dffa3d8f0b298da25d0e36d500c3",
+      "native_alternative": "deliverables/validation/fire/screenshots/id-ID-worldwide-trips.png",
+      "native_sha256": "1d4b9770b5df4034f38097b4b1eb482c27b8098fbbb0862b98d6585b61d4ba0d"
+    },
+    {
+      "order": 8,
+      "scene": "budget",
+      "headline": "Catat biaya pindahan",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/id-ID-budget.png",
+      "premium_sha256": "f1da930a5bc0508da7b39306cd64e875083ada5ec0cbd1f8ce41d8f9f0bce839",
+      "native_alternative": "deliverables/validation/fire/screenshots/id-ID-worldwide-budget.png",
+      "native_sha256": "4af27e572876ddfd0c13b8382317d71a24acd86bd601c7e3a7e30b6591baa3af"
+    },
+    {
+      "order": 9,
+      "scene": "quotes",
+      "headline": "Bandingkan penawaran biaya tersimpan",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/id-ID-quotes.png",
+      "premium_sha256": "100a19b4f33714640f4f64c5ba44f7f8d72bec54b8ed83cd08015bd8cf11d3d2",
+      "native_alternative": "deliverables/validation/fire/screenshots/id-ID-worldwide-quotes.png",
+      "native_sha256": "b44dcc5e87c0c6d91dc27893ea6d9da36333da2519166b9b92201cb814b2b7f8"
+    }
+  ],
+  "source_apk_sha256": "0bd12b01a953e0610859fd0db45a180ee9b3835abd41fbf05e8291141751d52f",
+  "source_test_apk_sha256": "d75f30548e95adb0a6836fad48ccd0b06d9459f68b563feecd0436678a72cb6f",
+  "limits_source": "https://developer.amazon.com/docs/app-submission/add-store-listing-information",
+  "recommended_category": "Productivity; confirm the actual console category",
+  "github_urls": {
+    "website": "https://github.com/lanray07/Moveventory",
+    "support_website": "https://github.com/lanray07/Moveventory/issues",
+    "privacy_policy_url": "https://github.com/lanray07/Moveventory/blob/codex/smart-finder-qr-labels/PRIVACY.md"
+  },
+  "unresolved_fields": {
+    "support_email": null,
+    "pricing_and_sku": null,
+    "distribution_countries": null,
+    "content_rating_questionnaire": null,
+    "user_data_privacy_questionnaire": null,
+    "owner_signed_release": null
+  },
+  "asset_note": "Premium compositions are the preferred candidates for review. Use native alternatives when the actual field requires app-only images. Console acceptance and native-language review remain unverified."
+}

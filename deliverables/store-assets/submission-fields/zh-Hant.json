@@ -1,0 +1,139 @@
+{
+  "locale": "zh-Hant",
+  "status": "PREPARED_NOT_ENTERED_IN_CONSOLE",
+  "human_reviewed": false,
+  "submission_approved": false,
+  "store_locale_available": null,
+  "listing_fields": {
+    "display_title": "Moveventory 移動盒子探測器",
+    "short_description": "查找記錄的屬性,跟蹤移動盒子,並印刷私人 QR 標籤",
+    "long_description": "包裝一個計劃。 Moveventory 保留您的移動盒子和屬品的本地記錄,沒有強制性賬戶。\n\n搜索項目名稱、描述、類別、標籤、房間和框代碼 查找記錄的框及其最後保存位置 不同框中的類似屬性在搜索結果中分開。\n\n打印可讀的標籤與盒子代碼,名稱,目的地房間和處理旗幟。 PDF 單人或單人 PNG 標籤: 內容默認排除。 QR 代碼包含隨機識別器,另一個設備需要恢復的數據庫來解決它們。\n\n集中管理房間、搬家任務、運輸、倉儲和支出。逐箱記錄裝車與交付確認，並記錄搬家報價相關的付款和退款。\n\n出口移動報告和存檔. 選擇哪些私人詳細信息要包含. 出口報告不加密. 照片和文件在設備上加密幷包含在密碼保護的備份中。\n\nMoveventory 記錄您輸入的內容. 它不會物理地找到盒子或提供現場車輛跟蹤. 語音搜索和語音重複取決於兼容的設備服務和語言. 打印取決於兼容的Android服務和您的打印機。",
+    "product_feature_bullets": [
+      "依物品查找收納箱",
+      "查看箱內物品",
+      "為你的箱子列印QR標籤",
+      "集中管理搬家待辦事項",
+      "記錄搬家費用"
+    ],
+    "keywords": "移動盒子存儲, 包裝Tracker, 查找盒子內容, 移動檢查列表, 印刷 QR 盒子標籤"
+  },
+  "icons": [
+    {
+      "path": "deliverables/store-assets/icons/Moveventory-Amazon-114.png",
+      "sha256": "c9223c1229298c2d295421228e91413b3176078f9fb77369e57fdf3a3f2b3c3f",
+      "size": [
+        114,
+        114
+      ]
+    },
+    {
+      "path": "deliverables/store-assets/icons/Moveventory-Amazon-512.png",
+      "sha256": "b93e0cba30a2d1f347126d956b2d9fd0a932e844fe6a5e74dd11f1d849752bd8",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ],
+  "screenshots": [
+    {
+      "order": 1,
+      "scene": "dashboard",
+      "headline": "為搬家當天做好準備",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/zh-Hant-dashboard.png",
+      "premium_sha256": "1461c2f9d8b2092dda4ac7463d101561ad7a6574557e1864bd956557f8645a3a",
+      "native_alternative": "deliverables/validation/fire/screenshots/zh-Hant-worldwide-dashboard.png",
+      "native_sha256": "256c5b673d9a194eb34bafa9b4222f726fe3d9726eb28247105da761febcc7f5"
+    },
+    {
+      "order": 2,
+      "scene": "finder",
+      "headline": "依物品查找收納箱",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/zh-Hant-finder.png",
+      "premium_sha256": "87429539357e3904f6c1cb959a84a9c75e5f7d19e06d0f57bb23da239308174b",
+      "native_alternative": "deliverables/validation/fire/screenshots/zh-Hant-worldwide-finder.png",
+      "native_sha256": "5dc252306ec6a8511b6b6e4334baea0665204504ad22abc025ee2932e0d5f649"
+    },
+    {
+      "order": 3,
+      "scene": "label-preview",
+      "headline": "為你的箱子列印QR標籤",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/zh-Hant-label-preview.png",
+      "premium_sha256": "93b8a15a4d3d1e1909f08140d348a4db321bf3d28762c55155f9b112bcc763d5",
+      "native_alternative": "deliverables/validation/fire/screenshots/zh-Hant-worldwide-label-preview.png",
+      "native_sha256": "4c6b86a1d31b15db6e4b492cfa033ebec0d53a9cbf7af70fad210e02f14023ba"
+    },
+    {
+      "order": 4,
+      "scene": "contents",
+      "headline": "查看箱內物品",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/zh-Hant-contents.png",
+      "premium_sha256": "1ff0e250212a0d12de9237d9a4d737d612f267f692bf3d3cbbb8ba363ec9cca8",
+      "native_alternative": "deliverables/validation/fire/screenshots/zh-Hant-worldwide-contents.png",
+      "native_sha256": "3067aa3a4f51dcc069216b45c448fbebf9cbcd5eb80becf8632a4129cbaa40d1"
+    },
+    {
+      "order": 5,
+      "scene": "rooms",
+      "headline": "逐個房間打包",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/zh-Hant-rooms.png",
+      "premium_sha256": "4ce345a21413e36e4f8c2bfc8c5151d81bc81a4a0bb028256d524478a4b1fdbe",
+      "native_alternative": "deliverables/validation/fire/screenshots/zh-Hant-worldwide-rooms.png",
+      "native_sha256": "16790352fb6b12a34237decfaa47a2e19ea44458588c140f4c5e551a277b9b18"
+    },
+    {
+      "order": 6,
+      "scene": "tasks",
+      "headline": "集中管理搬家待辦事項",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/zh-Hant-tasks.png",
+      "premium_sha256": "359edf6612e0a2575acc881f1f8c1900dcc3f884efcb50bb5b9743469b9a1436",
+      "native_alternative": "deliverables/validation/fire/screenshots/zh-Hant-worldwide-tasks.png",
+      "native_sha256": "0aeacc65c16b6d565d834752df55122ddfdf624f1458f96cdc3a0c1a8f7f39a1"
+    },
+    {
+      "order": 7,
+      "scene": "trips",
+      "headline": "抵達後逐箱核對",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/zh-Hant-trips.png",
+      "premium_sha256": "eafdf003b1a79666f0f010ed00026ce8ef3d98f8162601b3e6a3684a6deb4f64",
+      "native_alternative": "deliverables/validation/fire/screenshots/zh-Hant-worldwide-trips.png",
+      "native_sha256": "6144942c3db62ae0e9dcfa8fac00d4c7fa5a0339aacea7aecc30f2841942e940"
+    },
+    {
+      "order": 8,
+      "scene": "budget",
+      "headline": "記錄搬家費用",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/zh-Hant-budget.png",
+      "premium_sha256": "48fa0d9b746337c6d51ca5aae64f231be2d4bc01cb7e9eebed92b0743bbed96c",
+      "native_alternative": "deliverables/validation/fire/screenshots/zh-Hant-worldwide-budget.png",
+      "native_sha256": "22b0ab3a0313e76f27486ee21ebf1ad0f6f7db9582986ba5729dded5e8a45286"
+    },
+    {
+      "order": 9,
+      "scene": "quotes",
+      "headline": "比較已儲存的搬家報價",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/zh-Hant-quotes.png",
+      "premium_sha256": "a4776e3094d4258a526c93f7eb3aea2951594923c58bd4962de3bb599d2759f5",
+      "native_alternative": "deliverables/validation/fire/screenshots/zh-Hant-worldwide-quotes.png",
+      "native_sha256": "ca2674946ebc859cfcb503b614a6a4ee9ab211892026d7de51a06a44855b4ecb"
+    }
+  ],
+  "source_apk_sha256": "0bd12b01a953e0610859fd0db45a180ee9b3835abd41fbf05e8291141751d52f",
+  "source_test_apk_sha256": "d75f30548e95adb0a6836fad48ccd0b06d9459f68b563feecd0436678a72cb6f",
+  "limits_source": "https://developer.amazon.com/docs/app-submission/add-store-listing-information",
+  "recommended_category": "Productivity; confirm the actual console category",
+  "github_urls": {
+    "website": "https://github.com/lanray07/Moveventory",
+    "support_website": "https://github.com/lanray07/Moveventory/issues",
+    "privacy_policy_url": "https://github.com/lanray07/Moveventory/blob/codex/smart-finder-qr-labels/PRIVACY.md"
+  },
+  "unresolved_fields": {
+    "support_email": null,
+    "pricing_and_sku": null,
+    "distribution_countries": null,
+    "content_rating_questionnaire": null,
+    "user_data_privacy_questionnaire": null,
+    "owner_signed_release": null
+  },
+  "asset_note": "Premium compositions are the preferred candidates for review. Use native alternatives when the actual field requires app-only images. Console acceptance and native-language review remain unverified."
+}

@@ -1,0 +1,139 @@
+{
+  "locale": "tr-TR",
+  "status": "PREPARED_NOT_ENTERED_IN_CONSOLE",
+  "human_reviewed": false,
+  "submission_approved": false,
+  "store_locale_available": null,
+  "listing_fields": {
+    "display_title": "Moveventory - Hareketli kutu inventörü",
+    "short_description": "Kayıtlı eşyaları bulun, hareketli kutularınızı izleyin ve özel yazdırın QR etiketleri için",
+    "long_description": "Bir planla paketleme yapın. Moveventory Taşınan kutularınızın ve mülklerinizin yerel bir kaydını, zorunlu bir hesap olmadan tutar.\n\nArama öğeleri isimleri, açıklamaları, kategorileri, etiketleri, odaları ve kutu kodları. kaydedilen kutuyu ve son kaydedilen konumu bulun. farklı kutulardaki benzer özellikler arama sonuçlarında ayrı kalır.\n\nOkunabilir etiketleri kutu kodları, isimleri, hedef odaları ve işleme bayrakları ile yazdırın. PDF Battles veya bireysel PNG Etiketler. içerikler varsayılan olarak hariç tutulur. QR Kodlar rastgele tanımlayıcılar içerir ve bunları çözmek için başka bir cihazın kurtarılmış bir veritabanına ihtiyacı vardır.\n\nOdaları, taşınma görevlerini, seferleri, depolamayı ve giderleri bir arada düzenleyin. Her kutunun yüklenmesini ve teslimatını, taşınma tekliflerine ilişkin ödemeleri ve iadeleri kaydedin.\n\nİhracat hareketli raporlar ve kayıtlar. hangi özel ayrıntıları içereceğini seçin. İhracat raporları şifrelenmiyor. Fotoğraflar ve belgeler cihazda şifrelenir ve şifre korumalı yedekleme içerir.\n\nMoveventory girdiğiniz şeyi kaydeder. fiziksel olarak kutuları bulamaz veya canlı araç izlemeyi sağlar. ses arama ve konuşulan readout uyumlu cihaz hizmetlerine ve dillere bağlıdır. baskı uyumlu Android hizmetlerine ve yazıcıya bağlıdır.",
+    "product_feature_bullets": [
+      "Eşyalarınızın hangi kutuda olduğunu bulun",
+      "Kutunun içindekileri görün",
+      "Kutularınız için QR etiketleri yazdırın",
+      "Taşınma görevlerini bir arada tutun",
+      "Taşınma giderlerini takip edin"
+    ],
+    "keywords": "hareket kutusu inventory, Paketleme Tracker, kutu içeriği bul, hareketli kontrol listesi, baskı QR Box etiketleri"
+  },
+  "icons": [
+    {
+      "path": "deliverables/store-assets/icons/Moveventory-Amazon-114.png",
+      "sha256": "c9223c1229298c2d295421228e91413b3176078f9fb77369e57fdf3a3f2b3c3f",
+      "size": [
+        114,
+        114
+      ]
+    },
+    {
+      "path": "deliverables/store-assets/icons/Moveventory-Amazon-512.png",
+      "sha256": "b93e0cba30a2d1f347126d956b2d9fd0a932e844fe6a5e74dd11f1d849752bd8",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ],
+  "screenshots": [
+    {
+      "order": 1,
+      "scene": "dashboard",
+      "headline": "Taşınma gününe hazırlanın",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/tr-TR-dashboard.png",
+      "premium_sha256": "1033a87e5c40c52defe47e6837d6b5c83b7bebd4e461dbc602ffcd73b246c4ac",
+      "native_alternative": "deliverables/validation/fire/screenshots/tr-TR-worldwide-dashboard.png",
+      "native_sha256": "33bfe4e52cea4081c30356484a36b781019416614691efcc51b4de7a9a21888c"
+    },
+    {
+      "order": 2,
+      "scene": "finder",
+      "headline": "Eşyalarınızın hangi kutuda olduğunu bulun",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/tr-TR-finder.png",
+      "premium_sha256": "c8d3e6d6cb8be012a0969c98a0318135949981c474b1a279e689ddca85aec993",
+      "native_alternative": "deliverables/validation/fire/screenshots/tr-TR-worldwide-finder.png",
+      "native_sha256": "bc2a90e4579324d9ae8008924988c9ef6218e80349dfacb49b255a8636cf6b85"
+    },
+    {
+      "order": 3,
+      "scene": "label-preview",
+      "headline": "Kutularınız için QR etiketleri yazdırın",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/tr-TR-label-preview.png",
+      "premium_sha256": "624c7beb50b44eb076a39fde5a68395753daa0f291fa18df76053f25e1957478",
+      "native_alternative": "deliverables/validation/fire/screenshots/tr-TR-worldwide-label-preview.png",
+      "native_sha256": "054e95b592f865dbee80159fb998f12e2b3f31459d3df237597ed59fbaa28b44"
+    },
+    {
+      "order": 4,
+      "scene": "contents",
+      "headline": "Kutunun içindekileri görün",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/tr-TR-contents.png",
+      "premium_sha256": "86477599051115d282e8d2e31db9d9156d11e18e71823562145839f8fa448fc6",
+      "native_alternative": "deliverables/validation/fire/screenshots/tr-TR-worldwide-contents.png",
+      "native_sha256": "8855c0f674c07f238dcce2e56cdc6c7f9bf5c388ba3141ef09f8f27b844d32fc"
+    },
+    {
+      "order": 5,
+      "scene": "rooms",
+      "headline": "Odaları tek tek paketleyin",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/tr-TR-rooms.png",
+      "premium_sha256": "91b1e30efb1b612c48a596d17a655028c3403aea343647afcae643081534b5f3",
+      "native_alternative": "deliverables/validation/fire/screenshots/tr-TR-worldwide-rooms.png",
+      "native_sha256": "10b945595e9296467d0f49d7b316cf5e5b738ac093b099d69435ff6d1f95fa2f"
+    },
+    {
+      "order": 6,
+      "scene": "tasks",
+      "headline": "Taşınma görevlerini bir arada tutun",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/tr-TR-tasks.png",
+      "premium_sha256": "db6c19feaa9a88a8a8c0de690d86b5d507264e6adc91ba31db947aa7169aba52",
+      "native_alternative": "deliverables/validation/fire/screenshots/tr-TR-worldwide-tasks.png",
+      "native_sha256": "80cd97a93fbfaab5da1c0cebfdccdebee35f95ed34bc44890a6123f8392811ab"
+    },
+    {
+      "order": 7,
+      "scene": "trips",
+      "headline": "Kutuları varışta kontrol edin",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/tr-TR-trips.png",
+      "premium_sha256": "ccbbf29fcd5838b3895ecc64cb3647e1687442c6d5b8a6015e443fa243fb03de",
+      "native_alternative": "deliverables/validation/fire/screenshots/tr-TR-worldwide-trips.png",
+      "native_sha256": "bfb1f1b6b497bd15a878cac7ae707c2463ce547966e86d54342317f9164f46e7"
+    },
+    {
+      "order": 8,
+      "scene": "budget",
+      "headline": "Taşınma giderlerini takip edin",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/tr-TR-budget.png",
+      "premium_sha256": "dcd9312e549e103110daea12135c5712564475792394b97a05fd8d9c167733b5",
+      "native_alternative": "deliverables/validation/fire/screenshots/tr-TR-worldwide-budget.png",
+      "native_sha256": "3969a852fdd732e9966a404488620b1caf26d3d78f8553b8de6e798e1be7e5e4"
+    },
+    {
+      "order": 9,
+      "scene": "quotes",
+      "headline": "Kaydedilen taşınma tekliflerini karşılaştırın",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/tr-TR-quotes.png",
+      "premium_sha256": "56d0e1aa91e9f3235d756b288307f5896cabf9f9d42be5e8f1627a89f0e2777f",
+      "native_alternative": "deliverables/validation/fire/screenshots/tr-TR-worldwide-quotes.png",
+      "native_sha256": "7ae13623c9a4a8f61a2b3dfd92cdb7fff046edba6badb98d70bde63acdae062e"
+    }
+  ],
+  "source_apk_sha256": "0bd12b01a953e0610859fd0db45a180ee9b3835abd41fbf05e8291141751d52f",
+  "source_test_apk_sha256": "d75f30548e95adb0a6836fad48ccd0b06d9459f68b563feecd0436678a72cb6f",
+  "limits_source": "https://developer.amazon.com/docs/app-submission/add-store-listing-information",
+  "recommended_category": "Productivity; confirm the actual console category",
+  "github_urls": {
+    "website": "https://github.com/lanray07/Moveventory",
+    "support_website": "https://github.com/lanray07/Moveventory/issues",
+    "privacy_policy_url": "https://github.com/lanray07/Moveventory/blob/codex/smart-finder-qr-labels/PRIVACY.md"
+  },
+  "unresolved_fields": {
+    "support_email": null,
+    "pricing_and_sku": null,
+    "distribution_countries": null,
+    "content_rating_questionnaire": null,
+    "user_data_privacy_questionnaire": null,
+    "owner_signed_release": null
+  },
+  "asset_note": "Premium compositions are the preferred candidates for review. Use native alternatives when the actual field requires app-only images. Console acceptance and native-language review remain unverified."
+}

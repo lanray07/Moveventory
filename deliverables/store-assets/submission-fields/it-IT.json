@@ -1,0 +1,139 @@
+{
+  "locale": "it-IT",
+  "status": "PREPARED_NOT_ENTERED_IN_CONSOLE",
+  "human_reviewed": false,
+  "submission_approved": false,
+  "store_locale_available": null,
+  "listing_fields": {
+    "display_title": "Moveventory - La scatola inventoria",
+    "short_description": "Trova gli elementi registrati, traccia le tue scatole in movimento e stampa privata QR di etichette.",
+    "long_description": "Pacchetto con un piano. Moveventory Mantenere un registro locale delle scatole e delle proprietà in movimento, senza un conto obbligatorio.\n\nI nomi degli oggetti di ricerca, le descrizioni, le categorie, le etichette, le camere e i codici della casella. Trova la casella registrata e la sua ultima posizione salvata. Gli elementi simili in diverse caselle rimangono separati nei risultati della ricerca.\n\nStampa etichette leggibili con codici di scatola, nomi, camere di destinazione e bandiera di gestione. PDF battaglia o individuale PNG I contenuti sono esclusi per default. QR I codici contengono identificatori casuali, e un altro dispositivo ha bisogno di una banca dati restaurata per risolverli.\n\nOrganizza stanze, attività, viaggi, deposito e spese. Registra il carico e la consegna di ogni scatola, oltre ai pagamenti e ai rimborsi relativi ai preventivi di trasloco.\n\nEsportare i rapporti e gli inventari in movimento. Scegli i dettagli privati da includere. I rapporti esportati non sono crittografati. Le foto e i documenti sono crittografati sul dispositivo e inclusi nelle backup protette da password.\n\nMoveventory registrazione di ciò che si inserisce. non trova fisicamente scatole o fornisce tracciamento del veicolo dal vivo. la ricerca vocale e la ripresa parlata dipendono dai servizi e le lingue del dispositivo compatibili. la stampa dipende dai servizi compatibili Android e dalla stampante.",
+    "product_feature_bullets": [
+      "Trova gli oggetti nelle tue scatole",
+      "Scopri cosa contiene",
+      "Stampa etichette QR per le tue scatole",
+      "Organizza le attività del trasloco",
+      "Tieni traccia delle spese"
+    ],
+    "keywords": "Inventario della scatola di movimento, Pacchetto tracker, Trova contenuto box, Il checklist di movimento, stampabile QR L’etichetta di box"
+  },
+  "icons": [
+    {
+      "path": "deliverables/store-assets/icons/Moveventory-Amazon-114.png",
+      "sha256": "c9223c1229298c2d295421228e91413b3176078f9fb77369e57fdf3a3f2b3c3f",
+      "size": [
+        114,
+        114
+      ]
+    },
+    {
+      "path": "deliverables/store-assets/icons/Moveventory-Amazon-512.png",
+      "sha256": "b93e0cba30a2d1f347126d956b2d9fd0a932e844fe6a5e74dd11f1d849752bd8",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ],
+  "screenshots": [
+    {
+      "order": 1,
+      "scene": "dashboard",
+      "headline": "Preparati al trasloco",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/it-IT-dashboard.png",
+      "premium_sha256": "dcc7312731b6a3e897a243e5539b5ea023e4c70c5e761c57f2dc1b0912652b36",
+      "native_alternative": "deliverables/validation/fire/screenshots/it-IT-worldwide-dashboard.png",
+      "native_sha256": "a0bf3b4c60d4b382462af589ad9a65d0d26042cc5a88f7832baf659cd0af1b89"
+    },
+    {
+      "order": 2,
+      "scene": "finder",
+      "headline": "Trova gli oggetti nelle tue scatole",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/it-IT-finder.png",
+      "premium_sha256": "c51b15791b8e14824ae9f692c660c5f45ae588e7ccc21555e021321dc2f04f84",
+      "native_alternative": "deliverables/validation/fire/screenshots/it-IT-worldwide-finder.png",
+      "native_sha256": "039f0917be5ba6c1094a31e513c393ceccdedd7ee30c7df3de21528024be86eb"
+    },
+    {
+      "order": 3,
+      "scene": "label-preview",
+      "headline": "Stampa etichette QR per le tue scatole",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/it-IT-label-preview.png",
+      "premium_sha256": "8ba9b96eb428c7971b25850ffa0f386ac7b8d9186e0b9f2d380ae2af99693dd2",
+      "native_alternative": "deliverables/validation/fire/screenshots/it-IT-worldwide-label-preview.png",
+      "native_sha256": "ed9dedfb3e08624e24a19001a8c33d7b070df23c0ad1d53f6d75e0ac256237e9"
+    },
+    {
+      "order": 4,
+      "scene": "contents",
+      "headline": "Scopri cosa contiene",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/it-IT-contents.png",
+      "premium_sha256": "bc12cfdec145fa739773e639d766661577a238456d4f9a1063852adf6d21e515",
+      "native_alternative": "deliverables/validation/fire/screenshots/it-IT-worldwide-contents.png",
+      "native_sha256": "66c86236f2bb2307c396af7e987e34c9f7db3b1956842455ca0238abaf2481db"
+    },
+    {
+      "order": 5,
+      "scene": "rooms",
+      "headline": "Imballa una stanza alla volta",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/it-IT-rooms.png",
+      "premium_sha256": "7a5e926ff11cbaf4b876e9b5f7beabdde35517336b1b92f87d831d1ec413903b",
+      "native_alternative": "deliverables/validation/fire/screenshots/it-IT-worldwide-rooms.png",
+      "native_sha256": "5ba4defb8b20777d46d5bb492a621a2f08dafa0cc03083d17c7636a2e1cb84fd"
+    },
+    {
+      "order": 6,
+      "scene": "tasks",
+      "headline": "Organizza le attività del trasloco",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/it-IT-tasks.png",
+      "premium_sha256": "6e01c035ff97f4d30faeba7973593a34a262d1eff471fc7417b9e8d26b5186cc",
+      "native_alternative": "deliverables/validation/fire/screenshots/it-IT-worldwide-tasks.png",
+      "native_sha256": "688d9a4639b13fe6720a859c61377b1399d1a11f5a5bc6e06075f32dfa45eb71"
+    },
+    {
+      "order": 7,
+      "scene": "trips",
+      "headline": "Controlla le scatole all’arrivo",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/it-IT-trips.png",
+      "premium_sha256": "c73e6176909719bdf028054d04b35bdd1a1028a580db7d984eb859d05d44f53d",
+      "native_alternative": "deliverables/validation/fire/screenshots/it-IT-worldwide-trips.png",
+      "native_sha256": "dc2222685e929eb284fee3311c9d85d2bc5b61a387175ea6eb5f5f358875bc13"
+    },
+    {
+      "order": 8,
+      "scene": "budget",
+      "headline": "Tieni traccia delle spese",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/it-IT-budget.png",
+      "premium_sha256": "6e5d18d10bff4df8a4e50d8744740526a49707d922846e2c1de5f0142e226c7a",
+      "native_alternative": "deliverables/validation/fire/screenshots/it-IT-worldwide-budget.png",
+      "native_sha256": "19f31697dcaa66c088e30e3cce7017a4c01e614176a66fee5c7d637e48a8e64e"
+    },
+    {
+      "order": 9,
+      "scene": "quotes",
+      "headline": "Confronta i preventivi salvati",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/it-IT-quotes.png",
+      "premium_sha256": "9032535983c7598cd98d74e346c964c448e7cacb0790acaf1238ecbf3713c04c",
+      "native_alternative": "deliverables/validation/fire/screenshots/it-IT-worldwide-quotes.png",
+      "native_sha256": "af424f4dfcb25cdeec558fbf4d48c41baf008e9b2003731f7febcedd48002c6c"
+    }
+  ],
+  "source_apk_sha256": "0bd12b01a953e0610859fd0db45a180ee9b3835abd41fbf05e8291141751d52f",
+  "source_test_apk_sha256": "d75f30548e95adb0a6836fad48ccd0b06d9459f68b563feecd0436678a72cb6f",
+  "limits_source": "https://developer.amazon.com/docs/app-submission/add-store-listing-information",
+  "recommended_category": "Productivity; confirm the actual console category",
+  "github_urls": {
+    "website": "https://github.com/lanray07/Moveventory",
+    "support_website": "https://github.com/lanray07/Moveventory/issues",
+    "privacy_policy_url": "https://github.com/lanray07/Moveventory/blob/codex/smart-finder-qr-labels/PRIVACY.md"
+  },
+  "unresolved_fields": {
+    "support_email": null,
+    "pricing_and_sku": null,
+    "distribution_countries": null,
+    "content_rating_questionnaire": null,
+    "user_data_privacy_questionnaire": null,
+    "owner_signed_release": null
+  },
+  "asset_note": "Premium compositions are the preferred candidates for review. Use native alternatives when the actual field requires app-only images. Console acceptance and native-language review remain unverified."
+}

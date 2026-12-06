@@ -1,6 +1,6 @@
 # Localized screenshot candidates
 
-SCREENSHOT_MANIFEST.csv identifies real app captures. Each device has nine worldwide scenes in each of 22 variants (198), plus 17 focused captures. Fictional fixtures are isolated from prior records and restored afterward. Arabic uses RTL.
+SCREENSHOT_MANIFEST.csv identifies real app captures. Each device has nine worldwide scenes in each of 22 variants (198), plus 19 focused captures. Fictional fixtures are isolated from prior records and restored afterward. Arabic uses RTL.
 
 The Fire native pack contains actual 1920 × 1200 screenshots, localized metadata/headline drafts and square icons. The separate premium pack composes those genuine localized app captures with native-rendered headlines, preserving app pixels while cropping system chrome. PREMIUM_CANDIDATE_MANIFEST.json records source/image/APK hashes and crop bounds. Portrait emulator captures are validation evidence.
 

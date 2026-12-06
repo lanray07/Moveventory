@@ -1,0 +1,139 @@
+{
+  "locale": "zh-Hans",
+  "status": "PREPARED_NOT_ENTERED_IN_CONSOLE",
+  "human_reviewed": false,
+  "submission_approved": false,
+  "store_locale_available": null,
+  "listing_fields": {
+    "display_title": "Moveventory 移动盒子探测器",
+    "short_description": "查找记录的属性,跟踪移动盒子,并印刷私人 QR 标签",
+    "long_description": "包装一个计划。 Moveventory 保留您的移动盒子和属品的本地记录,没有强制性账户。\n\n搜索项目名称、描述、类别、标签、房间和框代码 查找记录的框及其最后保存位置 不同框中的类似属性在搜索结果中分开。\n\n打印可读的标签与盒子代码,名称,目的地房间和处理旗帜。 PDF 单人或单人 PNG 标签: 内容默认排除。 QR 代码包含随机识别器,另一个设备需要恢复的数据库来解决它们。\n\n集中管理房间、搬家任务、运输、仓储和支出。逐箱记录装车与交付确认，并记录搬家报价相关的付款和退款。\n\n出口移动报告和存档. 选择哪些私人详细信息要包含. 出口报告不加密. 照片和文件在设备上加密并包含在密码保护的备份中。\n\nMoveventory 记录您输入的内容. 它不会物理地找到盒子或提供现场车辆跟踪. 语音搜索和语音重复取决于兼容的设备服务和语言. 打印取决于兼容的Android服务和您的打印机。",
+    "product_feature_bullets": [
+      "根据物品查找收纳箱",
+      "查看箱内物品",
+      "为你的箱子打印QR标签",
+      "集中管理搬家待办事项",
+      "记录搬家费用"
+    ],
+    "keywords": "移动盒子存储, 包装Tracker, 查找盒子内容, 移动检查列表, 印刷 QR 盒子标签"
+  },
+  "icons": [
+    {
+      "path": "deliverables/store-assets/icons/Moveventory-Amazon-114.png",
+      "sha256": "c9223c1229298c2d295421228e91413b3176078f9fb77369e57fdf3a3f2b3c3f",
+      "size": [
+        114,
+        114
+      ]
+    },
+    {
+      "path": "deliverables/store-assets/icons/Moveventory-Amazon-512.png",
+      "sha256": "b93e0cba30a2d1f347126d956b2d9fd0a932e844fe6a5e74dd11f1d849752bd8",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ],
+  "screenshots": [
+    {
+      "order": 1,
+      "scene": "dashboard",
+      "headline": "为搬家当天做好准备",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/zh-Hans-dashboard.png",
+      "premium_sha256": "fca020159648944b11822d972a41f74ba44394a23b3ca3dae9e9c37516e5436c",
+      "native_alternative": "deliverables/validation/fire/screenshots/zh-Hans-worldwide-dashboard.png",
+      "native_sha256": "601eee7ab5f97a574f2a47f26efc017ef4e82ab4de2de8a3ebe9895ee8dac8e9"
+    },
+    {
+      "order": 2,
+      "scene": "finder",
+      "headline": "根据物品查找收纳箱",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/zh-Hans-finder.png",
+      "premium_sha256": "fc926d6f2d8f67474c93efca074756671abba73846555c6d066791928e8ac35b",
+      "native_alternative": "deliverables/validation/fire/screenshots/zh-Hans-worldwide-finder.png",
+      "native_sha256": "3ee25786c3414136e72afead88887535a7374953c21d3b1d4f6a26616713e52d"
+    },
+    {
+      "order": 3,
+      "scene": "label-preview",
+      "headline": "为你的箱子打印QR标签",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/zh-Hans-label-preview.png",
+      "premium_sha256": "99d2d198cbf41d05c606b151f7378a29122b93574d0bd60281866debb22ef333",
+      "native_alternative": "deliverables/validation/fire/screenshots/zh-Hans-worldwide-label-preview.png",
+      "native_sha256": "e0710966eee5c113d945a42ed24f4a3d168a0a64ab82f24c728f34e9a6708678"
+    },
+    {
+      "order": 4,
+      "scene": "contents",
+      "headline": "查看箱内物品",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/zh-Hans-contents.png",
+      "premium_sha256": "3ffcb3fee75173236616fc6a7b32501097cbb6038d0149171187bed4ce8ae8c8",
+      "native_alternative": "deliverables/validation/fire/screenshots/zh-Hans-worldwide-contents.png",
+      "native_sha256": "28a5c637b99d1eb54049c9fab39bcd0085949326f5584b6ce7974a09e75fbbd0"
+    },
+    {
+      "order": 5,
+      "scene": "rooms",
+      "headline": "逐个房间打包",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/zh-Hans-rooms.png",
+      "premium_sha256": "c85bae40aeca5aa094bd0a733702142bcc07f410328d212a49cdfef97a71309c",
+      "native_alternative": "deliverables/validation/fire/screenshots/zh-Hans-worldwide-rooms.png",
+      "native_sha256": "e86ff273e650508e841ad48c9f25a667b73cf716b9d020a09cd7de750428d9dc"
+    },
+    {
+      "order": 6,
+      "scene": "tasks",
+      "headline": "集中管理搬家待办事项",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/zh-Hans-tasks.png",
+      "premium_sha256": "c73156de1947f785fb7b76e0e8516c0879599dd87e8b887a26d05d75d1cc8471",
+      "native_alternative": "deliverables/validation/fire/screenshots/zh-Hans-worldwide-tasks.png",
+      "native_sha256": "50013659443a2b496415d8adb9a047c52c08e8015a7610e5a4c95582e4a02041"
+    },
+    {
+      "order": 7,
+      "scene": "trips",
+      "headline": "到达后逐箱核对",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/zh-Hans-trips.png",
+      "premium_sha256": "d64c557409d8f764a85b11aa22b34bb56a073bc55b7ab841c92956528d20b327",
+      "native_alternative": "deliverables/validation/fire/screenshots/zh-Hans-worldwide-trips.png",
+      "native_sha256": "ed3949b4390642792da4c177d23b5729a0b6db896f50bb20d24925805f4a5ed0"
+    },
+    {
+      "order": 8,
+      "scene": "budget",
+      "headline": "记录搬家费用",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/zh-Hans-budget.png",
+      "premium_sha256": "7209ee6a2352f0f3940bc469f3f68bc031dd9f4deec19c7ad6568a7907c1cf0a",
+      "native_alternative": "deliverables/validation/fire/screenshots/zh-Hans-worldwide-budget.png",
+      "native_sha256": "f4aba3535875e255318327d39dc6806661e52147dfc28fa922da6714b13cb396"
+    },
+    {
+      "order": 9,
+      "scene": "quotes",
+      "headline": "比较已保存的搬家报价",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/zh-Hans-quotes.png",
+      "premium_sha256": "38d109e098ba6b514d49b70dc8327288fb7e0cefdcb269ad6439f69e38923e14",
+      "native_alternative": "deliverables/validation/fire/screenshots/zh-Hans-worldwide-quotes.png",
+      "native_sha256": "032a84b1266c1f456d32e823b61a0c79185ce20089c923bca48eaf3a8b0a6411"
+    }
+  ],
+  "source_apk_sha256": "0bd12b01a953e0610859fd0db45a180ee9b3835abd41fbf05e8291141751d52f",
+  "source_test_apk_sha256": "d75f30548e95adb0a6836fad48ccd0b06d9459f68b563feecd0436678a72cb6f",
+  "limits_source": "https://developer.amazon.com/docs/app-submission/add-store-listing-information",
+  "recommended_category": "Productivity; confirm the actual console category",
+  "github_urls": {
+    "website": "https://github.com/lanray07/Moveventory",
+    "support_website": "https://github.com/lanray07/Moveventory/issues",
+    "privacy_policy_url": "https://github.com/lanray07/Moveventory/blob/codex/smart-finder-qr-labels/PRIVACY.md"
+  },
+  "unresolved_fields": {
+    "support_email": null,
+    "pricing_and_sku": null,
+    "distribution_countries": null,
+    "content_rating_questionnaire": null,
+    "user_data_privacy_questionnaire": null,
+    "owner_signed_release": null
+  },
+  "asset_note": "Premium compositions are the preferred candidates for review. Use native alternatives when the actual field requires app-only images. Console acceptance and native-language review remain unverified."
+}

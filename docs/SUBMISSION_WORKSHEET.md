@@ -14,7 +14,7 @@ The 22 interface/listing candidates are not proof that all 22 variants are offer
 
 Use Moveventory as the internal app name. The display title is in each localized packet. Productivity is a category recommendation pending the actual selector. The source package is `com.moveventory.app`; debug builds use `.debug`. The intended experience is Fire tablet touch navigation. No Fire TV or Vega compatibility is established.
 
-The repository is public and GitHub Issues is enabled. Use https://github.com/lanray07/Moveventory for the project website, https://github.com/lanray07/Moveventory/issues for support, and https://github.com/lanray07/Moveventory/blob/codex/smart-finder-qr-labels/PRIVACY.md for the development privacy notice once that file is pushed and its URL verified. This follows the owner’s instruction to use GitHub URLs. Support email, approved pricing/SKU, distribution countries and owner-signed release remain unresolved. Never enter a placeholder email, unverified URL, hypothetical price, debug APK or unsigned release as a production submission. Purchasing/receipt verification still requires engineering and sandbox validation.
+The repository is public and GitHub Issues is enabled. Use https://github.com/lanray07/Moveventory for the project website, https://github.com/lanray07/Moveventory/issues for support, and https://github.com/lanray07/Moveventory/blob/codex/smart-finder-qr-labels/PRIVACY.md for the development privacy notice. All three URLs were verified anonymously with HTTP 200 after source commit 71b0f11 was pushed; the privacy title/version are present in the public response. This follows the owner’s instruction to use GitHub URLs. Support email, approved pricing/SKU, distribution countries and owner-signed release remain unresolved. Never enter a placeholder email, unverified URL, hypothetical price, debug APK or unsigned release as a production submission. Purchasing/receipt verification still requires engineering and sandbox validation.
 
 ## Policy questions require the actual wording
 
@@ -24,4 +24,4 @@ The [Amazon policy/privacy questionnaire](https://developer.amazon.com/docs/app-
 
 ## Resume live entry
 
-Restore the Codex browser tools, inspect the existing Amazon app draft, and use the current verified-build packets. Fill supported factual draft fields and matching reviewed assets. Leave unresolved declarations blank and record the exact missing information. The release remains blocked; final publication is a separate action.
+Restore the Codex browser tools, inspect the Amazon app list and open any existing Moveventory draft, and use the current verified-build packets. Fill supported factual draft fields and matching reviewed assets. Leave unresolved declarations blank and record the exact missing information. The release remains blocked; final publication is a separate action.

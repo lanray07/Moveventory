@@ -1,0 +1,139 @@
+{
+  "locale": "nl-NL",
+  "status": "PREPARED_NOT_ENTERED_IN_CONSOLE",
+  "human_reviewed": false,
+  "submission_approved": false,
+  "store_locale_available": null,
+  "listing_fields": {
+    "display_title": "Moveventory - De bewegende box inventaris",
+    "short_description": "Vind geregistreerde onderdelen, volg uw bewegende dozen en druk privé QR en etiketten.",
+    "long_description": "Pack met een plan. Moveventory behoudt een lokaal register van uw bewegende koffers en eigendommen, zonder een verplichte rekening.\n\nZoek items namen, beschrijvingen, categorieën, tags, kamers en dooscodes. vind de geregistreerde doos en zijn laatste bewaard locatie. vergelijkbare eigenschappen in verschillende doos blijven gescheiden in zoekresultaten.\n\nPrint leesbare etiketten met dooscodes, namen, bestemmingsruimten en handelsvlaggen. PDF Battes of individuele PNG Inhoud is door standaard uitgesloten. QR codes bevatten willekeurige identificatoren, en een ander apparaat heeft een herstelde database nodig om ze op te lossen.\n\nOrganiseer kamers, verhuistaken, ritten, opslag en uitgaven. Registreer het laden en afleveren van elke doos, plus betalingen en terugbetalingen bij verhuisoffertes.\n\nExporteer bewegende rapporten en inventarissen.Kies welke persoonlijke details te bevatten.Exporteerde rapporten zijn niet versleuteld.Fotografieën en documenten zijn versleuteld op het apparaat en worden opgenomen in wachtwoordbeschermde backups.\n\nMoveventory records wat je invoert. het fysiek niet locate boxes of biedt live voertuig tracking. Voice search en gesproken readout hangt af van compatibele apparaten en talen. Printing hangt af van compatibele Android-diensten en uw printer.",
+    "product_feature_bullets": [
+      "Vind je spullen in de juiste doos",
+      "Bekijk wat erin zit",
+      "Print QR-etiketten voor je dozen",
+      "Houd verhuistaken bij elkaar",
+      "Houd je verhuiskosten bij"
+    ],
+    "keywords": "Beweegbox inventaris, Verpakking Tracker, Kijk naar box content, De bewegende checklist, Printbaar QR Boek etiketten"
+  },
+  "icons": [
+    {
+      "path": "deliverables/store-assets/icons/Moveventory-Amazon-114.png",
+      "sha256": "c9223c1229298c2d295421228e91413b3176078f9fb77369e57fdf3a3f2b3c3f",
+      "size": [
+        114,
+        114
+      ]
+    },
+    {
+      "path": "deliverables/store-assets/icons/Moveventory-Amazon-512.png",
+      "sha256": "b93e0cba30a2d1f347126d956b2d9fd0a932e844fe6a5e74dd11f1d849752bd8",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ],
+  "screenshots": [
+    {
+      "order": 1,
+      "scene": "dashboard",
+      "headline": "Bereid je verhuizing voor",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/nl-NL-dashboard.png",
+      "premium_sha256": "355f721dd3041cb7b11bec3242e180e4583f00816963bb043805c14510c465ce",
+      "native_alternative": "deliverables/validation/fire/screenshots/nl-NL-worldwide-dashboard.png",
+      "native_sha256": "81092effac9134a02cde289fd9cf5790b58668dec4faf67de2e72c7803307495"
+    },
+    {
+      "order": 2,
+      "scene": "finder",
+      "headline": "Vind je spullen in de juiste doos",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/nl-NL-finder.png",
+      "premium_sha256": "80f361fd277c7c4aa2431e64c8d936aad026ee51a69d481d4a8c0d9e8f3834c1",
+      "native_alternative": "deliverables/validation/fire/screenshots/nl-NL-worldwide-finder.png",
+      "native_sha256": "3c3ee591fcec24324ce298379e085a4845349f069624deb67d1256d6e738548c"
+    },
+    {
+      "order": 3,
+      "scene": "label-preview",
+      "headline": "Print QR-etiketten voor je dozen",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/nl-NL-label-preview.png",
+      "premium_sha256": "3f261f032ff07c40f642e0bf7ead516befbd468f299899b53be8aae33fed558d",
+      "native_alternative": "deliverables/validation/fire/screenshots/nl-NL-worldwide-label-preview.png",
+      "native_sha256": "b70a0f99bebfd141d0accd06cbcc83633a3db9c2d800d033637d2bd64ffc7272"
+    },
+    {
+      "order": 4,
+      "scene": "contents",
+      "headline": "Bekijk wat erin zit",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/nl-NL-contents.png",
+      "premium_sha256": "da548628dc3fad97b5a211b1d57de63b318f23f07de15a7d2863f90d2040f107",
+      "native_alternative": "deliverables/validation/fire/screenshots/nl-NL-worldwide-contents.png",
+      "native_sha256": "f8bcc7d36618dd64224178f7c23fbef72e8bc82741cbaccb766d4b48d954dfc3"
+    },
+    {
+      "order": 5,
+      "scene": "rooms",
+      "headline": "Pak kamer voor kamer in",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/nl-NL-rooms.png",
+      "premium_sha256": "0370e456b07c166b1c491714923ea824cbfa1731ec8bdd0811ada49fc4dc678b",
+      "native_alternative": "deliverables/validation/fire/screenshots/nl-NL-worldwide-rooms.png",
+      "native_sha256": "44e951cbabf8ff30987e38d0925634b4be2128f9776ef6e35331b5de44ca5e67"
+    },
+    {
+      "order": 6,
+      "scene": "tasks",
+      "headline": "Houd verhuistaken bij elkaar",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/nl-NL-tasks.png",
+      "premium_sha256": "9b7349112221b42ffad6c7b94418a00520d0f3f95253938f316f083f50e32c1e",
+      "native_alternative": "deliverables/validation/fire/screenshots/nl-NL-worldwide-tasks.png",
+      "native_sha256": "316dd7e4b693a55856c4bced5e2fc2f729b581e7b77e48162d1c968e0378dbcd"
+    },
+    {
+      "order": 7,
+      "scene": "trips",
+      "headline": "Controleer dozen bij aankomst",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/nl-NL-trips.png",
+      "premium_sha256": "c122ff123fccf3bd80c940393d5940d84250c2a0f889f0ed3878ebad26f4f30d",
+      "native_alternative": "deliverables/validation/fire/screenshots/nl-NL-worldwide-trips.png",
+      "native_sha256": "efc341280f52e27180f2b5c8a3670afe77d14ee07e872067ab4096d8657dddf9"
+    },
+    {
+      "order": 8,
+      "scene": "budget",
+      "headline": "Houd je verhuiskosten bij",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/nl-NL-budget.png",
+      "premium_sha256": "96c7e9221dc4e8edb5bc370c188ce063a1c455fdf5ab1b3ce9987bc2ebe0784f",
+      "native_alternative": "deliverables/validation/fire/screenshots/nl-NL-worldwide-budget.png",
+      "native_sha256": "5cc6d8bce40ad0f997af2d41e52e83e730318d7ca120991c7214a11bc1d96998"
+    },
+    {
+      "order": 9,
+      "scene": "quotes",
+      "headline": "Vergelijk opgeslagen verhuisoffertes",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/nl-NL-quotes.png",
+      "premium_sha256": "04be96d086a360228c41390593b1a3f963e1805eedab24694ce9217bbe1c7770",
+      "native_alternative": "deliverables/validation/fire/screenshots/nl-NL-worldwide-quotes.png",
+      "native_sha256": "36a131c880546f1cbf2c198ae7ea1ad5c2fc431257ccc4188e12681710bb568e"
+    }
+  ],
+  "source_apk_sha256": "0bd12b01a953e0610859fd0db45a180ee9b3835abd41fbf05e8291141751d52f",
+  "source_test_apk_sha256": "d75f30548e95adb0a6836fad48ccd0b06d9459f68b563feecd0436678a72cb6f",
+  "limits_source": "https://developer.amazon.com/docs/app-submission/add-store-listing-information",
+  "recommended_category": "Productivity; confirm the actual console category",
+  "github_urls": {
+    "website": "https://github.com/lanray07/Moveventory",
+    "support_website": "https://github.com/lanray07/Moveventory/issues",
+    "privacy_policy_url": "https://github.com/lanray07/Moveventory/blob/codex/smart-finder-qr-labels/PRIVACY.md"
+  },
+  "unresolved_fields": {
+    "support_email": null,
+    "pricing_and_sku": null,
+    "distribution_countries": null,
+    "content_rating_questionnaire": null,
+    "user_data_privacy_questionnaire": null,
+    "owner_signed_release": null
+  },
+  "asset_note": "Premium compositions are the preferred candidates for review. Use native alternatives when the actual field requires app-only images. Console acceptance and native-language review remain unverified."
+}

@@ -1,0 +1,7 @@
+{
+  "version": "0.5.0",
+  "symptom": "Two new review-dialog journeys timed out in the screenshot helper after proposal assertions passed",
+  "cause": "The helper required the underlying Activity decor to have focus while a separate Compose Dialog owned the active window",
+  "correction": "Dialog captures wait for an active accessibility root belonging to the app; ordinary locale captures retain Activity focus checks",
+  "unchanged_acceptance": "Actual typed entry, editable parsed fields, cancellation and explicit Save assertions are retained; final targeted and full results recorded separately"
+}

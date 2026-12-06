@@ -1,0 +1,31 @@
+{
+  "listing_candidates": 22,
+  "live_forms_filled": false,
+  "submitted": false,
+  "source_apk_sha256": "0bd12b01a953e0610859fd0db45a180ee9b3835abd41fbf05e8291141751d52f",
+  "locales": [
+    "en-GB",
+    "en-US",
+    "en-AU",
+    "es-ES",
+    "es-419",
+    "fr-FR",
+    "fr-CA",
+    "de-DE",
+    "it-IT",
+    "pt-BR",
+    "pt-PT",
+    "nl-NL",
+    "pl-PL",
+    "sv-SE",
+    "ja-JP",
+    "hi-IN",
+    "ar",
+    "tr-TR",
+    "id-ID",
+    "ko-KR",
+    "zh-Hans",
+    "zh-Hant"
+  ],
+  "account_locale_mapping": "UNVERIFIED"
+}

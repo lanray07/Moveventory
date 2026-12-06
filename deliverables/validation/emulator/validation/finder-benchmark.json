@@ -1,1 +1,1 @@
-{"boxes":1000,"belongings":10000,"rebuild_ms":17283,"query_ms":[3.017967,2.268398,1.676421,2.320072,1.923696,2.438994,2.048699,1.977022,2.038507,1.982028],"device":"Android SDK built for x86_64","api":36,"correctness":"PASS","universal_performance_claim":false}
+{"boxes":1000,"belongings":10000,"rebuild_ms":27732,"query_ms":[6.7529,2.6526,2.3538,3.4668,3.1958,2.6736,2.4421,2.5674,2.0291,2.2334],"device":"Android SDK built for x86_64","api":36,"correctness":"PASS","universal_performance_claim":false}

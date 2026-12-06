@@ -1,0 +1,35 @@
+
+com.moveventory.app.VoiceCommandInstrumentedTest:.
+com.moveventory.app.UiJourneyTest:
+Error in parsedAddCommandStaysEditableAndRequiresSave(com.moveventory.app.UiJourneyTest):
+androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 10000 ms
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:504)
+	at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:339)
+	at com.moveventory.app.UiJourneyTest.capture(UiJourneyTest.kt:64)
+	at com.moveventory.app.UiJourneyTest.parsedAddCommandStaysEditableAndRequiresSave(UiJourneyTest.kt:310)
+
+Error in parsedStatusCommandSelectsOnlyTheNamedBoxAndWaitsForConfirmation(com.moveventory.app.UiJourneyTest):
+androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 10000 ms
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:504)
+	at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:339)
+	at com.moveventory.app.UiJourneyTest.capture(UiJourneyTest.kt:64)
+	at com.moveventory.app.UiJourneyTest.parsedStatusCommandSelectsOnlyTheNamedBoxAndWaitsForConfirmation(UiJourneyTest.kt:322)
+
+
+Time: 36.987
+There were 2 failures:
+1) parsedAddCommandStaysEditableAndRequiresSave(com.moveventory.app.UiJourneyTest)
+androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 10000 ms
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:504)
+	at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:339)
+	at com.moveventory.app.UiJourneyTest.capture(UiJourneyTest.kt:64)
+	at com.moveventory.app.UiJourneyTest.parsedAddCommandStaysEditableAndRequiresSave(UiJourneyTest.kt:310)
+2) parsedStatusCommandSelectsOnlyTheNamedBoxAndWaitsForConfirmation(com.moveventory.app.UiJourneyTest)
+androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 10000 ms
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:504)
+	at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:339)
+	at com.moveventory.app.UiJourneyTest.capture(UiJourneyTest.kt:64)
+	at com.moveventory.app.UiJourneyTest.parsedStatusCommandSelectsOnlyTheNamedBoxAndWaitsForConfirmation(UiJourneyTest.kt:322)
+
+FAILURES!!!
+Tests run: 3,  Failures: 2

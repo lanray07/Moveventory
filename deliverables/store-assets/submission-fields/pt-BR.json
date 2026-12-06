@@ -1,0 +1,139 @@
+{
+  "locale": "pt-BR",
+  "status": "PREPARED_NOT_ENTERED_IN_CONSOLE",
+  "human_reviewed": false,
+  "submission_approved": false,
+  "store_locale_available": null,
+  "listing_fields": {
+    "display_title": "Moveventory - Inventário de Caixa Movida",
+    "short_description": "Encontre objetos registados, rastreie as suas caixas em movimento e imprime privados QR e os etiquetas.",
+    "long_description": "Pacote com um plano. Moveventory mantém um registro local de suas caixas de movimento e pertences, sem uma conta obrigatória.\n\nBusque nomes de itens, descrições, categorias, tags, salas e códigos de caixa. Encontre a caixa registrada e sua última localização salvo. Propriedades semelhantes em diferentes caixas permanecem separadas nos resultados da pesquisa.\n\nImprimir rótulos leíveis com códigos de caixa, nomes, salas de destino e bandeiras de manutenção. PDF batalhas ou individual PNG O conteúdo é excluído por padrão. QR Os códigos contêm identificadores aleatórios, e outro dispositivo precisa de uma base de dados restaurada para resolvê-los.\n\nOrganize cômodos, tarefas, viagens, armazenamento e despesas. Registre o carregamento e a entrega de cada caixa, além dos pagamentos e reembolsos dos orçamentos de mudança.\n\nExportar relatórios movimentos e inventários. Escolha quais detalhes privados para incluir. Relatórios exportados não são criptografados. Fotos e documentos são criptografados no dispositivo e incluídos em backups protegidos com senha.\n\nMoveventory registro o que você entra. não localizará fisicamente caixas ou fornecerá rastreamento ao vivo do veículo. busca de voz e readout falado dependem dos serviços e línguas de dispositivos compatíveis. impressão depende dos serviços Android compatíveis e da sua impressora.",
+    "product_feature_bullets": [
+      "Encontre seus objetos nas caixas",
+      "Veja o que está dentro",
+      "Imprima etiquetas QR para suas caixas",
+      "Reúna as tarefas da mudança",
+      "Acompanhe os gastos da mudança"
+    ],
+    "keywords": "Inventário de Caixa Movida, Embalagem Tracker, Encontre conteúdo de caixa, Lista de checklist movimentos, Impressão QR Caixa de etiquetas"
+  },
+  "icons": [
+    {
+      "path": "deliverables/store-assets/icons/Moveventory-Amazon-114.png",
+      "sha256": "c9223c1229298c2d295421228e91413b3176078f9fb77369e57fdf3a3f2b3c3f",
+      "size": [
+        114,
+        114
+      ]
+    },
+    {
+      "path": "deliverables/store-assets/icons/Moveventory-Amazon-512.png",
+      "sha256": "b93e0cba30a2d1f347126d956b2d9fd0a932e844fe6a5e74dd11f1d849752bd8",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ],
+  "screenshots": [
+    {
+      "order": 1,
+      "scene": "dashboard",
+      "headline": "Prepare a sua mudança",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/pt-BR-dashboard.png",
+      "premium_sha256": "68a03eb7988540279d65b0c504251e9d55ddaa942ee09e729dd5d2d354d8e0c3",
+      "native_alternative": "deliverables/validation/fire/screenshots/pt-BR-worldwide-dashboard.png",
+      "native_sha256": "0eb1ac81a5caa982562ff92ae9481701774cc9b035f7b15cd6bf54359177a631"
+    },
+    {
+      "order": 2,
+      "scene": "finder",
+      "headline": "Encontre seus objetos nas caixas",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/pt-BR-finder.png",
+      "premium_sha256": "5b0fb2351d2194ffd4646b0785906afa6dd536971f61db5e54e4033de8644b22",
+      "native_alternative": "deliverables/validation/fire/screenshots/pt-BR-worldwide-finder.png",
+      "native_sha256": "b52446cd481f7d8761cad20d406ef47bbd2b8151a65ee9f8a130f89268d9a2d2"
+    },
+    {
+      "order": 3,
+      "scene": "label-preview",
+      "headline": "Imprima etiquetas QR para suas caixas",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/pt-BR-label-preview.png",
+      "premium_sha256": "94b321a46233f30ab4a83e5cad036ca3e1d36776dd596e80cc37269c3591e818",
+      "native_alternative": "deliverables/validation/fire/screenshots/pt-BR-worldwide-label-preview.png",
+      "native_sha256": "4fe2f8090a358089e5d19e89db178d923f94928190e95a5bb1b31450abb484d5"
+    },
+    {
+      "order": 4,
+      "scene": "contents",
+      "headline": "Veja o que está dentro",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/pt-BR-contents.png",
+      "premium_sha256": "9b65a36a5eff41d9783d4d6bf8086f7fe694668e5470d979bf826836479e2a30",
+      "native_alternative": "deliverables/validation/fire/screenshots/pt-BR-worldwide-contents.png",
+      "native_sha256": "a1c6cacd3dcafdbe17b2b834ce3f3f9546868e8cdccc8a9206acdff6f30e1370"
+    },
+    {
+      "order": 5,
+      "scene": "rooms",
+      "headline": "Organize um cômodo por vez",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/pt-BR-rooms.png",
+      "premium_sha256": "8e742955b516c08db42ffb80b23478b1339372fdf5a4b037148b82a402a7387d",
+      "native_alternative": "deliverables/validation/fire/screenshots/pt-BR-worldwide-rooms.png",
+      "native_sha256": "d8039b11d588493afff467c2998640c84d1b3e4c4a607003291f319da4c23ceb"
+    },
+    {
+      "order": 6,
+      "scene": "tasks",
+      "headline": "Reúna as tarefas da mudança",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/pt-BR-tasks.png",
+      "premium_sha256": "24197faab76a38ce92917112e8e52070ae658c0a9c5e3cb6ecc7cfa2438b2bae",
+      "native_alternative": "deliverables/validation/fire/screenshots/pt-BR-worldwide-tasks.png",
+      "native_sha256": "7cbb27dd4c73038eecd2104c46ff0ac2e63e978de5554a2f1cae62e2ff3b95c5"
+    },
+    {
+      "order": 7,
+      "scene": "trips",
+      "headline": "Confira as caixas na chegada",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/pt-BR-trips.png",
+      "premium_sha256": "c952e2f37b773e6847e32079f35a6dce2482309265bd41fe820ce1eb81fab9f8",
+      "native_alternative": "deliverables/validation/fire/screenshots/pt-BR-worldwide-trips.png",
+      "native_sha256": "a00ad2a7fa56fddc672d5a5b5e2dd55dbbf7b763872cbec076616a921f6a4af1"
+    },
+    {
+      "order": 8,
+      "scene": "budget",
+      "headline": "Acompanhe os gastos da mudança",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/pt-BR-budget.png",
+      "premium_sha256": "add1af779d9d3e94b015750a053de6cfae6fc98de56974d5ea17c9e88e92eff8",
+      "native_alternative": "deliverables/validation/fire/screenshots/pt-BR-worldwide-budget.png",
+      "native_sha256": "1d29741d8b231e05ac203f59dcb15420a1313f20704f5d78e4916e2c1a8ba248"
+    },
+    {
+      "order": 9,
+      "scene": "quotes",
+      "headline": "Compare os orçamentos salvos",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/pt-BR-quotes.png",
+      "premium_sha256": "c30a37cba2f34061b1cadbb62eb617f53d5010b09d7b816a17a1373fd8766b47",
+      "native_alternative": "deliverables/validation/fire/screenshots/pt-BR-worldwide-quotes.png",
+      "native_sha256": "48c77ab38c6a2022493303e3a16284957afb3cf6334d8223cf97dfa9ef05764f"
+    }
+  ],
+  "source_apk_sha256": "0bd12b01a953e0610859fd0db45a180ee9b3835abd41fbf05e8291141751d52f",
+  "source_test_apk_sha256": "d75f30548e95adb0a6836fad48ccd0b06d9459f68b563feecd0436678a72cb6f",
+  "limits_source": "https://developer.amazon.com/docs/app-submission/add-store-listing-information",
+  "recommended_category": "Productivity; confirm the actual console category",
+  "github_urls": {
+    "website": "https://github.com/lanray07/Moveventory",
+    "support_website": "https://github.com/lanray07/Moveventory/issues",
+    "privacy_policy_url": "https://github.com/lanray07/Moveventory/blob/codex/smart-finder-qr-labels/PRIVACY.md"
+  },
+  "unresolved_fields": {
+    "support_email": null,
+    "pricing_and_sku": null,
+    "distribution_countries": null,
+    "content_rating_questionnaire": null,
+    "user_data_privacy_questionnaire": null,
+    "owner_signed_release": null
+  },
+  "asset_note": "Premium compositions are the preferred candidates for review. Use native alternatives when the actual field requires app-only images. Console acceptance and native-language review remain unverified."
+}

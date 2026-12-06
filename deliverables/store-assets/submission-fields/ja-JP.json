@@ -1,0 +1,139 @@
+{
+  "locale": "ja-JP",
+  "status": "PREPARED_NOT_ENTERED_IN_CONSOLE",
+  "human_reviewed": false,
+  "submission_approved": false,
+  "store_locale_available": null,
+  "listing_fields": {
+    "display_title": "Moveventory モバイルボックスインベントリー",
+    "short_description": "記録された物件を見つけ、移動ボックスを追跡し、プライベートを印刷する QR ラベル",
+    "long_description": "プランでパッケージ。 Moveventory あなたの移動ボックスや所有物の地元の記録を保持し、義務的なアカウントなしで。\n\nアイテム名、説明、カテゴリ、タグ、ルーム、ボックスコードを検索します 記録されたボックスとその最後の保存された場所を見つける。\n\n読みやすいラベルを印刷し、ボックスコード、名前、目的地の部屋、および操作の旗。 PDF バッチまたは個別 PNG タグ:コンテンツはデフォルトで排除されます。 QR コードには偶然の識別子が含まれ、別のデバイスはそれらを解決するために復元されたデータベースが必要です。\n\n部屋、引越しのタスク、運搬、保管、支出をまとめて管理。箱ごとの積み込みと配達の確認、引越し見積もりに対する支払いと返金を記録できます。\n\n輸出移動レポートと記録を選択します. どのプライベートデータを含むかを選択します. 輸出されたレポートは暗号化されません. 写真と文書はデバイスに暗号化され、パスワード保護のバックアップに含まれています。\n\nMoveventory あなたが入っているものを記録します. それは物理的にボックスを検索したり、ライブトラッキングを提供したりしません. 音声検索とスピーチの再生は、互換性のあるデバイスサービスや言語に依存します. 印刷は、互換性のあるAndroidサービスやプリンターに依存します。",
+    "product_feature_bullets": [
+      "中身から箱を探す",
+      "箱の中身を確認する",
+      "箱に貼るQRラベルを印刷",
+      "引越しのタスクをまとめる",
+      "引越し費用を記録する"
+    ],
+    "keywords": "モバイルボックスインベンチャー, パッケージトラッカー, ボックスコンテンツを検索, 移動チェックリスト, 印刷 QR ボックスラベル"
+  },
+  "icons": [
+    {
+      "path": "deliverables/store-assets/icons/Moveventory-Amazon-114.png",
+      "sha256": "c9223c1229298c2d295421228e91413b3176078f9fb77369e57fdf3a3f2b3c3f",
+      "size": [
+        114,
+        114
+      ]
+    },
+    {
+      "path": "deliverables/store-assets/icons/Moveventory-Amazon-512.png",
+      "sha256": "b93e0cba30a2d1f347126d956b2d9fd0a932e844fe6a5e74dd11f1d849752bd8",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ],
+  "screenshots": [
+    {
+      "order": 1,
+      "scene": "dashboard",
+      "headline": "引越し当日に備える",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/ja-JP-dashboard.png",
+      "premium_sha256": "c6b59eb61c4f20c162f6920ea22ef91bf3e5d91401dc882afadb9c5e4de76291",
+      "native_alternative": "deliverables/validation/fire/screenshots/ja-JP-worldwide-dashboard.png",
+      "native_sha256": "6469b7edbd38312036ea2140a82044b09f061736719446e1fd3d9724327c7c08"
+    },
+    {
+      "order": 2,
+      "scene": "finder",
+      "headline": "中身から箱を探す",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/ja-JP-finder.png",
+      "premium_sha256": "15750bb7119c7610fd2bac188c2614a2ac25c4c82335e57e0c92cfaa19a70440",
+      "native_alternative": "deliverables/validation/fire/screenshots/ja-JP-worldwide-finder.png",
+      "native_sha256": "8081de63f828c21c80dbd56af17233eacc296df1e55e33c55a0eee2abb15b995"
+    },
+    {
+      "order": 3,
+      "scene": "label-preview",
+      "headline": "箱に貼るQRラベルを印刷",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/ja-JP-label-preview.png",
+      "premium_sha256": "38871eb947d574d293cd8be08a8f193868755b5affa06965b10a57eee884ac21",
+      "native_alternative": "deliverables/validation/fire/screenshots/ja-JP-worldwide-label-preview.png",
+      "native_sha256": "ec51ce6bd55493111eae528f599972c9273d7328403f82453cb85717b42edb11"
+    },
+    {
+      "order": 4,
+      "scene": "contents",
+      "headline": "箱の中身を確認する",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/ja-JP-contents.png",
+      "premium_sha256": "06c84e18cfec1ee2b139ce7139fe25006eb7f3870e0b20a2789e9bc36c82c509",
+      "native_alternative": "deliverables/validation/fire/screenshots/ja-JP-worldwide-contents.png",
+      "native_sha256": "45cbc041c42c9cf279865289f26cf6414d3d2d2a76164f00135de58ccad4ebf1"
+    },
+    {
+      "order": 5,
+      "scene": "rooms",
+      "headline": "部屋ごとに荷造りする",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/ja-JP-rooms.png",
+      "premium_sha256": "9e831742145fad440620a4812b32e98a4f6e69531899f0f3f1438ab4f49e1b36",
+      "native_alternative": "deliverables/validation/fire/screenshots/ja-JP-worldwide-rooms.png",
+      "native_sha256": "f27de9b119ca7565854209e9e14ea0c546fdf1d9554c7e483888319667efbd31"
+    },
+    {
+      "order": 6,
+      "scene": "tasks",
+      "headline": "引越しのタスクをまとめる",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/ja-JP-tasks.png",
+      "premium_sha256": "5bad1516660300a5ebca0e0d0297267749f3be5e81a379b80d5b02a1cb52a0d1",
+      "native_alternative": "deliverables/validation/fire/screenshots/ja-JP-worldwide-tasks.png",
+      "native_sha256": "bb6f4c1a57aaeaead0e6e0dc8b1ec8622a15c90435fdde601b2aaeb966db84e1"
+    },
+    {
+      "order": 7,
+      "scene": "trips",
+      "headline": "到着した箱を確認する",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/ja-JP-trips.png",
+      "premium_sha256": "973b0df85b52e8286a56ae4f8b09ea55178d806edfb9f69c893f8a648480f604",
+      "native_alternative": "deliverables/validation/fire/screenshots/ja-JP-worldwide-trips.png",
+      "native_sha256": "821cd8d6388922a7863c5e8a5bf8bf1bacb721b85ab54caaba5f25ef12cd2e21"
+    },
+    {
+      "order": 8,
+      "scene": "budget",
+      "headline": "引越し費用を記録する",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/ja-JP-budget.png",
+      "premium_sha256": "b46305719da04e0c3232a41a89b4b8a47b82d0bed04ca22d629dee0c1cb09ad2",
+      "native_alternative": "deliverables/validation/fire/screenshots/ja-JP-worldwide-budget.png",
+      "native_sha256": "b0262a9b4f55b50c71c6c9f73a0ee6ec8f3a02efd9d679be0e8663c622f0e25e"
+    },
+    {
+      "order": 9,
+      "scene": "quotes",
+      "headline": "保存した引越し見積もりを比較する",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/ja-JP-quotes.png",
+      "premium_sha256": "1dcf40976d4cc5001271ec57af8d0471e0521178cc11b60fbe9e373c068aea5b",
+      "native_alternative": "deliverables/validation/fire/screenshots/ja-JP-worldwide-quotes.png",
+      "native_sha256": "bf1e262a791f863dbeb28365a65cda8645deda3267a408e4d865bd6c4225fb2b"
+    }
+  ],
+  "source_apk_sha256": "0bd12b01a953e0610859fd0db45a180ee9b3835abd41fbf05e8291141751d52f",
+  "source_test_apk_sha256": "d75f30548e95adb0a6836fad48ccd0b06d9459f68b563feecd0436678a72cb6f",
+  "limits_source": "https://developer.amazon.com/docs/app-submission/add-store-listing-information",
+  "recommended_category": "Productivity; confirm the actual console category",
+  "github_urls": {
+    "website": "https://github.com/lanray07/Moveventory",
+    "support_website": "https://github.com/lanray07/Moveventory/issues",
+    "privacy_policy_url": "https://github.com/lanray07/Moveventory/blob/codex/smart-finder-qr-labels/PRIVACY.md"
+  },
+  "unresolved_fields": {
+    "support_email": null,
+    "pricing_and_sku": null,
+    "distribution_countries": null,
+    "content_rating_questionnaire": null,
+    "user_data_privacy_questionnaire": null,
+    "owner_signed_release": null
+  },
+  "asset_note": "Premium compositions are the preferred candidates for review. Use native alternatives when the actual field requires app-only images. Console acceptance and native-language review remain unverified."
+}

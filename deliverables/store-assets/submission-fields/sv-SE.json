@@ -1,0 +1,139 @@
+{
+  "locale": "sv-SE",
+  "status": "PREPARED_NOT_ENTERED_IN_CONSOLE",
+  "human_reviewed": false,
+  "submission_approved": false,
+  "store_locale_available": null,
+  "listing_fields": {
+    "display_title": "Moveventory - Flytande box inventering",
+    "short_description": "Hitta inspelade föremål, spåra dina rörliga lådor och skriva ut privat QR och etiketter.",
+    "long_description": "Packa med en plan. Moveventory behåller en lokal registrering av dina rörliga lådor och egendomar, utan ett obligatoriskt konto.\n\nSök objektnamn, beskrivningar, kategorier, taggar, rum och boxkoder. Hitta den registrerade rutan och dess sista sparade plats. Liknande poster i olika rutor stannar separata i sökresultat.\n\nSkriv ut läsbara etiketter med boxkoder, namn, destinationsrum och handlingsflaggor. PDF Batterier eller enskilda PNG Innehåll är uteslutna enligt standard. QR koder innehåller slumpmässiga identifierare, och en annan enhet behöver en återställd databas för att lösa dem.\n\nSamla rum, flyttuppgifter, transporter, magasinering och utgifter. Registrera lastning och leverans för varje låda samt betalningar och återbetalningar kopplade till flyttofferter.\n\nExport flytande rapporter och inventeringar. Välj vilka privata uppgifter att inkludera. Exportade rapporter är inte krypterade. Foton och dokument krypteras på enheten och ingår i lösenordsskyddade säkerhetskopior.\n\nMoveventory registrera vad du skriver in. Det lokaliserar inte fysiskt lådor eller tillhandahåller levande fordon spårning. Röst sökning och talade återhämtning beror på kompatibla enhetstjänster och språk. Utskrift beror på kompatibla Android-tjänster och din skrivare.",
+    "product_feature_bullets": [
+      "Hitta dina saker i rätt låda",
+      "Se vad som finns i lådan",
+      "Skriv ut QR-etiketter till dina lådor",
+      "Samla flyttens alla uppgifter",
+      "Håll koll på flyttkostnaderna"
+    ],
+    "keywords": "Flytande box inventering, Förpackning Tracker, Hitta boxinnehåll, Flytta checklistor, tryckta QR Box etiketter"
+  },
+  "icons": [
+    {
+      "path": "deliverables/store-assets/icons/Moveventory-Amazon-114.png",
+      "sha256": "c9223c1229298c2d295421228e91413b3176078f9fb77369e57fdf3a3f2b3c3f",
+      "size": [
+        114,
+        114
+      ]
+    },
+    {
+      "path": "deliverables/store-assets/icons/Moveventory-Amazon-512.png",
+      "sha256": "b93e0cba30a2d1f347126d956b2d9fd0a932e844fe6a5e74dd11f1d849752bd8",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ],
+  "screenshots": [
+    {
+      "order": 1,
+      "scene": "dashboard",
+      "headline": "Förbered flyttdagen",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/sv-SE-dashboard.png",
+      "premium_sha256": "32ec789384f64e4078deb27a543bed9ab7cf403279446d93905a0a4fc170a2aa",
+      "native_alternative": "deliverables/validation/fire/screenshots/sv-SE-worldwide-dashboard.png",
+      "native_sha256": "c16e56768ac5563cfaa0b57e4f62cb5597614964f517320ef3fbd1d706a42cfc"
+    },
+    {
+      "order": 2,
+      "scene": "finder",
+      "headline": "Hitta dina saker i rätt låda",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/sv-SE-finder.png",
+      "premium_sha256": "e7d85e5971db348bc51be441cab9de2e61a9c0e04826723728444e6ae226568f",
+      "native_alternative": "deliverables/validation/fire/screenshots/sv-SE-worldwide-finder.png",
+      "native_sha256": "f9146315b118019d2cf29fb0f7487c114ddfad734852e4c1bfeee1f360d200ff"
+    },
+    {
+      "order": 3,
+      "scene": "label-preview",
+      "headline": "Skriv ut QR-etiketter till dina lådor",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/sv-SE-label-preview.png",
+      "premium_sha256": "f01626af2cbe12b3b6177935a1ddc8b30368c97db2faa0dbda34bf12fcc943cd",
+      "native_alternative": "deliverables/validation/fire/screenshots/sv-SE-worldwide-label-preview.png",
+      "native_sha256": "fc86c7b0c233093cd430e658c4ec664c4e71eb00c726ef7a2a2b791981e8ecd6"
+    },
+    {
+      "order": 4,
+      "scene": "contents",
+      "headline": "Se vad som finns i lådan",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/sv-SE-contents.png",
+      "premium_sha256": "045206113cb1d62a1eb64443f1418ce01abd8942f5aafcec00e0c6c0b456954c",
+      "native_alternative": "deliverables/validation/fire/screenshots/sv-SE-worldwide-contents.png",
+      "native_sha256": "d6e253fbdbb8c220b326cf0cd6b0540cac9383c79dd5f46d2d92c0443a06f0c7"
+    },
+    {
+      "order": 5,
+      "scene": "rooms",
+      "headline": "Packa ett rum i taget",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/sv-SE-rooms.png",
+      "premium_sha256": "1d27562b27ee63039475a962aaf657aabf6d5784fe0a2b89f2c1c87103c4f1fe",
+      "native_alternative": "deliverables/validation/fire/screenshots/sv-SE-worldwide-rooms.png",
+      "native_sha256": "0b6cb9f5b69252f543817b484067dd49edbd83b60f9329022e58ae143b5a9a86"
+    },
+    {
+      "order": 6,
+      "scene": "tasks",
+      "headline": "Samla flyttens alla uppgifter",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/sv-SE-tasks.png",
+      "premium_sha256": "b0c4acce9059ecfe100ad51c8d8b3476ba985cbbc95314d1de9cfa83b8e0f089",
+      "native_alternative": "deliverables/validation/fire/screenshots/sv-SE-worldwide-tasks.png",
+      "native_sha256": "1c0c38b1f7a84a547edfb885096ac10271737daf7880a3b9082c37c9f9bfec3c"
+    },
+    {
+      "order": 7,
+      "scene": "trips",
+      "headline": "Kontrollera lådorna vid ankomst",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/sv-SE-trips.png",
+      "premium_sha256": "7d8ebf5f1e9e1ef22b5c5334ed2d208a2402bc8397b08b12427578e943ce21cf",
+      "native_alternative": "deliverables/validation/fire/screenshots/sv-SE-worldwide-trips.png",
+      "native_sha256": "9132795507ec40409ad52749a15f2d06020e947e283e236ea72c3d58e90b3df0"
+    },
+    {
+      "order": 8,
+      "scene": "budget",
+      "headline": "Håll koll på flyttkostnaderna",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/sv-SE-budget.png",
+      "premium_sha256": "885b07457a6899f8f3ed25d7d2399c8528ad832db565b9e9216a4d26676ad0a7",
+      "native_alternative": "deliverables/validation/fire/screenshots/sv-SE-worldwide-budget.png",
+      "native_sha256": "4122b11c9a92137209c3039d30c8f15efdbb74760f7d837054ff44457de80b5d"
+    },
+    {
+      "order": 9,
+      "scene": "quotes",
+      "headline": "Jämför sparade flyttofferter",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/sv-SE-quotes.png",
+      "premium_sha256": "aa2589df02f45a33b5a01a868c977d7ae84e67267d968ba504299d70a449abb2",
+      "native_alternative": "deliverables/validation/fire/screenshots/sv-SE-worldwide-quotes.png",
+      "native_sha256": "e266fda0c8a9cfc1da62ea36c7873e2f421f430687feed003a003dcab3763d51"
+    }
+  ],
+  "source_apk_sha256": "0bd12b01a953e0610859fd0db45a180ee9b3835abd41fbf05e8291141751d52f",
+  "source_test_apk_sha256": "d75f30548e95adb0a6836fad48ccd0b06d9459f68b563feecd0436678a72cb6f",
+  "limits_source": "https://developer.amazon.com/docs/app-submission/add-store-listing-information",
+  "recommended_category": "Productivity; confirm the actual console category",
+  "github_urls": {
+    "website": "https://github.com/lanray07/Moveventory",
+    "support_website": "https://github.com/lanray07/Moveventory/issues",
+    "privacy_policy_url": "https://github.com/lanray07/Moveventory/blob/codex/smart-finder-qr-labels/PRIVACY.md"
+  },
+  "unresolved_fields": {
+    "support_email": null,
+    "pricing_and_sku": null,
+    "distribution_countries": null,
+    "content_rating_questionnaire": null,
+    "user_data_privacy_questionnaire": null,
+    "owner_signed_release": null
+  },
+  "asset_note": "Premium compositions are the preferred candidates for review. Use native alternatives when the actual field requires app-only images. Console acceptance and native-language review remain unverified."
+}

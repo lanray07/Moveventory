@@ -1,0 +1,139 @@
+{
+  "locale": "pl-PL",
+  "status": "PREPARED_NOT_ENTERED_IN_CONSOLE",
+  "human_reviewed": false,
+  "submission_approved": false,
+  "store_locale_available": null,
+  "listing_fields": {
+    "display_title": "Moveventory - Przenośne pudełko Inventory",
+    "short_description": "Znajdź zarejestrowane elementy, śledź swoje ruchome pudełka i drukuj prywatne QR z etykietami .",
+    "long_description": "Pakiet z planem. Moveventory Utrzymuje lokalny rekord Twoich przepływowych pudełek i nieruchomości, bez obowiązkowego konta.\n\nNazwy elementów wyszukiwania, opisy, kategorie, etykiety, pokoje i kody pudełka. Znajdź zarejestrowane pudełko i jego ostatnie zapisane miejsce. Podobne elementy w różnych pudełkach pozostają oddzielone w wynikach wyszukiwania.\n\nDrukuj czytelne etykiety z kodami pudełka, nazwami, pokoiami docelowymi i flagi obsługi. PDF Baterie lub indywidualne PNG Zawartość jest wykluczona w oparciu o standard. QR kody zawierają identyfikatory przypadkowe, a inne urządzenie potrzebuje odzyskiwanej bazy danych, aby je rozwiązać.\n\nOrganizuj pokoje, zadania, kursy, przechowywanie i wydatki. Zapisuj załadunek i dostarczenie każdego pudła oraz płatności i zwroty związane z ofertami przeprowadzki.\n\nEksportowanie raportów i zapasów. Wybierz, które dane prywatne do uwzględnienia. Eksportowane raporty nie są szyfrowane. Zdjęcia i dokumenty są szyfrowane na urządzeniu i są zawarte w zabezpieczonych kopiach zapasowych.\n\nMoveventory rejestruje to, co wprowadzasz. nie fizycznie lokalizuje pudełek ani nie zapewnia śledzenia pojazdu na żywo. wyszukiwanie głosowe i mówione odtwarzanie zależy od kompatybilnych usług urządzeń i języków. drukowanie zależy od kompatybilnych usług Android i drukarki.",
+    "product_feature_bullets": [
+      "Znajdź rzeczy w swoich kartonach",
+      "Sprawdź, co jest w środku",
+      "Drukuj etykiety QR do swoich kartonów",
+      "Zbierz zadania w jednym miejscu",
+      "Kontroluj koszty przeprowadzki"
+    ],
+    "keywords": "Inwentaryzacja pudełka, Pakiet tracker, Znajdź zawartość pudełka, Przenoszenie listy kontrolnej, drukowane QR Pudełko etykiet"
+  },
+  "icons": [
+    {
+      "path": "deliverables/store-assets/icons/Moveventory-Amazon-114.png",
+      "sha256": "c9223c1229298c2d295421228e91413b3176078f9fb77369e57fdf3a3f2b3c3f",
+      "size": [
+        114,
+        114
+      ]
+    },
+    {
+      "path": "deliverables/store-assets/icons/Moveventory-Amazon-512.png",
+      "sha256": "b93e0cba30a2d1f347126d956b2d9fd0a932e844fe6a5e74dd11f1d849752bd8",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ],
+  "screenshots": [
+    {
+      "order": 1,
+      "scene": "dashboard",
+      "headline": "Przygotuj się do przeprowadzki",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/pl-PL-dashboard.png",
+      "premium_sha256": "4ca93749d3cfc67155081e2613af8c158fed028902c93abc9c062e5f45fdb6f3",
+      "native_alternative": "deliverables/validation/fire/screenshots/pl-PL-worldwide-dashboard.png",
+      "native_sha256": "6ae5176b3b75fc54872ce5ed7e5faecbc6c33d6447750157061351ac37afc773"
+    },
+    {
+      "order": 2,
+      "scene": "finder",
+      "headline": "Znajdź rzeczy w swoich kartonach",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/pl-PL-finder.png",
+      "premium_sha256": "78acf7d642a5f00431de32727d685ec69bafcc0518c1d3ac26cc450e52cb3020",
+      "native_alternative": "deliverables/validation/fire/screenshots/pl-PL-worldwide-finder.png",
+      "native_sha256": "973bb51e2d1fae2f0ebf39ba6d93f89b6eebfbd0361132eb50f050612a70fa38"
+    },
+    {
+      "order": 3,
+      "scene": "label-preview",
+      "headline": "Drukuj etykiety QR do swoich kartonów",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/pl-PL-label-preview.png",
+      "premium_sha256": "5f1c78f358d1bfe446b5f2e6cf5f974873174947eca9c254d110ed5e99726f21",
+      "native_alternative": "deliverables/validation/fire/screenshots/pl-PL-worldwide-label-preview.png",
+      "native_sha256": "26b935f8f2f24830262f95e42c8a11c848fb705c4291ca95f7a19e3b1f353620"
+    },
+    {
+      "order": 4,
+      "scene": "contents",
+      "headline": "Sprawdź, co jest w środku",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/pl-PL-contents.png",
+      "premium_sha256": "729c6c28b14f25850c1b0cb75bc16f5f1793dd0083360f0d347047d0124ff7e3",
+      "native_alternative": "deliverables/validation/fire/screenshots/pl-PL-worldwide-contents.png",
+      "native_sha256": "f29af121f61fd44daeb8fd495a688d3406a273d0deaa8bc2aecf3011a108623a"
+    },
+    {
+      "order": 5,
+      "scene": "rooms",
+      "headline": "Pakuj pokój po pokoju",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/pl-PL-rooms.png",
+      "premium_sha256": "2c395dea2baf5762a6f212bdccfffd4f93e1dd1683bf3e2e8d72045aa3e313de",
+      "native_alternative": "deliverables/validation/fire/screenshots/pl-PL-worldwide-rooms.png",
+      "native_sha256": "cdd7dc418d371bb51bf2965603524829cbd0c1c75d7cca36273ca9be45dbc496"
+    },
+    {
+      "order": 6,
+      "scene": "tasks",
+      "headline": "Zbierz zadania w jednym miejscu",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/pl-PL-tasks.png",
+      "premium_sha256": "2fcaaaa10f8a04ce812b0ea96b99dc0ccbd130a16b8319ae908074b27c07f5d9",
+      "native_alternative": "deliverables/validation/fire/screenshots/pl-PL-worldwide-tasks.png",
+      "native_sha256": "1d203b0ea1e69566d3c6e6ba27d0d8de4066d8cd1c83fa007d59c95dc28776ab"
+    },
+    {
+      "order": 7,
+      "scene": "trips",
+      "headline": "Sprawdzaj pudła przy odbiorze",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/pl-PL-trips.png",
+      "premium_sha256": "ef82fad03b33fc0e0487ee429ece4877ad37994fb3d49a1a5d2aae035665f835",
+      "native_alternative": "deliverables/validation/fire/screenshots/pl-PL-worldwide-trips.png",
+      "native_sha256": "89fff3b6b507a4b649a20cf89c85edcbc8b5000acc093f52aa32ac007f88f456"
+    },
+    {
+      "order": 8,
+      "scene": "budget",
+      "headline": "Kontroluj koszty przeprowadzki",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/pl-PL-budget.png",
+      "premium_sha256": "4e06288ade0c83df4a324132e9f2ff4edb3a9ff43a787790987f118b2b571158",
+      "native_alternative": "deliverables/validation/fire/screenshots/pl-PL-worldwide-budget.png",
+      "native_sha256": "61604c10c74d20e83697c975cddbed21d6269e19e2c4c848c4326e5ff1901827"
+    },
+    {
+      "order": 9,
+      "scene": "quotes",
+      "headline": "Porównuj zapisane oferty",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/pl-PL-quotes.png",
+      "premium_sha256": "bf43270338bc729712fc3edd6db3f0845fa2f309f4ffacafd5ee34133cb7c240",
+      "native_alternative": "deliverables/validation/fire/screenshots/pl-PL-worldwide-quotes.png",
+      "native_sha256": "bd54cda1ca6e42aaaf1383819fa04ec3b5fd66388740feec7bb5daed686e4ce6"
+    }
+  ],
+  "source_apk_sha256": "0bd12b01a953e0610859fd0db45a180ee9b3835abd41fbf05e8291141751d52f",
+  "source_test_apk_sha256": "d75f30548e95adb0a6836fad48ccd0b06d9459f68b563feecd0436678a72cb6f",
+  "limits_source": "https://developer.amazon.com/docs/app-submission/add-store-listing-information",
+  "recommended_category": "Productivity; confirm the actual console category",
+  "github_urls": {
+    "website": "https://github.com/lanray07/Moveventory",
+    "support_website": "https://github.com/lanray07/Moveventory/issues",
+    "privacy_policy_url": "https://github.com/lanray07/Moveventory/blob/codex/smart-finder-qr-labels/PRIVACY.md"
+  },
+  "unresolved_fields": {
+    "support_email": null,
+    "pricing_and_sku": null,
+    "distribution_countries": null,
+    "content_rating_questionnaire": null,
+    "user_data_privacy_questionnaire": null,
+    "owner_signed_release": null
+  },
+  "asset_note": "Premium compositions are the preferred candidates for review. Use native alternatives when the actual field requires app-only images. Console acceptance and native-language review remain unverified."
+}

@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='utf-8'?>
-<testsuite name="com.moveventory.app.PlanningPolicyTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-12-06T15:55:47.398Z" hostname="local-build-host" time="0.181">
+<testsuite name="com.moveventory.app.PlanningPolicyTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-12-06T17:07:47.817Z" hostname="local-build-host" time="0.153">
   <properties />
   <testcase name="storageProjectionUsesExplicitCalendarMonthsAndKeepsCurrenciesSeparate" classname="com.moveventory.app.PlanningPolicyTest" time="0.011" />
-  <testcase name="quietWindowsHandleOvernightDaytimeDisabledAndBoundaries" classname="com.moveventory.app.PlanningPolicyTest" time="0.002" />
+  <testcase name="quietWindowsHandleOvernightDaytimeDisabledAndBoundaries" classname="com.moveventory.app.PlanningPolicyTest" time="0.001" />
   <testcase name="localizedDateTimeAndSignedNumbersNormalizeWithoutChangingFreeText" classname="com.moveventory.app.PlanningPolicyTest" time="0.002" />
   <testcase name="indianGroupingAndLocalDigitsRemainNumeric" classname="com.moveventory.app.PlanningPolicyTest" time="0.001" />
-  <testcase name="planningValidationRejectsInconsistentDatesUnitsAndForeignIds" classname="com.moveventory.app.PlanningPolicyTest" time="0.147" />
-  <testcase name="expiryRemindersUseRecordedDatesAndOptInOnly" classname="com.moveventory.app.PlanningPolicyTest" time="0.002" />
+  <testcase name="planningValidationRejectsInconsistentDatesUnitsAndForeignIds" classname="com.moveventory.app.PlanningPolicyTest" time="0.123" />
+  <testcase name="expiryRemindersUseRecordedDatesAndOptInOnly" classname="com.moveventory.app.PlanningPolicyTest" time="0.001" />
   <testcase name="projectReminderDatesChangeWithMoveAndArchivedProjectsStaySilent" classname="com.moveventory.app.PlanningPolicyTest" time="0.012" />
   <system-out />
   <system-err />

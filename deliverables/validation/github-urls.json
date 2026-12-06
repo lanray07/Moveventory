@@ -1,0 +1,25 @@
+{
+  "checked_date": "2026-12-06",
+  "repository_public": true,
+  "issues_enabled": true,
+  "urls": [
+    {
+      "url": "https://github.com/lanray07/Moveventory",
+      "http_status": 200,
+      "authentication": "none",
+      "scope": "Public accessibility; store acceptance unverified"
+    },
+    {
+      "url": "https://github.com/lanray07/Moveventory/issues",
+      "http_status": 200,
+      "authentication": "none",
+      "scope": "Public accessibility; store acceptance unverified"
+    },
+    {
+      "url": "https://github.com/lanray07/Moveventory/blob/codex/smart-finder-qr-labels/PRIVACY.md",
+      "http_status": 200,
+      "authentication": "none",
+      "scope": "Public accessibility; store acceptance unverified"
+    }
+  ]
+}

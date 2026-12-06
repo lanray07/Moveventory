@@ -1,0 +1,139 @@
+{
+  "locale": "fr-FR",
+  "status": "PREPARED_NOT_ENTERED_IN_CONSOLE",
+  "human_reviewed": false,
+  "submission_approved": false,
+  "store_locale_available": null,
+  "listing_fields": {
+    "display_title": "Moveventory - Inventaire de boîte en mouvement",
+    "short_description": "Trouver les éléments enregistrés, suivre vos boîtes en mouvement et imprimer privé QR Les étiquettes.",
+    "long_description": "Pack avec un plan. Moveventory Gardez un registre local de vos boîtes et de vos biens en mouvement, sans compte obligatoire.\n\nRechercher les noms d'objets, les descriptions, les catégories, les tags, les pièces et les codes de boîte. Trouvez la boîte enregistrée et son dernier emplacement sauvé. Propriétés similaires dans différentes boîtes demeurent séparées dans les résultats de recherche.\n\nImprimer des étiquettes lisibles avec des codes de boîte, des noms, des chambres de destination et des drapeaux de gestion. PDF Battes ou individuels PNG Le contenu est exclu par défaut. QR Les codes contiennent des identifiants aléatoires, et un autre appareil a besoin d'une base de données restaurée pour les résoudre.\n\nRegroupez pièces, tâches, trajets, stockage et dépenses. Enregistrez le chargement et la livraison de chaque carton, ainsi que les paiements et remboursements liés aux devis de déménagement.\n\nExporter des rapports et des inventaires. Choisissez les détails privés à inclure. Les rapports exportés ne sont pas cryptés. Les photos et les documents sont cryptés sur l'appareil et inclus dans les sauvegardes protégées par mot de passe.\n\nMoveventory enregistre ce que vous entrez. Il ne localisera pas physiquement les boîtes ou ne fournira pas de suivi en direct du véhicule. La recherche vocale et la réadaptation parlée dépendent des services et des langues d'appareil compatibles.",
+    "product_feature_bullets": [
+      "Retrouvez vos objets dans leurs cartons",
+      "Sachez ce qu’il contient",
+      "Imprimez des étiquettes QR pour vos cartons",
+      "Regroupez vos tâches",
+      "Suivez vos frais de déménagement"
+    ],
+    "keywords": "Inventaire de boîte de mouvement, Package de tracker, Trouvez le contenu de boîte, Liste de vérifications en mouvement, Imprimable QR Les étiquettes boîtes"
+  },
+  "icons": [
+    {
+      "path": "deliverables/store-assets/icons/Moveventory-Amazon-114.png",
+      "sha256": "c9223c1229298c2d295421228e91413b3176078f9fb77369e57fdf3a3f2b3c3f",
+      "size": [
+        114,
+        114
+      ]
+    },
+    {
+      "path": "deliverables/store-assets/icons/Moveventory-Amazon-512.png",
+      "sha256": "b93e0cba30a2d1f347126d956b2d9fd0a932e844fe6a5e74dd11f1d849752bd8",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ],
+  "screenshots": [
+    {
+      "order": 1,
+      "scene": "dashboard",
+      "headline": "Préparez votre déménagement",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/fr-FR-dashboard.png",
+      "premium_sha256": "31630806c8adc16220633327bfa16e13101249f38408c693402b5c35ed26eaf9",
+      "native_alternative": "deliverables/validation/fire/screenshots/fr-FR-worldwide-dashboard.png",
+      "native_sha256": "c6130ca6f26098b7a0dd9d318873f41a5046713670f3338c38911b3db6066072"
+    },
+    {
+      "order": 2,
+      "scene": "finder",
+      "headline": "Retrouvez vos objets dans leurs cartons",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/fr-FR-finder.png",
+      "premium_sha256": "7226724ae82a58063285cf853b41b63be82ea840f4c902dc9424f9345d8dafa8",
+      "native_alternative": "deliverables/validation/fire/screenshots/fr-FR-worldwide-finder.png",
+      "native_sha256": "a7fbd290183d9ce92f5a67274819619174892e15d8c27765ba4281fd8050075d"
+    },
+    {
+      "order": 3,
+      "scene": "label-preview",
+      "headline": "Imprimez des étiquettes QR pour vos cartons",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/fr-FR-label-preview.png",
+      "premium_sha256": "c1840944ca1d55712825f1903cc97986928f50a8fcf679f9d2c86b5d9e3b725c",
+      "native_alternative": "deliverables/validation/fire/screenshots/fr-FR-worldwide-label-preview.png",
+      "native_sha256": "9211e2896d811f72b2056b32a929e570fa769e8387a9c2bc8a7a9ae6a4bed4b1"
+    },
+    {
+      "order": 4,
+      "scene": "contents",
+      "headline": "Sachez ce qu’il contient",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/fr-FR-contents.png",
+      "premium_sha256": "8c4125b11392abad60e05a47d7de075e4f13cf39b8f4617c766d8b78b98a9bcf",
+      "native_alternative": "deliverables/validation/fire/screenshots/fr-FR-worldwide-contents.png",
+      "native_sha256": "d736cc04b7567e98f7374ac00389472cb7aa5e486e78f2a2548635ebc09ba8d0"
+    },
+    {
+      "order": 5,
+      "scene": "rooms",
+      "headline": "Préparez une pièce à la fois",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/fr-FR-rooms.png",
+      "premium_sha256": "60ca2346a1a135bb6030d7b75b07b94ecd0e0c4b28cad88d49f86cb75c9f57af",
+      "native_alternative": "deliverables/validation/fire/screenshots/fr-FR-worldwide-rooms.png",
+      "native_sha256": "3f4ee74355744b0c32e6fc714fbda2d9b863dd6c919deb61fae6c3f791d4e85f"
+    },
+    {
+      "order": 6,
+      "scene": "tasks",
+      "headline": "Regroupez vos tâches",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/fr-FR-tasks.png",
+      "premium_sha256": "599cbd946ef7e4625f963ff292c1ba7eca4f9d1bb7146506347689a4efc01a87",
+      "native_alternative": "deliverables/validation/fire/screenshots/fr-FR-worldwide-tasks.png",
+      "native_sha256": "9dc6641fe0e7c968148e2dc0fb18e7b83a4fc853b7f7e135e9253579cf27b5c0"
+    },
+    {
+      "order": 7,
+      "scene": "trips",
+      "headline": "Vérifiez les cartons à l’arrivée",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/fr-FR-trips.png",
+      "premium_sha256": "23b33099ce1dddfb2b552a8268242339d17ae59d92196dcb317165ece3285626",
+      "native_alternative": "deliverables/validation/fire/screenshots/fr-FR-worldwide-trips.png",
+      "native_sha256": "2908405a2c58329483b9ff1b0e430978bd8c97d46349be78598136e070694829"
+    },
+    {
+      "order": 8,
+      "scene": "budget",
+      "headline": "Suivez vos frais de déménagement",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/fr-FR-budget.png",
+      "premium_sha256": "4be3835032d4991fbe8bfb76708473eb18b5c51b55a71340eb7445d54d47fdce",
+      "native_alternative": "deliverables/validation/fire/screenshots/fr-FR-worldwide-budget.png",
+      "native_sha256": "b634500f3363f263cfd7252b711ae40190b941aa8c581b2345c3c72b5f7d359e"
+    },
+    {
+      "order": 9,
+      "scene": "quotes",
+      "headline": "Comparez vos devis enregistrés",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/fr-FR-quotes.png",
+      "premium_sha256": "e7da40a99403ec8331620bade3b790c31bc134c39ae7e5039eee0e3ff3659267",
+      "native_alternative": "deliverables/validation/fire/screenshots/fr-FR-worldwide-quotes.png",
+      "native_sha256": "98971521c368f8d5ed22f989d6f9ba2cf26219851080d7b24fc97e255760a0cc"
+    }
+  ],
+  "source_apk_sha256": "0bd12b01a953e0610859fd0db45a180ee9b3835abd41fbf05e8291141751d52f",
+  "source_test_apk_sha256": "d75f30548e95adb0a6836fad48ccd0b06d9459f68b563feecd0436678a72cb6f",
+  "limits_source": "https://developer.amazon.com/docs/app-submission/add-store-listing-information",
+  "recommended_category": "Productivity; confirm the actual console category",
+  "github_urls": {
+    "website": "https://github.com/lanray07/Moveventory",
+    "support_website": "https://github.com/lanray07/Moveventory/issues",
+    "privacy_policy_url": "https://github.com/lanray07/Moveventory/blob/codex/smart-finder-qr-labels/PRIVACY.md"
+  },
+  "unresolved_fields": {
+    "support_email": null,
+    "pricing_and_sku": null,
+    "distribution_countries": null,
+    "content_rating_questionnaire": null,
+    "user_data_privacy_questionnaire": null,
+    "owner_signed_release": null
+  },
+  "asset_note": "Premium compositions are the preferred candidates for review. Use native alternatives when the actual field requires app-only images. Console acceptance and native-language review remain unverified."
+}

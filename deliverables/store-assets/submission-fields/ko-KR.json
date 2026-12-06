@@ -1,0 +1,139 @@
+{
+  "locale": "ko-KR",
+  "status": "PREPARED_NOT_ENTERED_IN_CONSOLE",
+  "human_reviewed": false,
+  "submission_approved": false,
+  "store_locale_available": null,
+  "listing_fields": {
+    "display_title": "Moveventory 움직이는 박스 인벤토리",
+    "short_description": "기록된 물품을 찾고, 움직이는 상자를 추적하고, 개인 인쇄 QR 라벨을",
+    "long_description": "계획으로 패키지를 써보세요. Moveventory 귀하의 이동 상자 및 소유물에 대한 지역 기록을 보관하고, 의무적 인 계정 없이.\n\n검색 항목 이름, 설명, 카테고리, 태그, 방 및 상자 코드. 기록된 상자와 마지막 저장된 위치를 찾으십시오. 다른 상자에있는 유사한 속성은 검색 결과에서 별도로 남아 있습니다.\n\n상자 코드, 이름, 목적지 방 및 관리 깃발을 가진 읽을 수있는 라벨을 인쇄합니다. PDF 배치 또는 개별 PNG 라벨: 콘텐츠는 기본적으로 제외됩니다. QR 코드는 우연한 식별자를 포함하고 다른 장치는 복구 된 데이터베이스가 필요합니다.\n\n방, 이사 할 일, 운반, 보관, 지출을 한곳에서 관리하세요. 상자별 상차와 배송 확인, 이사 견적에 대한 결제와 환불을 기록할 수 있습니다.\n\n수출 이동 보고서 및 기록. 포함하는 개인 정보를 선택합니다. 수출 보고서는 암호화되지 않습니다. 사진 및 문서는 장치에 암호화되어 암호화 된 백업에 포함되어 있습니다.\n\nMoveventory 당신이 입력하는 것을 기록합니다. 그것은 물리적으로 상자를 찾거나 라이브 차량 추적을 제공하지 않습니다. 음성 검색 및 언어 재구성은 호환되는 장치 서비스 및 언어에 달려 있습니다. 인쇄는 호환되는 안드로이드 서비스와 프린터에 달려 있습니다.",
+    "product_feature_bullets": [
+      "내용물로 상자를 찾으세요",
+      "상자 속 물품을 확인하세요",
+      "상자에 붙일 QR 라벨을 인쇄하세요",
+      "이사 할 일을 한곳에 모으세요",
+      "이사 비용을 기록하세요"
+    ],
+    "keywords": "움직이는 상자 인벤토리, 패키지 트레이커, 상자 콘텐츠 찾기, 이동 체크리스트, 인쇄 QR 상자 라벨"
+  },
+  "icons": [
+    {
+      "path": "deliverables/store-assets/icons/Moveventory-Amazon-114.png",
+      "sha256": "c9223c1229298c2d295421228e91413b3176078f9fb77369e57fdf3a3f2b3c3f",
+      "size": [
+        114,
+        114
+      ]
+    },
+    {
+      "path": "deliverables/store-assets/icons/Moveventory-Amazon-512.png",
+      "sha256": "b93e0cba30a2d1f347126d956b2d9fd0a932e844fe6a5e74dd11f1d849752bd8",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ],
+  "screenshots": [
+    {
+      "order": 1,
+      "scene": "dashboard",
+      "headline": "이사하는 날을 준비하세요",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/ko-KR-dashboard.png",
+      "premium_sha256": "ffb4a1bee28d29142dc7a51109a9448f62d7203e7cb02859d995fca3cb67a85a",
+      "native_alternative": "deliverables/validation/fire/screenshots/ko-KR-worldwide-dashboard.png",
+      "native_sha256": "f7f383fc0ab57bf5cc1ecc27970bf83e4916a9cb6e47115a03e4b0337deaf905"
+    },
+    {
+      "order": 2,
+      "scene": "finder",
+      "headline": "내용물로 상자를 찾으세요",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/ko-KR-finder.png",
+      "premium_sha256": "bdf1b84597e0a0d1de5927780650ed4def96646385b76873e580856ee9334d90",
+      "native_alternative": "deliverables/validation/fire/screenshots/ko-KR-worldwide-finder.png",
+      "native_sha256": "9dc59b8d0b3e7515d569cb66b50d439fa13ddb05652201e3d062b7a350e012ce"
+    },
+    {
+      "order": 3,
+      "scene": "label-preview",
+      "headline": "상자에 붙일 QR 라벨을 인쇄하세요",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/ko-KR-label-preview.png",
+      "premium_sha256": "3710680253643492bcdb1668ed471238956b7f7d4539247ba1d9d47b5ecd8167",
+      "native_alternative": "deliverables/validation/fire/screenshots/ko-KR-worldwide-label-preview.png",
+      "native_sha256": "5c8f5f39f4a777937c89bddae91c4404377c01fbf47bd3e1a78874a80a676849"
+    },
+    {
+      "order": 4,
+      "scene": "contents",
+      "headline": "상자 속 물품을 확인하세요",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/ko-KR-contents.png",
+      "premium_sha256": "7473911644ab8857110360ad8720c72114ba52d8aa5907862199c54ee9a21980",
+      "native_alternative": "deliverables/validation/fire/screenshots/ko-KR-worldwide-contents.png",
+      "native_sha256": "6f68b8f60cb9e14da064bd8a856cbbf63adffce07712aa8c712a6c277347abc2"
+    },
+    {
+      "order": 5,
+      "scene": "rooms",
+      "headline": "방별로 차근차근 포장하세요",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/ko-KR-rooms.png",
+      "premium_sha256": "8090d740e8a639b633e1a64f833767396efb04c09d68cf480f48c4c6e4b4a485",
+      "native_alternative": "deliverables/validation/fire/screenshots/ko-KR-worldwide-rooms.png",
+      "native_sha256": "a4df39a2e165023deddbdbf45a8133dd1ce09f37b4b831269f0994e49c53350a"
+    },
+    {
+      "order": 6,
+      "scene": "tasks",
+      "headline": "이사 할 일을 한곳에 모으세요",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/ko-KR-tasks.png",
+      "premium_sha256": "152694a20eff1a21c2178531c79f4d6f8daf2b7b8f41bdc690ed04e8740c791c",
+      "native_alternative": "deliverables/validation/fire/screenshots/ko-KR-worldwide-tasks.png",
+      "native_sha256": "2a5ad01a99cfd0fc8fc041153acc54933e4483a13a1aa13960f8c69f9a6d105e"
+    },
+    {
+      "order": 7,
+      "scene": "trips",
+      "headline": "도착한 상자를 확인하세요",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/ko-KR-trips.png",
+      "premium_sha256": "5367afb9c8d187af08b3f6bbc87683193f1ec5bdcd2122e1aeb62804cf414001",
+      "native_alternative": "deliverables/validation/fire/screenshots/ko-KR-worldwide-trips.png",
+      "native_sha256": "ae3cf3f811ededbd9099c0ad7c9a67ba6e78e2e3ea1251b1217be3462ed60f90"
+    },
+    {
+      "order": 8,
+      "scene": "budget",
+      "headline": "이사 비용을 기록하세요",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/ko-KR-budget.png",
+      "premium_sha256": "59b54ff24a20dff0e70879a379c686a234a7b3ddb6e8aca7000498237f264e19",
+      "native_alternative": "deliverables/validation/fire/screenshots/ko-KR-worldwide-budget.png",
+      "native_sha256": "d661e50c21ac472cc561ab6f5c2fd3e93bc47243103c4131dd513db4fccfb124"
+    },
+    {
+      "order": 9,
+      "scene": "quotes",
+      "headline": "저장한 이사 견적을 비교하세요",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/ko-KR-quotes.png",
+      "premium_sha256": "c2289892f8386cc9d45096b00a8c1c51c95eed8bd1129b3a01e3a57d80aeb1e2",
+      "native_alternative": "deliverables/validation/fire/screenshots/ko-KR-worldwide-quotes.png",
+      "native_sha256": "6a832add4424076b1d56bda78e234c38223ab24883a993df8f47fde17ecde2ef"
+    }
+  ],
+  "source_apk_sha256": "0bd12b01a953e0610859fd0db45a180ee9b3835abd41fbf05e8291141751d52f",
+  "source_test_apk_sha256": "d75f30548e95adb0a6836fad48ccd0b06d9459f68b563feecd0436678a72cb6f",
+  "limits_source": "https://developer.amazon.com/docs/app-submission/add-store-listing-information",
+  "recommended_category": "Productivity; confirm the actual console category",
+  "github_urls": {
+    "website": "https://github.com/lanray07/Moveventory",
+    "support_website": "https://github.com/lanray07/Moveventory/issues",
+    "privacy_policy_url": "https://github.com/lanray07/Moveventory/blob/codex/smart-finder-qr-labels/PRIVACY.md"
+  },
+  "unresolved_fields": {
+    "support_email": null,
+    "pricing_and_sku": null,
+    "distribution_countries": null,
+    "content_rating_questionnaire": null,
+    "user_data_privacy_questionnaire": null,
+    "owner_signed_release": null
+  },
+  "asset_note": "Premium compositions are the preferred candidates for review. Use native alternatives when the actual field requires app-only images. Console acceptance and native-language review remain unverified."
+}

@@ -1,0 +1,139 @@
+{
+  "locale": "en-US",
+  "status": "PREPARED_NOT_ENTERED_IN_CONSOLE",
+  "human_reviewed": false,
+  "submission_approved": false,
+  "store_locale_available": null,
+  "listing_fields": {
+    "display_title": "Moveventory – Moving Box Inventory",
+    "short_description": "Find recorded belongings, track your moving boxes, and print private QR labels.",
+    "long_description": "Pack with a plan. Moveventory keeps a local record of your moving boxes and belongings, without a mandatory account.\n\nSearch item names, descriptions, categories, tags, rooms and box codes. Find the recorded box and its last saved location. Similar belongings in different boxes stay separate in search results.\n\nPrint readable labels with box codes, names, destination rooms and handling flags. Export PDF batches or individual PNG labels. Contents are excluded by default. QR codes contain random identifiers, and another device needs a restored database to resolve them.\n\nKeep rooms, moving tasks, trips, storage and expenses together. Record loading and delivery for each box, plus moving-quote payments and refunds.\n\nExport moving reports and inventories. Choose which private details to include. Exported reports are not encrypted. Photos and documents are encrypted on the device and included in password-protected backups.\n\nMoveventory records what you enter. It does not physically locate boxes or provide live vehicle tracking. Voice search and spoken readout depend on compatible device services and languages. Printing depends on compatible Android services and your printer.",
+    "product_feature_bullets": [
+      "Search boxes by what is inside",
+      "See what is inside",
+      "Print QR labels for your boxes",
+      "Keep moving tasks together",
+      "Keep track of moving costs"
+    ],
+    "keywords": "moving box inventory, packing tracker, find box contents, moving checklist, printable QR box labels"
+  },
+  "icons": [
+    {
+      "path": "deliverables/store-assets/icons/Moveventory-Amazon-114.png",
+      "sha256": "c9223c1229298c2d295421228e91413b3176078f9fb77369e57fdf3a3f2b3c3f",
+      "size": [
+        114,
+        114
+      ]
+    },
+    {
+      "path": "deliverables/store-assets/icons/Moveventory-Amazon-512.png",
+      "sha256": "b93e0cba30a2d1f347126d956b2d9fd0a932e844fe6a5e74dd11f1d849752bd8",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ],
+  "screenshots": [
+    {
+      "order": 1,
+      "scene": "dashboard",
+      "headline": "Prepare for moving day",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/en-US-dashboard.png",
+      "premium_sha256": "8e49a295d6bb84f8f06da741c84b787214eacf329ff4758080c7b030f73788e1",
+      "native_alternative": "deliverables/validation/fire/screenshots/en-US-worldwide-dashboard.png",
+      "native_sha256": "11738eb1846aca143fc87092ce491ed2aac81139bcc223c5bc44665668035e79"
+    },
+    {
+      "order": 2,
+      "scene": "finder",
+      "headline": "Search boxes by what is inside",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/en-US-finder.png",
+      "premium_sha256": "81939589d85d09f5a00e6fe2f89336c4897f8268a941e21683216c84b3499eca",
+      "native_alternative": "deliverables/validation/fire/screenshots/en-US-worldwide-finder.png",
+      "native_sha256": "2115da8b3ab7259b96c116ef4fbed25e551298da477187a1d1b15bfa0d91cee1"
+    },
+    {
+      "order": 3,
+      "scene": "label-preview",
+      "headline": "Print QR labels for your boxes",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/en-US-label-preview.png",
+      "premium_sha256": "a349d536370717fbd73ba139ffca65ad1883401dfba40d5e515876b10723add0",
+      "native_alternative": "deliverables/validation/fire/screenshots/en-US-worldwide-label-preview.png",
+      "native_sha256": "44bfc71d2d843ba2dc61d9bf6ed01bd3ddfd92a7daa7b70b5f12e62e11bed39c"
+    },
+    {
+      "order": 4,
+      "scene": "contents",
+      "headline": "See what is inside",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/en-US-contents.png",
+      "premium_sha256": "1ea75dfe54762a519386399847df010cfe4ef52432d07580134ac4564e711df4",
+      "native_alternative": "deliverables/validation/fire/screenshots/en-US-worldwide-contents.png",
+      "native_sha256": "b7f29d0647f0276471604cc3b1303a6776ea3f11ec6a19e69958db2d5063587b"
+    },
+    {
+      "order": 5,
+      "scene": "rooms",
+      "headline": "Pack one room at a time",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/en-US-rooms.png",
+      "premium_sha256": "ca99bae598298a47625658dc29349a465832cd8e4b7e16a83ba9229a00be55b1",
+      "native_alternative": "deliverables/validation/fire/screenshots/en-US-worldwide-rooms.png",
+      "native_sha256": "184c010816248a852328157210d3f36f405ebd1d7715e984d325a5883f44b660"
+    },
+    {
+      "order": 6,
+      "scene": "tasks",
+      "headline": "Keep moving tasks together",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/en-US-tasks.png",
+      "premium_sha256": "fb1360e6c6ce90a092f6475befa8c3d2a215d00146846072c43d0aba3df732b3",
+      "native_alternative": "deliverables/validation/fire/screenshots/en-US-worldwide-tasks.png",
+      "native_sha256": "7d203f9ddcd9b94babe93ab37e748a037e5e089e66e7318108ab1b1c2982aedd"
+    },
+    {
+      "order": 7,
+      "scene": "trips",
+      "headline": "Check boxes as they arrive",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/en-US-trips.png",
+      "premium_sha256": "71c657269fe4891e7e02e4f4977263927c73fae2f0e85522d5452aaa74f2c76b",
+      "native_alternative": "deliverables/validation/fire/screenshots/en-US-worldwide-trips.png",
+      "native_sha256": "162d348f2e14a92f21955b4c89858d9a8387df5e0b03c8ad4abfee2afdf926b1"
+    },
+    {
+      "order": 8,
+      "scene": "budget",
+      "headline": "Keep track of moving costs",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/en-US-budget.png",
+      "premium_sha256": "9815f5e6b1fcbeb041e28c40d82bfcd92dba6618211719088c37b600be140cef",
+      "native_alternative": "deliverables/validation/fire/screenshots/en-US-worldwide-budget.png",
+      "native_sha256": "f738a47682b0bfa8d4a9f94339999c00521fbf5af9c2918d5be4b41abfea7f73"
+    },
+    {
+      "order": 9,
+      "scene": "quotes",
+      "headline": "Compare saved moving quotes",
+      "premium_candidate": "deliverables/validation/fire/premium-screenshots/en-US-quotes.png",
+      "premium_sha256": "4aeaa437d8e11ab0e9fd28d41046b9e163430046c9454cfa09c26c039c4100c4",
+      "native_alternative": "deliverables/validation/fire/screenshots/en-US-worldwide-quotes.png",
+      "native_sha256": "54cda094a0f501112af252d68c1c347a764c8c4c4bd2c032225d9a6fc6ae4954"
+    }
+  ],
+  "source_apk_sha256": "0bd12b01a953e0610859fd0db45a180ee9b3835abd41fbf05e8291141751d52f",
+  "source_test_apk_sha256": "d75f30548e95adb0a6836fad48ccd0b06d9459f68b563feecd0436678a72cb6f",
+  "limits_source": "https://developer.amazon.com/docs/app-submission/add-store-listing-information",
+  "recommended_category": "Productivity; confirm the actual console category",
+  "github_urls": {
+    "website": "https://github.com/lanray07/Moveventory",
+    "support_website": "https://github.com/lanray07/Moveventory/issues",
+    "privacy_policy_url": "https://github.com/lanray07/Moveventory/blob/codex/smart-finder-qr-labels/PRIVACY.md"
+  },
+  "unresolved_fields": {
+    "support_email": null,
+    "pricing_and_sku": null,
+    "distribution_countries": null,
+    "content_rating_questionnaire": null,
+    "user_data_privacy_questionnaire": null,
+    "owner_signed_release": null
+  },
+  "asset_note": "Premium compositions are the preferred candidates for review. Use native alternatives when the actual field requires app-only images. Console acceptance and native-language review remain unverified."
+}
