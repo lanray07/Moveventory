@@ -1,0 +1,25 @@
+{
+  "archives": [
+    {
+      "file": "Moveventory-Fire-listing-drafts.zip",
+      "sha256": "3ed75b60c9f03d1648966aae4aa12e1fa99658c0bd15ac5ac670efab5fdb5e9e",
+      "archive_entries": 224,
+      "images": 198,
+      "locales": 22,
+      "crc": "PASS",
+      "image_hashes": "PASS"
+    },
+    {
+      "file": "Moveventory-Premium-Screenshot-Candidates.zip",
+      "sha256": "276cea8c23bd6e40328323e1a830694e5f470b8ce1e799ccb8bfbfca623da1a0",
+      "archive_entries": 200,
+      "images": 198,
+      "locales": 22,
+      "crc": "PASS",
+      "image_hashes": "PASS"
+    }
+  ],
+  "premium_source_capture_and_apk_hashes": "PASS",
+  "submission_approved": false,
+  "native_language_reviewed": false
+}

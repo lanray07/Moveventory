@@ -6,6 +6,8 @@ fire,en-GB,validation/fire/screenshots/04-print-studio.png,raw validation captur
 fire,en-GB,validation/fire/screenshots/05-label-preview.png,raw validation capture; not submission-approved
 fire,en-GB,validation/fire/screenshots/06-trip-reconciliation.png,raw validation capture; not submission-approved
 fire,en-GB,validation/fire/screenshots/07-trip-delivery.png,raw validation capture; not submission-approved
+fire,en-GB,validation/fire/screenshots/16-household-room-assignments.png,raw validation capture; not submission-approved
+fire,en-GB,validation/fire/screenshots/17-unpacking-overview.png,raw validation capture; not submission-approved
 fire,ar,validation/fire/screenshots/ar-finder.png,raw validation capture; not submission-approved
 fire,ar,validation/fire/screenshots/ar-label-preview.png,raw validation capture; not submission-approved
 fire,ar,validation/fire/screenshots/ar-worldwide-budget.png,raw validation capture; not submission-approved
@@ -219,6 +221,8 @@ emulator,en-GB,validation/emulator/screenshots/04-print-studio.png,raw validatio
 emulator,en-GB,validation/emulator/screenshots/05-label-preview.png,raw validation capture; not submission-approved
 emulator,en-GB,validation/emulator/screenshots/06-trip-reconciliation.png,raw validation capture; not submission-approved
 emulator,en-GB,validation/emulator/screenshots/07-trip-delivery.png,raw validation capture; not submission-approved
+emulator,en-GB,validation/emulator/screenshots/16-household-room-assignments.png,raw validation capture; not submission-approved
+emulator,en-GB,validation/emulator/screenshots/17-unpacking-overview.png,raw validation capture; not submission-approved
 emulator,ar,validation/emulator/screenshots/ar-finder.png,raw validation capture; not submission-approved
 emulator,ar,validation/emulator/screenshots/ar-label-preview.png,raw validation capture; not submission-approved
 emulator,ar,validation/emulator/screenshots/ar-worldwide-budget.png,raw validation capture; not submission-approved

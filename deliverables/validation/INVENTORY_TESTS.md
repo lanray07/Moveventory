@@ -7,3 +7,5 @@ Compose journeys exercise Finder results, duplicate remotes, empty searches, scr
 The large fixture contains 1,000 boxes and 10,000 belongings; per-device benchmark JSON separates index rebuild from query latency. It does not establish a sustained-load or maximum-capacity guarantee. Locations and delivery confirmations remain user-entered.
 
 All CRUD branches, physical optical scans/camera/printers, external providers, background timing, concurrency and accessibility scenarios are not comprehensively tested. See MASTER_BRIEF_COVERAGE.md for remaining scope.
+
+Version 0.4 regressions cover transactional UI snapshot consistency, outstanding quantities behind legacy completed statuses, household multi-room forms, reviewed supply-list insertion and actual stored-loose search/retrieval forms. Unboxing/reboxing preserves quantities, unit/category/tags/condition/value/handling flags; active storage blocks reboxing until confirmed retrieval.

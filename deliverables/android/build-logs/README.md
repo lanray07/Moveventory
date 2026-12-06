@@ -1,5 +1,9 @@
 # Verification logs
 
-final-build.log records the final local build; fire-tests.log and emulator-tests.log record the complete final native suites, including worldwide captures. Unit XML, lint reports, device capability/benchmark JSON and PDF inspections are under deliverables/validation. release-checks.log records artifact hashes and debug signature verification; release output remains unsigned.
+final-build.log records the final local build; fire-tests.log and emulator-tests.log record the complete final native suites, including worldwide captures. Unit XML, lint, copy validation, device capability/benchmark JSON and PDF inspections are under deliverables/validation. release-checks.log records hashes and debug signature verification; release output remains unsigned.
 
-The room-form, Finder-scroll and property-link logs are targeted regression checks performed while correcting those failures. They supplement the final full-suite evidence. test-apk-build.log records the intermediate Finder test rebuild. Localization logs distinguish technical coverage from five validator regression tests. No log certifies physical printing, optical scanning, successful speech services, purchases or store approval.
+household-regression-tests.log records six targeted storage, metadata, household, migration and EXIF tests before the final full suites. household-ui-tests.log records four real form journeys after the transactional snapshot fix. These targeted checks supplement the complete final evidence. validation/diagnostics/unpacking-regression-before-fix.log intentionally records the failing pre-fix legacy-status case; the matching final JVM case passes. It is diagnostic history, not a current release-test failure.
+
+Localization logs distinguish technical resource coverage from nine validator regressions. Copy checks detect known terminology/synchronization regressions and do not grant native-language approval. No log certifies physical printing, optical scans, successful speech engines, purchases or store approval.
+
+The QR mask diagnostic logs retain two pre-fix JVM failures and the matching three passing tests after correction. They replay a normal-detector failure found in the API 36 PDF test; the final full suites must pass independently.

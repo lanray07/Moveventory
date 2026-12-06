@@ -1,13 +1,13 @@
 <?xml version='1.0' encoding='utf-8'?>
-<testsuite name="com.moveventory.app.PlanningPolicyTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-12-06T14:30:41.403Z" hostname="local-build-host" time="0.208">
+<testsuite name="com.moveventory.app.PlanningPolicyTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-12-06T15:55:47.398Z" hostname="local-build-host" time="0.181">
   <properties />
-  <testcase name="storageProjectionUsesExplicitCalendarMonthsAndKeepsCurrenciesSeparate" classname="com.moveventory.app.PlanningPolicyTest" time="0.016" />
-  <testcase name="quietWindowsHandleOvernightDaytimeDisabledAndBoundaries" classname="com.moveventory.app.PlanningPolicyTest" time="0.001" />
-  <testcase name="localizedDateTimeAndSignedNumbersNormalizeWithoutChangingFreeText" classname="com.moveventory.app.PlanningPolicyTest" time="0.003" />
+  <testcase name="storageProjectionUsesExplicitCalendarMonthsAndKeepsCurrenciesSeparate" classname="com.moveventory.app.PlanningPolicyTest" time="0.011" />
+  <testcase name="quietWindowsHandleOvernightDaytimeDisabledAndBoundaries" classname="com.moveventory.app.PlanningPolicyTest" time="0.002" />
+  <testcase name="localizedDateTimeAndSignedNumbersNormalizeWithoutChangingFreeText" classname="com.moveventory.app.PlanningPolicyTest" time="0.002" />
   <testcase name="indianGroupingAndLocalDigitsRemainNumeric" classname="com.moveventory.app.PlanningPolicyTest" time="0.001" />
-  <testcase name="planningValidationRejectsInconsistentDatesUnitsAndForeignIds" classname="com.moveventory.app.PlanningPolicyTest" time="0.167" />
+  <testcase name="planningValidationRejectsInconsistentDatesUnitsAndForeignIds" classname="com.moveventory.app.PlanningPolicyTest" time="0.147" />
   <testcase name="expiryRemindersUseRecordedDatesAndOptInOnly" classname="com.moveventory.app.PlanningPolicyTest" time="0.002" />
-  <testcase name="projectReminderDatesChangeWithMoveAndArchivedProjectsStaySilent" classname="com.moveventory.app.PlanningPolicyTest" time="0.016" />
+  <testcase name="projectReminderDatesChangeWithMoveAndArchivedProjectsStaySilent" classname="com.moveventory.app.PlanningPolicyTest" time="0.012" />
   <system-out />
   <system-err />
 </testsuite>

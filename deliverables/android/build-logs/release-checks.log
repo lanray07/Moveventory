@@ -6,28 +6,18 @@ Verified using v3.1 scheme (APK Signature Scheme v3.1): false
 Verified using v4 scheme (APK Signature Scheme v4): false
 Verified for SourceStamp: false
 Number of signers: 1
-Signer #1 certificate DN: C=US, O=Android, CN=Android Debug
-Signer #1 certificate SHA-256 digest: 244bac5b8be909f92d6254219f1cb4c0a9ddc79151f313f784e6e3712063de5e
-Signer #1 certificate SHA-1 digest: ee3874940cfe7792d803c35cc023b33fa5b8d647
-Signer #1 certificate MD5 digest: 393675ae9886aca4d912a1e1151340f2
-Signer #1 key algorithm: RSA
-Signer #1 key size (bits): 2048
-Signer #1 public key SHA-256 digest: 34cf91726ce1f968ef0cc578f4bbf8122dbbdf8970c569aa8f2fa09e480c155d
-Signer #1 public key SHA-1 digest: 5dabac7471138d5e95ba4bae8c013617b83dcf69
-Signer #1 public key MD5 digest: 84119ae56830eba2508a23a1dd67b6e3
+Unsigned release verification (failure expected):
+DOES NOT VERIFY
+ERROR: Missing META-INF/MANIFEST.MF
 
 Algorithm : SHA256
-Hash      : A4BAAB485BB1639563DB924EEC3D00D16E114DFFF68C95DD140440209651394F
+Hash      : 0F9C81D80599E4AD19C6648A5BC813AD8F7323BC694BAF94BC04E1720FE4103A
 Path      : D:\App Projects\Moveventory\app\build\outputs\apk\debug\app-debug.apk
 
 Algorithm : SHA256
-Hash      : 19EB94938D715837747381C73C26A03313AB0DFACAB9A56EC02BD4CBF36A68A2
+Hash      : 652E70AC98F118CA6F8EED26B326A8B9400CAA88480C85D9106A8E79316BC55A
 Path      : D:\App Projects\Moveventory\app\build\outputs\apk\androidTest\debug\app-debug-androidTest.apk
 
 Algorithm : SHA256
-Hash      : FC447714E3F8A6110F19EE4C96FF2C48B452D0B9A2067C51A8941D6806D04B00
+Hash      : 0EE2B6276C5700A08C0DAE7A57B96F464A65E493BBA46EDE92853D1A0D9CBCE7
 Path      : D:\App Projects\Moveventory\app\build\outputs\apk\release\app-release-unsigned.apk
-
-DOES NOT VERIFY
-ERROR: Missing META-INF/MANIFEST.MF
-Unsigned release verification rejection is expected; production signing remains untested.

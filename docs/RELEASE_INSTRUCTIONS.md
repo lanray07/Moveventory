@@ -13,3 +13,9 @@ This repository is not approved for submission. Work through the release-readine
 9. Obtain explicit authorization for the production submission. Upload only a verified signed artifact with approved metadata. No script in this repository submits or publishes the app.
 
 The unsigned release artifact is a build output for verification; it is not installable as an approved production application. GitHub CI runs compile/lint/unit checks and stores temporary artifacts. Physical-device, purchase and print tests remain separate.
+
+## Local device verification
+
+Before running tools/run-device-tests.ps1, let the device finish booting and verify a responsive, unlocked screen without system error dialogs. On an owned QA emulator, confirm window policy reports mIsShowing=false before and after setting a temporary test PIN; run an actual Compose form preflight before the full suite. A locked device can let database tests pass while preventing every activity test from resuming. DevicePin is restricted to ranchu emulators; never inject credentials into a personal device.
+
+Preserve failed logs separately, compare APK hashes before and after testing, and accept captures only from a successful full run of that build. Remove temporary QA credentials and stop the owned emulator after verification. A passing settled run does not certify cold-start behavior under load; retain startup ANR evidence for the broader device review.

@@ -1,0 +1,18 @@
+{
+  "configuration": "Owned Moveventory_QA AOSP API 36 x86_64; cold boot",
+  "observed": "Instrumentation process killed for failed startup before a test result; System UI also recorded a startup ANR",
+  "evidence": {
+    "app_main_thread": "MessageQueue.nativePollOnce / idle Looper",
+    "test_thread": "JUnit runner initialization",
+    "memory_status": "normal"
+  },
+  "follow_up": "Same APK and pinned QR test passed after the boot settled, 4.2 seconds; full suite recorded separately",
+  "limitation": "This does not establish reliable cold-start behavior under load. Broader cold-start and device review remain outstanding.",
+  "additional_setup_failure": "A full attempt ran while the device remained behind keyguard/System UI; 19 UI cases failed to find Compose or resume. The failed log is retained separately, and its captures are not accepted as current evidence.",
+  "recovery": "Cleared the test-owned credential, restarted the owned AVD, dismissed the recovered System UI ANR dialog with Wait, visually confirmed the normal launcher and mIsShowing=false, then configured a fresh QA PIN while unlocked. The actual Compose storage/retrieval preflight passed before the final full rerun.",
+  "compose_preflight": {
+    "case": "storedLooseSearchAndRetrievalUseActualForms",
+    "result": "PASS",
+    "seconds": 12.875
+  }
+}

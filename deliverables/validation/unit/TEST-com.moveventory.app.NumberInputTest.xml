@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='utf-8'?>
-<testsuite name="com.moveventory.app.NumberInputTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-06T14:30:41.335Z" hostname="local-build-host" time="0.063">
+<testsuite name="com.moveventory.app.NumberInputTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-06T15:55:47.355Z" hostname="local-build-host" time="0.036">
   <properties />
-  <testcase name="currencyDisplayUsesTheCurrencyPrecisionRatherThanTheLocaleDefault" classname="com.moveventory.app.NumberInputTest" time="0.028" />
+  <testcase name="currencyDisplayUsesTheCurrencyPrecisionRatherThanTheLocaleDefault" classname="com.moveventory.app.NumberInputTest" time="0.011" />
   <testcase name="currencyPrecisionIsValidatedWithoutFloatingPoint" classname="com.moveventory.app.NumberInputTest" time="0.001" />
-  <testcase name="localizedNumbersRoundTripAndPreservePartialDecimals" classname="com.moveventory.app.NumberInputTest" time="0.034" />
+  <testcase name="localizedNumbersRoundTripAndPreservePartialDecimals" classname="com.moveventory.app.NumberInputTest" time="0.024" />
   <system-out />
   <system-err />
 </testsuite>

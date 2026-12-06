@@ -1,8 +1,6 @@
 {
-  "status": "PASS",
   "conclusion": "success",
-  "source_commit": "6b55aafe56eaca904cec225e47a2af2521c915bf",
-  "run_id": 47661811204,
-  "url": "https://github.com/lanray07/Moveventory/actions/runs/47661811204",
-  "scope": "clean Linux build, 528-key/22-variant localization validation, Python validator regressions, JVM tests, lint and debug/test/unsigned-release APK artifacts"
+  "headSha": "62f595dd32f5777757fb02565151e37e6852e66c",
+  "status": "completed",
+  "url": "https://github.com/lanray07/Moveventory/actions/runs/47670264016"
 }

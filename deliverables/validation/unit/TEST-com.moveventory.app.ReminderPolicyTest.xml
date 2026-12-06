@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='utf-8'?>
-<testsuite name="com.moveventory.app.ReminderPolicyTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-12-06T14:30:41.619Z" hostname="local-build-host" time="0.003">
+<testsuite name="com.moveventory.app.ReminderPolicyTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-12-06T15:55:47.583Z" hostname="local-build-host" time="0.001">
   <properties />
   <testcase name="quietHoursCrossMidnight" classname="com.moveventory.app.ReminderPolicyTest" time="0.0" />
-  <testcase name="movingDateOffsetsRecalculateAndInvalidDatesDoNotSchedule" classname="com.moveventory.app.ReminderPolicyTest" time="0.002" />
+  <testcase name="movingDateOffsetsRecalculateAndInvalidDatesDoNotSchedule" classname="com.moveventory.app.ReminderPolicyTest" time="0.001" />
   <system-out />
   <system-err />
 </testsuite>

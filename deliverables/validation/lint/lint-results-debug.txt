@@ -1,4 +1,4 @@
-D:\App Projects\Moveventory\app\src\main\java\com\moveventory\app\AppViewModel.kt:104: Warning: Consider using apply() instead; commit writes its data to persistent storage immediately, whereas apply will handle it in the background [ApplySharedPref]
+D:\App Projects\Moveventory\app\src\main\java\com\moveventory\app\AppViewModel.kt:102: Warning: Consider using apply() instead; commit writes its data to persistent storage immediately, whereas apply will handle it in the background [ApplySharedPref]
         context.getSharedPreferences("reminder-deliveries",android.content.Context.MODE_PRIVATE).edit().clear().commit()
                                                                                                                 ~~~~~~~~
 
@@ -6,6 +6,15 @@ D:\App Projects\Moveventory\app\src\main\java\com\moveventory\app\AppViewModel.k
    Consider using apply() instead of commit on shared preferences. Whereas
    commit blocks and writes its data to persistent storage immediately, apply
    will handle it in the background.
+
+D:\App Projects\Moveventory\app\src\main\java\com\moveventory\app\PhotoTools.kt:14: Warning: Avoid using android.media.ExifInterface; use androidx.exifinterface.media.ExifInterface instead [ExifInterface]
+        val orientation=runCatching { android.media.ExifInterface(file.path).getAttributeInt(android.media.ExifInterface.TAG_ORIENTATION,1) }.getOrDefault(1)
+                                                                                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "ExifInterface":
+   The android.media.ExifInterface implementation has some known security bugs
+   in older versions of Android. There is a new implementation available of
+   this library in the support library, which is preferable.
 
 D:\App Projects\Moveventory\app\build.gradle.kts:15: Warning: Not targeting the latest versions of Android; compatibility modes apply. Consider testing and updating this version. Consult the android.os.Build.VERSION_CODES javadoc for details. [OldTargetApi]
         targetSdk = 35
@@ -94,54 +103,66 @@ D:\App Projects\Moveventory\app\src\main\res\values-b+de+DE\plurals.xml:9: Warni
 D:\App Projects\Moveventory\app\src\main\res\values-de\plurals.xml:9: Warning: "seit dem" is a common misspelling; did you mean "seitdem"? [Typos]
     <item quantity="other">%1$d Tage seit dem Umzug</item>
                                      ^
-D:\App Projects\Moveventory\app\src\main\res\values-b+tr+TR\strings.xml:76: Warning: "Kağıt" is a common misspelling; did you mean "Kâğıt"? [Typos]
+D:\App Projects\Moveventory\app\src\main\res\values-b+tr+TR\strings.xml:18: Warning: "Kağıt" is a common misspelling; did you mean "Kâğıt"? [Typos]
+  <string name="supplies_template">Taşınma kutuları\nKoli bandı\nKağıt veya koruyucu malzeme\nKutu etiketleri\nİşaretleme kalemleri\nMezura</string>
+                                                                 ^
+D:\App Projects\Moveventory\app\src\main\res\values-tr\strings.xml:18: Warning: "Kağıt" is a common misspelling; did you mean "Kâğıt"? [Typos]
+  <string name="supplies_template">Taşınma kutuları\nKoli bandı\nKağıt veya koruyucu malzeme\nKutu etiketleri\nİşaretleme kalemleri\nMezura</string>
+                                                                 ^
+D:\App Projects\Moveventory\app\src\main\res\values-b+tr+TR\strings.xml:101: Warning: "Kağıt" is a common misspelling; did you mean "Kâğıt"? [Typos]
   <string name="paper">Kağıt &amp; layout</string>
                        ^
-D:\App Projects\Moveventory\app\src\main\res\values-tr\strings.xml:76: Warning: "Kağıt" is a common misspelling; did you mean "Kâğıt"? [Typos]
+D:\App Projects\Moveventory\app\src\main\res\values-tr\strings.xml:101: Warning: "Kağıt" is a common misspelling; did you mean "Kâğıt"? [Typos]
   <string name="paper">Kağıt &amp; layout</string>
                        ^
-D:\App Projects\Moveventory\app\src\main\res\values-b+tr+TR\strings.xml:81: Warning: "Kağıt" is a common misspelling; did you mean "Kâğıt"? [Typos]
+D:\App Projects\Moveventory\app\src\main\res\values-b+tr+TR\strings.xml:106: Warning: "Kağıt" is a common misspelling; did you mean "Kâğıt"? [Typos]
   <string name="paper_width">Kağıt genişliği (mm)</string>
                              ^
-D:\App Projects\Moveventory\app\src\main\res\values-tr\strings.xml:81: Warning: "Kağıt" is a common misspelling; did you mean "Kâğıt"? [Typos]
+D:\App Projects\Moveventory\app\src\main\res\values-tr\strings.xml:106: Warning: "Kağıt" is a common misspelling; did you mean "Kâğıt"? [Typos]
   <string name="paper_width">Kağıt genişliği (mm)</string>
                              ^
-D:\App Projects\Moveventory\app\src\main\res\values-b+tr+TR\strings.xml:82: Warning: "Kağıt" is a common misspelling; did you mean "Kâğıt"? [Typos]
+D:\App Projects\Moveventory\app\src\main\res\values-b+tr+TR\strings.xml:107: Warning: "Kağıt" is a common misspelling; did you mean "Kâğıt"? [Typos]
   <string name="paper_height">Kağıt yüksekliği (mm)</string>
                               ^
-D:\App Projects\Moveventory\app\src\main\res\values-tr\strings.xml:82: Warning: "Kağıt" is a common misspelling; did you mean "Kâğıt"? [Typos]
+D:\App Projects\Moveventory\app\src\main\res\values-tr\strings.xml:107: Warning: "Kağıt" is a common misspelling; did you mean "Kâğıt"? [Typos]
   <string name="paper_height">Kağıt yüksekliği (mm)</string>
                               ^
-D:\App Projects\Moveventory\app\src\main\res\values-b+tr+TR\strings.xml:93: Warning: Repeated word "hariç" in message: possible typo [Typos]
-  <string name="privacy_label">Tasarılı olarak özel: QR kodları yalnızca rastgele bir kutu kimliği içerir. içerikler dahil etmeyi seçmedikçe hariç hariç.</string>
-                                                                                                                                             ^
-D:\App Projects\Moveventory\app\src\main\res\values-tr\strings.xml:93: Warning: Repeated word "hariç" in message: possible typo [Typos]
-  <string name="privacy_label">Tasarılı olarak özel: QR kodları yalnızca rastgele bir kutu kimliği içerir. içerikler dahil etmeyi seçmedikçe hariç hariç.</string>
-                                                                                                                                             ^
 D:\App Projects\Moveventory\app\src\main\res\values-b+de+DE\strings.xml:115: Warning: "seit dem" is a common misspelling; did you mean "seitdem"? [Typos]
   <string name="days_since">%1$d Tage seit dem Umzug</string>
                                       ^
 D:\App Projects\Moveventory\app\src\main\res\values-de\strings.xml:115: Warning: "seit dem" is a common misspelling; did you mean "seitdem"? [Typos]
   <string name="days_since">%1$d Tage seit dem Umzug</string>
                                       ^
-D:\App Projects\Moveventory\app\src\main\res\values-b+tr+TR\strings.xml:271: Warning: Repeated word "ayrı" in message: possible typo [Typos]
+D:\App Projects\Moveventory\app\src\main\res\values-b+tr+TR\strings.xml:116: Warning: Repeated word "hariç" in message: possible typo [Typos]
+  <string name="privacy_label">Tasarılı olarak özel: QR kodları yalnızca rastgele bir kutu kimliği içerir. içerikler dahil etmeyi seçmedikçe hariç hariç.</string>
+                                                                                                                                             ^
+D:\App Projects\Moveventory\app\src\main\res\values-tr\strings.xml:116: Warning: Repeated word "hariç" in message: possible typo [Typos]
+  <string name="privacy_label">Tasarılı olarak özel: QR kodları yalnızca rastgele bir kutu kimliği içerir. içerikler dahil etmeyi seçmedikçe hariç hariç.</string>
+                                                                                                                                             ^
+D:\App Projects\Moveventory\app\src\main\res\values-b+tr+TR\strings.xml:290: Warning: Repeated word "ayrı" in message: possible typo [Typos]
   <string name="trip_arrival_note">Gelen kayıt kutuları işaret etmez. her kutuyu ayrı ayrı kontrol edin.</string>
                                                                                  ^
-D:\App Projects\Moveventory\app\src\main\res\values-tr\strings.xml:271: Warning: Repeated word "ayrı" in message: possible typo [Typos]
+D:\App Projects\Moveventory\app\src\main\res\values-tr\strings.xml:290: Warning: Repeated word "ayrı" in message: possible typo [Typos]
   <string name="trip_arrival_note">Gelen kayıt kutuları işaret etmez. her kutuyu ayrı ayrı kontrol edin.</string>
                                                                                  ^
-D:\App Projects\Moveventory\app\src\main\res\values-b+tr+TR\strings.xml:306: Warning: "kağıt" is a common misspelling; did you mean "kâğıt"? [Typos]
+D:\App Projects\Moveventory\app\src\main\res\values-b+tr+TR\strings.xml:325: Warning: "kağıt" is a common misspelling; did you mean "kâğıt"? [Typos]
   <string name="print_paper_mismatch">Etiket önizlemesi ile aynı kağıt boyutunu seçin.</string>
                                                                  ^
-D:\App Projects\Moveventory\app\src\main\res\values-tr\strings.xml:306: Warning: "kağıt" is a common misspelling; did you mean "kâğıt"? [Typos]
+D:\App Projects\Moveventory\app\src\main\res\values-tr\strings.xml:325: Warning: "kağıt" is a common misspelling; did you mean "kâğıt"? [Typos]
   <string name="print_paper_mismatch">Etiket önizlemesi ile aynı kağıt boyutunu seçin.</string>
                                                                  ^
-D:\App Projects\Moveventory\app\src\main\res\values-b+tr+TR\strings.xml:359: Warning: Repeated word "ayrı" in message: possible typo [Typos]
+D:\App Projects\Moveventory\app\src\main\res\values-b+tr+TR\strings.xml:378: Warning: Repeated word "ayrı" in message: possible typo [Typos]
   <string name="document_export_note">Bu kopya şifrelenir ve Moveventory dışında kaydedilir. ayrı ayrı koruyun.</string>
                                                                                              ^
-D:\App Projects\Moveventory\app\src\main\res\values-tr\strings.xml:359: Warning: Repeated word "ayrı" in message: possible typo [Typos]
+D:\App Projects\Moveventory\app\src\main\res\values-tr\strings.xml:378: Warning: Repeated word "ayrı" in message: possible typo [Typos]
   <string name="document_export_note">Bu kopya şifrelenir ve Moveventory dışında kaydedilir. ayrı ayrı koruyun.</string>
                                                                                              ^
+D:\App Projects\Moveventory\app\src\main\res\values-b+tr+TR\strings.xml:554: Warning: Repeated word "ayrı" in message: possible typo [Typos]
+  <string name="enquiry_template">Merhaba, %1$s tarihindeki taşınma için yazılı teklif gönderebilir misiniz? Paketleme, yükleme, taşıma, boşaltma, depolama, sigorta, kapsam dışı hizmetler, iptal koşulları ve ek ücretleri ayrı ayrı belirtin. Teşekkürler.</string>
+                                                                                                                                                                                                                             ^
+D:\App Projects\Moveventory\app\src\main\res\values-tr\strings.xml:554: Warning: Repeated word "ayrı" in message: possible typo [Typos]
+  <string name="enquiry_template">Merhaba, %1$s tarihindeki taşınma için yazılı teklif gönderebilir misiniz? Paketleme, yükleme, taşıma, boşaltma, depolama, sigorta, kapsam dışı hizmetler, iptal koşulları ve ek ücretleri ayrı ayrı belirtin. Teşekkürler.</string>
+                                                                                                                                                                                                                             ^
 
    Explanation for issues of type "Typos":
    This check looks through the string definitions, and if it finds any words
@@ -309,9 +330,6 @@ D:\App Projects\Moveventory\app\src\main\res\values\strings.xml:204: Warning: Th
 D:\App Projects\Moveventory\app\src\main\res\values\strings.xml:209: Warning: The resource R.string.move_date_invalid appears to be unused [UnusedResources]
   <string name="move_date_invalid">Use a valid date in YYYY-MM-DD format.</string>
           ~~~~~~~~~~~~~~~~~~~~~~~~
-D:\App Projects\Moveventory\app\src\main\res\values\strings.xml:212: Warning: The resource R.string.summary appears to be unused [UnusedResources]
-  <string name="summary">Recorded overview</string>
-          ~~~~~~~~~~~~~~
 D:\App Projects\Moveventory\app\src\main\res\values\strings.xml:215: Warning: The resource R.string.no_projects appears to be unused [UnusedResources]
   <string name="no_projects">Create your first moving project.</string>
           ~~~~~~~~~~~~~~~~~~
@@ -354,22 +372,22 @@ D:\App Projects\Moveventory\app\src\main\res\values\strings.xml:528: Warning: Th
    lint.unused-resources.exclude-tests =true.
    ,
 
-D:\App Projects\Moveventory\app\src\main\res\values-b+de+DE\strings.xml:302: Warning: Replace "-" with an "en dash" character (–, &#8211;) ? [TypographyDashes]
+D:\App Projects\Moveventory\app\src\main\res\values-b+de+DE\strings.xml:321: Warning: Replace "-" with an "en dash" character (–, &#8211;) ? [TypographyDashes]
   <string name="reminder_note">Die Erinnerungen sind privat und umfassend. Erlauben Sie Benachrichtigungen in Geräteinstellungen. Batteriebeschränkungen können die Lieferung verzögern. Stillezeiten sind 22:00 - 08:00.</string>
                                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-D:\App Projects\Moveventory\app\src\main\res\values-b+nl+NL\strings.xml:302: Warning: Replace "-" with an "en dash" character (–, &#8211;) ? [TypographyDashes]
+D:\App Projects\Moveventory\app\src\main\res\values-b+nl+NL\strings.xml:321: Warning: Replace "-" with an "en dash" character (–, &#8211;) ? [TypographyDashes]
   <string name="reminder_note">Herinneringen zijn privé en nader. Laat meldingen in de instellingen van het apparaat. Batterie beperkingen kunnen de levering vertragen. Stille uren zijn 22:00 - 08:00.</string>
                                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-D:\App Projects\Moveventory\app\src\main\res\values-b+tr+TR\strings.xml:302: Warning: Replace "-" with an "en dash" character (–, &#8211;) ? [TypographyDashes]
+D:\App Projects\Moveventory\app\src\main\res\values-b+tr+TR\strings.xml:321: Warning: Replace "-" with an "en dash" character (–, &#8211;) ? [TypographyDashes]
   <string name="reminder_note">Hatıralar özel ve yakın. cihaz ayarlarında bildirimlere izin verin. batarya kısıtlamaları teslimat gecikebilir. sessiz saatler 22:00-8:00 arasındadır.</string>
                                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-D:\App Projects\Moveventory\app\src\main\res\values-de\strings.xml:302: Warning: Replace "-" with an "en dash" character (–, &#8211;) ? [TypographyDashes]
+D:\App Projects\Moveventory\app\src\main\res\values-de\strings.xml:321: Warning: Replace "-" with an "en dash" character (–, &#8211;) ? [TypographyDashes]
   <string name="reminder_note">Die Erinnerungen sind privat und umfassend. Erlauben Sie Benachrichtigungen in Geräteinstellungen. Batteriebeschränkungen können die Lieferung verzögern. Stillezeiten sind 22:00 - 08:00.</string>
                                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-D:\App Projects\Moveventory\app\src\main\res\values-nl\strings.xml:302: Warning: Replace "-" with an "en dash" character (–, &#8211;) ? [TypographyDashes]
+D:\App Projects\Moveventory\app\src\main\res\values-nl\strings.xml:321: Warning: Replace "-" with an "en dash" character (–, &#8211;) ? [TypographyDashes]
   <string name="reminder_note">Herinneringen zijn privé en nader. Laat meldingen in de instellingen van het apparaat. Batterie beperkingen kunnen de levering vertragen. Stille uren zijn 22:00 - 08:00.</string>
                                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-D:\App Projects\Moveventory\app\src\main\res\values-tr\strings.xml:302: Warning: Replace "-" with an "en dash" character (–, &#8211;) ? [TypographyDashes]
+D:\App Projects\Moveventory\app\src\main\res\values-tr\strings.xml:321: Warning: Replace "-" with an "en dash" character (–, &#8211;) ? [TypographyDashes]
   <string name="reminder_note">Hatıralar özel ve yakın. cihaz ayarlarında bildirimlere izin verin. batarya kısıtlamaları teslimat gecikebilir. sessiz saatler 22:00-8:00 arasındadır.</string>
                                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -381,149 +399,149 @@ D:\App Projects\Moveventory\app\src\main\res\values-tr\strings.xml:302: Warning:
 
    https://en.wikipedia.org/wiki/Dash
 
-D:\App Projects\Moveventory\app\src\main\res\values-b+hi+IN\strings.xml:109: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
-  <string name="listening">सुनने...</string>
-                           ~~~~~~~~
-D:\App Projects\Moveventory\app\src\main\res\values-b+it+IT\strings.xml:109: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+D:\App Projects\Moveventory\app\src\main\res\values-b+it+IT\strings.xml:132: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
   <string name="listening">Ascoltare...</string>
                            ~~~~~~~~~~~~
-D:\App Projects\Moveventory\app\src\main\res\values-b+ja+JP\strings.xml:109: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
-  <string name="listening">聴く...</string>
-                           ~~~~~
-D:\App Projects\Moveventory\app\src\main\res\values-b+ko+KR\strings.xml:109: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
-  <string name="listening">듣기...</string>
-                           ~~~~~
-D:\App Projects\Moveventory\app\src\main\res\values-b+nl+NL\strings.xml:109: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+D:\App Projects\Moveventory\app\src\main\res\values-b+nl+NL\strings.xml:132: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
   <string name="listening">luisteren...</string>
                            ~~~~~~~~~~~~
-D:\App Projects\Moveventory\app\src\main\res\values-b+pl+PL\strings.xml:109: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+D:\App Projects\Moveventory\app\src\main\res\values-b+pl+PL\strings.xml:132: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
   <string name="listening">Słuchanie...</string>
                            ~~~~~~~~~~~~
-D:\App Projects\Moveventory\app\src\main\res\values-b+pt+BR\strings.xml:109: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+D:\App Projects\Moveventory\app\src\main\res\values-b+pt+BR\strings.xml:132: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
   <string name="listening">Ouçando...</string>
                            ~~~~~~~~~~
-D:\App Projects\Moveventory\app\src\main\res\values-b+pt+PT\strings.xml:109: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+D:\App Projects\Moveventory\app\src\main\res\values-b+pt+PT\strings.xml:132: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
   <string name="listening">Ouçando...</string>
                            ~~~~~~~~~~
-D:\App Projects\Moveventory\app\src\main\res\values-b+sv+SE\strings.xml:109: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+D:\App Projects\Moveventory\app\src\main\res\values-b+sv+SE\strings.xml:132: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
   <string name="listening">Lyssna...</string>
                            ~~~~~~~~~
-D:\App Projects\Moveventory\app\src\main\res\values-b+tr+TR\strings.xml:109: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+D:\App Projects\Moveventory\app\src\main\res\values-b+tr+TR\strings.xml:132: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
   <string name="listening">Dinlemek...</string>
                            ~~~~~~~~~~~
-D:\App Projects\Moveventory\app\src\main\res\values-b+zh+Hans\strings.xml:109: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+D:\App Projects\Moveventory\app\src\main\res\values-in-rID\strings.xml:132: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="listening">Mendengarkan...</string>
+                           ~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-in\strings.xml:132: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="listening">Mendengarkan...</string>
+                           ~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-it\strings.xml:132: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="listening">Ascoltare...</string>
+                           ~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-nl\strings.xml:132: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="listening">luisteren...</string>
+                           ~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-pl\strings.xml:132: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="listening">Słuchanie...</string>
+                           ~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-pt\strings.xml:132: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="listening">Ouçando...</string>
+                           ~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-sv\strings.xml:132: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="listening">Lyssna...</string>
+                           ~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-tr\strings.xml:132: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="listening">Dinlemek...</string>
+                           ~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+hi+IN\strings.xml:133: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="listening">सुनने...</string>
+                           ~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+ja+JP\strings.xml:133: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="listening">聴く...</string>
+                           ~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+ko+KR\strings.xml:133: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="listening">듣기...</string>
+                           ~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+zh+Hans\strings.xml:133: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
   <string name="listening">听...</string>
                            ~~~~
-D:\App Projects\Moveventory\app\src\main\res\values-b+zh+Hant\strings.xml:109: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+D:\App Projects\Moveventory\app\src\main\res\values-b+zh+Hant\strings.xml:133: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
   <string name="listening">聽...</string>
                            ~~~~
-D:\App Projects\Moveventory\app\src\main\res\values-hi\strings.xml:109: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+D:\App Projects\Moveventory\app\src\main\res\values-hi\strings.xml:133: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
   <string name="listening">सुनने...</string>
                            ~~~~~~~~
-D:\App Projects\Moveventory\app\src\main\res\values-in-rID\strings.xml:109: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
-  <string name="listening">Mendengarkan...</string>
-                           ~~~~~~~~~~~~~~~
-D:\App Projects\Moveventory\app\src\main\res\values-in\strings.xml:109: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
-  <string name="listening">Mendengarkan...</string>
-                           ~~~~~~~~~~~~~~~
-D:\App Projects\Moveventory\app\src\main\res\values-it\strings.xml:109: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
-  <string name="listening">Ascoltare...</string>
-                           ~~~~~~~~~~~~
-D:\App Projects\Moveventory\app\src\main\res\values-ja\strings.xml:109: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+D:\App Projects\Moveventory\app\src\main\res\values-ja\strings.xml:133: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
   <string name="listening">聴く...</string>
                            ~~~~~
-D:\App Projects\Moveventory\app\src\main\res\values-ko\strings.xml:109: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+D:\App Projects\Moveventory\app\src\main\res\values-ko\strings.xml:133: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
   <string name="listening">듣기...</string>
                            ~~~~~
-D:\App Projects\Moveventory\app\src\main\res\values-nl\strings.xml:109: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
-  <string name="listening">luisteren...</string>
-                           ~~~~~~~~~~~~
-D:\App Projects\Moveventory\app\src\main\res\values-pl\strings.xml:109: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
-  <string name="listening">Słuchanie...</string>
-                           ~~~~~~~~~~~~
-D:\App Projects\Moveventory\app\src\main\res\values-pt\strings.xml:109: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
-  <string name="listening">Ouçando...</string>
-                           ~~~~~~~~~~
-D:\App Projects\Moveventory\app\src\main\res\values-sv\strings.xml:109: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
-  <string name="listening">Lyssna...</string>
-                           ~~~~~~~~~
-D:\App Projects\Moveventory\app\src\main\res\values-tr\strings.xml:109: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
-  <string name="listening">Dinlemek...</string>
-                           ~~~~~~~~~~~
-D:\App Projects\Moveventory\app\src\main\res\values-zh\strings.xml:109: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+D:\App Projects\Moveventory\app\src\main\res\values-zh\strings.xml:133: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
   <string name="listening">听...</string>
                            ~~~~
-D:\App Projects\Moveventory\app\src\main\res\values-b+hi+IN\strings.xml:174: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
-  <string name="working">काम करने...</string>
-                         ~~~~~~~~~~~
-D:\App Projects\Moveventory\app\src\main\res\values-b+it+IT\strings.xml:174: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+D:\App Projects\Moveventory\app\src\main\res\values-b+it+IT\strings.xml:194: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
   <string name="working">Lavorare...</string>
                          ~~~~~~~~~~~
-D:\App Projects\Moveventory\app\src\main\res\values-b+ja+JP\strings.xml:174: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
-  <string name="working">働く...</string>
-                         ~~~~~
-D:\App Projects\Moveventory\app\src\main\res\values-b+ko+KR\strings.xml:174: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+D:\App Projects\Moveventory\app\src\main\res\values-b+ko+KR\strings.xml:194: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
   <string name="working">일하는 ...</string>
                          ~~~~~~~
-D:\App Projects\Moveventory\app\src\main\res\values-b+nl+NL\strings.xml:174: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+D:\App Projects\Moveventory\app\src\main\res\values-b+nl+NL\strings.xml:194: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
   <string name="working">Werken...</string>
                          ~~~~~~~~~
-D:\App Projects\Moveventory\app\src\main\res\values-b+pl+PL\strings.xml:174: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+D:\App Projects\Moveventory\app\src\main\res\values-b+pl+PL\strings.xml:194: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
   <string name="working">Praca...</string>
                          ~~~~~~~~
-D:\App Projects\Moveventory\app\src\main\res\values-b+pt+BR\strings.xml:174: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+D:\App Projects\Moveventory\app\src\main\res\values-b+pt+BR\strings.xml:194: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
   <string name="working">Trabalhando...</string>
                          ~~~~~~~~~~~~~~
-D:\App Projects\Moveventory\app\src\main\res\values-b+pt+PT\strings.xml:174: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+D:\App Projects\Moveventory\app\src\main\res\values-b+pt+PT\strings.xml:194: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
   <string name="working">Trabalhando...</string>
                          ~~~~~~~~~~~~~~
-D:\App Projects\Moveventory\app\src\main\res\values-b+sv+SE\strings.xml:174: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+D:\App Projects\Moveventory\app\src\main\res\values-b+sv+SE\strings.xml:194: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
   <string name="working">Arbeta...</string>
                          ~~~~~~~~~
-D:\App Projects\Moveventory\app\src\main\res\values-b+tr+TR\strings.xml:174: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+D:\App Projects\Moveventory\app\src\main\res\values-b+tr+TR\strings.xml:194: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
   <string name="working">Çalışma...</string>
                          ~~~~~~~~~~
-D:\App Projects\Moveventory\app\src\main\res\values-b+zh+Hans\strings.xml:174: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+D:\App Projects\Moveventory\app\src\main\res\values-b+zh+Hans\strings.xml:194: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
   <string name="working">工作...</string>
                          ~~~~~
-D:\App Projects\Moveventory\app\src\main\res\values-b+zh+Hant\strings.xml:174: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+D:\App Projects\Moveventory\app\src\main\res\values-b+zh+Hant\strings.xml:194: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
   <string name="working">工作...</string>
                          ~~~~~
-D:\App Projects\Moveventory\app\src\main\res\values-hi\strings.xml:174: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
-  <string name="working">काम करने...</string>
-                         ~~~~~~~~~~~
-D:\App Projects\Moveventory\app\src\main\res\values-in-rID\strings.xml:174: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+D:\App Projects\Moveventory\app\src\main\res\values-in-rID\strings.xml:194: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
   <string name="working">bekerja...</string>
                          ~~~~~~~~~~
-D:\App Projects\Moveventory\app\src\main\res\values-in\strings.xml:174: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+D:\App Projects\Moveventory\app\src\main\res\values-in\strings.xml:194: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
   <string name="working">bekerja...</string>
                          ~~~~~~~~~~
-D:\App Projects\Moveventory\app\src\main\res\values-it\strings.xml:174: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+D:\App Projects\Moveventory\app\src\main\res\values-it\strings.xml:194: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
   <string name="working">Lavorare...</string>
                          ~~~~~~~~~~~
-D:\App Projects\Moveventory\app\src\main\res\values-ja\strings.xml:174: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
-  <string name="working">働く...</string>
-                         ~~~~~
-D:\App Projects\Moveventory\app\src\main\res\values-ko\strings.xml:174: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+D:\App Projects\Moveventory\app\src\main\res\values-ko\strings.xml:194: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
   <string name="working">일하는 ...</string>
                          ~~~~~~~
-D:\App Projects\Moveventory\app\src\main\res\values-nl\strings.xml:174: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+D:\App Projects\Moveventory\app\src\main\res\values-nl\strings.xml:194: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
   <string name="working">Werken...</string>
                          ~~~~~~~~~
-D:\App Projects\Moveventory\app\src\main\res\values-pl\strings.xml:174: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+D:\App Projects\Moveventory\app\src\main\res\values-pl\strings.xml:194: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
   <string name="working">Praca...</string>
                          ~~~~~~~~
-D:\App Projects\Moveventory\app\src\main\res\values-pt\strings.xml:174: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+D:\App Projects\Moveventory\app\src\main\res\values-pt\strings.xml:194: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
   <string name="working">Trabalhando...</string>
                          ~~~~~~~~~~~~~~
-D:\App Projects\Moveventory\app\src\main\res\values-sv\strings.xml:174: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+D:\App Projects\Moveventory\app\src\main\res\values-sv\strings.xml:194: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
   <string name="working">Arbeta...</string>
                          ~~~~~~~~~
-D:\App Projects\Moveventory\app\src\main\res\values-tr\strings.xml:174: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+D:\App Projects\Moveventory\app\src\main\res\values-tr\strings.xml:194: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
   <string name="working">Çalışma...</string>
                          ~~~~~~~~~~
-D:\App Projects\Moveventory\app\src\main\res\values-zh\strings.xml:174: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+D:\App Projects\Moveventory\app\src\main\res\values-zh\strings.xml:194: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
   <string name="working">工作...</string>
+                         ~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+hi+IN\strings.xml:195: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="working">काम करने...</string>
+                         ~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+ja+JP\strings.xml:195: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="working">働く...</string>
+                         ~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-hi\strings.xml:195: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="working">काम करने...</string>
+                         ~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-ja\strings.xml:195: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="working">働く...</string>
                          ~~~~~
 
    Explanation for issues of type "TypographyEllipsis":
@@ -549,19 +567,19 @@ D:\App Projects\Moveventory\app\src\main\res\mipmap-anydpi-v26\ic_launcher.xml:1
    application iconwill not show if your monochrome attribute is not also
    specified in android:roundIcon.
 
-D:\App Projects\Moveventory\app\src\main\java\com\moveventory\app\AppViewModel.kt:104: Warning: Use the KTX extension function SharedPreferences.edit instead? [UseKtx]
+D:\App Projects\Moveventory\app\src\main\java\com\moveventory\app\AppViewModel.kt:102: Warning: Use the KTX extension function SharedPreferences.edit instead? [UseKtx]
         context.getSharedPreferences("reminder-deliveries",android.content.Context.MODE_PRIVATE).edit().clear().commit()
         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-D:\App Projects\Moveventory\app\src\main\java\com\moveventory\app\labels\LabelRenderer.kt:34: Warning: Use the KTX function createBitmap instead? [UseKtx]
+D:\App Projects\Moveventory\app\src\main\java\com\moveventory\app\labels\LabelRenderer.kt:29: Warning: Use the KTX function createBitmap instead? [UseKtx]
         return Bitmap.createBitmap(matrix.width * scale, matrix.height * scale, Bitmap.Config.ARGB_8888).also { bitmap ->
                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-D:\App Projects\Moveventory\app\src\main\java\com\moveventory\app\labels\LabelRenderer.kt:49: Warning: Use the KTX extension function Canvas.withTranslation instead? [UseKtx]
+D:\App Projects\Moveventory\app\src\main\java\com\moveventory\app\labels\LabelRenderer.kt:44: Warning: Use the KTX extension function Canvas.withTranslation instead? [UseKtx]
         canvas.save(); canvas.translate(x, y); layout.draw(canvas); canvas.restore()
         ~~~~~~~~~~~~~
-D:\App Projects\Moveventory\app\src\main\java\com\moveventory\app\labels\LabelRenderer.kt:85: Warning: Use the KTX function createBitmap instead? [UseKtx]
+D:\App Projects\Moveventory\app\src\main\java\com\moveventory\app\labels\LabelRenderer.kt:80: Warning: Use the KTX function createBitmap instead? [UseKtx]
         val bitmap = Bitmap.createBitmap((layout.labelWidthMm * PT_PER_MM * scale).toInt(),
                      ^
-D:\App Projects\Moveventory\app\src\main\java\com\moveventory\app\labels\LabelRenderer.kt:106: Warning: Use the KTX extension function Canvas.withTranslation instead? [UseKtx]
+D:\App Projects\Moveventory\app\src\main\java\com\moveventory\app\labels\LabelRenderer.kt:101: Warning: Use the KTX extension function Canvas.withTranslation instead? [UseKtx]
                     canvas.save()
                     ~~~~~~~~~~~~~
 D:\App Projects\Moveventory\app\src\main\java\com\moveventory\app\TaskReminders.kt:90: Warning: Use the KTX extension function SharedPreferences.edit instead? [UseKtx]
@@ -624,4 +642,4 @@ D:\App Projects\Moveventory\app\src\main\java\com\moveventory\app\TaskReminders.
    </lint>
    ```
 
-0 errors, 151 warnings
+0 errors, 155 warnings

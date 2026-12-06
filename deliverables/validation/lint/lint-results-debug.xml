@@ -13,8 +13,24 @@
         errorLine2="                                                                                                                ~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\java\com\moveventory\app\AppViewModel.kt"
-            line="104"
+            line="102"
             column="113"/>
+    </issue>
+
+    <issue
+        id="ExifInterface"
+        severity="Warning"
+        message="Avoid using `android.media.ExifInterface`; use `androidx.exifinterface.media.ExifInterface` instead"
+        category="Correctness"
+        priority="6"
+        summary="Using `android.media.ExifInterface`"
+        explanation="The `android.media.ExifInterface` implementation has some known security bugs in older versions of Android. There is a new implementation available of this library in the support library, which is preferable."
+        errorLine1="        val orientation=runCatching { android.media.ExifInterface(file.path).getAttributeInt(android.media.ExifInterface.TAG_ORIENTATION,1) }.getOrDefault(1)"
+        errorLine2="                                                                                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\java\com\moveventory\app\PhotoTools.kt"
+            line="14"
+            column="94"/>
     </issue>
 
     <issue
@@ -315,11 +331,43 @@
         priority="7"
         summary="Spelling error"
         explanation="This check looks through the string definitions, and if it finds any words that look like likely misspellings, they are flagged."
+        errorLine1="  &lt;string name=&quot;supplies_template&quot;>Taşınma kutuları\nKoli bandı\nKağıt veya koruyucu malzeme\nKutu etiketleri\nİşaretleme kalemleri\nMezura&lt;/string>"
+        errorLine2="                                                                 ^">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-b+tr+TR\strings.xml"
+            line="18"
+            column="66"/>
+    </issue>
+
+    <issue
+        id="Typos"
+        severity="Warning"
+        message="&quot;Kağıt&quot; is a common misspelling; did you mean &quot;Kâğıt&quot;?"
+        category="Correctness:Messages"
+        priority="7"
+        summary="Spelling error"
+        explanation="This check looks through the string definitions, and if it finds any words that look like likely misspellings, they are flagged."
+        errorLine1="  &lt;string name=&quot;supplies_template&quot;>Taşınma kutuları\nKoli bandı\nKağıt veya koruyucu malzeme\nKutu etiketleri\nİşaretleme kalemleri\nMezura&lt;/string>"
+        errorLine2="                                                                 ^">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-tr\strings.xml"
+            line="18"
+            column="66"/>
+    </issue>
+
+    <issue
+        id="Typos"
+        severity="Warning"
+        message="&quot;Kağıt&quot; is a common misspelling; did you mean &quot;Kâğıt&quot;?"
+        category="Correctness:Messages"
+        priority="7"
+        summary="Spelling error"
+        explanation="This check looks through the string definitions, and if it finds any words that look like likely misspellings, they are flagged."
         errorLine1="  &lt;string name=&quot;paper&quot;>Kağıt &amp;amp; layout&lt;/string>"
         errorLine2="                       ^">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-b+tr+TR\strings.xml"
-            line="76"
+            line="101"
             column="24"/>
     </issue>
 
@@ -335,7 +383,7 @@
         errorLine2="                       ^">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-tr\strings.xml"
-            line="76"
+            line="101"
             column="24"/>
     </issue>
 
@@ -351,7 +399,7 @@
         errorLine2="                             ^">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-b+tr+TR\strings.xml"
-            line="81"
+            line="106"
             column="30"/>
     </issue>
 
@@ -367,7 +415,7 @@
         errorLine2="                             ^">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-tr\strings.xml"
-            line="81"
+            line="106"
             column="30"/>
     </issue>
 
@@ -383,7 +431,7 @@
         errorLine2="                              ^">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-b+tr+TR\strings.xml"
-            line="82"
+            line="107"
             column="31"/>
     </issue>
 
@@ -399,40 +447,8 @@
         errorLine2="                              ^">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-tr\strings.xml"
-            line="82"
+            line="107"
             column="31"/>
-    </issue>
-
-    <issue
-        id="Typos"
-        severity="Warning"
-        message="Repeated word &quot;hariç&quot; in message: possible typo"
-        category="Correctness:Messages"
-        priority="7"
-        summary="Spelling error"
-        explanation="This check looks through the string definitions, and if it finds any words that look like likely misspellings, they are flagged."
-        errorLine1="  &lt;string name=&quot;privacy_label&quot;>Tasarılı olarak özel: QR kodları yalnızca rastgele bir kutu kimliği içerir. içerikler dahil etmeyi seçmedikçe hariç hariç.&lt;/string>"
-        errorLine2="                                                                                                                                             ^">
-        <location
-            file="D:\App Projects\Moveventory\app\src\main\res\values-b+tr+TR\strings.xml"
-            line="93"
-            column="142"/>
-    </issue>
-
-    <issue
-        id="Typos"
-        severity="Warning"
-        message="Repeated word &quot;hariç&quot; in message: possible typo"
-        category="Correctness:Messages"
-        priority="7"
-        summary="Spelling error"
-        explanation="This check looks through the string definitions, and if it finds any words that look like likely misspellings, they are flagged."
-        errorLine1="  &lt;string name=&quot;privacy_label&quot;>Tasarılı olarak özel: QR kodları yalnızca rastgele bir kutu kimliği içerir. içerikler dahil etmeyi seçmedikçe hariç hariç.&lt;/string>"
-        errorLine2="                                                                                                                                             ^">
-        <location
-            file="D:\App Projects\Moveventory\app\src\main\res\values-tr\strings.xml"
-            line="93"
-            column="142"/>
     </issue>
 
     <issue
@@ -470,6 +486,38 @@
     <issue
         id="Typos"
         severity="Warning"
+        message="Repeated word &quot;hariç&quot; in message: possible typo"
+        category="Correctness:Messages"
+        priority="7"
+        summary="Spelling error"
+        explanation="This check looks through the string definitions, and if it finds any words that look like likely misspellings, they are flagged."
+        errorLine1="  &lt;string name=&quot;privacy_label&quot;>Tasarılı olarak özel: QR kodları yalnızca rastgele bir kutu kimliği içerir. içerikler dahil etmeyi seçmedikçe hariç hariç.&lt;/string>"
+        errorLine2="                                                                                                                                             ^">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-b+tr+TR\strings.xml"
+            line="116"
+            column="142"/>
+    </issue>
+
+    <issue
+        id="Typos"
+        severity="Warning"
+        message="Repeated word &quot;hariç&quot; in message: possible typo"
+        category="Correctness:Messages"
+        priority="7"
+        summary="Spelling error"
+        explanation="This check looks through the string definitions, and if it finds any words that look like likely misspellings, they are flagged."
+        errorLine1="  &lt;string name=&quot;privacy_label&quot;>Tasarılı olarak özel: QR kodları yalnızca rastgele bir kutu kimliği içerir. içerikler dahil etmeyi seçmedikçe hariç hariç.&lt;/string>"
+        errorLine2="                                                                                                                                             ^">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-tr\strings.xml"
+            line="116"
+            column="142"/>
+    </issue>
+
+    <issue
+        id="Typos"
+        severity="Warning"
         message="Repeated word &quot;ayrı&quot; in message: possible typo"
         category="Correctness:Messages"
         priority="7"
@@ -479,7 +527,7 @@
         errorLine2="                                                                                 ^">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-b+tr+TR\strings.xml"
-            line="271"
+            line="290"
             column="82"/>
     </issue>
 
@@ -495,7 +543,7 @@
         errorLine2="                                                                                 ^">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-tr\strings.xml"
-            line="271"
+            line="290"
             column="82"/>
     </issue>
 
@@ -511,7 +559,7 @@
         errorLine2="                                                                 ^">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-b+tr+TR\strings.xml"
-            line="306"
+            line="325"
             column="66"/>
     </issue>
 
@@ -527,7 +575,7 @@
         errorLine2="                                                                 ^">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-tr\strings.xml"
-            line="306"
+            line="325"
             column="66"/>
     </issue>
 
@@ -543,7 +591,7 @@
         errorLine2="                                                                                             ^">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-b+tr+TR\strings.xml"
-            line="359"
+            line="378"
             column="94"/>
     </issue>
 
@@ -559,8 +607,40 @@
         errorLine2="                                                                                             ^">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-tr\strings.xml"
-            line="359"
+            line="378"
             column="94"/>
+    </issue>
+
+    <issue
+        id="Typos"
+        severity="Warning"
+        message="Repeated word &quot;ayrı&quot; in message: possible typo"
+        category="Correctness:Messages"
+        priority="7"
+        summary="Spelling error"
+        explanation="This check looks through the string definitions, and if it finds any words that look like likely misspellings, they are flagged."
+        errorLine1="  &lt;string name=&quot;enquiry_template&quot;>Merhaba, %1$s tarihindeki taşınma için yazılı teklif gönderebilir misiniz? Paketleme, yükleme, taşıma, boşaltma, depolama, sigorta, kapsam dışı hizmetler, iptal koşulları ve ek ücretleri ayrı ayrı belirtin. Teşekkürler.&lt;/string>"
+        errorLine2="                                                                                                                                                                                                                             ^">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-b+tr+TR\strings.xml"
+            line="554"
+            column="222"/>
+    </issue>
+
+    <issue
+        id="Typos"
+        severity="Warning"
+        message="Repeated word &quot;ayrı&quot; in message: possible typo"
+        category="Correctness:Messages"
+        priority="7"
+        summary="Spelling error"
+        explanation="This check looks through the string definitions, and if it finds any words that look like likely misspellings, they are flagged."
+        errorLine1="  &lt;string name=&quot;enquiry_template&quot;>Merhaba, %1$s tarihindeki taşınma için yazılı teklif gönderebilir misiniz? Paketleme, yükleme, taşıma, boşaltma, depolama, sigorta, kapsam dışı hizmetler, iptal koşulları ve ek ücretleri ayrı ayrı belirtin. Teşekkürler.&lt;/string>"
+        errorLine2="                                                                                                                                                                                                                             ^">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-tr\strings.xml"
+            line="554"
+            column="222"/>
     </issue>
 
     <issue
@@ -1318,22 +1398,6 @@
     <issue
         id="UnusedResources"
         severity="Warning"
-        message="The resource `R.string.summary` appears to be unused"
-        category="Performance"
-        priority="3"
-        summary="Unused resources"
-        explanation="Unused resources make applications larger and slow down builds.&#xA;&#xA;&#xA;The unused resource check can ignore tests. If you want to include resources that are only referenced from tests, consider packaging them in a test source set instead.&#xA;&#xA;You can include test sources in the unused resource check by setting the system property lint.unused-resources.include-tests =true, and to exclude them (usually for performance reasons), use lint.unused-resources.exclude-tests =true.&#xA;,"
-        errorLine1="  &lt;string name=&quot;summary&quot;>Recorded overview&lt;/string>"
-        errorLine2="          ~~~~~~~~~~~~~~">
-        <location
-            file="D:\App Projects\Moveventory\app\src\main\res\values\strings.xml"
-            line="212"
-            column="11"/>
-    </issue>
-
-    <issue
-        id="UnusedResources"
-        severity="Warning"
         message="The resource `R.string.no_projects` appears to be unused"
         category="Performance"
         priority="3"
@@ -1489,7 +1553,7 @@
         errorLine2="                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-b+de+DE\strings.xml"
-            line="302"
+            line="321"
             column="32"/>
     </issue>
 
@@ -1507,7 +1571,7 @@
         errorLine2="                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-b+nl+NL\strings.xml"
-            line="302"
+            line="321"
             column="32"/>
     </issue>
 
@@ -1525,7 +1589,7 @@
         errorLine2="                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-b+tr+TR\strings.xml"
-            line="302"
+            line="321"
             column="32"/>
     </issue>
 
@@ -1543,7 +1607,7 @@
         errorLine2="                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-de\strings.xml"
-            line="302"
+            line="321"
             column="32"/>
     </issue>
 
@@ -1561,7 +1625,7 @@
         errorLine2="                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-nl\strings.xml"
-            line="302"
+            line="321"
             column="32"/>
     </issue>
 
@@ -1579,26 +1643,8 @@
         errorLine2="                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-tr\strings.xml"
-            line="302"
+            line="321"
             column="32"/>
-    </issue>
-
-    <issue
-        id="TypographyEllipsis"
-        severity="Warning"
-        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
-        category="Usability:Typography"
-        priority="5"
-        summary="Ellipsis string can be replaced with ellipsis character"
-        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
-        url="https://en.wikipedia.org/wiki/Ellipsis"
-        urls="https://en.wikipedia.org/wiki/Ellipsis"
-        errorLine1="  &lt;string name=&quot;listening&quot;>सुनने...&lt;/string>"
-        errorLine2="                           ~~~~~~~~">
-        <location
-            file="D:\App Projects\Moveventory\app\src\main\res\values-b+hi+IN\strings.xml"
-            line="109"
-            column="28"/>
     </issue>
 
     <issue
@@ -1615,43 +1661,7 @@
         errorLine2="                           ~~~~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-b+it+IT\strings.xml"
-            line="109"
-            column="28"/>
-    </issue>
-
-    <issue
-        id="TypographyEllipsis"
-        severity="Warning"
-        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
-        category="Usability:Typography"
-        priority="5"
-        summary="Ellipsis string can be replaced with ellipsis character"
-        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
-        url="https://en.wikipedia.org/wiki/Ellipsis"
-        urls="https://en.wikipedia.org/wiki/Ellipsis"
-        errorLine1="  &lt;string name=&quot;listening&quot;>聴く...&lt;/string>"
-        errorLine2="                           ~~~~~">
-        <location
-            file="D:\App Projects\Moveventory\app\src\main\res\values-b+ja+JP\strings.xml"
-            line="109"
-            column="28"/>
-    </issue>
-
-    <issue
-        id="TypographyEllipsis"
-        severity="Warning"
-        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
-        category="Usability:Typography"
-        priority="5"
-        summary="Ellipsis string can be replaced with ellipsis character"
-        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
-        url="https://en.wikipedia.org/wiki/Ellipsis"
-        urls="https://en.wikipedia.org/wiki/Ellipsis"
-        errorLine1="  &lt;string name=&quot;listening&quot;>듣기...&lt;/string>"
-        errorLine2="                           ~~~~~">
-        <location
-            file="D:\App Projects\Moveventory\app\src\main\res\values-b+ko+KR\strings.xml"
-            line="109"
+            line="132"
             column="28"/>
     </issue>
 
@@ -1669,7 +1679,7 @@
         errorLine2="                           ~~~~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-b+nl+NL\strings.xml"
-            line="109"
+            line="132"
             column="28"/>
     </issue>
 
@@ -1687,7 +1697,7 @@
         errorLine2="                           ~~~~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-b+pl+PL\strings.xml"
-            line="109"
+            line="132"
             column="28"/>
     </issue>
 
@@ -1705,7 +1715,7 @@
         errorLine2="                           ~~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-b+pt+BR\strings.xml"
-            line="109"
+            line="132"
             column="28"/>
     </issue>
 
@@ -1723,7 +1733,7 @@
         errorLine2="                           ~~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-b+pt+PT\strings.xml"
-            line="109"
+            line="132"
             column="28"/>
     </issue>
 
@@ -1741,7 +1751,7 @@
         errorLine2="                           ~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-b+sv+SE\strings.xml"
-            line="109"
+            line="132"
             column="28"/>
     </issue>
 
@@ -1759,7 +1769,205 @@
         errorLine2="                           ~~~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-b+tr+TR\strings.xml"
-            line="109"
+            line="132"
+            column="28"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        severity="Warning"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        category="Usability:Typography"
+        priority="5"
+        summary="Ellipsis string can be replaced with ellipsis character"
+        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
+        url="https://en.wikipedia.org/wiki/Ellipsis"
+        urls="https://en.wikipedia.org/wiki/Ellipsis"
+        errorLine1="  &lt;string name=&quot;listening&quot;>Mendengarkan...&lt;/string>"
+        errorLine2="                           ~~~~~~~~~~~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-in-rID\strings.xml"
+            line="132"
+            column="28"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        severity="Warning"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        category="Usability:Typography"
+        priority="5"
+        summary="Ellipsis string can be replaced with ellipsis character"
+        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
+        url="https://en.wikipedia.org/wiki/Ellipsis"
+        urls="https://en.wikipedia.org/wiki/Ellipsis"
+        errorLine1="  &lt;string name=&quot;listening&quot;>Mendengarkan...&lt;/string>"
+        errorLine2="                           ~~~~~~~~~~~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-in\strings.xml"
+            line="132"
+            column="28"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        severity="Warning"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        category="Usability:Typography"
+        priority="5"
+        summary="Ellipsis string can be replaced with ellipsis character"
+        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
+        url="https://en.wikipedia.org/wiki/Ellipsis"
+        urls="https://en.wikipedia.org/wiki/Ellipsis"
+        errorLine1="  &lt;string name=&quot;listening&quot;>Ascoltare...&lt;/string>"
+        errorLine2="                           ~~~~~~~~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-it\strings.xml"
+            line="132"
+            column="28"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        severity="Warning"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        category="Usability:Typography"
+        priority="5"
+        summary="Ellipsis string can be replaced with ellipsis character"
+        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
+        url="https://en.wikipedia.org/wiki/Ellipsis"
+        urls="https://en.wikipedia.org/wiki/Ellipsis"
+        errorLine1="  &lt;string name=&quot;listening&quot;>luisteren...&lt;/string>"
+        errorLine2="                           ~~~~~~~~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-nl\strings.xml"
+            line="132"
+            column="28"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        severity="Warning"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        category="Usability:Typography"
+        priority="5"
+        summary="Ellipsis string can be replaced with ellipsis character"
+        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
+        url="https://en.wikipedia.org/wiki/Ellipsis"
+        urls="https://en.wikipedia.org/wiki/Ellipsis"
+        errorLine1="  &lt;string name=&quot;listening&quot;>Słuchanie...&lt;/string>"
+        errorLine2="                           ~~~~~~~~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-pl\strings.xml"
+            line="132"
+            column="28"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        severity="Warning"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        category="Usability:Typography"
+        priority="5"
+        summary="Ellipsis string can be replaced with ellipsis character"
+        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
+        url="https://en.wikipedia.org/wiki/Ellipsis"
+        urls="https://en.wikipedia.org/wiki/Ellipsis"
+        errorLine1="  &lt;string name=&quot;listening&quot;>Ouçando...&lt;/string>"
+        errorLine2="                           ~~~~~~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-pt\strings.xml"
+            line="132"
+            column="28"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        severity="Warning"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        category="Usability:Typography"
+        priority="5"
+        summary="Ellipsis string can be replaced with ellipsis character"
+        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
+        url="https://en.wikipedia.org/wiki/Ellipsis"
+        urls="https://en.wikipedia.org/wiki/Ellipsis"
+        errorLine1="  &lt;string name=&quot;listening&quot;>Lyssna...&lt;/string>"
+        errorLine2="                           ~~~~~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-sv\strings.xml"
+            line="132"
+            column="28"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        severity="Warning"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        category="Usability:Typography"
+        priority="5"
+        summary="Ellipsis string can be replaced with ellipsis character"
+        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
+        url="https://en.wikipedia.org/wiki/Ellipsis"
+        urls="https://en.wikipedia.org/wiki/Ellipsis"
+        errorLine1="  &lt;string name=&quot;listening&quot;>Dinlemek...&lt;/string>"
+        errorLine2="                           ~~~~~~~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-tr\strings.xml"
+            line="132"
+            column="28"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        severity="Warning"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        category="Usability:Typography"
+        priority="5"
+        summary="Ellipsis string can be replaced with ellipsis character"
+        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
+        url="https://en.wikipedia.org/wiki/Ellipsis"
+        urls="https://en.wikipedia.org/wiki/Ellipsis"
+        errorLine1="  &lt;string name=&quot;listening&quot;>सुनने...&lt;/string>"
+        errorLine2="                           ~~~~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-b+hi+IN\strings.xml"
+            line="133"
+            column="28"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        severity="Warning"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        category="Usability:Typography"
+        priority="5"
+        summary="Ellipsis string can be replaced with ellipsis character"
+        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
+        url="https://en.wikipedia.org/wiki/Ellipsis"
+        urls="https://en.wikipedia.org/wiki/Ellipsis"
+        errorLine1="  &lt;string name=&quot;listening&quot;>聴く...&lt;/string>"
+        errorLine2="                           ~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-b+ja+JP\strings.xml"
+            line="133"
+            column="28"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        severity="Warning"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        category="Usability:Typography"
+        priority="5"
+        summary="Ellipsis string can be replaced with ellipsis character"
+        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
+        url="https://en.wikipedia.org/wiki/Ellipsis"
+        urls="https://en.wikipedia.org/wiki/Ellipsis"
+        errorLine1="  &lt;string name=&quot;listening&quot;>듣기...&lt;/string>"
+        errorLine2="                           ~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-b+ko+KR\strings.xml"
+            line="133"
             column="28"/>
     </issue>
 
@@ -1777,7 +1985,7 @@
         errorLine2="                           ~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-b+zh+Hans\strings.xml"
-            line="109"
+            line="133"
             column="28"/>
     </issue>
 
@@ -1795,7 +2003,7 @@
         errorLine2="                           ~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-b+zh+Hant\strings.xml"
-            line="109"
+            line="133"
             column="28"/>
     </issue>
 
@@ -1813,61 +2021,7 @@
         errorLine2="                           ~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-hi\strings.xml"
-            line="109"
-            column="28"/>
-    </issue>
-
-    <issue
-        id="TypographyEllipsis"
-        severity="Warning"
-        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
-        category="Usability:Typography"
-        priority="5"
-        summary="Ellipsis string can be replaced with ellipsis character"
-        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
-        url="https://en.wikipedia.org/wiki/Ellipsis"
-        urls="https://en.wikipedia.org/wiki/Ellipsis"
-        errorLine1="  &lt;string name=&quot;listening&quot;>Mendengarkan...&lt;/string>"
-        errorLine2="                           ~~~~~~~~~~~~~~~">
-        <location
-            file="D:\App Projects\Moveventory\app\src\main\res\values-in-rID\strings.xml"
-            line="109"
-            column="28"/>
-    </issue>
-
-    <issue
-        id="TypographyEllipsis"
-        severity="Warning"
-        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
-        category="Usability:Typography"
-        priority="5"
-        summary="Ellipsis string can be replaced with ellipsis character"
-        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
-        url="https://en.wikipedia.org/wiki/Ellipsis"
-        urls="https://en.wikipedia.org/wiki/Ellipsis"
-        errorLine1="  &lt;string name=&quot;listening&quot;>Mendengarkan...&lt;/string>"
-        errorLine2="                           ~~~~~~~~~~~~~~~">
-        <location
-            file="D:\App Projects\Moveventory\app\src\main\res\values-in\strings.xml"
-            line="109"
-            column="28"/>
-    </issue>
-
-    <issue
-        id="TypographyEllipsis"
-        severity="Warning"
-        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
-        category="Usability:Typography"
-        priority="5"
-        summary="Ellipsis string can be replaced with ellipsis character"
-        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
-        url="https://en.wikipedia.org/wiki/Ellipsis"
-        urls="https://en.wikipedia.org/wiki/Ellipsis"
-        errorLine1="  &lt;string name=&quot;listening&quot;>Ascoltare...&lt;/string>"
-        errorLine2="                           ~~~~~~~~~~~~">
-        <location
-            file="D:\App Projects\Moveventory\app\src\main\res\values-it\strings.xml"
-            line="109"
+            line="133"
             column="28"/>
     </issue>
 
@@ -1885,7 +2039,7 @@
         errorLine2="                           ~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-ja\strings.xml"
-            line="109"
+            line="133"
             column="28"/>
     </issue>
 
@@ -1903,97 +2057,7 @@
         errorLine2="                           ~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-ko\strings.xml"
-            line="109"
-            column="28"/>
-    </issue>
-
-    <issue
-        id="TypographyEllipsis"
-        severity="Warning"
-        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
-        category="Usability:Typography"
-        priority="5"
-        summary="Ellipsis string can be replaced with ellipsis character"
-        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
-        url="https://en.wikipedia.org/wiki/Ellipsis"
-        urls="https://en.wikipedia.org/wiki/Ellipsis"
-        errorLine1="  &lt;string name=&quot;listening&quot;>luisteren...&lt;/string>"
-        errorLine2="                           ~~~~~~~~~~~~">
-        <location
-            file="D:\App Projects\Moveventory\app\src\main\res\values-nl\strings.xml"
-            line="109"
-            column="28"/>
-    </issue>
-
-    <issue
-        id="TypographyEllipsis"
-        severity="Warning"
-        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
-        category="Usability:Typography"
-        priority="5"
-        summary="Ellipsis string can be replaced with ellipsis character"
-        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
-        url="https://en.wikipedia.org/wiki/Ellipsis"
-        urls="https://en.wikipedia.org/wiki/Ellipsis"
-        errorLine1="  &lt;string name=&quot;listening&quot;>Słuchanie...&lt;/string>"
-        errorLine2="                           ~~~~~~~~~~~~">
-        <location
-            file="D:\App Projects\Moveventory\app\src\main\res\values-pl\strings.xml"
-            line="109"
-            column="28"/>
-    </issue>
-
-    <issue
-        id="TypographyEllipsis"
-        severity="Warning"
-        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
-        category="Usability:Typography"
-        priority="5"
-        summary="Ellipsis string can be replaced with ellipsis character"
-        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
-        url="https://en.wikipedia.org/wiki/Ellipsis"
-        urls="https://en.wikipedia.org/wiki/Ellipsis"
-        errorLine1="  &lt;string name=&quot;listening&quot;>Ouçando...&lt;/string>"
-        errorLine2="                           ~~~~~~~~~~">
-        <location
-            file="D:\App Projects\Moveventory\app\src\main\res\values-pt\strings.xml"
-            line="109"
-            column="28"/>
-    </issue>
-
-    <issue
-        id="TypographyEllipsis"
-        severity="Warning"
-        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
-        category="Usability:Typography"
-        priority="5"
-        summary="Ellipsis string can be replaced with ellipsis character"
-        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
-        url="https://en.wikipedia.org/wiki/Ellipsis"
-        urls="https://en.wikipedia.org/wiki/Ellipsis"
-        errorLine1="  &lt;string name=&quot;listening&quot;>Lyssna...&lt;/string>"
-        errorLine2="                           ~~~~~~~~~">
-        <location
-            file="D:\App Projects\Moveventory\app\src\main\res\values-sv\strings.xml"
-            line="109"
-            column="28"/>
-    </issue>
-
-    <issue
-        id="TypographyEllipsis"
-        severity="Warning"
-        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
-        category="Usability:Typography"
-        priority="5"
-        summary="Ellipsis string can be replaced with ellipsis character"
-        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
-        url="https://en.wikipedia.org/wiki/Ellipsis"
-        urls="https://en.wikipedia.org/wiki/Ellipsis"
-        errorLine1="  &lt;string name=&quot;listening&quot;>Dinlemek...&lt;/string>"
-        errorLine2="                           ~~~~~~~~~~~">
-        <location
-            file="D:\App Projects\Moveventory\app\src\main\res\values-tr\strings.xml"
-            line="109"
+            line="133"
             column="28"/>
     </issue>
 
@@ -2011,26 +2075,8 @@
         errorLine2="                           ~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-zh\strings.xml"
-            line="109"
+            line="133"
             column="28"/>
-    </issue>
-
-    <issue
-        id="TypographyEllipsis"
-        severity="Warning"
-        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
-        category="Usability:Typography"
-        priority="5"
-        summary="Ellipsis string can be replaced with ellipsis character"
-        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
-        url="https://en.wikipedia.org/wiki/Ellipsis"
-        urls="https://en.wikipedia.org/wiki/Ellipsis"
-        errorLine1="  &lt;string name=&quot;working&quot;>काम करने...&lt;/string>"
-        errorLine2="                         ~~~~~~~~~~~">
-        <location
-            file="D:\App Projects\Moveventory\app\src\main\res\values-b+hi+IN\strings.xml"
-            line="174"
-            column="26"/>
     </issue>
 
     <issue
@@ -2047,25 +2093,7 @@
         errorLine2="                         ~~~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-b+it+IT\strings.xml"
-            line="174"
-            column="26"/>
-    </issue>
-
-    <issue
-        id="TypographyEllipsis"
-        severity="Warning"
-        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
-        category="Usability:Typography"
-        priority="5"
-        summary="Ellipsis string can be replaced with ellipsis character"
-        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
-        url="https://en.wikipedia.org/wiki/Ellipsis"
-        urls="https://en.wikipedia.org/wiki/Ellipsis"
-        errorLine1="  &lt;string name=&quot;working&quot;>働く...&lt;/string>"
-        errorLine2="                         ~~~~~">
-        <location
-            file="D:\App Projects\Moveventory\app\src\main\res\values-b+ja+JP\strings.xml"
-            line="174"
+            line="194"
             column="26"/>
     </issue>
 
@@ -2083,7 +2111,7 @@
         errorLine2="                         ~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-b+ko+KR\strings.xml"
-            line="174"
+            line="194"
             column="26"/>
     </issue>
 
@@ -2101,7 +2129,7 @@
         errorLine2="                         ~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-b+nl+NL\strings.xml"
-            line="174"
+            line="194"
             column="26"/>
     </issue>
 
@@ -2119,7 +2147,7 @@
         errorLine2="                         ~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-b+pl+PL\strings.xml"
-            line="174"
+            line="194"
             column="26"/>
     </issue>
 
@@ -2137,7 +2165,7 @@
         errorLine2="                         ~~~~~~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-b+pt+BR\strings.xml"
-            line="174"
+            line="194"
             column="26"/>
     </issue>
 
@@ -2155,7 +2183,7 @@
         errorLine2="                         ~~~~~~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-b+pt+PT\strings.xml"
-            line="174"
+            line="194"
             column="26"/>
     </issue>
 
@@ -2173,7 +2201,7 @@
         errorLine2="                         ~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-b+sv+SE\strings.xml"
-            line="174"
+            line="194"
             column="26"/>
     </issue>
 
@@ -2191,7 +2219,7 @@
         errorLine2="                         ~~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-b+tr+TR\strings.xml"
-            line="174"
+            line="194"
             column="26"/>
     </issue>
 
@@ -2209,7 +2237,7 @@
         errorLine2="                         ~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-b+zh+Hans\strings.xml"
-            line="174"
+            line="194"
             column="26"/>
     </issue>
 
@@ -2227,25 +2255,7 @@
         errorLine2="                         ~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-b+zh+Hant\strings.xml"
-            line="174"
-            column="26"/>
-    </issue>
-
-    <issue
-        id="TypographyEllipsis"
-        severity="Warning"
-        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
-        category="Usability:Typography"
-        priority="5"
-        summary="Ellipsis string can be replaced with ellipsis character"
-        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
-        url="https://en.wikipedia.org/wiki/Ellipsis"
-        urls="https://en.wikipedia.org/wiki/Ellipsis"
-        errorLine1="  &lt;string name=&quot;working&quot;>काम करने...&lt;/string>"
-        errorLine2="                         ~~~~~~~~~~~">
-        <location
-            file="D:\App Projects\Moveventory\app\src\main\res\values-hi\strings.xml"
-            line="174"
+            line="194"
             column="26"/>
     </issue>
 
@@ -2263,7 +2273,7 @@
         errorLine2="                         ~~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-in-rID\strings.xml"
-            line="174"
+            line="194"
             column="26"/>
     </issue>
 
@@ -2281,7 +2291,7 @@
         errorLine2="                         ~~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-in\strings.xml"
-            line="174"
+            line="194"
             column="26"/>
     </issue>
 
@@ -2299,25 +2309,7 @@
         errorLine2="                         ~~~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-it\strings.xml"
-            line="174"
-            column="26"/>
-    </issue>
-
-    <issue
-        id="TypographyEllipsis"
-        severity="Warning"
-        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
-        category="Usability:Typography"
-        priority="5"
-        summary="Ellipsis string can be replaced with ellipsis character"
-        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
-        url="https://en.wikipedia.org/wiki/Ellipsis"
-        urls="https://en.wikipedia.org/wiki/Ellipsis"
-        errorLine1="  &lt;string name=&quot;working&quot;>働く...&lt;/string>"
-        errorLine2="                         ~~~~~">
-        <location
-            file="D:\App Projects\Moveventory\app\src\main\res\values-ja\strings.xml"
-            line="174"
+            line="194"
             column="26"/>
     </issue>
 
@@ -2335,7 +2327,7 @@
         errorLine2="                         ~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-ko\strings.xml"
-            line="174"
+            line="194"
             column="26"/>
     </issue>
 
@@ -2353,7 +2345,7 @@
         errorLine2="                         ~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-nl\strings.xml"
-            line="174"
+            line="194"
             column="26"/>
     </issue>
 
@@ -2371,7 +2363,7 @@
         errorLine2="                         ~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-pl\strings.xml"
-            line="174"
+            line="194"
             column="26"/>
     </issue>
 
@@ -2389,7 +2381,7 @@
         errorLine2="                         ~~~~~~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-pt\strings.xml"
-            line="174"
+            line="194"
             column="26"/>
     </issue>
 
@@ -2407,7 +2399,7 @@
         errorLine2="                         ~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-sv\strings.xml"
-            line="174"
+            line="194"
             column="26"/>
     </issue>
 
@@ -2425,7 +2417,7 @@
         errorLine2="                         ~~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-tr\strings.xml"
-            line="174"
+            line="194"
             column="26"/>
     </issue>
 
@@ -2443,7 +2435,79 @@
         errorLine2="                         ~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-zh\strings.xml"
-            line="174"
+            line="194"
+            column="26"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        severity="Warning"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        category="Usability:Typography"
+        priority="5"
+        summary="Ellipsis string can be replaced with ellipsis character"
+        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
+        url="https://en.wikipedia.org/wiki/Ellipsis"
+        urls="https://en.wikipedia.org/wiki/Ellipsis"
+        errorLine1="  &lt;string name=&quot;working&quot;>काम करने...&lt;/string>"
+        errorLine2="                         ~~~~~~~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-b+hi+IN\strings.xml"
+            line="195"
+            column="26"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        severity="Warning"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        category="Usability:Typography"
+        priority="5"
+        summary="Ellipsis string can be replaced with ellipsis character"
+        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
+        url="https://en.wikipedia.org/wiki/Ellipsis"
+        urls="https://en.wikipedia.org/wiki/Ellipsis"
+        errorLine1="  &lt;string name=&quot;working&quot;>働く...&lt;/string>"
+        errorLine2="                         ~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-b+ja+JP\strings.xml"
+            line="195"
+            column="26"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        severity="Warning"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        category="Usability:Typography"
+        priority="5"
+        summary="Ellipsis string can be replaced with ellipsis character"
+        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
+        url="https://en.wikipedia.org/wiki/Ellipsis"
+        urls="https://en.wikipedia.org/wiki/Ellipsis"
+        errorLine1="  &lt;string name=&quot;working&quot;>काम करने...&lt;/string>"
+        errorLine2="                         ~~~~~~~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-hi\strings.xml"
+            line="195"
+            column="26"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        severity="Warning"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        category="Usability:Typography"
+        priority="5"
+        summary="Ellipsis string can be replaced with ellipsis character"
+        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
+        url="https://en.wikipedia.org/wiki/Ellipsis"
+        urls="https://en.wikipedia.org/wiki/Ellipsis"
+        errorLine1="  &lt;string name=&quot;working&quot;>働く...&lt;/string>"
+        errorLine2="                         ~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-ja\strings.xml"
+            line="195"
             column="26"/>
     </issue>
 
@@ -2475,7 +2539,7 @@
         errorLine2="        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\java\com\moveventory\app\AppViewModel.kt"
-            line="104"
+            line="102"
             column="9"/>
     </issue>
 
@@ -2491,7 +2555,7 @@
         errorLine2="               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\java\com\moveventory\app\labels\LabelRenderer.kt"
-            line="34"
+            line="29"
             column="16"/>
     </issue>
 
@@ -2507,7 +2571,7 @@
         errorLine2="        ~~~~~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\java\com\moveventory\app\labels\LabelRenderer.kt"
-            line="49"
+            line="44"
             column="9"/>
     </issue>
 
@@ -2523,7 +2587,7 @@
         errorLine2="                     ^">
         <location
             file="D:\App Projects\Moveventory\app\src\main\java\com\moveventory\app\labels\LabelRenderer.kt"
-            line="85"
+            line="80"
             column="22"/>
     </issue>
 
@@ -2539,7 +2603,7 @@
         errorLine2="                    ~~~~~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\java\com\moveventory\app\labels\LabelRenderer.kt"
-            line="106"
+            line="101"
             column="21"/>
     </issue>
 

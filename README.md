@@ -34,7 +34,7 @@ Search item names, descriptions, tags, categories, box codes/names, rooms, statu
 
 Open a box to review contents, transfer quantities, update status/location, inspect history or open Print studio. QR payloads encode only a versioned random box identifier. Another device needs a restored copy of the database to resolve a label. Unknown or unsupported QR payloads never open links.
 
-Print studio offers A4, US Letter, individual and custom layouts, partial-sheet offsets, PNG exports, PDF batches, private contents opt-in and Android printing with PDF fallback. Labels use error correction M, a four-module quiet zone and high-contrast QR modules. Use actual-size printing and test stock alignment. Commercial adhesive products and physical printing require independent validation.
+Print studio offers A4, US Letter, individual and custom layouts, partial-sheet offsets, PNG exports, PDF batches, private contents opt-in and Android printing with PDF fallback. Labels use error correction M, a four-module quiet zone and high-contrast QR modules. Normal-detector preflight selects an alternative standard mask when the default symbol cannot be read at the tested scales; box IDs remain stable. Use actual-size printing and test stock alignment. Commercial adhesive products and physical printing require independent validation.
 
 ## Privacy, language & voice
 
