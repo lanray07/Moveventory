@@ -27,6 +27,8 @@ if metadata.is_file():
         if old_name!=name and old.is_file(): old.unlink()
     copy(actual.relative_to(ROOT),'android/release/'+name)
 copy('unpacking-regression-red.log','validation/diagnostics/unpacking-regression-before-fix.log')
+copy('qr-regression-red.log','validation/diagnostics/qr-mask-regression-before-fix.log')
+copy('qr-regression-green.log','validation/diagnostics/qr-mask-regression-after-fix.log')
 sample_source='deliverables/validation/fire/validation/'
 for name in ['A4','Letter','Single','Used-sheet']:
     copy(sample_source+f'Moveventory-{name}.pdf',f'qr-labels/sample-pdf-sheets/Moveventory-{name}.pdf')

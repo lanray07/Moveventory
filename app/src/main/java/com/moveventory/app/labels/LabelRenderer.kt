@@ -5,10 +5,6 @@ import android.graphics.pdf.PdfDocument
 import android.text.Layout
 import android.text.StaticLayout
 import android.text.TextPaint
-import com.google.zxing.BarcodeFormat
-import com.google.zxing.EncodeHintType
-import com.google.zxing.qrcode.QRCodeWriter
-import com.google.zxing.qrcode.decoder.ErrorCorrectionLevel
 import com.moveventory.app.data.Box
 import com.moveventory.app.domain.BoxQr
 import com.moveventory.app.domain.LabelLayout
@@ -25,8 +21,7 @@ object LabelRenderer {
     private const val PT_PER_MM = 72f / 25.4f
     private val ink = Color.rgb(23, 56, 74)
     private val teal = Color.rgb(37, 112, 98)
-    fun qrMatrix(id: String) = QRCodeWriter().encode(BoxQr.create(id), BarcodeFormat.QR_CODE, 0, 0,
-        mapOf(EncodeHintType.ERROR_CORRECTION to ErrorCorrectionLevel.M, EncodeHintType.MARGIN to 4))
+    fun qrMatrix(id: String) = com.moveventory.app.domain.QrSymbols.encode(BoxQr.create(id))
 
     fun qrBitmap(id: String, minimumPixels: Int = 600): Bitmap {
         val matrix = qrMatrix(id)

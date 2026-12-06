@@ -97,7 +97,11 @@ class InventoryInstrumentedTest {
             mapOf(DecodeHintType.POSSIBLE_FORMATS to listOf(BarcodeFormat.QR_CODE),DecodeHintType.TRY_HARDER to true)).text
     }
     @Test fun qrBitmapAndActualPdfPagesDecode() = runBlocking {
-        val (a,b) = fixture()
+        val (original,b) = fixture()
+        repo.deleteBox(original)
+        // Retained detector failure: the default QR mask is valid but unreadable by normal detection.
+        val a = original.copy(id="05906144-74fa-45e8-969e-a2ed5409c715")
+        repo.saveBox(a,new=true)
         val copy = LabelCopy("DELIVER TO","FRAGILE","HEAVY","OPEN FIRST","Private local record · scan with Moveventory","Contents")
         val bedroom = repo.createBox(a.projectId,"Bedroom linens","BED","Bedroom","New bedroom",false,false,true)
         val office = repo.createBox(a.projectId,"Office cables","OFF","Office","New office",false,false,false)
@@ -121,7 +125,10 @@ class InventoryInstrumentedTest {
                         val x=((layout.marginMm+slot%layout.columns*(layout.labelWidthMm+layout.gapMm))*factor).toInt()
                         val y=((layout.marginMm+slot/layout.columns*(layout.labelHeightMm+layout.gapMm))*factor).toInt()
                         val crop=Bitmap.createBitmap(image,x,y,(layout.labelWidthMm*factor).toInt(),(layout.labelHeightMm*factor).toInt())
-                        val payload=decode(crop)
+                        val payload=try { decode(crop) } catch (error: Exception) {
+                            File(folder,"failed-$name-page-${pageIndex+1}-slot-$slot.png").outputStream().use { crop.compress(Bitmap.CompressFormat.PNG,100,it) }
+                            throw AssertionError("QR decode failed: $name page ${pageIndex+1} slot $slot (${records[i].box.code})",error)
+                        }
                         assertEquals(BoxQr.create(records[i].box.id),payload)
                         assertEquals(records[i].box.name,repo.dao.boxById(BoxQr.parse(payload)!!)!!.name)
                         crop.recycle()
