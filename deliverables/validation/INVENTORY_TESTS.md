@@ -1,7 +1,9 @@
 # Inventory and finder validation
 
-**PASS** — On both tested configurations: unique UUIDs/project codes; persisted reopen; quantity 10 → 6 + 4; full transfers update search associations; invalid transfers roll back; duplicate item names retain distinct boxes; accent/partial/CJK/Arabic index queries; portable FTS intersection; duplicate same-status suppression; invalid restore preserves data.
+Native tests cover unique UUIDs/project codes, persistent reopen, partial/full quantity transfers, atomic search updates, duplicate names in distinct boxes, accent/partial/CJK/Arabic search, portable FTS intersection, status history and invalid restore rollback.
 
-**PASS** — Compose journeys find coffee machine in KIT-007 with its saved destination/status, display duplicate remotes in BED-002/LIV-003 by scrolling the real list, show an empty unknown search, open box contents and Print studio, and exercise typed fallback with no speech service. Localized fixtures and actual UI are captured in four translated languages.
+Compose journeys exercise real Finder results, duplicate remotes, unknown search, box contents/label preview, trip creation/loading/delivery, relative task dates, data erasure and missing-speech fallback. Worldwide journeys capture eight native scenes in 22 locale variants using localized fictional fixtures. The emulator additionally exercises actual system credential confirmation.
 
-**NOT TESTED** — All project/room/task CRUD paths, photos/documents, multi-load reconciliation, large inventories, concurrency/stress, every archive/correction UI branch, live camera capture and full notifications. Only user-entered recorded locations are shown; no physical locating or independent delivery confirmation exists.
+Operations tests cover expected shipment reconciliation/idempotency, storage propagation, room rename, member assignments, unpacked quantity preservation and encrypted attachments. Recorded locations and delivery confirmations are user-entered; there is no physical locating or independent arrival verification.
+
+Every CRUD branch, camera capture, notification delivery, all large-inventory/concurrency and accessibility scenarios remain untested. Consult MASTER_BRIEF_COVERAGE.md for incomplete detailed workflows.

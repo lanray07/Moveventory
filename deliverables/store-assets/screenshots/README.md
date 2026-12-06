@@ -1,7 +1,7 @@
-# Actual application captures
+# Native screenshot candidates
 
-`SCREENSHOT_MANIFEST.csv` points to actual native UI captures under `deliverables/validation/<device>/screenshots/`. Fictional test records are created for the captures and prior application data is restored afterward. The app does not ship preloaded household records.
+SCREENSHOT_MANIFEST.csv points to real app captures. Each device has eight worldwide scenes in each of 22 variants (176), plus 15 focused validation captures. Fictional localized fixtures are isolated from prior app records and restored afterward. Arabic uses RTL. No invented interface is overlaid.
 
-English captures show the command centre, finder, box contents, Print studio and label preview. French, Spanish, German and Arabic captures show the finder and label preview with translated fixture names and real localized UI. Arabic uses RTL layout. These are raw validation captures, with no invented UI.
+The Fire candidate package uses actual 1920 × 1200 captures, eight per locale, plus metadata/headline drafts and square icons. Portrait emulator images are validation evidence. Technical dimension/nonblank checks and capture contact sheets accompany the files.
 
-Status: NOT TESTED for Amazon submission acceptance. The requested eight premium screenshot compositions per approved listing locale, required dimensions, device variants and native-language review remain outstanding. Do not upload these as an approved screenshot package.
+Native-language, visual/accessibility and final store-account review remain outstanding. Metadata and translations are drafts. This is not an approved Amazon submission package.

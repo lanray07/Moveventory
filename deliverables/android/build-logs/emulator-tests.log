@@ -1,8 +1,11 @@
 
+com.moveventory.app.AttachmentCipherInstrumentedTest:.
 com.moveventory.app.CapabilityTest:..
 com.moveventory.app.InventoryInstrumentedTest:...........
-com.moveventory.app.UiJourneyTest:....
+com.moveventory.app.OperationsInstrumentedTest:.......
+com.moveventory.app.ReportInstrumentedTest:.
+com.moveventory.app.UiJourneyTest:..........
 
-Time: 51.293
+Time: 218.486
 
-OK (17 tests)
+OK (32 tests)

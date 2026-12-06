@@ -2,9 +2,9 @@
 
 **PASS** — Actual Android Canvas/PdfDocument output, not desktop substitute PDFs. A4: 595 × 842 pt; Letter: 612 × 792 pt; single 150 × 110 mm paper: 425 × 312 pt. Integer PDF dimensions round to the nearest point. Label coordinates use physical millimetres.
 
-**PASS** — Five distinct saved boxes across four templates: 2 A4 pages, 2 Letter pages, 5 single pages and 2 partially-used-sheet pages. All 20 printed QR instances digitally decode to the correct fixture records. Native Android and independent PyMuPDF rendering were exercised. All 11 pages were visually inspected; text bounds and exclusion of the private-summary marker were checked. Full label PNG export is generated at 300 DPI equivalent pixel dimensions.
+**PASS** — Five distinct saved boxes across four templates: 2 A4 pages, 2 Letter pages, 5 single pages and 2 partially-used-sheet pages. All 20 printed QR instances digitally decode to the correct fixture records. Native Android and independent PyMuPDF rendering were exercised. All 11 pages were rendered for visual inspection; text bounds and exclusion of the private-summary marker were checked. Full label PNG export is generated at 300 DPI equivalent pixel dimensions.
 
-**PASS** — Printable names/codes, room destinations, handling text, high-contrast QR modules and blank quiet zones. Contents and handling notes are excluded by default. The app asks for confirmation before export, and selecting private summaries is explicit. The preview preflights all selected records before enabling batch export.
+**PASS** — Printable names/codes, room destinations, handling text, high-contrast QR modules and blank quiet zones. Contents and handling notes are excluded by default. The app asks for confirmation before export, and selecting private summaries is explicit. The preview preflights all selected records before enabling batch export. Print rendering runs away from the main thread, with cancellation checks; full print-spooler interaction remains unverified.
 
 **NOT TESTED** — Physical paper/adhesive alignment, printer scaling, ink quality, native print-spooler completion, specific commercial label products and very large batches. Individual PNG/PDF document-picker UI selection needs further end-to-end testing.
 

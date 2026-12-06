@@ -2,6 +2,22 @@
 <issues format="6" by="lint 8.9.2">
 
     <issue
+        id="ApplySharedPref"
+        severity="Warning"
+        message="Consider using `apply()` instead; `commit` writes its data to persistent storage immediately, whereas `apply` will handle it in the background"
+        category="Correctness"
+        priority="6"
+        summary="Use `apply()` on `SharedPreferences`"
+        explanation="Consider using `apply()` instead of `commit` on shared preferences. Whereas `commit` blocks and writes its data to persistent storage immediately, `apply` will handle it in the background."
+        errorLine1="        context.getSharedPreferences(&quot;reminder-deliveries&quot;,android.content.Context.MODE_PRIVATE).edit().clear().commit()"
+        errorLine2="                                                                                                                ~~~~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\java\com\moveventory\app\AppViewModel.kt"
+            line="101"
+            column="113"/>
+    </issue>
+
+    <issue
         id="OldTargetApi"
         severity="Warning"
         message="Not targeting the latest versions of Android; compatibility modes apply. Consider testing and updating this version. Consult the `android.os.Build.VERSION_CODES` javadoc for details."
@@ -15,26 +31,8 @@
         errorLine2="        ~~~~~~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\build.gradle.kts"
-            line="13"
+            line="15"
             column="9"/>
-    </issue>
-
-    <issue
-        id="AppBundleLocaleChanges"
-        severity="Warning"
-        message="Found dynamic locale changes, but did not find corresponding Play Core library calls for downloading languages and splitting by language is not disabled in the `bundle` configuration"
-        category="Correctness"
-        priority="5"
-        summary="App Bundle handling of runtime locale changes"
-        explanation="When changing locales at runtime (e.g. to provide an in-app language switcher), the Android App Bundle must be configured to not split by locale or the Play Core library must be used to download additional locales at runtime."
-        url="https://developer.android.com/guide/app-bundle/configure-base#handling_language_changes"
-        urls="https://developer.android.com/guide/app-bundle/configure-base#handling_language_changes"
-        errorLine1="    val configuration = Configuration(LocalConfiguration.current).apply { if (settings.locale.isNotBlank()) setLocale(Locale.forLanguageTag(settings.locale)) }"
-        errorLine2="                                                                                                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
-        <location
-            file="D:\App Projects\Moveventory\app\src\main\java\com\moveventory\app\MoveventoryUi.kt"
-            line="70"
-            column="109"/>
     </issue>
 
     <issue
@@ -49,7 +47,7 @@
         errorLine2="                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\build.gradle.kts"
-            line="28"
+            line="37"
             column="20"/>
     </issue>
 
@@ -65,7 +63,7 @@
         errorLine2="                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\build.gradle.kts"
-            line="29"
+            line="38"
             column="31"/>
     </issue>
 
@@ -81,7 +79,7 @@
         errorLine2="                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\build.gradle.kts"
-            line="30"
+            line="39"
             column="20"/>
     </issue>
 
@@ -97,7 +95,7 @@
         errorLine2="                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\build.gradle.kts"
-            line="35"
+            line="44"
             column="20"/>
     </issue>
 
@@ -113,7 +111,7 @@
         errorLine2="                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\build.gradle.kts"
-            line="36"
+            line="45"
             column="20"/>
     </issue>
 
@@ -129,7 +127,7 @@
         errorLine2="                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\build.gradle.kts"
-            line="37"
+            line="46"
             column="20"/>
     </issue>
 
@@ -145,7 +143,7 @@
         errorLine2="                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\build.gradle.kts"
-            line="38"
+            line="47"
             column="20"/>
     </issue>
 
@@ -161,7 +159,7 @@
         errorLine2="        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\build.gradle.kts"
-            line="39"
+            line="48"
             column="9"/>
     </issue>
 
@@ -177,7 +175,23 @@
         errorLine2="                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\build.gradle.kts"
-            line="40"
+            line="49"
+            column="20"/>
+    </issue>
+
+    <issue
+        id="GradleDependency"
+        severity="Warning"
+        message="A newer version of androidx.work:work-runtime-ktx than 2.9.1 is available: 2.12.0"
+        category="Correctness"
+        priority="4"
+        summary="Obsolete Gradle Dependency"
+        explanation="This detector looks for usages of libraries where the version you are using is not the current stable release. Using older versions is fine, and there are cases where you deliberately want to stick with an older version. However, you may simply not be aware that a more recent version is available, and that is what this lint check helps find."
+        errorLine1="    implementation(&quot;androidx.work:work-runtime-ktx:2.9.1&quot;)"
+        errorLine2="                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\build.gradle.kts"
+            line="50"
             column="20"/>
     </issue>
 
@@ -193,7 +207,7 @@
         errorLine2="                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\build.gradle.kts"
-            line="45"
+            line="55"
             column="31"/>
     </issue>
 
@@ -209,8 +223,60 @@
         errorLine2="                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\build.gradle.kts"
-            line="46"
+            line="56"
             column="31"/>
+    </issue>
+
+    <issue
+        id="DiscouragedApi"
+        severity="Warning"
+        message="Should not restrict activity to fixed orientation. This may not be suitable for different form factors, causing the app to be letterboxed."
+        category="Correctness"
+        priority="2"
+        summary="Using discouraged APIs"
+        explanation="Discouraged APIs are allowed and are not deprecated, but they may be unfit for common use (e.g. due to slow performance or subtle behavior)."
+        errorLine1="        &lt;activity android:name=&quot;.LocalizedCaptureActivity&quot; android:exported=&quot;false&quot; android:screenOrientation=&quot;fullSensor&quot; android:theme=&quot;@style/zxing_CaptureTheme&quot; />"
+        errorLine2="                                                                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\AndroidManifest.xml"
+            line="12"
+            column="85"/>
+    </issue>
+
+    <issue
+        id="MissingQuantity"
+        severity="Warning"
+        message="For locale &quot;es&quot; (Spanish) the following quantity should also be defined: `many`"
+        category="Correctness:Messages"
+        priority="8"
+        summary="Missing quantity translation"
+        explanation="Different languages have different rules for grammatical agreement with quantity. In English, for example, the quantity 1 is a special case. We write &quot;1 book&quot;, but for any other quantity we&apos;d write &quot;n books&quot;. This distinction between singular and plural is very common, but other languages make finer distinctions.&#xA;&#xA;This lint check looks at each translation of a `&lt;plural>` and makes sure that all the quantity strings considered by the given language are provided by this translation.&#xA;&#xA;For example, an English translation must provide a string for `quantity=&quot;one&quot;`. Similarly, a Czech translation must provide a string for `quantity=&quot;few&quot;`."
+        url="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
+        urls="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
+        errorLine1="  &lt;plurals name=&quot;days_until_count&quot;>"
+        errorLine2="  ^">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-b+es+419\plurals.xml"
+            line="3"
+            column="3"/>
+    </issue>
+
+    <issue
+        id="MissingQuantity"
+        severity="Warning"
+        message="For locale &quot;es&quot; (Spanish) the following quantity should also be defined: `many`"
+        category="Correctness:Messages"
+        priority="8"
+        summary="Missing quantity translation"
+        explanation="Different languages have different rules for grammatical agreement with quantity. In English, for example, the quantity 1 is a special case. We write &quot;1 book&quot;, but for any other quantity we&apos;d write &quot;n books&quot;. This distinction between singular and plural is very common, but other languages make finer distinctions.&#xA;&#xA;This lint check looks at each translation of a `&lt;plural>` and makes sure that all the quantity strings considered by the given language are provided by this translation.&#xA;&#xA;For example, an English translation must provide a string for `quantity=&quot;one&quot;`. Similarly, a Czech translation must provide a string for `quantity=&quot;few&quot;`."
+        url="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
+        urls="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
+        errorLine1="  &lt;plurals name=&quot;days_until_count&quot;>"
+        errorLine2="  ^">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-b+es+ES\plurals.xml"
+            line="3"
+            column="3"/>
     </issue>
 
     <issue
@@ -227,6 +293,42 @@
         errorLine2="  ^">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-es\plurals.xml"
+            line="3"
+            column="3"/>
+    </issue>
+
+    <issue
+        id="MissingQuantity"
+        severity="Warning"
+        message="For locale &quot;fr&quot; (French) the following quantity should also be defined: `many` (e.g. &quot;1000000 de jours&quot;)"
+        category="Correctness:Messages"
+        priority="8"
+        summary="Missing quantity translation"
+        explanation="Different languages have different rules for grammatical agreement with quantity. In English, for example, the quantity 1 is a special case. We write &quot;1 book&quot;, but for any other quantity we&apos;d write &quot;n books&quot;. This distinction between singular and plural is very common, but other languages make finer distinctions.&#xA;&#xA;This lint check looks at each translation of a `&lt;plural>` and makes sure that all the quantity strings considered by the given language are provided by this translation.&#xA;&#xA;For example, an English translation must provide a string for `quantity=&quot;one&quot;`. Similarly, a Czech translation must provide a string for `quantity=&quot;few&quot;`."
+        url="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
+        urls="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
+        errorLine1="  &lt;plurals name=&quot;days_until_count&quot;>"
+        errorLine2="  ^">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-b+fr+CA\plurals.xml"
+            line="3"
+            column="3"/>
+    </issue>
+
+    <issue
+        id="MissingQuantity"
+        severity="Warning"
+        message="For locale &quot;fr&quot; (French) the following quantity should also be defined: `many` (e.g. &quot;1000000 de jours&quot;)"
+        category="Correctness:Messages"
+        priority="8"
+        summary="Missing quantity translation"
+        explanation="Different languages have different rules for grammatical agreement with quantity. In English, for example, the quantity 1 is a special case. We write &quot;1 book&quot;, but for any other quantity we&apos;d write &quot;n books&quot;. This distinction between singular and plural is very common, but other languages make finer distinctions.&#xA;&#xA;This lint check looks at each translation of a `&lt;plural>` and makes sure that all the quantity strings considered by the given language are provided by this translation.&#xA;&#xA;For example, an English translation must provide a string for `quantity=&quot;one&quot;`. Similarly, a Czech translation must provide a string for `quantity=&quot;few&quot;`."
+        url="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
+        urls="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
+        errorLine1="  &lt;plurals name=&quot;days_until_count&quot;>"
+        errorLine2="  ^">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-b+fr+FR\plurals.xml"
             line="3"
             column="3"/>
     </issue>
@@ -262,7 +364,79 @@
         errorLine1="  &lt;plurals name=&quot;days_since_count&quot;>"
         errorLine2="  ^">
         <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-b+es+419\plurals.xml"
+            line="7"
+            column="3"/>
+    </issue>
+
+    <issue
+        id="MissingQuantity"
+        severity="Warning"
+        message="For locale &quot;es&quot; (Spanish) the following quantity should also be defined: `many`"
+        category="Correctness:Messages"
+        priority="8"
+        summary="Missing quantity translation"
+        explanation="Different languages have different rules for grammatical agreement with quantity. In English, for example, the quantity 1 is a special case. We write &quot;1 book&quot;, but for any other quantity we&apos;d write &quot;n books&quot;. This distinction between singular and plural is very common, but other languages make finer distinctions.&#xA;&#xA;This lint check looks at each translation of a `&lt;plural>` and makes sure that all the quantity strings considered by the given language are provided by this translation.&#xA;&#xA;For example, an English translation must provide a string for `quantity=&quot;one&quot;`. Similarly, a Czech translation must provide a string for `quantity=&quot;few&quot;`."
+        url="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
+        urls="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
+        errorLine1="  &lt;plurals name=&quot;days_since_count&quot;>"
+        errorLine2="  ^">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-b+es+ES\plurals.xml"
+            line="7"
+            column="3"/>
+    </issue>
+
+    <issue
+        id="MissingQuantity"
+        severity="Warning"
+        message="For locale &quot;es&quot; (Spanish) the following quantity should also be defined: `many`"
+        category="Correctness:Messages"
+        priority="8"
+        summary="Missing quantity translation"
+        explanation="Different languages have different rules for grammatical agreement with quantity. In English, for example, the quantity 1 is a special case. We write &quot;1 book&quot;, but for any other quantity we&apos;d write &quot;n books&quot;. This distinction between singular and plural is very common, but other languages make finer distinctions.&#xA;&#xA;This lint check looks at each translation of a `&lt;plural>` and makes sure that all the quantity strings considered by the given language are provided by this translation.&#xA;&#xA;For example, an English translation must provide a string for `quantity=&quot;one&quot;`. Similarly, a Czech translation must provide a string for `quantity=&quot;few&quot;`."
+        url="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
+        urls="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
+        errorLine1="  &lt;plurals name=&quot;days_since_count&quot;>"
+        errorLine2="  ^">
+        <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-es\plurals.xml"
+            line="7"
+            column="3"/>
+    </issue>
+
+    <issue
+        id="MissingQuantity"
+        severity="Warning"
+        message="For locale &quot;fr&quot; (French) the following quantity should also be defined: `many` (e.g. &quot;1000000 de jours&quot;)"
+        category="Correctness:Messages"
+        priority="8"
+        summary="Missing quantity translation"
+        explanation="Different languages have different rules for grammatical agreement with quantity. In English, for example, the quantity 1 is a special case. We write &quot;1 book&quot;, but for any other quantity we&apos;d write &quot;n books&quot;. This distinction between singular and plural is very common, but other languages make finer distinctions.&#xA;&#xA;This lint check looks at each translation of a `&lt;plural>` and makes sure that all the quantity strings considered by the given language are provided by this translation.&#xA;&#xA;For example, an English translation must provide a string for `quantity=&quot;one&quot;`. Similarly, a Czech translation must provide a string for `quantity=&quot;few&quot;`."
+        url="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
+        urls="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
+        errorLine1="  &lt;plurals name=&quot;days_since_count&quot;>"
+        errorLine2="  ^">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-b+fr+CA\plurals.xml"
+            line="7"
+            column="3"/>
+    </issue>
+
+    <issue
+        id="MissingQuantity"
+        severity="Warning"
+        message="For locale &quot;fr&quot; (French) the following quantity should also be defined: `many` (e.g. &quot;1000000 de jours&quot;)"
+        category="Correctness:Messages"
+        priority="8"
+        summary="Missing quantity translation"
+        explanation="Different languages have different rules for grammatical agreement with quantity. In English, for example, the quantity 1 is a special case. We write &quot;1 book&quot;, but for any other quantity we&apos;d write &quot;n books&quot;. This distinction between singular and plural is very common, but other languages make finer distinctions.&#xA;&#xA;This lint check looks at each translation of a `&lt;plural>` and makes sure that all the quantity strings considered by the given language are provided by this translation.&#xA;&#xA;For example, an English translation must provide a string for `quantity=&quot;one&quot;`. Similarly, a Czech translation must provide a string for `quantity=&quot;few&quot;`."
+        url="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
+        urls="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
+        errorLine1="  &lt;plurals name=&quot;days_since_count&quot;>"
+        errorLine2="  ^">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-b+fr+FR\plurals.xml"
             line="7"
             column="3"/>
     </issue>
@@ -298,7 +472,79 @@
         errorLine1="  &lt;plurals name=&quot;boxes_count&quot;>"
         errorLine2="  ^">
         <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-b+es+419\plurals.xml"
+            line="11"
+            column="3"/>
+    </issue>
+
+    <issue
+        id="MissingQuantity"
+        severity="Warning"
+        message="For locale &quot;es&quot; (Spanish) the following quantity should also be defined: `many`"
+        category="Correctness:Messages"
+        priority="8"
+        summary="Missing quantity translation"
+        explanation="Different languages have different rules for grammatical agreement with quantity. In English, for example, the quantity 1 is a special case. We write &quot;1 book&quot;, but for any other quantity we&apos;d write &quot;n books&quot;. This distinction between singular and plural is very common, but other languages make finer distinctions.&#xA;&#xA;This lint check looks at each translation of a `&lt;plural>` and makes sure that all the quantity strings considered by the given language are provided by this translation.&#xA;&#xA;For example, an English translation must provide a string for `quantity=&quot;one&quot;`. Similarly, a Czech translation must provide a string for `quantity=&quot;few&quot;`."
+        url="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
+        urls="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
+        errorLine1="  &lt;plurals name=&quot;boxes_count&quot;>"
+        errorLine2="  ^">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-b+es+ES\plurals.xml"
+            line="11"
+            column="3"/>
+    </issue>
+
+    <issue
+        id="MissingQuantity"
+        severity="Warning"
+        message="For locale &quot;es&quot; (Spanish) the following quantity should also be defined: `many`"
+        category="Correctness:Messages"
+        priority="8"
+        summary="Missing quantity translation"
+        explanation="Different languages have different rules for grammatical agreement with quantity. In English, for example, the quantity 1 is a special case. We write &quot;1 book&quot;, but for any other quantity we&apos;d write &quot;n books&quot;. This distinction between singular and plural is very common, but other languages make finer distinctions.&#xA;&#xA;This lint check looks at each translation of a `&lt;plural>` and makes sure that all the quantity strings considered by the given language are provided by this translation.&#xA;&#xA;For example, an English translation must provide a string for `quantity=&quot;one&quot;`. Similarly, a Czech translation must provide a string for `quantity=&quot;few&quot;`."
+        url="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
+        urls="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
+        errorLine1="  &lt;plurals name=&quot;boxes_count&quot;>"
+        errorLine2="  ^">
+        <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-es\plurals.xml"
+            line="11"
+            column="3"/>
+    </issue>
+
+    <issue
+        id="MissingQuantity"
+        severity="Warning"
+        message="For locale &quot;fr&quot; (French) the following quantity should also be defined: `many` (e.g. &quot;1000000 de jours&quot;)"
+        category="Correctness:Messages"
+        priority="8"
+        summary="Missing quantity translation"
+        explanation="Different languages have different rules for grammatical agreement with quantity. In English, for example, the quantity 1 is a special case. We write &quot;1 book&quot;, but for any other quantity we&apos;d write &quot;n books&quot;. This distinction between singular and plural is very common, but other languages make finer distinctions.&#xA;&#xA;This lint check looks at each translation of a `&lt;plural>` and makes sure that all the quantity strings considered by the given language are provided by this translation.&#xA;&#xA;For example, an English translation must provide a string for `quantity=&quot;one&quot;`. Similarly, a Czech translation must provide a string for `quantity=&quot;few&quot;`."
+        url="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
+        urls="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
+        errorLine1="  &lt;plurals name=&quot;boxes_count&quot;>"
+        errorLine2="  ^">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-b+fr+CA\plurals.xml"
+            line="11"
+            column="3"/>
+    </issue>
+
+    <issue
+        id="MissingQuantity"
+        severity="Warning"
+        message="For locale &quot;fr&quot; (French) the following quantity should also be defined: `many` (e.g. &quot;1000000 de jours&quot;)"
+        category="Correctness:Messages"
+        priority="8"
+        summary="Missing quantity translation"
+        explanation="Different languages have different rules for grammatical agreement with quantity. In English, for example, the quantity 1 is a special case. We write &quot;1 book&quot;, but for any other quantity we&apos;d write &quot;n books&quot;. This distinction between singular and plural is very common, but other languages make finer distinctions.&#xA;&#xA;This lint check looks at each translation of a `&lt;plural>` and makes sure that all the quantity strings considered by the given language are provided by this translation.&#xA;&#xA;For example, an English translation must provide a string for `quantity=&quot;one&quot;`. Similarly, a Czech translation must provide a string for `quantity=&quot;few&quot;`."
+        url="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
+        urls="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
+        errorLine1="  &lt;plurals name=&quot;boxes_count&quot;>"
+        errorLine2="  ^">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-b+fr+FR\plurals.xml"
             line="11"
             column="3"/>
     </issue>
@@ -334,7 +580,79 @@
         errorLine1="  &lt;plurals name=&quot;selected_boxes_count&quot;>"
         errorLine2="  ^">
         <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-b+es+419\plurals.xml"
+            line="15"
+            column="3"/>
+    </issue>
+
+    <issue
+        id="MissingQuantity"
+        severity="Warning"
+        message="For locale &quot;es&quot; (Spanish) the following quantity should also be defined: `many`"
+        category="Correctness:Messages"
+        priority="8"
+        summary="Missing quantity translation"
+        explanation="Different languages have different rules for grammatical agreement with quantity. In English, for example, the quantity 1 is a special case. We write &quot;1 book&quot;, but for any other quantity we&apos;d write &quot;n books&quot;. This distinction between singular and plural is very common, but other languages make finer distinctions.&#xA;&#xA;This lint check looks at each translation of a `&lt;plural>` and makes sure that all the quantity strings considered by the given language are provided by this translation.&#xA;&#xA;For example, an English translation must provide a string for `quantity=&quot;one&quot;`. Similarly, a Czech translation must provide a string for `quantity=&quot;few&quot;`."
+        url="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
+        urls="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
+        errorLine1="  &lt;plurals name=&quot;selected_boxes_count&quot;>"
+        errorLine2="  ^">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-b+es+ES\plurals.xml"
+            line="15"
+            column="3"/>
+    </issue>
+
+    <issue
+        id="MissingQuantity"
+        severity="Warning"
+        message="For locale &quot;es&quot; (Spanish) the following quantity should also be defined: `many`"
+        category="Correctness:Messages"
+        priority="8"
+        summary="Missing quantity translation"
+        explanation="Different languages have different rules for grammatical agreement with quantity. In English, for example, the quantity 1 is a special case. We write &quot;1 book&quot;, but for any other quantity we&apos;d write &quot;n books&quot;. This distinction between singular and plural is very common, but other languages make finer distinctions.&#xA;&#xA;This lint check looks at each translation of a `&lt;plural>` and makes sure that all the quantity strings considered by the given language are provided by this translation.&#xA;&#xA;For example, an English translation must provide a string for `quantity=&quot;one&quot;`. Similarly, a Czech translation must provide a string for `quantity=&quot;few&quot;`."
+        url="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
+        urls="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
+        errorLine1="  &lt;plurals name=&quot;selected_boxes_count&quot;>"
+        errorLine2="  ^">
+        <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-es\plurals.xml"
+            line="15"
+            column="3"/>
+    </issue>
+
+    <issue
+        id="MissingQuantity"
+        severity="Warning"
+        message="For locale &quot;fr&quot; (French) the following quantity should also be defined: `many` (e.g. &quot;1000000 de jours&quot;)"
+        category="Correctness:Messages"
+        priority="8"
+        summary="Missing quantity translation"
+        explanation="Different languages have different rules for grammatical agreement with quantity. In English, for example, the quantity 1 is a special case. We write &quot;1 book&quot;, but for any other quantity we&apos;d write &quot;n books&quot;. This distinction between singular and plural is very common, but other languages make finer distinctions.&#xA;&#xA;This lint check looks at each translation of a `&lt;plural>` and makes sure that all the quantity strings considered by the given language are provided by this translation.&#xA;&#xA;For example, an English translation must provide a string for `quantity=&quot;one&quot;`. Similarly, a Czech translation must provide a string for `quantity=&quot;few&quot;`."
+        url="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
+        urls="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
+        errorLine1="  &lt;plurals name=&quot;selected_boxes_count&quot;>"
+        errorLine2="  ^">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-b+fr+CA\plurals.xml"
+            line="15"
+            column="3"/>
+    </issue>
+
+    <issue
+        id="MissingQuantity"
+        severity="Warning"
+        message="For locale &quot;fr&quot; (French) the following quantity should also be defined: `many` (e.g. &quot;1000000 de jours&quot;)"
+        category="Correctness:Messages"
+        priority="8"
+        summary="Missing quantity translation"
+        explanation="Different languages have different rules for grammatical agreement with quantity. In English, for example, the quantity 1 is a special case. We write &quot;1 book&quot;, but for any other quantity we&apos;d write &quot;n books&quot;. This distinction between singular and plural is very common, but other languages make finer distinctions.&#xA;&#xA;This lint check looks at each translation of a `&lt;plural>` and makes sure that all the quantity strings considered by the given language are provided by this translation.&#xA;&#xA;For example, an English translation must provide a string for `quantity=&quot;one&quot;`. Similarly, a Czech translation must provide a string for `quantity=&quot;few&quot;`."
+        url="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
+        urls="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
+        errorLine1="  &lt;plurals name=&quot;selected_boxes_count&quot;>"
+        errorLine2="  ^">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-b+fr+FR\plurals.xml"
             line="15"
             column="3"/>
     </issue>
@@ -368,9 +686,41 @@
         errorLine1="    &lt;item quantity=&quot;one&quot;>%1$d Tag seit dem Umzug&lt;/item>"
         errorLine2="                                  ^">
         <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-b+de+DE\plurals.xml"
+            line="8"
+            column="35"/>
+    </issue>
+
+    <issue
+        id="Typos"
+        severity="Warning"
+        message="&quot;seit dem&quot; is a common misspelling; did you mean &quot;seitdem&quot;?"
+        category="Correctness:Messages"
+        priority="7"
+        summary="Spelling error"
+        explanation="This check looks through the string definitions, and if it finds any words that look like likely misspellings, they are flagged."
+        errorLine1="    &lt;item quantity=&quot;one&quot;>%1$d Tag seit dem Umzug&lt;/item>"
+        errorLine2="                                  ^">
+        <location
             file="D:\App Projects\Moveventory\app\src\main\res\values-de\plurals.xml"
             line="8"
             column="35"/>
+    </issue>
+
+    <issue
+        id="Typos"
+        severity="Warning"
+        message="&quot;seit dem&quot; is a common misspelling; did you mean &quot;seitdem&quot;?"
+        category="Correctness:Messages"
+        priority="7"
+        summary="Spelling error"
+        explanation="This check looks through the string definitions, and if it finds any words that look like likely misspellings, they are flagged."
+        errorLine1="    &lt;item quantity=&quot;other&quot;>%1$d Tage seit dem Umzug&lt;/item>"
+        errorLine2="                                     ^">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-b+de+DE\plurals.xml"
+            line="9"
+            column="38"/>
     </issue>
 
     <issue
@@ -392,6 +742,150 @@
     <issue
         id="Typos"
         severity="Warning"
+        message="&quot;Kağıt&quot; is a common misspelling; did you mean &quot;Kâğıt&quot;?"
+        category="Correctness:Messages"
+        priority="7"
+        summary="Spelling error"
+        explanation="This check looks through the string definitions, and if it finds any words that look like likely misspellings, they are flagged."
+        errorLine1="  &lt;string name=&quot;paper&quot;>Kağıt &amp;amp; layout&lt;/string>"
+        errorLine2="                       ^">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-b+tr+TR\strings.xml"
+            line="75"
+            column="24"/>
+    </issue>
+
+    <issue
+        id="Typos"
+        severity="Warning"
+        message="&quot;Kağıt&quot; is a common misspelling; did you mean &quot;Kâğıt&quot;?"
+        category="Correctness:Messages"
+        priority="7"
+        summary="Spelling error"
+        explanation="This check looks through the string definitions, and if it finds any words that look like likely misspellings, they are flagged."
+        errorLine1="  &lt;string name=&quot;paper&quot;>Kağıt &amp;amp; layout&lt;/string>"
+        errorLine2="                       ^">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-tr\strings.xml"
+            line="75"
+            column="24"/>
+    </issue>
+
+    <issue
+        id="Typos"
+        severity="Warning"
+        message="&quot;Kağıt&quot; is a common misspelling; did you mean &quot;Kâğıt&quot;?"
+        category="Correctness:Messages"
+        priority="7"
+        summary="Spelling error"
+        explanation="This check looks through the string definitions, and if it finds any words that look like likely misspellings, they are flagged."
+        errorLine1="  &lt;string name=&quot;paper_width&quot;>Kağıt genişliği (mm)&lt;/string>"
+        errorLine2="                             ^">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-b+tr+TR\strings.xml"
+            line="80"
+            column="30"/>
+    </issue>
+
+    <issue
+        id="Typos"
+        severity="Warning"
+        message="&quot;Kağıt&quot; is a common misspelling; did you mean &quot;Kâğıt&quot;?"
+        category="Correctness:Messages"
+        priority="7"
+        summary="Spelling error"
+        explanation="This check looks through the string definitions, and if it finds any words that look like likely misspellings, they are flagged."
+        errorLine1="  &lt;string name=&quot;paper_width&quot;>Kağıt genişliği (mm)&lt;/string>"
+        errorLine2="                             ^">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-tr\strings.xml"
+            line="80"
+            column="30"/>
+    </issue>
+
+    <issue
+        id="Typos"
+        severity="Warning"
+        message="&quot;Kağıt&quot; is a common misspelling; did you mean &quot;Kâğıt&quot;?"
+        category="Correctness:Messages"
+        priority="7"
+        summary="Spelling error"
+        explanation="This check looks through the string definitions, and if it finds any words that look like likely misspellings, they are flagged."
+        errorLine1="  &lt;string name=&quot;paper_height&quot;>Kağıt yüksekliği (mm)&lt;/string>"
+        errorLine2="                              ^">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-b+tr+TR\strings.xml"
+            line="81"
+            column="31"/>
+    </issue>
+
+    <issue
+        id="Typos"
+        severity="Warning"
+        message="&quot;Kağıt&quot; is a common misspelling; did you mean &quot;Kâğıt&quot;?"
+        category="Correctness:Messages"
+        priority="7"
+        summary="Spelling error"
+        explanation="This check looks through the string definitions, and if it finds any words that look like likely misspellings, they are flagged."
+        errorLine1="  &lt;string name=&quot;paper_height&quot;>Kağıt yüksekliği (mm)&lt;/string>"
+        errorLine2="                              ^">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-tr\strings.xml"
+            line="81"
+            column="31"/>
+    </issue>
+
+    <issue
+        id="Typos"
+        severity="Warning"
+        message="Repeated word &quot;hariç&quot; in message: possible typo"
+        category="Correctness:Messages"
+        priority="7"
+        summary="Spelling error"
+        explanation="This check looks through the string definitions, and if it finds any words that look like likely misspellings, they are flagged."
+        errorLine1="  &lt;string name=&quot;privacy_label&quot;>Tasarılı olarak özel: QR kodları yalnızca rastgele bir kutu kimliği içerir. içerikler dahil etmeyi seçmedikçe hariç hariç.&lt;/string>"
+        errorLine2="                                                                                                                                             ^">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-b+tr+TR\strings.xml"
+            line="92"
+            column="142"/>
+    </issue>
+
+    <issue
+        id="Typos"
+        severity="Warning"
+        message="Repeated word &quot;hariç&quot; in message: possible typo"
+        category="Correctness:Messages"
+        priority="7"
+        summary="Spelling error"
+        explanation="This check looks through the string definitions, and if it finds any words that look like likely misspellings, they are flagged."
+        errorLine1="  &lt;string name=&quot;privacy_label&quot;>Tasarılı olarak özel: QR kodları yalnızca rastgele bir kutu kimliği içerir. içerikler dahil etmeyi seçmedikçe hariç hariç.&lt;/string>"
+        errorLine2="                                                                                                                                             ^">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-tr\strings.xml"
+            line="92"
+            column="142"/>
+    </issue>
+
+    <issue
+        id="Typos"
+        severity="Warning"
+        message="&quot;seit dem&quot; is a common misspelling; did you mean &quot;seitdem&quot;?"
+        category="Correctness:Messages"
+        priority="7"
+        summary="Spelling error"
+        explanation="This check looks through the string definitions, and if it finds any words that look like likely misspellings, they are flagged."
+        errorLine1="  &lt;string name=&quot;days_since&quot;>%1$d Tage seit dem Umzug&lt;/string>"
+        errorLine2="                                      ^">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-b+de+DE\strings.xml"
+            line="115"
+            column="39"/>
+    </issue>
+
+    <issue
+        id="Typos"
+        severity="Warning"
         message="&quot;seit dem&quot; is a common misspelling; did you mean &quot;seitdem&quot;?"
         category="Correctness:Messages"
         priority="7"
@@ -403,6 +897,88 @@
             file="D:\App Projects\Moveventory\app\src\main\res\values-de\strings.xml"
             line="115"
             column="39"/>
+    </issue>
+
+    <issue
+        id="Typos"
+        severity="Warning"
+        message="Repeated word &quot;ayrı&quot; in message: possible typo"
+        category="Correctness:Messages"
+        priority="7"
+        summary="Spelling error"
+        explanation="This check looks through the string definitions, and if it finds any words that look like likely misspellings, they are flagged."
+        errorLine1="  &lt;string name=&quot;trip_arrival_note&quot;>Gelen kayıt kutuları işaret etmez. her kutuyu ayrı ayrı kontrol edin.&lt;/string>"
+        errorLine2="                                                                                 ^">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-b+tr+TR\strings.xml"
+            line="270"
+            column="82"/>
+    </issue>
+
+    <issue
+        id="Typos"
+        severity="Warning"
+        message="Repeated word &quot;ayrı&quot; in message: possible typo"
+        category="Correctness:Messages"
+        priority="7"
+        summary="Spelling error"
+        explanation="This check looks through the string definitions, and if it finds any words that look like likely misspellings, they are flagged."
+        errorLine1="  &lt;string name=&quot;trip_arrival_note&quot;>Gelen kayıt kutuları işaret etmez. her kutuyu ayrı ayrı kontrol edin.&lt;/string>"
+        errorLine2="                                                                                 ^">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-tr\strings.xml"
+            line="270"
+            column="82"/>
+    </issue>
+
+    <issue
+        id="Typos"
+        severity="Warning"
+        message="&quot;kağıt&quot; is a common misspelling; did you mean &quot;kâğıt&quot;?"
+        category="Correctness:Messages"
+        priority="7"
+        summary="Spelling error"
+        explanation="This check looks through the string definitions, and if it finds any words that look like likely misspellings, they are flagged."
+        errorLine1="  &lt;string name=&quot;print_paper_mismatch&quot;>Etiket önizlemesi ile aynı kağıt boyutunu seçin.&lt;/string>"
+        errorLine2="                                                                 ^">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-b+tr+TR\strings.xml"
+            line="304"
+            column="66"/>
+    </issue>
+
+    <issue
+        id="Typos"
+        severity="Warning"
+        message="&quot;kağıt&quot; is a common misspelling; did you mean &quot;kâğıt&quot;?"
+        category="Correctness:Messages"
+        priority="7"
+        summary="Spelling error"
+        explanation="This check looks through the string definitions, and if it finds any words that look like likely misspellings, they are flagged."
+        errorLine1="  &lt;string name=&quot;print_paper_mismatch&quot;>Etiket önizlemesi ile aynı kağıt boyutunu seçin.&lt;/string>"
+        errorLine2="                                                                 ^">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-tr\strings.xml"
+            line="304"
+            column="66"/>
+    </issue>
+
+    <issue
+        id="PluralsCandidate"
+        severity="Warning"
+        message="Formatting %d followed by words (&quot;boxes&quot;): This should probably be a plural rather than a string"
+        category="Correctness:Messages"
+        priority="5"
+        summary="Potential Plurals"
+        explanation="This lint check looks for potential errors in internationalization where you have translated a message which involves a quantity and it looks like other parts of the string may need grammatical changes.&#xA;&#xA;For example, rather than something like this:&#xA;```xml&#xA;  &lt;string name=&quot;try_again&quot;>Try again in %d seconds.&lt;/string>&#xA;```&#xA;you should be using a plural:&#xA;```xml&#xA;   &lt;plurals name=&quot;try_again&quot;>&#xA;        &lt;item quantity=&quot;one&quot;>Try again in %d second&lt;/item>&#xA;        &lt;item quantity=&quot;other&quot;>Try again in %d seconds&lt;/item>&#xA;    &lt;/plurals>&#xA;```&#xA;This will ensure that in other languages the right set of translations are provided for the different quantity classes.&#xA;&#xA;(This check depends on some heuristics, so it may not accurately determine whether a string really should be a quantity. You can use tools:ignore to filter out false positives."
+        url="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
+        urls="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
+        errorLine1="  &lt;string name=&quot;selected_count&quot;>%1$d boxes selected&lt;/string>"
+        errorLine2="  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-b+en+US\strings.xml"
+            line="73"
+            column="3"/>
     </issue>
 
     <issue
@@ -420,6 +996,24 @@
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values\strings.xml"
             line="73"
+            column="3"/>
+    </issue>
+
+    <issue
+        id="PluralsCandidate"
+        severity="Warning"
+        message="Formatting %d followed by words (&quot;days&quot;): This should probably be a plural rather than a string"
+        category="Correctness:Messages"
+        priority="5"
+        summary="Potential Plurals"
+        explanation="This lint check looks for potential errors in internationalization where you have translated a message which involves a quantity and it looks like other parts of the string may need grammatical changes.&#xA;&#xA;For example, rather than something like this:&#xA;```xml&#xA;  &lt;string name=&quot;try_again&quot;>Try again in %d seconds.&lt;/string>&#xA;```&#xA;you should be using a plural:&#xA;```xml&#xA;   &lt;plurals name=&quot;try_again&quot;>&#xA;        &lt;item quantity=&quot;one&quot;>Try again in %d second&lt;/item>&#xA;        &lt;item quantity=&quot;other&quot;>Try again in %d seconds&lt;/item>&#xA;    &lt;/plurals>&#xA;```&#xA;This will ensure that in other languages the right set of translations are provided for the different quantity classes.&#xA;&#xA;(This check depends on some heuristics, so it may not accurately determine whether a string really should be a quantity. You can use tools:ignore to filter out false positives."
+        url="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
+        urls="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
+        errorLine1="  &lt;string name=&quot;days_until&quot;>%1$d days to moving day&lt;/string>"
+        errorLine2="  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-b+en+US\strings.xml"
+            line="114"
             column="3"/>
     </issue>
 
@@ -454,8 +1048,44 @@
         errorLine1="  &lt;string name=&quot;days_since&quot;>%1$d days since moving day&lt;/string>"
         errorLine2="  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-b+en+US\strings.xml"
+            line="115"
+            column="3"/>
+    </issue>
+
+    <issue
+        id="PluralsCandidate"
+        severity="Warning"
+        message="Formatting %d followed by words (&quot;days&quot;): This should probably be a plural rather than a string"
+        category="Correctness:Messages"
+        priority="5"
+        summary="Potential Plurals"
+        explanation="This lint check looks for potential errors in internationalization where you have translated a message which involves a quantity and it looks like other parts of the string may need grammatical changes.&#xA;&#xA;For example, rather than something like this:&#xA;```xml&#xA;  &lt;string name=&quot;try_again&quot;>Try again in %d seconds.&lt;/string>&#xA;```&#xA;you should be using a plural:&#xA;```xml&#xA;   &lt;plurals name=&quot;try_again&quot;>&#xA;        &lt;item quantity=&quot;one&quot;>Try again in %d second&lt;/item>&#xA;        &lt;item quantity=&quot;other&quot;>Try again in %d seconds&lt;/item>&#xA;    &lt;/plurals>&#xA;```&#xA;This will ensure that in other languages the right set of translations are provided for the different quantity classes.&#xA;&#xA;(This check depends on some heuristics, so it may not accurately determine whether a string really should be a quantity. You can use tools:ignore to filter out false positives."
+        url="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
+        urls="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
+        errorLine1="  &lt;string name=&quot;days_since&quot;>%1$d days since moving day&lt;/string>"
+        errorLine2="  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
             file="D:\App Projects\Moveventory\app\src\main\res\values\strings.xml"
             line="115"
+            column="3"/>
+    </issue>
+
+    <issue
+        id="PluralsCandidate"
+        severity="Warning"
+        message="Formatting %d followed by words (&quot;boxes&quot;): This should probably be a plural rather than a string"
+        category="Correctness:Messages"
+        priority="5"
+        summary="Potential Plurals"
+        explanation="This lint check looks for potential errors in internationalization where you have translated a message which involves a quantity and it looks like other parts of the string may need grammatical changes.&#xA;&#xA;For example, rather than something like this:&#xA;```xml&#xA;  &lt;string name=&quot;try_again&quot;>Try again in %d seconds.&lt;/string>&#xA;```&#xA;you should be using a plural:&#xA;```xml&#xA;   &lt;plurals name=&quot;try_again&quot;>&#xA;        &lt;item quantity=&quot;one&quot;>Try again in %d second&lt;/item>&#xA;        &lt;item quantity=&quot;other&quot;>Try again in %d seconds&lt;/item>&#xA;    &lt;/plurals>&#xA;```&#xA;This will ensure that in other languages the right set of translations are provided for the different quantity classes.&#xA;&#xA;(This check depends on some heuristics, so it may not accurately determine whether a string really should be a quantity. You can use tools:ignore to filter out false positives."
+        url="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
+        urls="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
+        errorLine1="  &lt;string name=&quot;box_count&quot;>%1$d boxes recorded&lt;/string>"
+        errorLine2="  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-b+en+US\strings.xml"
+            line="121"
             column="3"/>
     </issue>
 
@@ -490,8 +1120,44 @@
         errorLine1="  &lt;string name=&quot;progress&quot;>%1$d of %2$d planned boxes packed&lt;/string>"
         errorLine2="  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-b+en+US\strings.xml"
+            line="122"
+            column="3"/>
+    </issue>
+
+    <issue
+        id="PluralsCandidate"
+        severity="Warning"
+        message="Formatting %d followed by words (&quot;planned&quot;): This should probably be a plural rather than a string"
+        category="Correctness:Messages"
+        priority="5"
+        summary="Potential Plurals"
+        explanation="This lint check looks for potential errors in internationalization where you have translated a message which involves a quantity and it looks like other parts of the string may need grammatical changes.&#xA;&#xA;For example, rather than something like this:&#xA;```xml&#xA;  &lt;string name=&quot;try_again&quot;>Try again in %d seconds.&lt;/string>&#xA;```&#xA;you should be using a plural:&#xA;```xml&#xA;   &lt;plurals name=&quot;try_again&quot;>&#xA;        &lt;item quantity=&quot;one&quot;>Try again in %d second&lt;/item>&#xA;        &lt;item quantity=&quot;other&quot;>Try again in %d seconds&lt;/item>&#xA;    &lt;/plurals>&#xA;```&#xA;This will ensure that in other languages the right set of translations are provided for the different quantity classes.&#xA;&#xA;(This check depends on some heuristics, so it may not accurately determine whether a string really should be a quantity. You can use tools:ignore to filter out false positives."
+        url="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
+        urls="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
+        errorLine1="  &lt;string name=&quot;progress&quot;>%1$d of %2$d planned boxes packed&lt;/string>"
+        errorLine2="  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
             file="D:\App Projects\Moveventory\app\src\main\res\values\strings.xml"
             line="122"
+            column="3"/>
+    </issue>
+
+    <issue
+        id="PluralsCandidate"
+        severity="Warning"
+        message="Formatting %d followed by words (&quot;packed&quot;): This should probably be a plural rather than a string"
+        category="Correctness:Messages"
+        priority="5"
+        summary="Potential Plurals"
+        explanation="This lint check looks for potential errors in internationalization where you have translated a message which involves a quantity and it looks like other parts of the string may need grammatical changes.&#xA;&#xA;For example, rather than something like this:&#xA;```xml&#xA;  &lt;string name=&quot;try_again&quot;>Try again in %d seconds.&lt;/string>&#xA;```&#xA;you should be using a plural:&#xA;```xml&#xA;   &lt;plurals name=&quot;try_again&quot;>&#xA;        &lt;item quantity=&quot;one&quot;>Try again in %d second&lt;/item>&#xA;        &lt;item quantity=&quot;other&quot;>Try again in %d seconds&lt;/item>&#xA;    &lt;/plurals>&#xA;```&#xA;This will ensure that in other languages the right set of translations are provided for the different quantity classes.&#xA;&#xA;(This check depends on some heuristics, so it may not accurately determine whether a string really should be a quantity. You can use tools:ignore to filter out false positives."
+        url="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
+        urls="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
+        errorLine1="  &lt;string name=&quot;unknown_total&quot;>%1$d packed · planned total not set&lt;/string>"
+        errorLine2="  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-b+en+US\strings.xml"
+            line="123"
             column="3"/>
     </issue>
 
@@ -526,8 +1192,44 @@
         errorLine1="  &lt;string name=&quot;room_progress&quot;>%1$d packed · %2$d recorded boxes&lt;/string>"
         errorLine2="  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-b+en+US\strings.xml"
+            line="135"
+            column="3"/>
+    </issue>
+
+    <issue
+        id="PluralsCandidate"
+        severity="Warning"
+        message="Formatting %d followed by words (&quot;packed&quot;): This should probably be a plural rather than a string"
+        category="Correctness:Messages"
+        priority="5"
+        summary="Potential Plurals"
+        explanation="This lint check looks for potential errors in internationalization where you have translated a message which involves a quantity and it looks like other parts of the string may need grammatical changes.&#xA;&#xA;For example, rather than something like this:&#xA;```xml&#xA;  &lt;string name=&quot;try_again&quot;>Try again in %d seconds.&lt;/string>&#xA;```&#xA;you should be using a plural:&#xA;```xml&#xA;   &lt;plurals name=&quot;try_again&quot;>&#xA;        &lt;item quantity=&quot;one&quot;>Try again in %d second&lt;/item>&#xA;        &lt;item quantity=&quot;other&quot;>Try again in %d seconds&lt;/item>&#xA;    &lt;/plurals>&#xA;```&#xA;This will ensure that in other languages the right set of translations are provided for the different quantity classes.&#xA;&#xA;(This check depends on some heuristics, so it may not accurately determine whether a string really should be a quantity. You can use tools:ignore to filter out false positives."
+        url="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
+        urls="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
+        errorLine1="  &lt;string name=&quot;room_progress&quot;>%1$d packed · %2$d recorded boxes&lt;/string>"
+        errorLine2="  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
             file="D:\App Projects\Moveventory\app\src\main\res\values\strings.xml"
             line="135"
+            column="3"/>
+    </issue>
+
+    <issue
+        id="PluralsCandidate"
+        severity="Warning"
+        message="Formatting %d followed by words (&quot;moves&quot;): This should probably be a plural rather than a string"
+        category="Correctness:Messages"
+        priority="5"
+        summary="Potential Plurals"
+        explanation="This lint check looks for potential errors in internationalization where you have translated a message which involves a quantity and it looks like other parts of the string may need grammatical changes.&#xA;&#xA;For example, rather than something like this:&#xA;```xml&#xA;  &lt;string name=&quot;try_again&quot;>Try again in %d seconds.&lt;/string>&#xA;```&#xA;you should be using a plural:&#xA;```xml&#xA;   &lt;plurals name=&quot;try_again&quot;>&#xA;        &lt;item quantity=&quot;one&quot;>Try again in %d second&lt;/item>&#xA;        &lt;item quantity=&quot;other&quot;>Try again in %d seconds&lt;/item>&#xA;    &lt;/plurals>&#xA;```&#xA;This will ensure that in other languages the right set of translations are provided for the different quantity classes.&#xA;&#xA;(This check depends on some heuristics, so it may not accurately determine whether a string really should be a quantity. You can use tools:ignore to filter out false positives."
+        url="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
+        urls="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
+        errorLine1="  &lt;string name=&quot;restore_detail&quot;>The backup contains %1$d moves and %2$d boxes. Existing local records will be replaced. QR identifiers will be preserved.&lt;/string>"
+        errorLine2="  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-b+en+US\strings.xml"
+            line="161"
             column="3"/>
     </issue>
 
@@ -562,8 +1264,44 @@
         errorLine1="  &lt;string name=&quot;task_progress&quot;>%1$d of %2$d tasks completed&lt;/string>"
         errorLine2="  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-b+en+US\strings.xml"
+            line="200"
+            column="3"/>
+    </issue>
+
+    <issue
+        id="PluralsCandidate"
+        severity="Warning"
+        message="Formatting %d followed by words (&quot;tasks&quot;): This should probably be a plural rather than a string"
+        category="Correctness:Messages"
+        priority="5"
+        summary="Potential Plurals"
+        explanation="This lint check looks for potential errors in internationalization where you have translated a message which involves a quantity and it looks like other parts of the string may need grammatical changes.&#xA;&#xA;For example, rather than something like this:&#xA;```xml&#xA;  &lt;string name=&quot;try_again&quot;>Try again in %d seconds.&lt;/string>&#xA;```&#xA;you should be using a plural:&#xA;```xml&#xA;   &lt;plurals name=&quot;try_again&quot;>&#xA;        &lt;item quantity=&quot;one&quot;>Try again in %d second&lt;/item>&#xA;        &lt;item quantity=&quot;other&quot;>Try again in %d seconds&lt;/item>&#xA;    &lt;/plurals>&#xA;```&#xA;This will ensure that in other languages the right set of translations are provided for the different quantity classes.&#xA;&#xA;(This check depends on some heuristics, so it may not accurately determine whether a string really should be a quantity. You can use tools:ignore to filter out false positives."
+        url="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
+        urls="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
+        errorLine1="  &lt;string name=&quot;task_progress&quot;>%1$d of %2$d tasks completed&lt;/string>"
+        errorLine2="  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
             file="D:\App Projects\Moveventory\app\src\main\res\values\strings.xml"
             line="200"
+            column="3"/>
+    </issue>
+
+    <issue
+        id="PluralsCandidate"
+        severity="Warning"
+        message="Formatting %d followed by words (&quot;labels&quot;): This should probably be a plural rather than a string"
+        category="Correctness:Messages"
+        priority="5"
+        summary="Potential Plurals"
+        explanation="This lint check looks for potential errors in internationalization where you have translated a message which involves a quantity and it looks like other parts of the string may need grammatical changes.&#xA;&#xA;For example, rather than something like this:&#xA;```xml&#xA;  &lt;string name=&quot;try_again&quot;>Try again in %d seconds.&lt;/string>&#xA;```&#xA;you should be using a plural:&#xA;```xml&#xA;   &lt;plurals name=&quot;try_again&quot;>&#xA;        &lt;item quantity=&quot;one&quot;>Try again in %d second&lt;/item>&#xA;        &lt;item quantity=&quot;other&quot;>Try again in %d seconds&lt;/item>&#xA;    &lt;/plurals>&#xA;```&#xA;This will ensure that in other languages the right set of translations are provided for the different quantity classes.&#xA;&#xA;(This check depends on some heuristics, so it may not accurately determine whether a string really should be a quantity. You can use tools:ignore to filter out false positives."
+        url="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
+        urls="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
+        errorLine1="  &lt;string name=&quot;label_pages&quot;>%1$d labels per page · %2$d pages&lt;/string>"
+        errorLine2="  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-b+en+US\strings.xml"
+            line="211"
             column="3"/>
     </issue>
 
@@ -586,6 +1324,42 @@
     </issue>
 
     <issue
+        id="PluralsCandidate"
+        severity="Warning"
+        message="Formatting %d followed by words (&quot;expected&quot;): This should probably be a plural rather than a string"
+        category="Correctness:Messages"
+        priority="5"
+        summary="Potential Plurals"
+        explanation="This lint check looks for potential errors in internationalization where you have translated a message which involves a quantity and it looks like other parts of the string may need grammatical changes.&#xA;&#xA;For example, rather than something like this:&#xA;```xml&#xA;  &lt;string name=&quot;try_again&quot;>Try again in %d seconds.&lt;/string>&#xA;```&#xA;you should be using a plural:&#xA;```xml&#xA;   &lt;plurals name=&quot;try_again&quot;>&#xA;        &lt;item quantity=&quot;one&quot;>Try again in %d second&lt;/item>&#xA;        &lt;item quantity=&quot;other&quot;>Try again in %d seconds&lt;/item>&#xA;    &lt;/plurals>&#xA;```&#xA;This will ensure that in other languages the right set of translations are provided for the different quantity classes.&#xA;&#xA;(This check depends on some heuristics, so it may not accurately determine whether a string really should be a quantity. You can use tools:ignore to filter out false positives."
+        url="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
+        urls="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
+        errorLine1="  &lt;string name=&quot;trip_counts&quot;>%1$d expected · %2$d not loaded · %3$d awaiting delivery · %4$d delivered&lt;/string>"
+        errorLine2="  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-b+en+US\strings.xml"
+            line="263"
+            column="3"/>
+    </issue>
+
+    <issue
+        id="PluralsCandidate"
+        severity="Warning"
+        message="Formatting %d followed by words (&quot;expected&quot;): This should probably be a plural rather than a string"
+        category="Correctness:Messages"
+        priority="5"
+        summary="Potential Plurals"
+        explanation="This lint check looks for potential errors in internationalization where you have translated a message which involves a quantity and it looks like other parts of the string may need grammatical changes.&#xA;&#xA;For example, rather than something like this:&#xA;```xml&#xA;  &lt;string name=&quot;try_again&quot;>Try again in %d seconds.&lt;/string>&#xA;```&#xA;you should be using a plural:&#xA;```xml&#xA;   &lt;plurals name=&quot;try_again&quot;>&#xA;        &lt;item quantity=&quot;one&quot;>Try again in %d second&lt;/item>&#xA;        &lt;item quantity=&quot;other&quot;>Try again in %d seconds&lt;/item>&#xA;    &lt;/plurals>&#xA;```&#xA;This will ensure that in other languages the right set of translations are provided for the different quantity classes.&#xA;&#xA;(This check depends on some heuristics, so it may not accurately determine whether a string really should be a quantity. You can use tools:ignore to filter out false positives."
+        url="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
+        urls="https://developer.android.com/guide/topics/resources/string-resource.html#Plurals"
+        errorLine1="  &lt;string name=&quot;trip_counts&quot;>%1$d expected · %2$d not loaded · %3$d awaiting delivery · %4$d delivered&lt;/string>"
+        errorLine2="  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values\strings.xml"
+            line="263"
+            column="3"/>
+    </issue>
+
+    <issue
         id="DataExtractionRules"
         severity="Warning"
         message="The attribute `android:allowBackup` is deprecated from Android 12 and higher and may be removed in future versions. Consider adding the attribute `android:dataExtractionRules` specifying an `@xml` resource which configures cloud backups and device transfers on Android 12 and higher."
@@ -599,7 +1373,7 @@
         errorLine2="                                                                                                                                          ~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\AndroidManifest.xml"
-            line="9"
+            line="10"
             column="139"/>
     </issue>
 
@@ -938,17 +1712,989 @@
     <issue
         id="UnusedResources"
         severity="Warning"
-        message="The resource `R.string.done` appears to be unused"
+        message="The resource `R.string.reports` appears to be unused"
         category="Performance"
         priority="3"
         summary="Unused resources"
         explanation="Unused resources make applications larger and slow down builds.&#xA;&#xA;&#xA;The unused resource check can ignore tests. If you want to include resources that are only referenced from tests, consider packaging them in a test source set instead.&#xA;&#xA;You can include test sources in the unused resource check by setting the system property lint.unused-resources.include-tests =true, and to exclude them (usually for performance reasons), use lint.unused-resources.exclude-tests =true.&#xA;,"
-        errorLine1="  &lt;string name=&quot;done&quot;>Done&lt;/string>"
-        errorLine2="          ~~~~~~~~~~~">
+        errorLine1="  &lt;string name=&quot;reports&quot;>Export inventory CSV&lt;/string>"
+        errorLine2="          ~~~~~~~~~~~~~~">
         <location
             file="D:\App Projects\Moveventory\app\src\main\res\values\strings.xml"
-            line="219"
+            line="285"
             column="11"/>
+    </issue>
+
+    <issue
+        id="TypographyDashes"
+        severity="Warning"
+        message="Replace &quot;-&quot; with an &quot;en dash&quot; character (–, &amp;#8211;) ?"
+        category="Usability:Typography"
+        priority="5"
+        summary="Hyphen can be replaced with dash"
+        explanation="The &quot;n dash&quot; (\u2013, &amp;#8211;) and the &quot;m dash&quot; (\u2014, &amp;#8212;) characters are used for ranges (n dash) and breaks (m dash). Using these instead of plain hyphens can make text easier to read and your application will look more polished."
+        url="https://en.wikipedia.org/wiki/Dash"
+        urls="https://en.wikipedia.org/wiki/Dash"
+        errorLine1="  &lt;string name=&quot;reminder_note&quot;>Die Erinnerungen sind privat und umfassend. Erlauben Sie Benachrichtigungen in Geräteinstellungen. Batteriebeschränkungen können die Lieferung verzögern. Stillezeiten sind 22:00 - 08:00.&lt;/string>"
+        errorLine2="                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-b+de+DE\strings.xml"
+            line="300"
+            column="32"/>
+    </issue>
+
+    <issue
+        id="TypographyDashes"
+        severity="Warning"
+        message="Replace &quot;-&quot; with an &quot;en dash&quot; character (–, &amp;#8211;) ?"
+        category="Usability:Typography"
+        priority="5"
+        summary="Hyphen can be replaced with dash"
+        explanation="The &quot;n dash&quot; (\u2013, &amp;#8211;) and the &quot;m dash&quot; (\u2014, &amp;#8212;) characters are used for ranges (n dash) and breaks (m dash). Using these instead of plain hyphens can make text easier to read and your application will look more polished."
+        url="https://en.wikipedia.org/wiki/Dash"
+        urls="https://en.wikipedia.org/wiki/Dash"
+        errorLine1="  &lt;string name=&quot;reminder_note&quot;>Herinneringen zijn privé en nader. Laat meldingen in de instellingen van het apparaat. Batterie beperkingen kunnen de levering vertragen. Stille uren zijn 22:00 - 08:00.&lt;/string>"
+        errorLine2="                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-b+nl+NL\strings.xml"
+            line="300"
+            column="32"/>
+    </issue>
+
+    <issue
+        id="TypographyDashes"
+        severity="Warning"
+        message="Replace &quot;-&quot; with an &quot;en dash&quot; character (–, &amp;#8211;) ?"
+        category="Usability:Typography"
+        priority="5"
+        summary="Hyphen can be replaced with dash"
+        explanation="The &quot;n dash&quot; (\u2013, &amp;#8211;) and the &quot;m dash&quot; (\u2014, &amp;#8212;) characters are used for ranges (n dash) and breaks (m dash). Using these instead of plain hyphens can make text easier to read and your application will look more polished."
+        url="https://en.wikipedia.org/wiki/Dash"
+        urls="https://en.wikipedia.org/wiki/Dash"
+        errorLine1="  &lt;string name=&quot;reminder_note&quot;>Hatıralar özel ve yakın. cihaz ayarlarında bildirimlere izin verin. batarya kısıtlamaları teslimat gecikebilir. sessiz saatler 22:00-8:00 arasındadır.&lt;/string>"
+        errorLine2="                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-b+tr+TR\strings.xml"
+            line="300"
+            column="32"/>
+    </issue>
+
+    <issue
+        id="TypographyDashes"
+        severity="Warning"
+        message="Replace &quot;-&quot; with an &quot;en dash&quot; character (–, &amp;#8211;) ?"
+        category="Usability:Typography"
+        priority="5"
+        summary="Hyphen can be replaced with dash"
+        explanation="The &quot;n dash&quot; (\u2013, &amp;#8211;) and the &quot;m dash&quot; (\u2014, &amp;#8212;) characters are used for ranges (n dash) and breaks (m dash). Using these instead of plain hyphens can make text easier to read and your application will look more polished."
+        url="https://en.wikipedia.org/wiki/Dash"
+        urls="https://en.wikipedia.org/wiki/Dash"
+        errorLine1="  &lt;string name=&quot;reminder_note&quot;>Die Erinnerungen sind privat und umfassend. Erlauben Sie Benachrichtigungen in Geräteinstellungen. Batteriebeschränkungen können die Lieferung verzögern. Stillezeiten sind 22:00 - 08:00.&lt;/string>"
+        errorLine2="                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-de\strings.xml"
+            line="300"
+            column="32"/>
+    </issue>
+
+    <issue
+        id="TypographyDashes"
+        severity="Warning"
+        message="Replace &quot;-&quot; with an &quot;en dash&quot; character (–, &amp;#8211;) ?"
+        category="Usability:Typography"
+        priority="5"
+        summary="Hyphen can be replaced with dash"
+        explanation="The &quot;n dash&quot; (\u2013, &amp;#8211;) and the &quot;m dash&quot; (\u2014, &amp;#8212;) characters are used for ranges (n dash) and breaks (m dash). Using these instead of plain hyphens can make text easier to read and your application will look more polished."
+        url="https://en.wikipedia.org/wiki/Dash"
+        urls="https://en.wikipedia.org/wiki/Dash"
+        errorLine1="  &lt;string name=&quot;reminder_note&quot;>Herinneringen zijn privé en nader. Laat meldingen in de instellingen van het apparaat. Batterie beperkingen kunnen de levering vertragen. Stille uren zijn 22:00 - 08:00.&lt;/string>"
+        errorLine2="                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-nl\strings.xml"
+            line="300"
+            column="32"/>
+    </issue>
+
+    <issue
+        id="TypographyDashes"
+        severity="Warning"
+        message="Replace &quot;-&quot; with an &quot;en dash&quot; character (–, &amp;#8211;) ?"
+        category="Usability:Typography"
+        priority="5"
+        summary="Hyphen can be replaced with dash"
+        explanation="The &quot;n dash&quot; (\u2013, &amp;#8211;) and the &quot;m dash&quot; (\u2014, &amp;#8212;) characters are used for ranges (n dash) and breaks (m dash). Using these instead of plain hyphens can make text easier to read and your application will look more polished."
+        url="https://en.wikipedia.org/wiki/Dash"
+        urls="https://en.wikipedia.org/wiki/Dash"
+        errorLine1="  &lt;string name=&quot;reminder_note&quot;>Hatıralar özel ve yakın. cihaz ayarlarında bildirimlere izin verin. batarya kısıtlamaları teslimat gecikebilir. sessiz saatler 22:00-8:00 arasındadır.&lt;/string>"
+        errorLine2="                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-tr\strings.xml"
+            line="300"
+            column="32"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        severity="Warning"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        category="Usability:Typography"
+        priority="5"
+        summary="Ellipsis string can be replaced with ellipsis character"
+        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
+        url="https://en.wikipedia.org/wiki/Ellipsis"
+        urls="https://en.wikipedia.org/wiki/Ellipsis"
+        errorLine1="  &lt;string name=&quot;listening&quot;>सुनने...&lt;/string>"
+        errorLine2="                           ~~~~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-b+hi+IN\strings.xml"
+            line="108"
+            column="28"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        severity="Warning"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        category="Usability:Typography"
+        priority="5"
+        summary="Ellipsis string can be replaced with ellipsis character"
+        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
+        url="https://en.wikipedia.org/wiki/Ellipsis"
+        urls="https://en.wikipedia.org/wiki/Ellipsis"
+        errorLine1="  &lt;string name=&quot;listening&quot;>Ascoltare...&lt;/string>"
+        errorLine2="                           ~~~~~~~~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-b+it+IT\strings.xml"
+            line="108"
+            column="28"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        severity="Warning"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        category="Usability:Typography"
+        priority="5"
+        summary="Ellipsis string can be replaced with ellipsis character"
+        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
+        url="https://en.wikipedia.org/wiki/Ellipsis"
+        urls="https://en.wikipedia.org/wiki/Ellipsis"
+        errorLine1="  &lt;string name=&quot;listening&quot;>聴く...&lt;/string>"
+        errorLine2="                           ~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-b+ja+JP\strings.xml"
+            line="108"
+            column="28"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        severity="Warning"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        category="Usability:Typography"
+        priority="5"
+        summary="Ellipsis string can be replaced with ellipsis character"
+        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
+        url="https://en.wikipedia.org/wiki/Ellipsis"
+        urls="https://en.wikipedia.org/wiki/Ellipsis"
+        errorLine1="  &lt;string name=&quot;listening&quot;>듣기...&lt;/string>"
+        errorLine2="                           ~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-b+ko+KR\strings.xml"
+            line="108"
+            column="28"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        severity="Warning"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        category="Usability:Typography"
+        priority="5"
+        summary="Ellipsis string can be replaced with ellipsis character"
+        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
+        url="https://en.wikipedia.org/wiki/Ellipsis"
+        urls="https://en.wikipedia.org/wiki/Ellipsis"
+        errorLine1="  &lt;string name=&quot;listening&quot;>luisteren...&lt;/string>"
+        errorLine2="                           ~~~~~~~~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-b+nl+NL\strings.xml"
+            line="108"
+            column="28"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        severity="Warning"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        category="Usability:Typography"
+        priority="5"
+        summary="Ellipsis string can be replaced with ellipsis character"
+        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
+        url="https://en.wikipedia.org/wiki/Ellipsis"
+        urls="https://en.wikipedia.org/wiki/Ellipsis"
+        errorLine1="  &lt;string name=&quot;listening&quot;>Słuchanie...&lt;/string>"
+        errorLine2="                           ~~~~~~~~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-b+pl+PL\strings.xml"
+            line="108"
+            column="28"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        severity="Warning"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        category="Usability:Typography"
+        priority="5"
+        summary="Ellipsis string can be replaced with ellipsis character"
+        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
+        url="https://en.wikipedia.org/wiki/Ellipsis"
+        urls="https://en.wikipedia.org/wiki/Ellipsis"
+        errorLine1="  &lt;string name=&quot;listening&quot;>Ouçando...&lt;/string>"
+        errorLine2="                           ~~~~~~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-b+pt+BR\strings.xml"
+            line="108"
+            column="28"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        severity="Warning"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        category="Usability:Typography"
+        priority="5"
+        summary="Ellipsis string can be replaced with ellipsis character"
+        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
+        url="https://en.wikipedia.org/wiki/Ellipsis"
+        urls="https://en.wikipedia.org/wiki/Ellipsis"
+        errorLine1="  &lt;string name=&quot;listening&quot;>Ouçando...&lt;/string>"
+        errorLine2="                           ~~~~~~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-b+pt+PT\strings.xml"
+            line="108"
+            column="28"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        severity="Warning"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        category="Usability:Typography"
+        priority="5"
+        summary="Ellipsis string can be replaced with ellipsis character"
+        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
+        url="https://en.wikipedia.org/wiki/Ellipsis"
+        urls="https://en.wikipedia.org/wiki/Ellipsis"
+        errorLine1="  &lt;string name=&quot;listening&quot;>Lyssna...&lt;/string>"
+        errorLine2="                           ~~~~~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-b+sv+SE\strings.xml"
+            line="108"
+            column="28"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        severity="Warning"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        category="Usability:Typography"
+        priority="5"
+        summary="Ellipsis string can be replaced with ellipsis character"
+        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
+        url="https://en.wikipedia.org/wiki/Ellipsis"
+        urls="https://en.wikipedia.org/wiki/Ellipsis"
+        errorLine1="  &lt;string name=&quot;listening&quot;>Dinlemek...&lt;/string>"
+        errorLine2="                           ~~~~~~~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-b+tr+TR\strings.xml"
+            line="108"
+            column="28"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        severity="Warning"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        category="Usability:Typography"
+        priority="5"
+        summary="Ellipsis string can be replaced with ellipsis character"
+        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
+        url="https://en.wikipedia.org/wiki/Ellipsis"
+        urls="https://en.wikipedia.org/wiki/Ellipsis"
+        errorLine1="  &lt;string name=&quot;listening&quot;>听...&lt;/string>"
+        errorLine2="                           ~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-b+zh+Hans\strings.xml"
+            line="108"
+            column="28"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        severity="Warning"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        category="Usability:Typography"
+        priority="5"
+        summary="Ellipsis string can be replaced with ellipsis character"
+        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
+        url="https://en.wikipedia.org/wiki/Ellipsis"
+        urls="https://en.wikipedia.org/wiki/Ellipsis"
+        errorLine1="  &lt;string name=&quot;listening&quot;>聽...&lt;/string>"
+        errorLine2="                           ~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-b+zh+Hant\strings.xml"
+            line="108"
+            column="28"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        severity="Warning"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        category="Usability:Typography"
+        priority="5"
+        summary="Ellipsis string can be replaced with ellipsis character"
+        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
+        url="https://en.wikipedia.org/wiki/Ellipsis"
+        urls="https://en.wikipedia.org/wiki/Ellipsis"
+        errorLine1="  &lt;string name=&quot;listening&quot;>सुनने...&lt;/string>"
+        errorLine2="                           ~~~~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-hi\strings.xml"
+            line="108"
+            column="28"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        severity="Warning"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        category="Usability:Typography"
+        priority="5"
+        summary="Ellipsis string can be replaced with ellipsis character"
+        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
+        url="https://en.wikipedia.org/wiki/Ellipsis"
+        urls="https://en.wikipedia.org/wiki/Ellipsis"
+        errorLine1="  &lt;string name=&quot;listening&quot;>Mendengarkan...&lt;/string>"
+        errorLine2="                           ~~~~~~~~~~~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-in-rID\strings.xml"
+            line="108"
+            column="28"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        severity="Warning"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        category="Usability:Typography"
+        priority="5"
+        summary="Ellipsis string can be replaced with ellipsis character"
+        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
+        url="https://en.wikipedia.org/wiki/Ellipsis"
+        urls="https://en.wikipedia.org/wiki/Ellipsis"
+        errorLine1="  &lt;string name=&quot;listening&quot;>Mendengarkan...&lt;/string>"
+        errorLine2="                           ~~~~~~~~~~~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-in\strings.xml"
+            line="108"
+            column="28"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        severity="Warning"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        category="Usability:Typography"
+        priority="5"
+        summary="Ellipsis string can be replaced with ellipsis character"
+        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
+        url="https://en.wikipedia.org/wiki/Ellipsis"
+        urls="https://en.wikipedia.org/wiki/Ellipsis"
+        errorLine1="  &lt;string name=&quot;listening&quot;>Ascoltare...&lt;/string>"
+        errorLine2="                           ~~~~~~~~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-it\strings.xml"
+            line="108"
+            column="28"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        severity="Warning"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        category="Usability:Typography"
+        priority="5"
+        summary="Ellipsis string can be replaced with ellipsis character"
+        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
+        url="https://en.wikipedia.org/wiki/Ellipsis"
+        urls="https://en.wikipedia.org/wiki/Ellipsis"
+        errorLine1="  &lt;string name=&quot;listening&quot;>聴く...&lt;/string>"
+        errorLine2="                           ~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-ja\strings.xml"
+            line="108"
+            column="28"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        severity="Warning"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        category="Usability:Typography"
+        priority="5"
+        summary="Ellipsis string can be replaced with ellipsis character"
+        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
+        url="https://en.wikipedia.org/wiki/Ellipsis"
+        urls="https://en.wikipedia.org/wiki/Ellipsis"
+        errorLine1="  &lt;string name=&quot;listening&quot;>듣기...&lt;/string>"
+        errorLine2="                           ~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-ko\strings.xml"
+            line="108"
+            column="28"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        severity="Warning"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        category="Usability:Typography"
+        priority="5"
+        summary="Ellipsis string can be replaced with ellipsis character"
+        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
+        url="https://en.wikipedia.org/wiki/Ellipsis"
+        urls="https://en.wikipedia.org/wiki/Ellipsis"
+        errorLine1="  &lt;string name=&quot;listening&quot;>luisteren...&lt;/string>"
+        errorLine2="                           ~~~~~~~~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-nl\strings.xml"
+            line="108"
+            column="28"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        severity="Warning"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        category="Usability:Typography"
+        priority="5"
+        summary="Ellipsis string can be replaced with ellipsis character"
+        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
+        url="https://en.wikipedia.org/wiki/Ellipsis"
+        urls="https://en.wikipedia.org/wiki/Ellipsis"
+        errorLine1="  &lt;string name=&quot;listening&quot;>Słuchanie...&lt;/string>"
+        errorLine2="                           ~~~~~~~~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-pl\strings.xml"
+            line="108"
+            column="28"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        severity="Warning"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        category="Usability:Typography"
+        priority="5"
+        summary="Ellipsis string can be replaced with ellipsis character"
+        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
+        url="https://en.wikipedia.org/wiki/Ellipsis"
+        urls="https://en.wikipedia.org/wiki/Ellipsis"
+        errorLine1="  &lt;string name=&quot;listening&quot;>Ouçando...&lt;/string>"
+        errorLine2="                           ~~~~~~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-pt\strings.xml"
+            line="108"
+            column="28"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        severity="Warning"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        category="Usability:Typography"
+        priority="5"
+        summary="Ellipsis string can be replaced with ellipsis character"
+        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
+        url="https://en.wikipedia.org/wiki/Ellipsis"
+        urls="https://en.wikipedia.org/wiki/Ellipsis"
+        errorLine1="  &lt;string name=&quot;listening&quot;>Lyssna...&lt;/string>"
+        errorLine2="                           ~~~~~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-sv\strings.xml"
+            line="108"
+            column="28"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        severity="Warning"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        category="Usability:Typography"
+        priority="5"
+        summary="Ellipsis string can be replaced with ellipsis character"
+        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
+        url="https://en.wikipedia.org/wiki/Ellipsis"
+        urls="https://en.wikipedia.org/wiki/Ellipsis"
+        errorLine1="  &lt;string name=&quot;listening&quot;>Dinlemek...&lt;/string>"
+        errorLine2="                           ~~~~~~~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-tr\strings.xml"
+            line="108"
+            column="28"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        severity="Warning"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        category="Usability:Typography"
+        priority="5"
+        summary="Ellipsis string can be replaced with ellipsis character"
+        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
+        url="https://en.wikipedia.org/wiki/Ellipsis"
+        urls="https://en.wikipedia.org/wiki/Ellipsis"
+        errorLine1="  &lt;string name=&quot;listening&quot;>听...&lt;/string>"
+        errorLine2="                           ~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-zh\strings.xml"
+            line="108"
+            column="28"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        severity="Warning"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        category="Usability:Typography"
+        priority="5"
+        summary="Ellipsis string can be replaced with ellipsis character"
+        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
+        url="https://en.wikipedia.org/wiki/Ellipsis"
+        urls="https://en.wikipedia.org/wiki/Ellipsis"
+        errorLine1="  &lt;string name=&quot;working&quot;>काम करने...&lt;/string>"
+        errorLine2="                         ~~~~~~~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-b+hi+IN\strings.xml"
+            line="173"
+            column="26"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        severity="Warning"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        category="Usability:Typography"
+        priority="5"
+        summary="Ellipsis string can be replaced with ellipsis character"
+        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
+        url="https://en.wikipedia.org/wiki/Ellipsis"
+        urls="https://en.wikipedia.org/wiki/Ellipsis"
+        errorLine1="  &lt;string name=&quot;working&quot;>Lavorare...&lt;/string>"
+        errorLine2="                         ~~~~~~~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-b+it+IT\strings.xml"
+            line="173"
+            column="26"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        severity="Warning"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        category="Usability:Typography"
+        priority="5"
+        summary="Ellipsis string can be replaced with ellipsis character"
+        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
+        url="https://en.wikipedia.org/wiki/Ellipsis"
+        urls="https://en.wikipedia.org/wiki/Ellipsis"
+        errorLine1="  &lt;string name=&quot;working&quot;>働く...&lt;/string>"
+        errorLine2="                         ~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-b+ja+JP\strings.xml"
+            line="173"
+            column="26"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        severity="Warning"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        category="Usability:Typography"
+        priority="5"
+        summary="Ellipsis string can be replaced with ellipsis character"
+        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
+        url="https://en.wikipedia.org/wiki/Ellipsis"
+        urls="https://en.wikipedia.org/wiki/Ellipsis"
+        errorLine1="  &lt;string name=&quot;working&quot;>일하는 ...&lt;/string>"
+        errorLine2="                         ~~~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-b+ko+KR\strings.xml"
+            line="173"
+            column="26"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        severity="Warning"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        category="Usability:Typography"
+        priority="5"
+        summary="Ellipsis string can be replaced with ellipsis character"
+        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
+        url="https://en.wikipedia.org/wiki/Ellipsis"
+        urls="https://en.wikipedia.org/wiki/Ellipsis"
+        errorLine1="  &lt;string name=&quot;working&quot;>Werken...&lt;/string>"
+        errorLine2="                         ~~~~~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-b+nl+NL\strings.xml"
+            line="173"
+            column="26"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        severity="Warning"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        category="Usability:Typography"
+        priority="5"
+        summary="Ellipsis string can be replaced with ellipsis character"
+        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
+        url="https://en.wikipedia.org/wiki/Ellipsis"
+        urls="https://en.wikipedia.org/wiki/Ellipsis"
+        errorLine1="  &lt;string name=&quot;working&quot;>Praca...&lt;/string>"
+        errorLine2="                         ~~~~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-b+pl+PL\strings.xml"
+            line="173"
+            column="26"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        severity="Warning"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        category="Usability:Typography"
+        priority="5"
+        summary="Ellipsis string can be replaced with ellipsis character"
+        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
+        url="https://en.wikipedia.org/wiki/Ellipsis"
+        urls="https://en.wikipedia.org/wiki/Ellipsis"
+        errorLine1="  &lt;string name=&quot;working&quot;>Trabalhando...&lt;/string>"
+        errorLine2="                         ~~~~~~~~~~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-b+pt+BR\strings.xml"
+            line="173"
+            column="26"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        severity="Warning"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        category="Usability:Typography"
+        priority="5"
+        summary="Ellipsis string can be replaced with ellipsis character"
+        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
+        url="https://en.wikipedia.org/wiki/Ellipsis"
+        urls="https://en.wikipedia.org/wiki/Ellipsis"
+        errorLine1="  &lt;string name=&quot;working&quot;>Trabalhando...&lt;/string>"
+        errorLine2="                         ~~~~~~~~~~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-b+pt+PT\strings.xml"
+            line="173"
+            column="26"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        severity="Warning"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        category="Usability:Typography"
+        priority="5"
+        summary="Ellipsis string can be replaced with ellipsis character"
+        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
+        url="https://en.wikipedia.org/wiki/Ellipsis"
+        urls="https://en.wikipedia.org/wiki/Ellipsis"
+        errorLine1="  &lt;string name=&quot;working&quot;>Arbeta...&lt;/string>"
+        errorLine2="                         ~~~~~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-b+sv+SE\strings.xml"
+            line="173"
+            column="26"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        severity="Warning"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        category="Usability:Typography"
+        priority="5"
+        summary="Ellipsis string can be replaced with ellipsis character"
+        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
+        url="https://en.wikipedia.org/wiki/Ellipsis"
+        urls="https://en.wikipedia.org/wiki/Ellipsis"
+        errorLine1="  &lt;string name=&quot;working&quot;>Çalışma...&lt;/string>"
+        errorLine2="                         ~~~~~~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-b+tr+TR\strings.xml"
+            line="173"
+            column="26"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        severity="Warning"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        category="Usability:Typography"
+        priority="5"
+        summary="Ellipsis string can be replaced with ellipsis character"
+        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
+        url="https://en.wikipedia.org/wiki/Ellipsis"
+        urls="https://en.wikipedia.org/wiki/Ellipsis"
+        errorLine1="  &lt;string name=&quot;working&quot;>工作...&lt;/string>"
+        errorLine2="                         ~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-b+zh+Hans\strings.xml"
+            line="173"
+            column="26"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        severity="Warning"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        category="Usability:Typography"
+        priority="5"
+        summary="Ellipsis string can be replaced with ellipsis character"
+        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
+        url="https://en.wikipedia.org/wiki/Ellipsis"
+        urls="https://en.wikipedia.org/wiki/Ellipsis"
+        errorLine1="  &lt;string name=&quot;working&quot;>工作...&lt;/string>"
+        errorLine2="                         ~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-b+zh+Hant\strings.xml"
+            line="173"
+            column="26"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        severity="Warning"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        category="Usability:Typography"
+        priority="5"
+        summary="Ellipsis string can be replaced with ellipsis character"
+        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
+        url="https://en.wikipedia.org/wiki/Ellipsis"
+        urls="https://en.wikipedia.org/wiki/Ellipsis"
+        errorLine1="  &lt;string name=&quot;working&quot;>काम करने...&lt;/string>"
+        errorLine2="                         ~~~~~~~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-hi\strings.xml"
+            line="173"
+            column="26"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        severity="Warning"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        category="Usability:Typography"
+        priority="5"
+        summary="Ellipsis string can be replaced with ellipsis character"
+        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
+        url="https://en.wikipedia.org/wiki/Ellipsis"
+        urls="https://en.wikipedia.org/wiki/Ellipsis"
+        errorLine1="  &lt;string name=&quot;working&quot;>bekerja...&lt;/string>"
+        errorLine2="                         ~~~~~~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-in-rID\strings.xml"
+            line="173"
+            column="26"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        severity="Warning"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        category="Usability:Typography"
+        priority="5"
+        summary="Ellipsis string can be replaced with ellipsis character"
+        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
+        url="https://en.wikipedia.org/wiki/Ellipsis"
+        urls="https://en.wikipedia.org/wiki/Ellipsis"
+        errorLine1="  &lt;string name=&quot;working&quot;>bekerja...&lt;/string>"
+        errorLine2="                         ~~~~~~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-in\strings.xml"
+            line="173"
+            column="26"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        severity="Warning"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        category="Usability:Typography"
+        priority="5"
+        summary="Ellipsis string can be replaced with ellipsis character"
+        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
+        url="https://en.wikipedia.org/wiki/Ellipsis"
+        urls="https://en.wikipedia.org/wiki/Ellipsis"
+        errorLine1="  &lt;string name=&quot;working&quot;>Lavorare...&lt;/string>"
+        errorLine2="                         ~~~~~~~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-it\strings.xml"
+            line="173"
+            column="26"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        severity="Warning"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        category="Usability:Typography"
+        priority="5"
+        summary="Ellipsis string can be replaced with ellipsis character"
+        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
+        url="https://en.wikipedia.org/wiki/Ellipsis"
+        urls="https://en.wikipedia.org/wiki/Ellipsis"
+        errorLine1="  &lt;string name=&quot;working&quot;>働く...&lt;/string>"
+        errorLine2="                         ~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-ja\strings.xml"
+            line="173"
+            column="26"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        severity="Warning"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        category="Usability:Typography"
+        priority="5"
+        summary="Ellipsis string can be replaced with ellipsis character"
+        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
+        url="https://en.wikipedia.org/wiki/Ellipsis"
+        urls="https://en.wikipedia.org/wiki/Ellipsis"
+        errorLine1="  &lt;string name=&quot;working&quot;>일하는 ...&lt;/string>"
+        errorLine2="                         ~~~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-ko\strings.xml"
+            line="173"
+            column="26"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        severity="Warning"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        category="Usability:Typography"
+        priority="5"
+        summary="Ellipsis string can be replaced with ellipsis character"
+        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
+        url="https://en.wikipedia.org/wiki/Ellipsis"
+        urls="https://en.wikipedia.org/wiki/Ellipsis"
+        errorLine1="  &lt;string name=&quot;working&quot;>Werken...&lt;/string>"
+        errorLine2="                         ~~~~~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-nl\strings.xml"
+            line="173"
+            column="26"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        severity="Warning"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        category="Usability:Typography"
+        priority="5"
+        summary="Ellipsis string can be replaced with ellipsis character"
+        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
+        url="https://en.wikipedia.org/wiki/Ellipsis"
+        urls="https://en.wikipedia.org/wiki/Ellipsis"
+        errorLine1="  &lt;string name=&quot;working&quot;>Praca...&lt;/string>"
+        errorLine2="                         ~~~~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-pl\strings.xml"
+            line="173"
+            column="26"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        severity="Warning"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        category="Usability:Typography"
+        priority="5"
+        summary="Ellipsis string can be replaced with ellipsis character"
+        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
+        url="https://en.wikipedia.org/wiki/Ellipsis"
+        urls="https://en.wikipedia.org/wiki/Ellipsis"
+        errorLine1="  &lt;string name=&quot;working&quot;>Trabalhando...&lt;/string>"
+        errorLine2="                         ~~~~~~~~~~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-pt\strings.xml"
+            line="173"
+            column="26"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        severity="Warning"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        category="Usability:Typography"
+        priority="5"
+        summary="Ellipsis string can be replaced with ellipsis character"
+        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
+        url="https://en.wikipedia.org/wiki/Ellipsis"
+        urls="https://en.wikipedia.org/wiki/Ellipsis"
+        errorLine1="  &lt;string name=&quot;working&quot;>Arbeta...&lt;/string>"
+        errorLine2="                         ~~~~~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-sv\strings.xml"
+            line="173"
+            column="26"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        severity="Warning"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        category="Usability:Typography"
+        priority="5"
+        summary="Ellipsis string can be replaced with ellipsis character"
+        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
+        url="https://en.wikipedia.org/wiki/Ellipsis"
+        urls="https://en.wikipedia.org/wiki/Ellipsis"
+        errorLine1="  &lt;string name=&quot;working&quot;>Çalışma...&lt;/string>"
+        errorLine2="                         ~~~~~~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-tr\strings.xml"
+            line="173"
+            column="26"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        severity="Warning"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        category="Usability:Typography"
+        priority="5"
+        summary="Ellipsis string can be replaced with ellipsis character"
+        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
+        url="https://en.wikipedia.org/wiki/Ellipsis"
+        urls="https://en.wikipedia.org/wiki/Ellipsis"
+        errorLine1="  &lt;string name=&quot;working&quot;>工作...&lt;/string>"
+        errorLine2="                         ~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\res\values-zh\strings.xml"
+            line="173"
+            column="26"/>
     </issue>
 
     <issue
@@ -965,6 +2711,22 @@
             file="D:\App Projects\Moveventory\app\src\main\res\mipmap-anydpi-v26\ic_launcher.xml"
             line="1"
             column="1"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        severity="Warning"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        category="Productivity"
+        priority="6"
+        summary="Use KTX extension function"
+        explanation="The Android KTX libraries decorates the Android platform SDK as well as various libraries with more convenient extension functions available from Kotlin, allowing you to use default parameters, named parameters, and more."
+        errorLine1="        context.getSharedPreferences(&quot;reminder-deliveries&quot;,android.content.Context.MODE_PRIVATE).edit().clear().commit()"
+        errorLine2="        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\java\com\moveventory\app\AppViewModel.kt"
+            line="101"
+            column="9"/>
     </issue>
 
     <issue
@@ -1029,6 +2791,22 @@
             file="D:\App Projects\Moveventory\app\src\main\java\com\moveventory\app\labels\LabelRenderer.kt"
             line="106"
             column="21"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        severity="Warning"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        category="Productivity"
+        priority="6"
+        summary="Use KTX extension function"
+        explanation="The Android KTX libraries decorates the Android platform SDK as well as various libraries with more convenient extension functions available from Kotlin, allowing you to use default parameters, named parameters, and more."
+        errorLine1="            prefs.edit().also { edit->pending.forEach { edit.putString(it.first,it.second) } }.apply()"
+        errorLine2="            ~~~~~~~~~~~~">
+        <location
+            file="D:\App Projects\Moveventory\app\src\main\java\com\moveventory\app\TaskReminders.kt"
+            line="63"
+            column="13"/>
     </issue>
 
 </issues>

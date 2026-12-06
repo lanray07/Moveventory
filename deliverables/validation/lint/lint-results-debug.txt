@@ -1,4 +1,13 @@
-D:\App Projects\Moveventory\app\build.gradle.kts:13: Warning: Not targeting the latest versions of Android; compatibility modes apply. Consider testing and updating this version. Consult the android.os.Build.VERSION_CODES javadoc for details. [OldTargetApi]
+D:\App Projects\Moveventory\app\src\main\java\com\moveventory\app\AppViewModel.kt:101: Warning: Consider using apply() instead; commit writes its data to persistent storage immediately, whereas apply will handle it in the background [ApplySharedPref]
+        context.getSharedPreferences("reminder-deliveries",android.content.Context.MODE_PRIVATE).edit().clear().commit()
+                                                                                                                ~~~~~~~~
+
+   Explanation for issues of type "ApplySharedPref":
+   Consider using apply() instead of commit on shared preferences. Whereas
+   commit blocks and writes its data to persistent storage immediately, apply
+   will handle it in the background.
+
+D:\App Projects\Moveventory\app\build.gradle.kts:15: Warning: Not targeting the latest versions of Android; compatibility modes apply. Consider testing and updating this version. Consult the android.os.Build.VERSION_CODES javadoc for details. [OldTargetApi]
         targetSdk = 35
         ~~~~~~~~~~~~~~
 
@@ -21,49 +30,40 @@ D:\App Projects\Moveventory\app\build.gradle.kts:13: Warning: Not targeting the 
 
    https://developer.android.com/distribute/best-practices/develop/target-sdk.html
 
-D:\App Projects\Moveventory\app\src\main\java\com\moveventory\app\MoveventoryUi.kt:70: Warning: Found dynamic locale changes, but did not find corresponding Play Core library calls for downloading languages and splitting by language is not disabled in the bundle configuration [AppBundleLocaleChanges]
-    val configuration = Configuration(LocalConfiguration.current).apply { if (settings.locale.isNotBlank()) setLocale(Locale.forLanguageTag(settings.locale)) }
-                                                                                                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-   Explanation for issues of type "AppBundleLocaleChanges":
-   When changing locales at runtime (e.g. to provide an in-app language
-   switcher), the Android App Bundle must be configured to not split by locale
-   or the Play Core library must be used to download additional locales at
-   runtime.
-
-   https://developer.android.com/guide/app-bundle/configure-base#handling_language_changes
-
-D:\App Projects\Moveventory\app\build.gradle.kts:28: Warning: A newer version of androidx.compose:compose-bom than 2025.06.01 is available: 2026.12.00 [GradleDependency]
+D:\App Projects\Moveventory\app\build.gradle.kts:37: Warning: A newer version of androidx.compose:compose-bom than 2025.06.01 is available: 2026.12.00 [GradleDependency]
     implementation(platform("androidx.compose:compose-bom:2025.06.01"))
                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-D:\App Projects\Moveventory\app\build.gradle.kts:29: Warning: A newer version of androidx.compose:compose-bom than 2025.06.01 is available: 2026.12.00 [GradleDependency]
+D:\App Projects\Moveventory\app\build.gradle.kts:38: Warning: A newer version of androidx.compose:compose-bom than 2025.06.01 is available: 2026.12.00 [GradleDependency]
     androidTestImplementation(platform("androidx.compose:compose-bom:2025.06.01"))
                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-D:\App Projects\Moveventory\app\build.gradle.kts:30: Warning: A newer version of androidx.activity:activity-compose than 1.10.1 is available: 1.13.0 [GradleDependency]
+D:\App Projects\Moveventory\app\build.gradle.kts:39: Warning: A newer version of androidx.activity:activity-compose than 1.10.1 is available: 1.13.0 [GradleDependency]
     implementation("androidx.activity:activity-compose:1.10.1")
                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-D:\App Projects\Moveventory\app\build.gradle.kts:35: Warning: A newer version of androidx.lifecycle:lifecycle-viewmodel-compose than 2.8.7 is available: 2.11.1 [GradleDependency]
+D:\App Projects\Moveventory\app\build.gradle.kts:44: Warning: A newer version of androidx.lifecycle:lifecycle-viewmodel-compose than 2.8.7 is available: 2.11.1 [GradleDependency]
     implementation("androidx.lifecycle:lifecycle-viewmodel-compose:2.8.7")
                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-D:\App Projects\Moveventory\app\build.gradle.kts:36: Warning: A newer version of androidx.lifecycle:lifecycle-runtime-compose than 2.8.7 is available: 2.11.1 [GradleDependency]
+D:\App Projects\Moveventory\app\build.gradle.kts:45: Warning: A newer version of androidx.lifecycle:lifecycle-runtime-compose than 2.8.7 is available: 2.11.1 [GradleDependency]
     implementation("androidx.lifecycle:lifecycle-runtime-compose:2.8.7")
                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-D:\App Projects\Moveventory\app\build.gradle.kts:37: Warning: A newer version of androidx.room:room-runtime than 2.6.1 is available: 2.8.5 [GradleDependency]
+D:\App Projects\Moveventory\app\build.gradle.kts:46: Warning: A newer version of androidx.room:room-runtime than 2.6.1 is available: 2.8.5 [GradleDependency]
     implementation("androidx.room:room-runtime:2.6.1")
                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-D:\App Projects\Moveventory\app\build.gradle.kts:38: Warning: A newer version of androidx.room:room-ktx than 2.6.1 is available: 2.8.5 [GradleDependency]
+D:\App Projects\Moveventory\app\build.gradle.kts:47: Warning: A newer version of androidx.room:room-ktx than 2.6.1 is available: 2.8.5 [GradleDependency]
     implementation("androidx.room:room-ktx:2.6.1")
                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-D:\App Projects\Moveventory\app\build.gradle.kts:39: Warning: A newer version of androidx.room:room-compiler than 2.6.1 is available: 2.8.5 [GradleDependency]
+D:\App Projects\Moveventory\app\build.gradle.kts:48: Warning: A newer version of androidx.room:room-compiler than 2.6.1 is available: 2.8.5 [GradleDependency]
     ksp("androidx.room:room-compiler:2.6.1")
         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-D:\App Projects\Moveventory\app\build.gradle.kts:40: Warning: A newer version of androidx.datastore:datastore-preferences than 1.1.1 is available: 1.3.0 [GradleDependency]
+D:\App Projects\Moveventory\app\build.gradle.kts:49: Warning: A newer version of androidx.datastore:datastore-preferences than 1.1.1 is available: 1.3.0 [GradleDependency]
     implementation("androidx.datastore:datastore-preferences:1.1.1")
                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-D:\App Projects\Moveventory\app\build.gradle.kts:45: Warning: A newer version of androidx.test:runner than 1.6.2 is available: 1.7.0 [GradleDependency]
+D:\App Projects\Moveventory\app\build.gradle.kts:50: Warning: A newer version of androidx.work:work-runtime-ktx than 2.9.1 is available: 2.12.0 [GradleDependency]
+    implementation("androidx.work:work-runtime-ktx:2.9.1")
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\build.gradle.kts:55: Warning: A newer version of androidx.test:runner than 1.6.2 is available: 1.7.0 [GradleDependency]
     androidTestImplementation("androidx.test:runner:1.6.2")
                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-D:\App Projects\Moveventory\app\build.gradle.kts:46: Warning: A newer version of androidx.test.ext:junit than 1.2.1 is available: 1.3.0 [GradleDependency]
+D:\App Projects\Moveventory\app\build.gradle.kts:56: Warning: A newer version of androidx.test.ext:junit than 1.2.1 is available: 1.3.0 [GradleDependency]
     androidTestImplementation("androidx.test.ext:junit:1.2.1")
                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -74,25 +74,81 @@ D:\App Projects\Moveventory\app\build.gradle.kts:46: Warning: A newer version of
    However, you may simply not be aware that a more recent version is
    available, and that is what this lint check helps find.
 
+D:\App Projects\Moveventory\app\src\main\AndroidManifest.xml:12: Warning: Should not restrict activity to fixed orientation. This may not be suitable for different form factors, causing the app to be letterboxed. [DiscouragedApi]
+        <activity android:name=".LocalizedCaptureActivity" android:exported="false" android:screenOrientation="fullSensor" android:theme="@style/zxing_CaptureTheme" />
+                                                                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "DiscouragedApi":
+   Discouraged APIs are allowed and are not deprecated, but they may be unfit
+   for common use (e.g. due to slow performance or subtle behavior).
+
+D:\App Projects\Moveventory\app\src\main\res\values-b+es+419\plurals.xml:3: Warning: For locale "es" (Spanish) the following quantity should also be defined: many [MissingQuantity]
+  <plurals name="days_until_count">
+  ^
+D:\App Projects\Moveventory\app\src\main\res\values-b+es+ES\plurals.xml:3: Warning: For locale "es" (Spanish) the following quantity should also be defined: many [MissingQuantity]
+  <plurals name="days_until_count">
+  ^
 D:\App Projects\Moveventory\app\src\main\res\values-es\plurals.xml:3: Warning: For locale "es" (Spanish) the following quantity should also be defined: many [MissingQuantity]
+  <plurals name="days_until_count">
+  ^
+D:\App Projects\Moveventory\app\src\main\res\values-b+fr+CA\plurals.xml:3: Warning: For locale "fr" (French) the following quantity should also be defined: many (e.g. "1000000 de jours") [MissingQuantity]
+  <plurals name="days_until_count">
+  ^
+D:\App Projects\Moveventory\app\src\main\res\values-b+fr+FR\plurals.xml:3: Warning: For locale "fr" (French) the following quantity should also be defined: many (e.g. "1000000 de jours") [MissingQuantity]
   <plurals name="days_until_count">
   ^
 D:\App Projects\Moveventory\app\src\main\res\values-fr\plurals.xml:3: Warning: For locale "fr" (French) the following quantity should also be defined: many (e.g. "1000000 de jours") [MissingQuantity]
   <plurals name="days_until_count">
   ^
+D:\App Projects\Moveventory\app\src\main\res\values-b+es+419\plurals.xml:7: Warning: For locale "es" (Spanish) the following quantity should also be defined: many [MissingQuantity]
+  <plurals name="days_since_count">
+  ^
+D:\App Projects\Moveventory\app\src\main\res\values-b+es+ES\plurals.xml:7: Warning: For locale "es" (Spanish) the following quantity should also be defined: many [MissingQuantity]
+  <plurals name="days_since_count">
+  ^
 D:\App Projects\Moveventory\app\src\main\res\values-es\plurals.xml:7: Warning: For locale "es" (Spanish) the following quantity should also be defined: many [MissingQuantity]
+  <plurals name="days_since_count">
+  ^
+D:\App Projects\Moveventory\app\src\main\res\values-b+fr+CA\plurals.xml:7: Warning: For locale "fr" (French) the following quantity should also be defined: many (e.g. "1000000 de jours") [MissingQuantity]
+  <plurals name="days_since_count">
+  ^
+D:\App Projects\Moveventory\app\src\main\res\values-b+fr+FR\plurals.xml:7: Warning: For locale "fr" (French) the following quantity should also be defined: many (e.g. "1000000 de jours") [MissingQuantity]
   <plurals name="days_since_count">
   ^
 D:\App Projects\Moveventory\app\src\main\res\values-fr\plurals.xml:7: Warning: For locale "fr" (French) the following quantity should also be defined: many (e.g. "1000000 de jours") [MissingQuantity]
   <plurals name="days_since_count">
   ^
+D:\App Projects\Moveventory\app\src\main\res\values-b+es+419\plurals.xml:11: Warning: For locale "es" (Spanish) the following quantity should also be defined: many [MissingQuantity]
+  <plurals name="boxes_count">
+  ^
+D:\App Projects\Moveventory\app\src\main\res\values-b+es+ES\plurals.xml:11: Warning: For locale "es" (Spanish) the following quantity should also be defined: many [MissingQuantity]
+  <plurals name="boxes_count">
+  ^
 D:\App Projects\Moveventory\app\src\main\res\values-es\plurals.xml:11: Warning: For locale "es" (Spanish) the following quantity should also be defined: many [MissingQuantity]
+  <plurals name="boxes_count">
+  ^
+D:\App Projects\Moveventory\app\src\main\res\values-b+fr+CA\plurals.xml:11: Warning: For locale "fr" (French) the following quantity should also be defined: many (e.g. "1000000 de jours") [MissingQuantity]
+  <plurals name="boxes_count">
+  ^
+D:\App Projects\Moveventory\app\src\main\res\values-b+fr+FR\plurals.xml:11: Warning: For locale "fr" (French) the following quantity should also be defined: many (e.g. "1000000 de jours") [MissingQuantity]
   <plurals name="boxes_count">
   ^
 D:\App Projects\Moveventory\app\src\main\res\values-fr\plurals.xml:11: Warning: For locale "fr" (French) the following quantity should also be defined: many (e.g. "1000000 de jours") [MissingQuantity]
   <plurals name="boxes_count">
   ^
+D:\App Projects\Moveventory\app\src\main\res\values-b+es+419\plurals.xml:15: Warning: For locale "es" (Spanish) the following quantity should also be defined: many [MissingQuantity]
+  <plurals name="selected_boxes_count">
+  ^
+D:\App Projects\Moveventory\app\src\main\res\values-b+es+ES\plurals.xml:15: Warning: For locale "es" (Spanish) the following quantity should also be defined: many [MissingQuantity]
+  <plurals name="selected_boxes_count">
+  ^
 D:\App Projects\Moveventory\app\src\main\res\values-es\plurals.xml:15: Warning: For locale "es" (Spanish) the following quantity should also be defined: many [MissingQuantity]
+  <plurals name="selected_boxes_count">
+  ^
+D:\App Projects\Moveventory\app\src\main\res\values-b+fr+CA\plurals.xml:15: Warning: For locale "fr" (French) the following quantity should also be defined: many (e.g. "1000000 de jours") [MissingQuantity]
+  <plurals name="selected_boxes_count">
+  ^
+D:\App Projects\Moveventory\app\src\main\res\values-b+fr+FR\plurals.xml:15: Warning: For locale "fr" (French) the following quantity should also be defined: many (e.g. "1000000 de jours") [MissingQuantity]
   <plurals name="selected_boxes_count">
   ^
 D:\App Projects\Moveventory\app\src\main\res\values-fr\plurals.xml:15: Warning: For locale "fr" (French) the following quantity should also be defined: many (e.g. "1000000 de jours") [MissingQuantity]
@@ -116,50 +172,131 @@ D:\App Projects\Moveventory\app\src\main\res\values-fr\plurals.xml:15: Warning: 
 
    https://developer.android.com/guide/topics/resources/string-resource.html#Plurals
 
+D:\App Projects\Moveventory\app\src\main\res\values-b+de+DE\plurals.xml:8: Warning: "seit dem" is a common misspelling; did you mean "seitdem"? [Typos]
+    <item quantity="one">%1$d Tag seit dem Umzug</item>
+                                  ^
 D:\App Projects\Moveventory\app\src\main\res\values-de\plurals.xml:8: Warning: "seit dem" is a common misspelling; did you mean "seitdem"? [Typos]
     <item quantity="one">%1$d Tag seit dem Umzug</item>
                                   ^
+D:\App Projects\Moveventory\app\src\main\res\values-b+de+DE\plurals.xml:9: Warning: "seit dem" is a common misspelling; did you mean "seitdem"? [Typos]
+    <item quantity="other">%1$d Tage seit dem Umzug</item>
+                                     ^
 D:\App Projects\Moveventory\app\src\main\res\values-de\plurals.xml:9: Warning: "seit dem" is a common misspelling; did you mean "seitdem"? [Typos]
     <item quantity="other">%1$d Tage seit dem Umzug</item>
                                      ^
+D:\App Projects\Moveventory\app\src\main\res\values-b+tr+TR\strings.xml:75: Warning: "Kağıt" is a common misspelling; did you mean "Kâğıt"? [Typos]
+  <string name="paper">Kağıt &amp; layout</string>
+                       ^
+D:\App Projects\Moveventory\app\src\main\res\values-tr\strings.xml:75: Warning: "Kağıt" is a common misspelling; did you mean "Kâğıt"? [Typos]
+  <string name="paper">Kağıt &amp; layout</string>
+                       ^
+D:\App Projects\Moveventory\app\src\main\res\values-b+tr+TR\strings.xml:80: Warning: "Kağıt" is a common misspelling; did you mean "Kâğıt"? [Typos]
+  <string name="paper_width">Kağıt genişliği (mm)</string>
+                             ^
+D:\App Projects\Moveventory\app\src\main\res\values-tr\strings.xml:80: Warning: "Kağıt" is a common misspelling; did you mean "Kâğıt"? [Typos]
+  <string name="paper_width">Kağıt genişliği (mm)</string>
+                             ^
+D:\App Projects\Moveventory\app\src\main\res\values-b+tr+TR\strings.xml:81: Warning: "Kağıt" is a common misspelling; did you mean "Kâğıt"? [Typos]
+  <string name="paper_height">Kağıt yüksekliği (mm)</string>
+                              ^
+D:\App Projects\Moveventory\app\src\main\res\values-tr\strings.xml:81: Warning: "Kağıt" is a common misspelling; did you mean "Kâğıt"? [Typos]
+  <string name="paper_height">Kağıt yüksekliği (mm)</string>
+                              ^
+D:\App Projects\Moveventory\app\src\main\res\values-b+tr+TR\strings.xml:92: Warning: Repeated word "hariç" in message: possible typo [Typos]
+  <string name="privacy_label">Tasarılı olarak özel: QR kodları yalnızca rastgele bir kutu kimliği içerir. içerikler dahil etmeyi seçmedikçe hariç hariç.</string>
+                                                                                                                                             ^
+D:\App Projects\Moveventory\app\src\main\res\values-tr\strings.xml:92: Warning: Repeated word "hariç" in message: possible typo [Typos]
+  <string name="privacy_label">Tasarılı olarak özel: QR kodları yalnızca rastgele bir kutu kimliği içerir. içerikler dahil etmeyi seçmedikçe hariç hariç.</string>
+                                                                                                                                             ^
+D:\App Projects\Moveventory\app\src\main\res\values-b+de+DE\strings.xml:115: Warning: "seit dem" is a common misspelling; did you mean "seitdem"? [Typos]
+  <string name="days_since">%1$d Tage seit dem Umzug</string>
+                                      ^
 D:\App Projects\Moveventory\app\src\main\res\values-de\strings.xml:115: Warning: "seit dem" is a common misspelling; did you mean "seitdem"? [Typos]
   <string name="days_since">%1$d Tage seit dem Umzug</string>
                                       ^
+D:\App Projects\Moveventory\app\src\main\res\values-b+tr+TR\strings.xml:270: Warning: Repeated word "ayrı" in message: possible typo [Typos]
+  <string name="trip_arrival_note">Gelen kayıt kutuları işaret etmez. her kutuyu ayrı ayrı kontrol edin.</string>
+                                                                                 ^
+D:\App Projects\Moveventory\app\src\main\res\values-tr\strings.xml:270: Warning: Repeated word "ayrı" in message: possible typo [Typos]
+  <string name="trip_arrival_note">Gelen kayıt kutuları işaret etmez. her kutuyu ayrı ayrı kontrol edin.</string>
+                                                                                 ^
+D:\App Projects\Moveventory\app\src\main\res\values-b+tr+TR\strings.xml:304: Warning: "kağıt" is a common misspelling; did you mean "kâğıt"? [Typos]
+  <string name="print_paper_mismatch">Etiket önizlemesi ile aynı kağıt boyutunu seçin.</string>
+                                                                 ^
+D:\App Projects\Moveventory\app\src\main\res\values-tr\strings.xml:304: Warning: "kağıt" is a common misspelling; did you mean "kâğıt"? [Typos]
+  <string name="print_paper_mismatch">Etiket önizlemesi ile aynı kağıt boyutunu seçin.</string>
+                                                                 ^
 
    Explanation for issues of type "Typos":
    This check looks through the string definitions, and if it finds any words
    that look like likely misspellings, they are flagged.
 
+D:\App Projects\Moveventory\app\src\main\res\values-b+en+US\strings.xml:73: Warning: Formatting %d followed by words ("boxes"): This should probably be a plural rather than a string [PluralsCandidate]
+  <string name="selected_count">%1$d boxes selected</string>
+  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 D:\App Projects\Moveventory\app\src\main\res\values\strings.xml:73: Warning: Formatting %d followed by words ("boxes"): This should probably be a plural rather than a string [PluralsCandidate]
   <string name="selected_count">%1$d boxes selected</string>
+  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+en+US\strings.xml:114: Warning: Formatting %d followed by words ("days"): This should probably be a plural rather than a string [PluralsCandidate]
+  <string name="days_until">%1$d days to moving day</string>
   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 D:\App Projects\Moveventory\app\src\main\res\values\strings.xml:114: Warning: Formatting %d followed by words ("days"): This should probably be a plural rather than a string [PluralsCandidate]
   <string name="days_until">%1$d days to moving day</string>
   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+en+US\strings.xml:115: Warning: Formatting %d followed by words ("days"): This should probably be a plural rather than a string [PluralsCandidate]
+  <string name="days_since">%1$d days since moving day</string>
+  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 D:\App Projects\Moveventory\app\src\main\res\values\strings.xml:115: Warning: Formatting %d followed by words ("days"): This should probably be a plural rather than a string [PluralsCandidate]
   <string name="days_since">%1$d days since moving day</string>
   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+en+US\strings.xml:121: Warning: Formatting %d followed by words ("boxes"): This should probably be a plural rather than a string [PluralsCandidate]
+  <string name="box_count">%1$d boxes recorded</string>
+  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 D:\App Projects\Moveventory\app\src\main\res\values\strings.xml:121: Warning: Formatting %d followed by words ("boxes"): This should probably be a plural rather than a string [PluralsCandidate]
   <string name="box_count">%1$d boxes recorded</string>
   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+en+US\strings.xml:122: Warning: Formatting %d followed by words ("planned"): This should probably be a plural rather than a string [PluralsCandidate]
+  <string name="progress">%1$d of %2$d planned boxes packed</string>
+  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 D:\App Projects\Moveventory\app\src\main\res\values\strings.xml:122: Warning: Formatting %d followed by words ("planned"): This should probably be a plural rather than a string [PluralsCandidate]
   <string name="progress">%1$d of %2$d planned boxes packed</string>
   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+en+US\strings.xml:123: Warning: Formatting %d followed by words ("packed"): This should probably be a plural rather than a string [PluralsCandidate]
+  <string name="unknown_total">%1$d packed · planned total not set</string>
+  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 D:\App Projects\Moveventory\app\src\main\res\values\strings.xml:123: Warning: Formatting %d followed by words ("packed"): This should probably be a plural rather than a string [PluralsCandidate]
   <string name="unknown_total">%1$d packed · planned total not set</string>
   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+en+US\strings.xml:135: Warning: Formatting %d followed by words ("packed"): This should probably be a plural rather than a string [PluralsCandidate]
+  <string name="room_progress">%1$d packed · %2$d recorded boxes</string>
+  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 D:\App Projects\Moveventory\app\src\main\res\values\strings.xml:135: Warning: Formatting %d followed by words ("packed"): This should probably be a plural rather than a string [PluralsCandidate]
   <string name="room_progress">%1$d packed · %2$d recorded boxes</string>
   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+en+US\strings.xml:161: Warning: Formatting %d followed by words ("moves"): This should probably be a plural rather than a string [PluralsCandidate]
+  <string name="restore_detail">The backup contains %1$d moves and %2$d boxes. Existing local records will be replaced. QR identifiers will be preserved.</string>
+  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 D:\App Projects\Moveventory\app\src\main\res\values\strings.xml:161: Warning: Formatting %d followed by words ("moves"): This should probably be a plural rather than a string [PluralsCandidate]
   <string name="restore_detail">The backup contains %1$d moves and %2$d boxes. Existing local records will be replaced. QR identifiers will be preserved.</string>
   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+en+US\strings.xml:200: Warning: Formatting %d followed by words ("tasks"): This should probably be a plural rather than a string [PluralsCandidate]
+  <string name="task_progress">%1$d of %2$d tasks completed</string>
+  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 D:\App Projects\Moveventory\app\src\main\res\values\strings.xml:200: Warning: Formatting %d followed by words ("tasks"): This should probably be a plural rather than a string [PluralsCandidate]
   <string name="task_progress">%1$d of %2$d tasks completed</string>
   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+en+US\strings.xml:211: Warning: Formatting %d followed by words ("labels"): This should probably be a plural rather than a string [PluralsCandidate]
+  <string name="label_pages">%1$d labels per page · %2$d pages</string>
+  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 D:\App Projects\Moveventory\app\src\main\res\values\strings.xml:211: Warning: Formatting %d followed by words ("labels"): This should probably be a plural rather than a string [PluralsCandidate]
   <string name="label_pages">%1$d labels per page · %2$d pages</string>
   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+en+US\strings.xml:263: Warning: Formatting %d followed by words ("expected"): This should probably be a plural rather than a string [PluralsCandidate]
+  <string name="trip_counts">%1$d expected · %2$d not loaded · %3$d awaiting delivery · %4$d delivered</string>
+  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values\strings.xml:263: Warning: Formatting %d followed by words ("expected"): This should probably be a plural rather than a string [PluralsCandidate]
+  <string name="trip_counts">%1$d expected · %2$d not loaded · %3$d awaiting delivery · %4$d delivered</string>
+  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
    Explanation for issues of type "PluralsCandidate":
    This lint check looks for potential errors in internationalization where
@@ -182,7 +319,7 @@ D:\App Projects\Moveventory\app\src\main\res\values\strings.xml:211: Warning: Fo
 
    https://developer.android.com/guide/topics/resources/string-resource.html#Plurals
 
-D:\App Projects\Moveventory\app\src\main\AndroidManifest.xml:9: Warning: The attribute android:allowBackup is deprecated from Android 12 and higher and may be removed in future versions. Consider adding the attribute android:dataExtractionRules specifying an @xml resource which configures cloud backups and device transfers on Android 12 and higher. [DataExtractionRules]
+D:\App Projects\Moveventory\app\src\main\AndroidManifest.xml:10: Warning: The attribute android:allowBackup is deprecated from Android 12 and higher and may be removed in future versions. Consider adding the attribute android:dataExtractionRules specifying an @xml resource which configures cloud backups and device transfers on Android 12 and higher. [DataExtractionRules]
     <application android:label="@string/app_name" android:icon="@mipmap/ic_launcher" android:theme="@style/AppTheme" android:allowBackup="false" android:supportsRtl="true">
                                                                                                                                           ~~~~~
 
@@ -273,9 +410,9 @@ D:\App Projects\Moveventory\app\src\main\res\values\strings.xml:216: Warning: Th
 D:\App Projects\Moveventory\app\src\main\res\values\strings.xml:217: Warning: The resource R.string.private_export appears to be unused [UnusedResources]
   <string name="private_export">Review visible information before sharing.</string>
           ~~~~~~~~~~~~~~~~~~~~~
-D:\App Projects\Moveventory\app\src\main\res\values\strings.xml:219: Warning: The resource R.string.done appears to be unused [UnusedResources]
-  <string name="done">Done</string>
-          ~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values\strings.xml:285: Warning: The resource R.string.reports appears to be unused [UnusedResources]
+  <string name="reports">Export inventory CSV</string>
+          ~~~~~~~~~~~~~~
 
    Explanation for issues of type "UnusedResources":
    Unused resources make applications larger and slow down builds.
@@ -290,6 +427,185 @@ D:\App Projects\Moveventory\app\src\main\res\values\strings.xml:219: Warning: Th
    them (usually for performance reasons), use
    lint.unused-resources.exclude-tests =true.
    ,
+
+D:\App Projects\Moveventory\app\src\main\res\values-b+de+DE\strings.xml:300: Warning: Replace "-" with an "en dash" character (–, &#8211;) ? [TypographyDashes]
+  <string name="reminder_note">Die Erinnerungen sind privat und umfassend. Erlauben Sie Benachrichtigungen in Geräteinstellungen. Batteriebeschränkungen können die Lieferung verzögern. Stillezeiten sind 22:00 - 08:00.</string>
+                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+nl+NL\strings.xml:300: Warning: Replace "-" with an "en dash" character (–, &#8211;) ? [TypographyDashes]
+  <string name="reminder_note">Herinneringen zijn privé en nader. Laat meldingen in de instellingen van het apparaat. Batterie beperkingen kunnen de levering vertragen. Stille uren zijn 22:00 - 08:00.</string>
+                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+tr+TR\strings.xml:300: Warning: Replace "-" with an "en dash" character (–, &#8211;) ? [TypographyDashes]
+  <string name="reminder_note">Hatıralar özel ve yakın. cihaz ayarlarında bildirimlere izin verin. batarya kısıtlamaları teslimat gecikebilir. sessiz saatler 22:00-8:00 arasındadır.</string>
+                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-de\strings.xml:300: Warning: Replace "-" with an "en dash" character (–, &#8211;) ? [TypographyDashes]
+  <string name="reminder_note">Die Erinnerungen sind privat und umfassend. Erlauben Sie Benachrichtigungen in Geräteinstellungen. Batteriebeschränkungen können die Lieferung verzögern. Stillezeiten sind 22:00 - 08:00.</string>
+                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-nl\strings.xml:300: Warning: Replace "-" with an "en dash" character (–, &#8211;) ? [TypographyDashes]
+  <string name="reminder_note">Herinneringen zijn privé en nader. Laat meldingen in de instellingen van het apparaat. Batterie beperkingen kunnen de levering vertragen. Stille uren zijn 22:00 - 08:00.</string>
+                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-tr\strings.xml:300: Warning: Replace "-" with an "en dash" character (–, &#8211;) ? [TypographyDashes]
+  <string name="reminder_note">Hatıralar özel ve yakın. cihaz ayarlarında bildirimlere izin verin. batarya kısıtlamaları teslimat gecikebilir. sessiz saatler 22:00-8:00 arasındadır.</string>
+                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "TypographyDashes":
+   The "n dash" (u2013, &#8211;) and the "m dash" (u2014, &#8212;) characters
+   are used for ranges (n dash) and breaks (m dash). Using these instead of
+   plain hyphens can make text easier to read and your application will look
+   more polished.
+
+   https://en.wikipedia.org/wiki/Dash
+
+D:\App Projects\Moveventory\app\src\main\res\values-b+hi+IN\strings.xml:108: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="listening">सुनने...</string>
+                           ~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+it+IT\strings.xml:108: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="listening">Ascoltare...</string>
+                           ~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+ja+JP\strings.xml:108: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="listening">聴く...</string>
+                           ~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+ko+KR\strings.xml:108: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="listening">듣기...</string>
+                           ~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+nl+NL\strings.xml:108: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="listening">luisteren...</string>
+                           ~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+pl+PL\strings.xml:108: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="listening">Słuchanie...</string>
+                           ~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+pt+BR\strings.xml:108: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="listening">Ouçando...</string>
+                           ~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+pt+PT\strings.xml:108: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="listening">Ouçando...</string>
+                           ~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+sv+SE\strings.xml:108: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="listening">Lyssna...</string>
+                           ~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+tr+TR\strings.xml:108: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="listening">Dinlemek...</string>
+                           ~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+zh+Hans\strings.xml:108: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="listening">听...</string>
+                           ~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+zh+Hant\strings.xml:108: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="listening">聽...</string>
+                           ~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-hi\strings.xml:108: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="listening">सुनने...</string>
+                           ~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-in-rID\strings.xml:108: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="listening">Mendengarkan...</string>
+                           ~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-in\strings.xml:108: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="listening">Mendengarkan...</string>
+                           ~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-it\strings.xml:108: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="listening">Ascoltare...</string>
+                           ~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-ja\strings.xml:108: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="listening">聴く...</string>
+                           ~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-ko\strings.xml:108: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="listening">듣기...</string>
+                           ~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-nl\strings.xml:108: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="listening">luisteren...</string>
+                           ~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-pl\strings.xml:108: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="listening">Słuchanie...</string>
+                           ~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-pt\strings.xml:108: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="listening">Ouçando...</string>
+                           ~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-sv\strings.xml:108: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="listening">Lyssna...</string>
+                           ~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-tr\strings.xml:108: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="listening">Dinlemek...</string>
+                           ~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-zh\strings.xml:108: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="listening">听...</string>
+                           ~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+hi+IN\strings.xml:173: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="working">काम करने...</string>
+                         ~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+it+IT\strings.xml:173: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="working">Lavorare...</string>
+                         ~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+ja+JP\strings.xml:173: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="working">働く...</string>
+                         ~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+ko+KR\strings.xml:173: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="working">일하는 ...</string>
+                         ~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+nl+NL\strings.xml:173: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="working">Werken...</string>
+                         ~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+pl+PL\strings.xml:173: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="working">Praca...</string>
+                         ~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+pt+BR\strings.xml:173: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="working">Trabalhando...</string>
+                         ~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+pt+PT\strings.xml:173: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="working">Trabalhando...</string>
+                         ~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+sv+SE\strings.xml:173: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="working">Arbeta...</string>
+                         ~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+tr+TR\strings.xml:173: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="working">Çalışma...</string>
+                         ~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+zh+Hans\strings.xml:173: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="working">工作...</string>
+                         ~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+zh+Hant\strings.xml:173: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="working">工作...</string>
+                         ~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-hi\strings.xml:173: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="working">काम करने...</string>
+                         ~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-in-rID\strings.xml:173: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="working">bekerja...</string>
+                         ~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-in\strings.xml:173: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="working">bekerja...</string>
+                         ~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-it\strings.xml:173: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="working">Lavorare...</string>
+                         ~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-ja\strings.xml:173: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="working">働く...</string>
+                         ~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-ko\strings.xml:173: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="working">일하는 ...</string>
+                         ~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-nl\strings.xml:173: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="working">Werken...</string>
+                         ~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-pl\strings.xml:173: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="working">Praca...</string>
+                         ~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-pt\strings.xml:173: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="working">Trabalhando...</string>
+                         ~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-sv\strings.xml:173: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="working">Arbeta...</string>
+                         ~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-tr\strings.xml:173: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="working">Çalışma...</string>
+                         ~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-zh\strings.xml:173: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="working">工作...</string>
+                         ~~~~~
+
+   Explanation for issues of type "TypographyEllipsis":
+   You can replace the string "..." with a dedicated ellipsis character,
+   ellipsis character (u2026, &#8230;). This can help make the text more
+   readable.
+
+   https://en.wikipedia.org/wiki/Ellipsis
 
 D:\App Projects\Moveventory\app\src\main\res\mipmap-anydpi-v26\ic_launcher.xml:1: Warning: The application adaptive icon is missing a monochrome tag [MonochromeLauncherIcon]
 <adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android"><background android:drawable="@color/icon_background"/><foreground android:drawable="@drawable/ic_launcher"/></adaptive-icon>
@@ -307,6 +623,9 @@ D:\App Projects\Moveventory\app\src\main\res\mipmap-anydpi-v26\ic_launcher.xml:1
    application iconwill not show if your monochrome attribute is not also
    specified in android:roundIcon.
 
+D:\App Projects\Moveventory\app\src\main\java\com\moveventory\app\AppViewModel.kt:101: Warning: Use the KTX extension function SharedPreferences.edit instead? [UseKtx]
+        context.getSharedPreferences("reminder-deliveries",android.content.Context.MODE_PRIVATE).edit().clear().commit()
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 D:\App Projects\Moveventory\app\src\main\java\com\moveventory\app\labels\LabelRenderer.kt:34: Warning: Use the KTX function createBitmap instead? [UseKtx]
         return Bitmap.createBitmap(matrix.width * scale, matrix.height * scale, Bitmap.Config.ARGB_8888).also { bitmap ->
                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -319,6 +638,9 @@ D:\App Projects\Moveventory\app\src\main\java\com\moveventory\app\labels\LabelRe
 D:\App Projects\Moveventory\app\src\main\java\com\moveventory\app\labels\LabelRenderer.kt:106: Warning: Use the KTX extension function Canvas.withTranslation instead? [UseKtx]
                     canvas.save()
                     ~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\java\com\moveventory\app\TaskReminders.kt:63: Warning: Use the KTX extension function SharedPreferences.edit instead? [UseKtx]
+            prefs.edit().also { edit->pending.forEach { edit.putString(it.first,it.second) } }.apply()
+            ~~~~~~~~~~~~
 
    Explanation for issues of type "UseKtx":
    The Android KTX libraries decorates the Android platform SDK as well as
@@ -373,4 +695,4 @@ D:\App Projects\Moveventory\app\src\main\java\com\moveventory\app\labels\LabelRe
    </lint>
    ```
 
-0 errors, 62 warnings
+0 errors, 163 warnings

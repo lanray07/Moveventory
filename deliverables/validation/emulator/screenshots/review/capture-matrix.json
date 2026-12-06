@@ -1,0 +1,1586 @@
+[
+  {
+    "locale": "en-GB",
+    "screen": "dashboard",
+    "width": 1080,
+    "height": 1920,
+    "file": "en-GB-worldwide-dashboard.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "en-GB",
+    "screen": "finder",
+    "width": 1080,
+    "height": 1920,
+    "file": "en-GB-worldwide-finder.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "en-GB",
+    "screen": "contents",
+    "width": 1080,
+    "height": 1920,
+    "file": "en-GB-worldwide-contents.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "en-GB",
+    "screen": "label-preview",
+    "width": 1080,
+    "height": 1920,
+    "file": "en-GB-worldwide-label-preview.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "en-GB",
+    "screen": "rooms",
+    "width": 1080,
+    "height": 1920,
+    "file": "en-GB-worldwide-rooms.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "en-GB",
+    "screen": "tasks",
+    "width": 1080,
+    "height": 1920,
+    "file": "en-GB-worldwide-tasks.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "en-GB",
+    "screen": "trips",
+    "width": 1080,
+    "height": 1920,
+    "file": "en-GB-worldwide-trips.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "en-GB",
+    "screen": "budget",
+    "width": 1080,
+    "height": 1920,
+    "file": "en-GB-worldwide-budget.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "en-US",
+    "screen": "dashboard",
+    "width": 1080,
+    "height": 1920,
+    "file": "en-US-worldwide-dashboard.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "en-US",
+    "screen": "finder",
+    "width": 1080,
+    "height": 1920,
+    "file": "en-US-worldwide-finder.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "en-US",
+    "screen": "contents",
+    "width": 1080,
+    "height": 1920,
+    "file": "en-US-worldwide-contents.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "en-US",
+    "screen": "label-preview",
+    "width": 1080,
+    "height": 1920,
+    "file": "en-US-worldwide-label-preview.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "en-US",
+    "screen": "rooms",
+    "width": 1080,
+    "height": 1920,
+    "file": "en-US-worldwide-rooms.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "en-US",
+    "screen": "tasks",
+    "width": 1080,
+    "height": 1920,
+    "file": "en-US-worldwide-tasks.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "en-US",
+    "screen": "trips",
+    "width": 1080,
+    "height": 1920,
+    "file": "en-US-worldwide-trips.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "en-US",
+    "screen": "budget",
+    "width": 1080,
+    "height": 1920,
+    "file": "en-US-worldwide-budget.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "en-AU",
+    "screen": "dashboard",
+    "width": 1080,
+    "height": 1920,
+    "file": "en-AU-worldwide-dashboard.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "en-AU",
+    "screen": "finder",
+    "width": 1080,
+    "height": 1920,
+    "file": "en-AU-worldwide-finder.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "en-AU",
+    "screen": "contents",
+    "width": 1080,
+    "height": 1920,
+    "file": "en-AU-worldwide-contents.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "en-AU",
+    "screen": "label-preview",
+    "width": 1080,
+    "height": 1920,
+    "file": "en-AU-worldwide-label-preview.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "en-AU",
+    "screen": "rooms",
+    "width": 1080,
+    "height": 1920,
+    "file": "en-AU-worldwide-rooms.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "en-AU",
+    "screen": "tasks",
+    "width": 1080,
+    "height": 1920,
+    "file": "en-AU-worldwide-tasks.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "en-AU",
+    "screen": "trips",
+    "width": 1080,
+    "height": 1920,
+    "file": "en-AU-worldwide-trips.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "en-AU",
+    "screen": "budget",
+    "width": 1080,
+    "height": 1920,
+    "file": "en-AU-worldwide-budget.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "es-ES",
+    "screen": "dashboard",
+    "width": 1080,
+    "height": 1920,
+    "file": "es-ES-worldwide-dashboard.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "es-ES",
+    "screen": "finder",
+    "width": 1080,
+    "height": 1920,
+    "file": "es-ES-worldwide-finder.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "es-ES",
+    "screen": "contents",
+    "width": 1080,
+    "height": 1920,
+    "file": "es-ES-worldwide-contents.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "es-ES",
+    "screen": "label-preview",
+    "width": 1080,
+    "height": 1920,
+    "file": "es-ES-worldwide-label-preview.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "es-ES",
+    "screen": "rooms",
+    "width": 1080,
+    "height": 1920,
+    "file": "es-ES-worldwide-rooms.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "es-ES",
+    "screen": "tasks",
+    "width": 1080,
+    "height": 1920,
+    "file": "es-ES-worldwide-tasks.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "es-ES",
+    "screen": "trips",
+    "width": 1080,
+    "height": 1920,
+    "file": "es-ES-worldwide-trips.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "es-ES",
+    "screen": "budget",
+    "width": 1080,
+    "height": 1920,
+    "file": "es-ES-worldwide-budget.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "es-419",
+    "screen": "dashboard",
+    "width": 1080,
+    "height": 1920,
+    "file": "es-419-worldwide-dashboard.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "es-419",
+    "screen": "finder",
+    "width": 1080,
+    "height": 1920,
+    "file": "es-419-worldwide-finder.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "es-419",
+    "screen": "contents",
+    "width": 1080,
+    "height": 1920,
+    "file": "es-419-worldwide-contents.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "es-419",
+    "screen": "label-preview",
+    "width": 1080,
+    "height": 1920,
+    "file": "es-419-worldwide-label-preview.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "es-419",
+    "screen": "rooms",
+    "width": 1080,
+    "height": 1920,
+    "file": "es-419-worldwide-rooms.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "es-419",
+    "screen": "tasks",
+    "width": 1080,
+    "height": 1920,
+    "file": "es-419-worldwide-tasks.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "es-419",
+    "screen": "trips",
+    "width": 1080,
+    "height": 1920,
+    "file": "es-419-worldwide-trips.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "es-419",
+    "screen": "budget",
+    "width": 1080,
+    "height": 1920,
+    "file": "es-419-worldwide-budget.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "fr-FR",
+    "screen": "dashboard",
+    "width": 1080,
+    "height": 1920,
+    "file": "fr-FR-worldwide-dashboard.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "fr-FR",
+    "screen": "finder",
+    "width": 1080,
+    "height": 1920,
+    "file": "fr-FR-worldwide-finder.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "fr-FR",
+    "screen": "contents",
+    "width": 1080,
+    "height": 1920,
+    "file": "fr-FR-worldwide-contents.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "fr-FR",
+    "screen": "label-preview",
+    "width": 1080,
+    "height": 1920,
+    "file": "fr-FR-worldwide-label-preview.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "fr-FR",
+    "screen": "rooms",
+    "width": 1080,
+    "height": 1920,
+    "file": "fr-FR-worldwide-rooms.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "fr-FR",
+    "screen": "tasks",
+    "width": 1080,
+    "height": 1920,
+    "file": "fr-FR-worldwide-tasks.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "fr-FR",
+    "screen": "trips",
+    "width": 1080,
+    "height": 1920,
+    "file": "fr-FR-worldwide-trips.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "fr-FR",
+    "screen": "budget",
+    "width": 1080,
+    "height": 1920,
+    "file": "fr-FR-worldwide-budget.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "fr-CA",
+    "screen": "dashboard",
+    "width": 1080,
+    "height": 1920,
+    "file": "fr-CA-worldwide-dashboard.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "fr-CA",
+    "screen": "finder",
+    "width": 1080,
+    "height": 1920,
+    "file": "fr-CA-worldwide-finder.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "fr-CA",
+    "screen": "contents",
+    "width": 1080,
+    "height": 1920,
+    "file": "fr-CA-worldwide-contents.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "fr-CA",
+    "screen": "label-preview",
+    "width": 1080,
+    "height": 1920,
+    "file": "fr-CA-worldwide-label-preview.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "fr-CA",
+    "screen": "rooms",
+    "width": 1080,
+    "height": 1920,
+    "file": "fr-CA-worldwide-rooms.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "fr-CA",
+    "screen": "tasks",
+    "width": 1080,
+    "height": 1920,
+    "file": "fr-CA-worldwide-tasks.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "fr-CA",
+    "screen": "trips",
+    "width": 1080,
+    "height": 1920,
+    "file": "fr-CA-worldwide-trips.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "fr-CA",
+    "screen": "budget",
+    "width": 1080,
+    "height": 1920,
+    "file": "fr-CA-worldwide-budget.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "de-DE",
+    "screen": "dashboard",
+    "width": 1080,
+    "height": 1920,
+    "file": "de-DE-worldwide-dashboard.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "de-DE",
+    "screen": "finder",
+    "width": 1080,
+    "height": 1920,
+    "file": "de-DE-worldwide-finder.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "de-DE",
+    "screen": "contents",
+    "width": 1080,
+    "height": 1920,
+    "file": "de-DE-worldwide-contents.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "de-DE",
+    "screen": "label-preview",
+    "width": 1080,
+    "height": 1920,
+    "file": "de-DE-worldwide-label-preview.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "de-DE",
+    "screen": "rooms",
+    "width": 1080,
+    "height": 1920,
+    "file": "de-DE-worldwide-rooms.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "de-DE",
+    "screen": "tasks",
+    "width": 1080,
+    "height": 1920,
+    "file": "de-DE-worldwide-tasks.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "de-DE",
+    "screen": "trips",
+    "width": 1080,
+    "height": 1920,
+    "file": "de-DE-worldwide-trips.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "de-DE",
+    "screen": "budget",
+    "width": 1080,
+    "height": 1920,
+    "file": "de-DE-worldwide-budget.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "it-IT",
+    "screen": "dashboard",
+    "width": 1080,
+    "height": 1920,
+    "file": "it-IT-worldwide-dashboard.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "it-IT",
+    "screen": "finder",
+    "width": 1080,
+    "height": 1920,
+    "file": "it-IT-worldwide-finder.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "it-IT",
+    "screen": "contents",
+    "width": 1080,
+    "height": 1920,
+    "file": "it-IT-worldwide-contents.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "it-IT",
+    "screen": "label-preview",
+    "width": 1080,
+    "height": 1920,
+    "file": "it-IT-worldwide-label-preview.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "it-IT",
+    "screen": "rooms",
+    "width": 1080,
+    "height": 1920,
+    "file": "it-IT-worldwide-rooms.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "it-IT",
+    "screen": "tasks",
+    "width": 1080,
+    "height": 1920,
+    "file": "it-IT-worldwide-tasks.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "it-IT",
+    "screen": "trips",
+    "width": 1080,
+    "height": 1920,
+    "file": "it-IT-worldwide-trips.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "it-IT",
+    "screen": "budget",
+    "width": 1080,
+    "height": 1920,
+    "file": "it-IT-worldwide-budget.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "pt-BR",
+    "screen": "dashboard",
+    "width": 1080,
+    "height": 1920,
+    "file": "pt-BR-worldwide-dashboard.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "pt-BR",
+    "screen": "finder",
+    "width": 1080,
+    "height": 1920,
+    "file": "pt-BR-worldwide-finder.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "pt-BR",
+    "screen": "contents",
+    "width": 1080,
+    "height": 1920,
+    "file": "pt-BR-worldwide-contents.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "pt-BR",
+    "screen": "label-preview",
+    "width": 1080,
+    "height": 1920,
+    "file": "pt-BR-worldwide-label-preview.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "pt-BR",
+    "screen": "rooms",
+    "width": 1080,
+    "height": 1920,
+    "file": "pt-BR-worldwide-rooms.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "pt-BR",
+    "screen": "tasks",
+    "width": 1080,
+    "height": 1920,
+    "file": "pt-BR-worldwide-tasks.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "pt-BR",
+    "screen": "trips",
+    "width": 1080,
+    "height": 1920,
+    "file": "pt-BR-worldwide-trips.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "pt-BR",
+    "screen": "budget",
+    "width": 1080,
+    "height": 1920,
+    "file": "pt-BR-worldwide-budget.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "pt-PT",
+    "screen": "dashboard",
+    "width": 1080,
+    "height": 1920,
+    "file": "pt-PT-worldwide-dashboard.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "pt-PT",
+    "screen": "finder",
+    "width": 1080,
+    "height": 1920,
+    "file": "pt-PT-worldwide-finder.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "pt-PT",
+    "screen": "contents",
+    "width": 1080,
+    "height": 1920,
+    "file": "pt-PT-worldwide-contents.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "pt-PT",
+    "screen": "label-preview",
+    "width": 1080,
+    "height": 1920,
+    "file": "pt-PT-worldwide-label-preview.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "pt-PT",
+    "screen": "rooms",
+    "width": 1080,
+    "height": 1920,
+    "file": "pt-PT-worldwide-rooms.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "pt-PT",
+    "screen": "tasks",
+    "width": 1080,
+    "height": 1920,
+    "file": "pt-PT-worldwide-tasks.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "pt-PT",
+    "screen": "trips",
+    "width": 1080,
+    "height": 1920,
+    "file": "pt-PT-worldwide-trips.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "pt-PT",
+    "screen": "budget",
+    "width": 1080,
+    "height": 1920,
+    "file": "pt-PT-worldwide-budget.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "nl-NL",
+    "screen": "dashboard",
+    "width": 1080,
+    "height": 1920,
+    "file": "nl-NL-worldwide-dashboard.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "nl-NL",
+    "screen": "finder",
+    "width": 1080,
+    "height": 1920,
+    "file": "nl-NL-worldwide-finder.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "nl-NL",
+    "screen": "contents",
+    "width": 1080,
+    "height": 1920,
+    "file": "nl-NL-worldwide-contents.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "nl-NL",
+    "screen": "label-preview",
+    "width": 1080,
+    "height": 1920,
+    "file": "nl-NL-worldwide-label-preview.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "nl-NL",
+    "screen": "rooms",
+    "width": 1080,
+    "height": 1920,
+    "file": "nl-NL-worldwide-rooms.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "nl-NL",
+    "screen": "tasks",
+    "width": 1080,
+    "height": 1920,
+    "file": "nl-NL-worldwide-tasks.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "nl-NL",
+    "screen": "trips",
+    "width": 1080,
+    "height": 1920,
+    "file": "nl-NL-worldwide-trips.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "nl-NL",
+    "screen": "budget",
+    "width": 1080,
+    "height": 1920,
+    "file": "nl-NL-worldwide-budget.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "pl-PL",
+    "screen": "dashboard",
+    "width": 1080,
+    "height": 1920,
+    "file": "pl-PL-worldwide-dashboard.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "pl-PL",
+    "screen": "finder",
+    "width": 1080,
+    "height": 1920,
+    "file": "pl-PL-worldwide-finder.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "pl-PL",
+    "screen": "contents",
+    "width": 1080,
+    "height": 1920,
+    "file": "pl-PL-worldwide-contents.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "pl-PL",
+    "screen": "label-preview",
+    "width": 1080,
+    "height": 1920,
+    "file": "pl-PL-worldwide-label-preview.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "pl-PL",
+    "screen": "rooms",
+    "width": 1080,
+    "height": 1920,
+    "file": "pl-PL-worldwide-rooms.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "pl-PL",
+    "screen": "tasks",
+    "width": 1080,
+    "height": 1920,
+    "file": "pl-PL-worldwide-tasks.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "pl-PL",
+    "screen": "trips",
+    "width": 1080,
+    "height": 1920,
+    "file": "pl-PL-worldwide-trips.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "pl-PL",
+    "screen": "budget",
+    "width": 1080,
+    "height": 1920,
+    "file": "pl-PL-worldwide-budget.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "sv-SE",
+    "screen": "dashboard",
+    "width": 1080,
+    "height": 1920,
+    "file": "sv-SE-worldwide-dashboard.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "sv-SE",
+    "screen": "finder",
+    "width": 1080,
+    "height": 1920,
+    "file": "sv-SE-worldwide-finder.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "sv-SE",
+    "screen": "contents",
+    "width": 1080,
+    "height": 1920,
+    "file": "sv-SE-worldwide-contents.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "sv-SE",
+    "screen": "label-preview",
+    "width": 1080,
+    "height": 1920,
+    "file": "sv-SE-worldwide-label-preview.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "sv-SE",
+    "screen": "rooms",
+    "width": 1080,
+    "height": 1920,
+    "file": "sv-SE-worldwide-rooms.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "sv-SE",
+    "screen": "tasks",
+    "width": 1080,
+    "height": 1920,
+    "file": "sv-SE-worldwide-tasks.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "sv-SE",
+    "screen": "trips",
+    "width": 1080,
+    "height": 1920,
+    "file": "sv-SE-worldwide-trips.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "sv-SE",
+    "screen": "budget",
+    "width": 1080,
+    "height": 1920,
+    "file": "sv-SE-worldwide-budget.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "ja-JP",
+    "screen": "dashboard",
+    "width": 1080,
+    "height": 1920,
+    "file": "ja-JP-worldwide-dashboard.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "ja-JP",
+    "screen": "finder",
+    "width": 1080,
+    "height": 1920,
+    "file": "ja-JP-worldwide-finder.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "ja-JP",
+    "screen": "contents",
+    "width": 1080,
+    "height": 1920,
+    "file": "ja-JP-worldwide-contents.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "ja-JP",
+    "screen": "label-preview",
+    "width": 1080,
+    "height": 1920,
+    "file": "ja-JP-worldwide-label-preview.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "ja-JP",
+    "screen": "rooms",
+    "width": 1080,
+    "height": 1920,
+    "file": "ja-JP-worldwide-rooms.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "ja-JP",
+    "screen": "tasks",
+    "width": 1080,
+    "height": 1920,
+    "file": "ja-JP-worldwide-tasks.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "ja-JP",
+    "screen": "trips",
+    "width": 1080,
+    "height": 1920,
+    "file": "ja-JP-worldwide-trips.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "ja-JP",
+    "screen": "budget",
+    "width": 1080,
+    "height": 1920,
+    "file": "ja-JP-worldwide-budget.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "hi-IN",
+    "screen": "dashboard",
+    "width": 1080,
+    "height": 1920,
+    "file": "hi-IN-worldwide-dashboard.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "hi-IN",
+    "screen": "finder",
+    "width": 1080,
+    "height": 1920,
+    "file": "hi-IN-worldwide-finder.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "hi-IN",
+    "screen": "contents",
+    "width": 1080,
+    "height": 1920,
+    "file": "hi-IN-worldwide-contents.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "hi-IN",
+    "screen": "label-preview",
+    "width": 1080,
+    "height": 1920,
+    "file": "hi-IN-worldwide-label-preview.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "hi-IN",
+    "screen": "rooms",
+    "width": 1080,
+    "height": 1920,
+    "file": "hi-IN-worldwide-rooms.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "hi-IN",
+    "screen": "tasks",
+    "width": 1080,
+    "height": 1920,
+    "file": "hi-IN-worldwide-tasks.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "hi-IN",
+    "screen": "trips",
+    "width": 1080,
+    "height": 1920,
+    "file": "hi-IN-worldwide-trips.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "hi-IN",
+    "screen": "budget",
+    "width": 1080,
+    "height": 1920,
+    "file": "hi-IN-worldwide-budget.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "ar",
+    "screen": "dashboard",
+    "width": 1080,
+    "height": 1920,
+    "file": "ar-worldwide-dashboard.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "ar",
+    "screen": "finder",
+    "width": 1080,
+    "height": 1920,
+    "file": "ar-worldwide-finder.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "ar",
+    "screen": "contents",
+    "width": 1080,
+    "height": 1920,
+    "file": "ar-worldwide-contents.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "ar",
+    "screen": "label-preview",
+    "width": 1080,
+    "height": 1920,
+    "file": "ar-worldwide-label-preview.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "ar",
+    "screen": "rooms",
+    "width": 1080,
+    "height": 1920,
+    "file": "ar-worldwide-rooms.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "ar",
+    "screen": "tasks",
+    "width": 1080,
+    "height": 1920,
+    "file": "ar-worldwide-tasks.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "ar",
+    "screen": "trips",
+    "width": 1080,
+    "height": 1920,
+    "file": "ar-worldwide-trips.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "ar",
+    "screen": "budget",
+    "width": 1080,
+    "height": 1920,
+    "file": "ar-worldwide-budget.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "tr-TR",
+    "screen": "dashboard",
+    "width": 1080,
+    "height": 1920,
+    "file": "tr-TR-worldwide-dashboard.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "tr-TR",
+    "screen": "finder",
+    "width": 1080,
+    "height": 1920,
+    "file": "tr-TR-worldwide-finder.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "tr-TR",
+    "screen": "contents",
+    "width": 1080,
+    "height": 1920,
+    "file": "tr-TR-worldwide-contents.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "tr-TR",
+    "screen": "label-preview",
+    "width": 1080,
+    "height": 1920,
+    "file": "tr-TR-worldwide-label-preview.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "tr-TR",
+    "screen": "rooms",
+    "width": 1080,
+    "height": 1920,
+    "file": "tr-TR-worldwide-rooms.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "tr-TR",
+    "screen": "tasks",
+    "width": 1080,
+    "height": 1920,
+    "file": "tr-TR-worldwide-tasks.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "tr-TR",
+    "screen": "trips",
+    "width": 1080,
+    "height": 1920,
+    "file": "tr-TR-worldwide-trips.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "tr-TR",
+    "screen": "budget",
+    "width": 1080,
+    "height": 1920,
+    "file": "tr-TR-worldwide-budget.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "id-ID",
+    "screen": "dashboard",
+    "width": 1080,
+    "height": 1920,
+    "file": "id-ID-worldwide-dashboard.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "id-ID",
+    "screen": "finder",
+    "width": 1080,
+    "height": 1920,
+    "file": "id-ID-worldwide-finder.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "id-ID",
+    "screen": "contents",
+    "width": 1080,
+    "height": 1920,
+    "file": "id-ID-worldwide-contents.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "id-ID",
+    "screen": "label-preview",
+    "width": 1080,
+    "height": 1920,
+    "file": "id-ID-worldwide-label-preview.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "id-ID",
+    "screen": "rooms",
+    "width": 1080,
+    "height": 1920,
+    "file": "id-ID-worldwide-rooms.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "id-ID",
+    "screen": "tasks",
+    "width": 1080,
+    "height": 1920,
+    "file": "id-ID-worldwide-tasks.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "id-ID",
+    "screen": "trips",
+    "width": 1080,
+    "height": 1920,
+    "file": "id-ID-worldwide-trips.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "id-ID",
+    "screen": "budget",
+    "width": 1080,
+    "height": 1920,
+    "file": "id-ID-worldwide-budget.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "ko-KR",
+    "screen": "dashboard",
+    "width": 1080,
+    "height": 1920,
+    "file": "ko-KR-worldwide-dashboard.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "ko-KR",
+    "screen": "finder",
+    "width": 1080,
+    "height": 1920,
+    "file": "ko-KR-worldwide-finder.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "ko-KR",
+    "screen": "contents",
+    "width": 1080,
+    "height": 1920,
+    "file": "ko-KR-worldwide-contents.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "ko-KR",
+    "screen": "label-preview",
+    "width": 1080,
+    "height": 1920,
+    "file": "ko-KR-worldwide-label-preview.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "ko-KR",
+    "screen": "rooms",
+    "width": 1080,
+    "height": 1920,
+    "file": "ko-KR-worldwide-rooms.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "ko-KR",
+    "screen": "tasks",
+    "width": 1080,
+    "height": 1920,
+    "file": "ko-KR-worldwide-tasks.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "ko-KR",
+    "screen": "trips",
+    "width": 1080,
+    "height": 1920,
+    "file": "ko-KR-worldwide-trips.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "ko-KR",
+    "screen": "budget",
+    "width": 1080,
+    "height": 1920,
+    "file": "ko-KR-worldwide-budget.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "zh-Hans",
+    "screen": "dashboard",
+    "width": 1080,
+    "height": 1920,
+    "file": "zh-Hans-worldwide-dashboard.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "zh-Hans",
+    "screen": "finder",
+    "width": 1080,
+    "height": 1920,
+    "file": "zh-Hans-worldwide-finder.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "zh-Hans",
+    "screen": "contents",
+    "width": 1080,
+    "height": 1920,
+    "file": "zh-Hans-worldwide-contents.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "zh-Hans",
+    "screen": "label-preview",
+    "width": 1080,
+    "height": 1920,
+    "file": "zh-Hans-worldwide-label-preview.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "zh-Hans",
+    "screen": "rooms",
+    "width": 1080,
+    "height": 1920,
+    "file": "zh-Hans-worldwide-rooms.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "zh-Hans",
+    "screen": "tasks",
+    "width": 1080,
+    "height": 1920,
+    "file": "zh-Hans-worldwide-tasks.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "zh-Hans",
+    "screen": "trips",
+    "width": 1080,
+    "height": 1920,
+    "file": "zh-Hans-worldwide-trips.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "zh-Hans",
+    "screen": "budget",
+    "width": 1080,
+    "height": 1920,
+    "file": "zh-Hans-worldwide-budget.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "zh-Hant",
+    "screen": "dashboard",
+    "width": 1080,
+    "height": 1920,
+    "file": "zh-Hant-worldwide-dashboard.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "zh-Hant",
+    "screen": "finder",
+    "width": 1080,
+    "height": 1920,
+    "file": "zh-Hant-worldwide-finder.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "zh-Hant",
+    "screen": "contents",
+    "width": 1080,
+    "height": 1920,
+    "file": "zh-Hant-worldwide-contents.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "zh-Hant",
+    "screen": "label-preview",
+    "width": 1080,
+    "height": 1920,
+    "file": "zh-Hant-worldwide-label-preview.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "zh-Hant",
+    "screen": "rooms",
+    "width": 1080,
+    "height": 1920,
+    "file": "zh-Hant-worldwide-rooms.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "zh-Hant",
+    "screen": "tasks",
+    "width": 1080,
+    "height": 1920,
+    "file": "zh-Hant-worldwide-tasks.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "zh-Hant",
+    "screen": "trips",
+    "width": 1080,
+    "height": 1920,
+    "file": "zh-Hant-worldwide-trips.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  },
+  {
+    "locale": "zh-Hant",
+    "screen": "budget",
+    "width": 1080,
+    "height": 1920,
+    "file": "zh-Hant-worldwide-budget.png",
+    "technical_status": "PASS",
+    "human_reviewed": false
+  }
+]

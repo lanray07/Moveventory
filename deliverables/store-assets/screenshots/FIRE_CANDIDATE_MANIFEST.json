@@ -1,0 +1,1586 @@
+[
+  {
+    "locale": "en-GB",
+    "scene": "dashboard",
+    "archive_path": "en-GB/01-dashboard.png",
+    "source": "deliverables/validation/fire/screenshots/en-GB-worldwide-dashboard.png",
+    "sha256": "b13ef751e9f17532bdcaf9bf2457e6245c0c67955cc1db445f9818418c88f282",
+    "recommended_headline": "Prepare for moving day",
+    "human_reviewed": false
+  },
+  {
+    "locale": "en-GB",
+    "scene": "finder",
+    "archive_path": "en-GB/02-finder.png",
+    "source": "deliverables/validation/fire/screenshots/en-GB-worldwide-finder.png",
+    "sha256": "2185339dc26a6ec878f37a98ac8432a1294b27ef5050c4f334a6ec36208d4a75",
+    "recommended_headline": "Find the right box faster",
+    "human_reviewed": false
+  },
+  {
+    "locale": "en-GB",
+    "scene": "contents",
+    "archive_path": "en-GB/03-contents.png",
+    "source": "deliverables/validation/fire/screenshots/en-GB-worldwide-contents.png",
+    "sha256": "e9d3c8f133155604a7b624ea158aeae5b6447e53ad28b65c58ea7fa7321c56e5",
+    "recommended_headline": "Know what is inside",
+    "human_reviewed": false
+  },
+  {
+    "locale": "en-GB",
+    "scene": "label-preview",
+    "archive_path": "en-GB/04-label-preview.png",
+    "source": "deliverables/validation/fire/screenshots/en-GB-worldwide-label-preview.png",
+    "sha256": "050644de252d8fbc14f33a40446c5d41784545d3b987ac3c86c6d134dfb5b291",
+    "recommended_headline": "Print private QR labels",
+    "human_reviewed": false
+  },
+  {
+    "locale": "en-GB",
+    "scene": "rooms",
+    "archive_path": "en-GB/05-rooms.png",
+    "source": "deliverables/validation/fire/screenshots/en-GB-worldwide-rooms.png",
+    "sha256": "04bb8a60af8861ed5ad588dec8ac5e1c533d2410a09c78f9d3ccfd2d92e2427d",
+    "recommended_headline": "Pack one room at a time",
+    "human_reviewed": false
+  },
+  {
+    "locale": "en-GB",
+    "scene": "tasks",
+    "archive_path": "en-GB/06-tasks.png",
+    "source": "deliverables/validation/fire/screenshots/en-GB-worldwide-tasks.png",
+    "sha256": "1a234faa9fdd56331b67a066a5a8c42d583a66e784105149759d38d62dc515be",
+    "recommended_headline": "Keep moving tasks together",
+    "human_reviewed": false
+  },
+  {
+    "locale": "en-GB",
+    "scene": "trips",
+    "archive_path": "en-GB/07-trips.png",
+    "source": "deliverables/validation/fire/screenshots/en-GB-worldwide-trips.png",
+    "sha256": "c6d0aa82ec0e4c47c99825b7e5ed102c95c48a077b1adf3fbd4e2dd11e0eae2b",
+    "recommended_headline": "Check each box as it arrives",
+    "human_reviewed": false
+  },
+  {
+    "locale": "en-GB",
+    "scene": "budget",
+    "archive_path": "en-GB/08-budget.png",
+    "source": "deliverables/validation/fire/screenshots/en-GB-worldwide-budget.png",
+    "sha256": "7c5d47a256c580366b462e3f3b6b092e713a1fa09eba20e62c5825e8910a03f0",
+    "recommended_headline": "Record costs and compare quotes",
+    "human_reviewed": false
+  },
+  {
+    "locale": "en-US",
+    "scene": "dashboard",
+    "archive_path": "en-US/01-dashboard.png",
+    "source": "deliverables/validation/fire/screenshots/en-US-worldwide-dashboard.png",
+    "sha256": "1bdad45d2e1694d4453d411d15c8431c9a95f456202110c4ae54b4a6045ba705",
+    "recommended_headline": "Prepare for moving day",
+    "human_reviewed": false
+  },
+  {
+    "locale": "en-US",
+    "scene": "finder",
+    "archive_path": "en-US/02-finder.png",
+    "source": "deliverables/validation/fire/screenshots/en-US-worldwide-finder.png",
+    "sha256": "2185339dc26a6ec878f37a98ac8432a1294b27ef5050c4f334a6ec36208d4a75",
+    "recommended_headline": "Find the right box faster",
+    "human_reviewed": false
+  },
+  {
+    "locale": "en-US",
+    "scene": "contents",
+    "archive_path": "en-US/03-contents.png",
+    "source": "deliverables/validation/fire/screenshots/en-US-worldwide-contents.png",
+    "sha256": "e9d3c8f133155604a7b624ea158aeae5b6447e53ad28b65c58ea7fa7321c56e5",
+    "recommended_headline": "Know what is inside",
+    "human_reviewed": false
+  },
+  {
+    "locale": "en-US",
+    "scene": "label-preview",
+    "archive_path": "en-US/04-label-preview.png",
+    "source": "deliverables/validation/fire/screenshots/en-US-worldwide-label-preview.png",
+    "sha256": "050644de252d8fbc14f33a40446c5d41784545d3b987ac3c86c6d134dfb5b291",
+    "recommended_headline": "Print private QR labels",
+    "human_reviewed": false
+  },
+  {
+    "locale": "en-US",
+    "scene": "rooms",
+    "archive_path": "en-US/05-rooms.png",
+    "source": "deliverables/validation/fire/screenshots/en-US-worldwide-rooms.png",
+    "sha256": "6bd943459d7439c7d4888172fd3cad1ef584293e096efc507ef09f537535f494",
+    "recommended_headline": "Pack one room at a time",
+    "human_reviewed": false
+  },
+  {
+    "locale": "en-US",
+    "scene": "tasks",
+    "archive_path": "en-US/06-tasks.png",
+    "source": "deliverables/validation/fire/screenshots/en-US-worldwide-tasks.png",
+    "sha256": "717ecfc429f4ba95f3bfec9343ac3c6754db219a7bfd47c5cc1457f16ca6f7ee",
+    "recommended_headline": "Keep moving tasks together",
+    "human_reviewed": false
+  },
+  {
+    "locale": "en-US",
+    "scene": "trips",
+    "archive_path": "en-US/07-trips.png",
+    "source": "deliverables/validation/fire/screenshots/en-US-worldwide-trips.png",
+    "sha256": "c6d0aa82ec0e4c47c99825b7e5ed102c95c48a077b1adf3fbd4e2dd11e0eae2b",
+    "recommended_headline": "Check each box as it arrives",
+    "human_reviewed": false
+  },
+  {
+    "locale": "en-US",
+    "scene": "budget",
+    "archive_path": "en-US/08-budget.png",
+    "source": "deliverables/validation/fire/screenshots/en-US-worldwide-budget.png",
+    "sha256": "7c5d47a256c580366b462e3f3b6b092e713a1fa09eba20e62c5825e8910a03f0",
+    "recommended_headline": "Record costs and compare quotes",
+    "human_reviewed": false
+  },
+  {
+    "locale": "en-AU",
+    "scene": "dashboard",
+    "archive_path": "en-AU/01-dashboard.png",
+    "source": "deliverables/validation/fire/screenshots/en-AU-worldwide-dashboard.png",
+    "sha256": "1bdad45d2e1694d4453d411d15c8431c9a95f456202110c4ae54b4a6045ba705",
+    "recommended_headline": "Prepare for moving day",
+    "human_reviewed": false
+  },
+  {
+    "locale": "en-AU",
+    "scene": "finder",
+    "archive_path": "en-AU/02-finder.png",
+    "source": "deliverables/validation/fire/screenshots/en-AU-worldwide-finder.png",
+    "sha256": "2185339dc26a6ec878f37a98ac8432a1294b27ef5050c4f334a6ec36208d4a75",
+    "recommended_headline": "Find the right box faster",
+    "human_reviewed": false
+  },
+  {
+    "locale": "en-AU",
+    "scene": "contents",
+    "archive_path": "en-AU/03-contents.png",
+    "source": "deliverables/validation/fire/screenshots/en-AU-worldwide-contents.png",
+    "sha256": "e9d3c8f133155604a7b624ea158aeae5b6447e53ad28b65c58ea7fa7321c56e5",
+    "recommended_headline": "Know what is inside",
+    "human_reviewed": false
+  },
+  {
+    "locale": "en-AU",
+    "scene": "label-preview",
+    "archive_path": "en-AU/04-label-preview.png",
+    "source": "deliverables/validation/fire/screenshots/en-AU-worldwide-label-preview.png",
+    "sha256": "050644de252d8fbc14f33a40446c5d41784545d3b987ac3c86c6d134dfb5b291",
+    "recommended_headline": "Print private QR labels",
+    "human_reviewed": false
+  },
+  {
+    "locale": "en-AU",
+    "scene": "rooms",
+    "archive_path": "en-AU/05-rooms.png",
+    "source": "deliverables/validation/fire/screenshots/en-AU-worldwide-rooms.png",
+    "sha256": "04bb8a60af8861ed5ad588dec8ac5e1c533d2410a09c78f9d3ccfd2d92e2427d",
+    "recommended_headline": "Pack one room at a time",
+    "human_reviewed": false
+  },
+  {
+    "locale": "en-AU",
+    "scene": "tasks",
+    "archive_path": "en-AU/06-tasks.png",
+    "source": "deliverables/validation/fire/screenshots/en-AU-worldwide-tasks.png",
+    "sha256": "1a234faa9fdd56331b67a066a5a8c42d583a66e784105149759d38d62dc515be",
+    "recommended_headline": "Keep moving tasks together",
+    "human_reviewed": false
+  },
+  {
+    "locale": "en-AU",
+    "scene": "trips",
+    "archive_path": "en-AU/07-trips.png",
+    "source": "deliverables/validation/fire/screenshots/en-AU-worldwide-trips.png",
+    "sha256": "c6d0aa82ec0e4c47c99825b7e5ed102c95c48a077b1adf3fbd4e2dd11e0eae2b",
+    "recommended_headline": "Check each box as it arrives",
+    "human_reviewed": false
+  },
+  {
+    "locale": "en-AU",
+    "scene": "budget",
+    "archive_path": "en-AU/08-budget.png",
+    "source": "deliverables/validation/fire/screenshots/en-AU-worldwide-budget.png",
+    "sha256": "43a3bff58e1ceb80dee786695f8d988427502a69424254f95b2b9a8afbddede4",
+    "recommended_headline": "Record costs and compare quotes",
+    "human_reviewed": false
+  },
+  {
+    "locale": "es-ES",
+    "scene": "dashboard",
+    "archive_path": "es-ES/01-dashboard.png",
+    "source": "deliverables/validation/fire/screenshots/es-ES-worldwide-dashboard.png",
+    "sha256": "fabc18b272272f133d02d87b7cbc89c03f1627c74215511b14d61d646f26a29c",
+    "recommended_headline": "Preparación para el día de movimiento",
+    "human_reviewed": false
+  },
+  {
+    "locale": "es-ES",
+    "scene": "finder",
+    "archive_path": "es-ES/02-finder.png",
+    "source": "deliverables/validation/fire/screenshots/es-ES-worldwide-finder.png",
+    "sha256": "cf046a3be6d9aba1dff0c8a4d509296f8cbac2060a0f86e98b544aa7baddec0b",
+    "recommended_headline": "Encuentra la caja correcta más rápido",
+    "human_reviewed": false
+  },
+  {
+    "locale": "es-ES",
+    "scene": "contents",
+    "archive_path": "es-ES/03-contents.png",
+    "source": "deliverables/validation/fire/screenshots/es-ES-worldwide-contents.png",
+    "sha256": "97759b42202c699678fa07329461d0b2d0ba54088185a7d0711f95b2e7dc85e2",
+    "recommended_headline": "Saber lo que está dentro",
+    "human_reviewed": false
+  },
+  {
+    "locale": "es-ES",
+    "scene": "label-preview",
+    "archive_path": "es-ES/04-label-preview.png",
+    "source": "deliverables/validation/fire/screenshots/es-ES-worldwide-label-preview.png",
+    "sha256": "a8016ce6bfdb098aeaa3ea5061a9b6732cda0799dfa36e18d875df36eca53460",
+    "recommended_headline": "Impresión privada QR Etiquetas",
+    "human_reviewed": false
+  },
+  {
+    "locale": "es-ES",
+    "scene": "rooms",
+    "archive_path": "es-ES/05-rooms.png",
+    "source": "deliverables/validation/fire/screenshots/es-ES-worldwide-rooms.png",
+    "sha256": "cfbb42dc09fd6f0779a6050b8ce5bdd5e883b3a987fab16c484eb138a347072c",
+    "recommended_headline": "Paga una habitación a la vez",
+    "human_reviewed": false
+  },
+  {
+    "locale": "es-ES",
+    "scene": "tasks",
+    "archive_path": "es-ES/06-tasks.png",
+    "source": "deliverables/validation/fire/screenshots/es-ES-worldwide-tasks.png",
+    "sha256": "776725f2a4a88928cd8a2bcf29db1776aaa337fa6450e843ed6508991c40c35a",
+    "recommended_headline": "Mantener las tareas movidas juntos",
+    "human_reviewed": false
+  },
+  {
+    "locale": "es-ES",
+    "scene": "trips",
+    "archive_path": "es-ES/07-trips.png",
+    "source": "deliverables/validation/fire/screenshots/es-ES-worldwide-trips.png",
+    "sha256": "f3b1226bc5c131df75bf79a0877b8ece9d16336ef64030d34e20ae097a0cc4e9",
+    "recommended_headline": "Verifique cada cuadro cuando llegue",
+    "human_reviewed": false
+  },
+  {
+    "locale": "es-ES",
+    "scene": "budget",
+    "archive_path": "es-ES/08-budget.png",
+    "source": "deliverables/validation/fire/screenshots/es-ES-worldwide-budget.png",
+    "sha256": "d9f3049ef3bc02efc269b2a1cf1f976c9f356e325422378db172697bfd520583",
+    "recommended_headline": "Recuerda los costes y compara las cuotas",
+    "human_reviewed": false
+  },
+  {
+    "locale": "es-419",
+    "scene": "dashboard",
+    "archive_path": "es-419/01-dashboard.png",
+    "source": "deliverables/validation/fire/screenshots/es-419-worldwide-dashboard.png",
+    "sha256": "fabc18b272272f133d02d87b7cbc89c03f1627c74215511b14d61d646f26a29c",
+    "recommended_headline": "Preparación para el día de movimiento",
+    "human_reviewed": false
+  },
+  {
+    "locale": "es-419",
+    "scene": "finder",
+    "archive_path": "es-419/02-finder.png",
+    "source": "deliverables/validation/fire/screenshots/es-419-worldwide-finder.png",
+    "sha256": "cf046a3be6d9aba1dff0c8a4d509296f8cbac2060a0f86e98b544aa7baddec0b",
+    "recommended_headline": "Encuentra la caja correcta más rápido",
+    "human_reviewed": false
+  },
+  {
+    "locale": "es-419",
+    "scene": "contents",
+    "archive_path": "es-419/03-contents.png",
+    "source": "deliverables/validation/fire/screenshots/es-419-worldwide-contents.png",
+    "sha256": "97759b42202c699678fa07329461d0b2d0ba54088185a7d0711f95b2e7dc85e2",
+    "recommended_headline": "Saber lo que está dentro",
+    "human_reviewed": false
+  },
+  {
+    "locale": "es-419",
+    "scene": "label-preview",
+    "archive_path": "es-419/04-label-preview.png",
+    "source": "deliverables/validation/fire/screenshots/es-419-worldwide-label-preview.png",
+    "sha256": "a8016ce6bfdb098aeaa3ea5061a9b6732cda0799dfa36e18d875df36eca53460",
+    "recommended_headline": "Impresión privada QR Etiquetas",
+    "human_reviewed": false
+  },
+  {
+    "locale": "es-419",
+    "scene": "rooms",
+    "archive_path": "es-419/05-rooms.png",
+    "source": "deliverables/validation/fire/screenshots/es-419-worldwide-rooms.png",
+    "sha256": "cfbb42dc09fd6f0779a6050b8ce5bdd5e883b3a987fab16c484eb138a347072c",
+    "recommended_headline": "Paga una habitación a la vez",
+    "human_reviewed": false
+  },
+  {
+    "locale": "es-419",
+    "scene": "tasks",
+    "archive_path": "es-419/06-tasks.png",
+    "source": "deliverables/validation/fire/screenshots/es-419-worldwide-tasks.png",
+    "sha256": "776725f2a4a88928cd8a2bcf29db1776aaa337fa6450e843ed6508991c40c35a",
+    "recommended_headline": "Mantener las tareas movidas juntos",
+    "human_reviewed": false
+  },
+  {
+    "locale": "es-419",
+    "scene": "trips",
+    "archive_path": "es-419/07-trips.png",
+    "source": "deliverables/validation/fire/screenshots/es-419-worldwide-trips.png",
+    "sha256": "f3b1226bc5c131df75bf79a0877b8ece9d16336ef64030d34e20ae097a0cc4e9",
+    "recommended_headline": "Verifique cada cuadro cuando llegue",
+    "human_reviewed": false
+  },
+  {
+    "locale": "es-419",
+    "scene": "budget",
+    "archive_path": "es-419/08-budget.png",
+    "source": "deliverables/validation/fire/screenshots/es-419-worldwide-budget.png",
+    "sha256": "fafc93ab940ae090131a13b85fe31e4b3fd5f260371e203ed455f98f81aaf6c0",
+    "recommended_headline": "Recuerda los costes y compara las cuotas",
+    "human_reviewed": false
+  },
+  {
+    "locale": "fr-FR",
+    "scene": "dashboard",
+    "archive_path": "fr-FR/01-dashboard.png",
+    "source": "deliverables/validation/fire/screenshots/fr-FR-worldwide-dashboard.png",
+    "sha256": "68c56292955e17dd2a4cdb21c56a1f07125d81cc749ae0434a389e684fbe39fc",
+    "recommended_headline": "Préparez-vous à la journée de mouvement",
+    "human_reviewed": false
+  },
+  {
+    "locale": "fr-FR",
+    "scene": "finder",
+    "archive_path": "fr-FR/02-finder.png",
+    "source": "deliverables/validation/fire/screenshots/fr-FR-worldwide-finder.png",
+    "sha256": "ced3e95b7f576eef5aa2502e960f8b35f29dcbcc44e55fec58c6a7a2544164c8",
+    "recommended_headline": "Trouver la bonne boîte plus vite",
+    "human_reviewed": false
+  },
+  {
+    "locale": "fr-FR",
+    "scene": "contents",
+    "archive_path": "fr-FR/03-contents.png",
+    "source": "deliverables/validation/fire/screenshots/fr-FR-worldwide-contents.png",
+    "sha256": "1c8811228ed2f3f980c7d51469aeabcaddebebf7c02dc871f10e7b091e3d58fc",
+    "recommended_headline": "Savoir ce qui est à l'intérieur",
+    "human_reviewed": false
+  },
+  {
+    "locale": "fr-FR",
+    "scene": "label-preview",
+    "archive_path": "fr-FR/04-label-preview.png",
+    "source": "deliverables/validation/fire/screenshots/fr-FR-worldwide-label-preview.png",
+    "sha256": "dc80c201339624fb75a3e1bd1d85e927acac483a09cc541efa8e789e9479813a",
+    "recommended_headline": "Printé privé QR Étiquettes",
+    "human_reviewed": false
+  },
+  {
+    "locale": "fr-FR",
+    "scene": "rooms",
+    "archive_path": "fr-FR/05-rooms.png",
+    "source": "deliverables/validation/fire/screenshots/fr-FR-worldwide-rooms.png",
+    "sha256": "0fdc2afc2b8f49e5a8d6a4a385bbe8eeefbc944f18e33d732f3b020337cd87a6",
+    "recommended_headline": "Un seul espace à la fois",
+    "human_reviewed": false
+  },
+  {
+    "locale": "fr-FR",
+    "scene": "tasks",
+    "archive_path": "fr-FR/06-tasks.png",
+    "source": "deliverables/validation/fire/screenshots/fr-FR-worldwide-tasks.png",
+    "sha256": "91ed0d5ffe89eeecd4eb46a321fa607c181f1bc85f13beac1913782201c4cab2",
+    "recommended_headline": "Mettre les tâches ensemble",
+    "human_reviewed": false
+  },
+  {
+    "locale": "fr-FR",
+    "scene": "trips",
+    "archive_path": "fr-FR/07-trips.png",
+    "source": "deliverables/validation/fire/screenshots/fr-FR-worldwide-trips.png",
+    "sha256": "3c26b53d68cea4ff9616d83e8ca7e5b2b26ba94411891cfbe1ea69ef047e2ae9",
+    "recommended_headline": "Vérifier chaque boîte quand elle arrive",
+    "human_reviewed": false
+  },
+  {
+    "locale": "fr-FR",
+    "scene": "budget",
+    "archive_path": "fr-FR/08-budget.png",
+    "source": "deliverables/validation/fire/screenshots/fr-FR-worldwide-budget.png",
+    "sha256": "061f3dc1489230d496742c1afd46de0acbad5edf66ec4ff9532b1c63d0dab239",
+    "recommended_headline": "Coûts d'enregistrement et comparaison des citations",
+    "human_reviewed": false
+  },
+  {
+    "locale": "fr-CA",
+    "scene": "dashboard",
+    "archive_path": "fr-CA/01-dashboard.png",
+    "source": "deliverables/validation/fire/screenshots/fr-CA-worldwide-dashboard.png",
+    "sha256": "68c56292955e17dd2a4cdb21c56a1f07125d81cc749ae0434a389e684fbe39fc",
+    "recommended_headline": "Préparez-vous à la journée de mouvement",
+    "human_reviewed": false
+  },
+  {
+    "locale": "fr-CA",
+    "scene": "finder",
+    "archive_path": "fr-CA/02-finder.png",
+    "source": "deliverables/validation/fire/screenshots/fr-CA-worldwide-finder.png",
+    "sha256": "ced3e95b7f576eef5aa2502e960f8b35f29dcbcc44e55fec58c6a7a2544164c8",
+    "recommended_headline": "Trouver la bonne boîte plus vite",
+    "human_reviewed": false
+  },
+  {
+    "locale": "fr-CA",
+    "scene": "contents",
+    "archive_path": "fr-CA/03-contents.png",
+    "source": "deliverables/validation/fire/screenshots/fr-CA-worldwide-contents.png",
+    "sha256": "1c8811228ed2f3f980c7d51469aeabcaddebebf7c02dc871f10e7b091e3d58fc",
+    "recommended_headline": "Savoir ce qui est à l'intérieur",
+    "human_reviewed": false
+  },
+  {
+    "locale": "fr-CA",
+    "scene": "label-preview",
+    "archive_path": "fr-CA/04-label-preview.png",
+    "source": "deliverables/validation/fire/screenshots/fr-CA-worldwide-label-preview.png",
+    "sha256": "dc80c201339624fb75a3e1bd1d85e927acac483a09cc541efa8e789e9479813a",
+    "recommended_headline": "Printé privé QR Étiquettes",
+    "human_reviewed": false
+  },
+  {
+    "locale": "fr-CA",
+    "scene": "rooms",
+    "archive_path": "fr-CA/05-rooms.png",
+    "source": "deliverables/validation/fire/screenshots/fr-CA-worldwide-rooms.png",
+    "sha256": "9756cb30283c5d9f352740f81eb918493ef3f774a27bf554f40b1f3279927030",
+    "recommended_headline": "Un seul espace à la fois",
+    "human_reviewed": false
+  },
+  {
+    "locale": "fr-CA",
+    "scene": "tasks",
+    "archive_path": "fr-CA/06-tasks.png",
+    "source": "deliverables/validation/fire/screenshots/fr-CA-worldwide-tasks.png",
+    "sha256": "56149e53fc9f7be7bc415b273548feb84b9ccdb9f6c3afad85b18473254193c1",
+    "recommended_headline": "Mettre les tâches ensemble",
+    "human_reviewed": false
+  },
+  {
+    "locale": "fr-CA",
+    "scene": "trips",
+    "archive_path": "fr-CA/07-trips.png",
+    "source": "deliverables/validation/fire/screenshots/fr-CA-worldwide-trips.png",
+    "sha256": "3c26b53d68cea4ff9616d83e8ca7e5b2b26ba94411891cfbe1ea69ef047e2ae9",
+    "recommended_headline": "Vérifier chaque boîte quand elle arrive",
+    "human_reviewed": false
+  },
+  {
+    "locale": "fr-CA",
+    "scene": "budget",
+    "archive_path": "fr-CA/08-budget.png",
+    "source": "deliverables/validation/fire/screenshots/fr-CA-worldwide-budget.png",
+    "sha256": "a35c517e4c148de0acc8aa30d2291154d6200be177469ef811d68dcdac8fdc27",
+    "recommended_headline": "Coûts d'enregistrement et comparaison des citations",
+    "human_reviewed": false
+  },
+  {
+    "locale": "de-DE",
+    "scene": "dashboard",
+    "archive_path": "de-DE/01-dashboard.png",
+    "source": "deliverables/validation/fire/screenshots/de-DE-worldwide-dashboard.png",
+    "sha256": "c4656a0fbd8ab85ff9a67d008c44b70d5cb31cd14c28120725c4d77129755b00",
+    "recommended_headline": "Bereiten Sie sich auf den Tag vor",
+    "human_reviewed": false
+  },
+  {
+    "locale": "de-DE",
+    "scene": "finder",
+    "archive_path": "de-DE/02-finder.png",
+    "source": "deliverables/validation/fire/screenshots/de-DE-worldwide-finder.png",
+    "sha256": "deec32b5c32e11cdd83a82a76d7c81c7c31d9cc3b0984f6843128d5d99370829",
+    "recommended_headline": "Die richtige Box schneller finden",
+    "human_reviewed": false
+  },
+  {
+    "locale": "de-DE",
+    "scene": "contents",
+    "archive_path": "de-DE/03-contents.png",
+    "source": "deliverables/validation/fire/screenshots/de-DE-worldwide-contents.png",
+    "sha256": "aaf33323716c4d62dd5fd1ba3ff59eca9113e9b4f8fc3fb313da04fe1e2cb812",
+    "recommended_headline": "Wissen Sie, was im Inneren ist",
+    "human_reviewed": false
+  },
+  {
+    "locale": "de-DE",
+    "scene": "label-preview",
+    "archive_path": "de-DE/04-label-preview.png",
+    "source": "deliverables/validation/fire/screenshots/de-DE-worldwide-label-preview.png",
+    "sha256": "bf677fe3fca1162a973501a2f5b56760212967fd1e12df52aa5002ca0ef2913d",
+    "recommended_headline": "Druck privat QR Etiketten",
+    "human_reviewed": false
+  },
+  {
+    "locale": "de-DE",
+    "scene": "rooms",
+    "archive_path": "de-DE/05-rooms.png",
+    "source": "deliverables/validation/fire/screenshots/de-DE-worldwide-rooms.png",
+    "sha256": "9b03f66b5ed20a64561f101d36fcbecc03a2fa58f4cd32bf553ba9c200a730f4",
+    "recommended_headline": "Ein Zimmer zu einer Zeit",
+    "human_reviewed": false
+  },
+  {
+    "locale": "de-DE",
+    "scene": "tasks",
+    "archive_path": "de-DE/06-tasks.png",
+    "source": "deliverables/validation/fire/screenshots/de-DE-worldwide-tasks.png",
+    "sha256": "30d89aa7c07053bc75cf59dd55b1243aad83383e46b9aae10798097e8625fe6b",
+    "recommended_headline": "Machen Sie Aufgaben zusammen",
+    "human_reviewed": false
+  },
+  {
+    "locale": "de-DE",
+    "scene": "trips",
+    "archive_path": "de-DE/07-trips.png",
+    "source": "deliverables/validation/fire/screenshots/de-DE-worldwide-trips.png",
+    "sha256": "596c1d0020a53b07254d38670e4a37b212122a0de76cc6a8980a5aabbb20cea5",
+    "recommended_headline": "Überprüfen Sie jede Kiste, wenn sie kommt",
+    "human_reviewed": false
+  },
+  {
+    "locale": "de-DE",
+    "scene": "budget",
+    "archive_path": "de-DE/08-budget.png",
+    "source": "deliverables/validation/fire/screenshots/de-DE-worldwide-budget.png",
+    "sha256": "9c0289207328e3d16621ec95cd67c4c072934a2cf16172ea3c719d0b4446a294",
+    "recommended_headline": "Rekordkosten und Vergleich von Zitaten",
+    "human_reviewed": false
+  },
+  {
+    "locale": "it-IT",
+    "scene": "dashboard",
+    "archive_path": "it-IT/01-dashboard.png",
+    "source": "deliverables/validation/fire/screenshots/it-IT-worldwide-dashboard.png",
+    "sha256": "5f3179413301e933b4af7fbb6caab191b916a135e5609a60df1d933edafc0e4a",
+    "recommended_headline": "Preparazione per il giorno di movimento",
+    "human_reviewed": false
+  },
+  {
+    "locale": "it-IT",
+    "scene": "finder",
+    "archive_path": "it-IT/02-finder.png",
+    "source": "deliverables/validation/fire/screenshots/it-IT-worldwide-finder.png",
+    "sha256": "4b1922e5a31e90ad63f37d7e1153161d3a92c9c52222409d825dd22fe371417c",
+    "recommended_headline": "Trova la scatola giusta più velocemente",
+    "human_reviewed": false
+  },
+  {
+    "locale": "it-IT",
+    "scene": "contents",
+    "archive_path": "it-IT/03-contents.png",
+    "source": "deliverables/validation/fire/screenshots/it-IT-worldwide-contents.png",
+    "sha256": "fe6a33593bc35aaa52cd8a177c8e79034cda220b78060c17fdf8d361003c93ea",
+    "recommended_headline": "sappiamo cosa c'è dentro",
+    "human_reviewed": false
+  },
+  {
+    "locale": "it-IT",
+    "scene": "label-preview",
+    "archive_path": "it-IT/04-label-preview.png",
+    "source": "deliverables/validation/fire/screenshots/it-IT-worldwide-label-preview.png",
+    "sha256": "704ec50aee9a947c0eb73073faad7a65c449da50c706dc0dce694acfdfe45280",
+    "recommended_headline": "stampa privata QR Etichette",
+    "human_reviewed": false
+  },
+  {
+    "locale": "it-IT",
+    "scene": "rooms",
+    "archive_path": "it-IT/05-rooms.png",
+    "source": "deliverables/validation/fire/screenshots/it-IT-worldwide-rooms.png",
+    "sha256": "7d559492b0675e029fddb6d6712ee01d80689160773addeb2eead6caff513d15",
+    "recommended_headline": "Pacchiamo una stanza in un momento",
+    "human_reviewed": false
+  },
+  {
+    "locale": "it-IT",
+    "scene": "tasks",
+    "archive_path": "it-IT/06-tasks.png",
+    "source": "deliverables/validation/fire/screenshots/it-IT-worldwide-tasks.png",
+    "sha256": "e31592632b8da49eda0879de75288857292dd59bc8a0f2f3eda43e45eb99e46d",
+    "recommended_headline": "Mantenere i compiti insieme",
+    "human_reviewed": false
+  },
+  {
+    "locale": "it-IT",
+    "scene": "trips",
+    "archive_path": "it-IT/07-trips.png",
+    "source": "deliverables/validation/fire/screenshots/it-IT-worldwide-trips.png",
+    "sha256": "556fd795961022455ae4cc12293eee66354b1b268c8fce1215d04aba41d7680a",
+    "recommended_headline": "Controlla ogni casella quando arriva",
+    "human_reviewed": false
+  },
+  {
+    "locale": "it-IT",
+    "scene": "budget",
+    "archive_path": "it-IT/08-budget.png",
+    "source": "deliverables/validation/fire/screenshots/it-IT-worldwide-budget.png",
+    "sha256": "44dae58fe7c1b62eb66bc17566fa0ecefbc5a71f9266c83303960d4bc2c154d6",
+    "recommended_headline": "Costo di registrazione e confronta le quote",
+    "human_reviewed": false
+  },
+  {
+    "locale": "pt-BR",
+    "scene": "dashboard",
+    "archive_path": "pt-BR/01-dashboard.png",
+    "source": "deliverables/validation/fire/screenshots/pt-BR-worldwide-dashboard.png",
+    "sha256": "35107ba67855e1985ce54b32cca3ef1bd233454bd26a0dbd6c564fb47fa1b622",
+    "recommended_headline": "Prepare-se para o dia em movimento",
+    "human_reviewed": false
+  },
+  {
+    "locale": "pt-BR",
+    "scene": "finder",
+    "archive_path": "pt-BR/02-finder.png",
+    "source": "deliverables/validation/fire/screenshots/pt-BR-worldwide-finder.png",
+    "sha256": "ebf5cf608d3a54efc582ffb66be4c01dabbf698fcfba5ca540480e6064d3037c",
+    "recommended_headline": "Encontre a caixa certa mais rápido",
+    "human_reviewed": false
+  },
+  {
+    "locale": "pt-BR",
+    "scene": "contents",
+    "archive_path": "pt-BR/03-contents.png",
+    "source": "deliverables/validation/fire/screenshots/pt-BR-worldwide-contents.png",
+    "sha256": "3667fb0ded4dda79566f0e90b0e47fd9bc725d45369703efdc47c3e8e6471aa6",
+    "recommended_headline": "Saiba o que está dentro",
+    "human_reviewed": false
+  },
+  {
+    "locale": "pt-BR",
+    "scene": "label-preview",
+    "archive_path": "pt-BR/04-label-preview.png",
+    "source": "deliverables/validation/fire/screenshots/pt-BR-worldwide-label-preview.png",
+    "sha256": "6f1a64bf3a6a1738269dd40a7e99472ccd4859474b858b4e9f75b79b3db321e8",
+    "recommended_headline": "Impressão privada QR Etiquetas",
+    "human_reviewed": false
+  },
+  {
+    "locale": "pt-BR",
+    "scene": "rooms",
+    "archive_path": "pt-BR/05-rooms.png",
+    "source": "deliverables/validation/fire/screenshots/pt-BR-worldwide-rooms.png",
+    "sha256": "9b08bb75a23b7059f9b1cc7acef213d1cbd38fa3903397b429f5ee82228110be",
+    "recommended_headline": "Embalagem de um quarto ao mesmo tempo",
+    "human_reviewed": false
+  },
+  {
+    "locale": "pt-BR",
+    "scene": "tasks",
+    "archive_path": "pt-BR/06-tasks.png",
+    "source": "deliverables/validation/fire/screenshots/pt-BR-worldwide-tasks.png",
+    "sha256": "dd4e25270ae8253ccbfdf75f2911cbd661ed984ec3622193c0ba5209aa4ed560",
+    "recommended_headline": "Mover tarefas juntos",
+    "human_reviewed": false
+  },
+  {
+    "locale": "pt-BR",
+    "scene": "trips",
+    "archive_path": "pt-BR/07-trips.png",
+    "source": "deliverables/validation/fire/screenshots/pt-BR-worldwide-trips.png",
+    "sha256": "739e3c3c26aaded0ca5367b42e4667967f8a9d86c7a7e55d4252f681f119d76b",
+    "recommended_headline": "Verifique cada caixa quando chegar",
+    "human_reviewed": false
+  },
+  {
+    "locale": "pt-BR",
+    "scene": "budget",
+    "archive_path": "pt-BR/08-budget.png",
+    "source": "deliverables/validation/fire/screenshots/pt-BR-worldwide-budget.png",
+    "sha256": "c7421153c4b0c065f8f693442ca487e155a0a0fe75ed70914afd7af9eb37b52b",
+    "recommended_headline": "Custos registados e comparação de citações",
+    "human_reviewed": false
+  },
+  {
+    "locale": "pt-PT",
+    "scene": "dashboard",
+    "archive_path": "pt-PT/01-dashboard.png",
+    "source": "deliverables/validation/fire/screenshots/pt-PT-worldwide-dashboard.png",
+    "sha256": "e73bccd09bbc362e3fcd0839a52d494fdd370ae56c69e192482cafd390ab2e71",
+    "recommended_headline": "Prepare-se para o dia em movimento",
+    "human_reviewed": false
+  },
+  {
+    "locale": "pt-PT",
+    "scene": "finder",
+    "archive_path": "pt-PT/02-finder.png",
+    "source": "deliverables/validation/fire/screenshots/pt-PT-worldwide-finder.png",
+    "sha256": "6e8489e0984558dc655e5be8b5aa170b91cb72b3c361421bda56d37d5eec04be",
+    "recommended_headline": "Encontre a caixa certa mais rápido",
+    "human_reviewed": false
+  },
+  {
+    "locale": "pt-PT",
+    "scene": "contents",
+    "archive_path": "pt-PT/03-contents.png",
+    "source": "deliverables/validation/fire/screenshots/pt-PT-worldwide-contents.png",
+    "sha256": "c2c4dc3629e07c9caa11c611b6cb91c72f5673ca14cef8abf19f4f96db3b23ec",
+    "recommended_headline": "Saiba o que está dentro",
+    "human_reviewed": false
+  },
+  {
+    "locale": "pt-PT",
+    "scene": "label-preview",
+    "archive_path": "pt-PT/04-label-preview.png",
+    "source": "deliverables/validation/fire/screenshots/pt-PT-worldwide-label-preview.png",
+    "sha256": "c6f1303a6bb959394639a25ac436c5f9d0c86383f1958a38e2612f35d0de8628",
+    "recommended_headline": "Impressão privada QR Etiquetas",
+    "human_reviewed": false
+  },
+  {
+    "locale": "pt-PT",
+    "scene": "rooms",
+    "archive_path": "pt-PT/05-rooms.png",
+    "source": "deliverables/validation/fire/screenshots/pt-PT-worldwide-rooms.png",
+    "sha256": "6f284025807aac5fd81597ccd1d631cdb25de4732e4ffdccfde477dac670d850",
+    "recommended_headline": "Embalagem de um quarto ao mesmo tempo",
+    "human_reviewed": false
+  },
+  {
+    "locale": "pt-PT",
+    "scene": "tasks",
+    "archive_path": "pt-PT/06-tasks.png",
+    "source": "deliverables/validation/fire/screenshots/pt-PT-worldwide-tasks.png",
+    "sha256": "f2fa93d278164ee6f151af33cec47968a0825be19a2b3a5445fab5cdb19d933a",
+    "recommended_headline": "Mover tarefas juntos",
+    "human_reviewed": false
+  },
+  {
+    "locale": "pt-PT",
+    "scene": "trips",
+    "archive_path": "pt-PT/07-trips.png",
+    "source": "deliverables/validation/fire/screenshots/pt-PT-worldwide-trips.png",
+    "sha256": "71fb0b106ff12493b006828c064535029d2091c557c02eade0768c76ed5f7a2b",
+    "recommended_headline": "Verifique cada caixa quando chegar",
+    "human_reviewed": false
+  },
+  {
+    "locale": "pt-PT",
+    "scene": "budget",
+    "archive_path": "pt-PT/08-budget.png",
+    "source": "deliverables/validation/fire/screenshots/pt-PT-worldwide-budget.png",
+    "sha256": "7b4875e9009b9e00061fb26a7c77b5ce02e9b984a2451214237afe762a991e53",
+    "recommended_headline": "Custos registados e comparação de citações",
+    "human_reviewed": false
+  },
+  {
+    "locale": "nl-NL",
+    "scene": "dashboard",
+    "archive_path": "nl-NL/01-dashboard.png",
+    "source": "deliverables/validation/fire/screenshots/nl-NL-worldwide-dashboard.png",
+    "sha256": "36e04d1aac24f66ff293a8a9972ee2c748e0cd796c6f15f185f8d42b4d450455",
+    "recommended_headline": "Bereid je voor op de bewegende dag",
+    "human_reviewed": false
+  },
+  {
+    "locale": "nl-NL",
+    "scene": "finder",
+    "archive_path": "nl-NL/02-finder.png",
+    "source": "deliverables/validation/fire/screenshots/nl-NL-worldwide-finder.png",
+    "sha256": "3081a28275e5b998802800663ebd5d8f9b69ec24c02b0abea70dfb98032fa970",
+    "recommended_headline": "Vind de juiste doos sneller",
+    "human_reviewed": false
+  },
+  {
+    "locale": "nl-NL",
+    "scene": "contents",
+    "archive_path": "nl-NL/03-contents.png",
+    "source": "deliverables/validation/fire/screenshots/nl-NL-worldwide-contents.png",
+    "sha256": "9f6e374fb38aedc706fac4351ddc599cfdbdba7f8ce4f3d73983fdcba2c07222",
+    "recommended_headline": "Weet wat er binnen is",
+    "human_reviewed": false
+  },
+  {
+    "locale": "nl-NL",
+    "scene": "label-preview",
+    "archive_path": "nl-NL/04-label-preview.png",
+    "source": "deliverables/validation/fire/screenshots/nl-NL-worldwide-label-preview.png",
+    "sha256": "46024fc9dd8faf7804f6856676d50cbba399143daf4afa59354936926c9f3331",
+    "recommended_headline": "Persoonlijk drukken QR Labels",
+    "human_reviewed": false
+  },
+  {
+    "locale": "nl-NL",
+    "scene": "rooms",
+    "archive_path": "nl-NL/05-rooms.png",
+    "source": "deliverables/validation/fire/screenshots/nl-NL-worldwide-rooms.png",
+    "sha256": "27fd251b4e795f91bec0484414c10c819c9f44632e366d1fc609d314b0107c20",
+    "recommended_headline": "Pak één kamer op één keer",
+    "human_reviewed": false
+  },
+  {
+    "locale": "nl-NL",
+    "scene": "tasks",
+    "archive_path": "nl-NL/06-tasks.png",
+    "source": "deliverables/validation/fire/screenshots/nl-NL-worldwide-tasks.png",
+    "sha256": "c4bb19ab1abc48d9aa8f5828e2408d854aa3333715fc4f48e822a9212d59cce1",
+    "recommended_headline": "Houd de taken samen te bewegen",
+    "human_reviewed": false
+  },
+  {
+    "locale": "nl-NL",
+    "scene": "trips",
+    "archive_path": "nl-NL/07-trips.png",
+    "source": "deliverables/validation/fire/screenshots/nl-NL-worldwide-trips.png",
+    "sha256": "ae57f7793666b9c5da5b3796f30a02f2f27654d25d85e5fc987aab849626288b",
+    "recommended_headline": "Bekijk elke doos als het komt",
+    "human_reviewed": false
+  },
+  {
+    "locale": "nl-NL",
+    "scene": "budget",
+    "archive_path": "nl-NL/08-budget.png",
+    "source": "deliverables/validation/fire/screenshots/nl-NL-worldwide-budget.png",
+    "sha256": "953c826e0136fbaae90a890f66d8b2ef2a59f4cbdde18246e560f1bb2b647361",
+    "recommended_headline": "Rekordkosten en vergelijking quotaties",
+    "human_reviewed": false
+  },
+  {
+    "locale": "pl-PL",
+    "scene": "dashboard",
+    "archive_path": "pl-PL/01-dashboard.png",
+    "source": "deliverables/validation/fire/screenshots/pl-PL-worldwide-dashboard.png",
+    "sha256": "e03d6651d995bd8f198b3ef5221941eda1778923887297f158edcc0f901faa15",
+    "recommended_headline": "Przygotuj się na ruchliwy dzień",
+    "human_reviewed": false
+  },
+  {
+    "locale": "pl-PL",
+    "scene": "finder",
+    "archive_path": "pl-PL/02-finder.png",
+    "source": "deliverables/validation/fire/screenshots/pl-PL-worldwide-finder.png",
+    "sha256": "8b0de59509d981c5e1b31a1d8db2b51c621634922b60d201f2855e388b0a128a",
+    "recommended_headline": "Znajdź odpowiednią skrzynkę szybciej",
+    "human_reviewed": false
+  },
+  {
+    "locale": "pl-PL",
+    "scene": "contents",
+    "archive_path": "pl-PL/03-contents.png",
+    "source": "deliverables/validation/fire/screenshots/pl-PL-worldwide-contents.png",
+    "sha256": "88a47c7e4c1235301ab2c52e5c47d9e2d439449b57b407ceeec3000f0d48fcd7",
+    "recommended_headline": "Znajomość tego, co jest wewnątrz",
+    "human_reviewed": false
+  },
+  {
+    "locale": "pl-PL",
+    "scene": "label-preview",
+    "archive_path": "pl-PL/04-label-preview.png",
+    "source": "deliverables/validation/fire/screenshots/pl-PL-worldwide-label-preview.png",
+    "sha256": "0ec0993fdb21ec2695cabb567b6c457118c36ebc10261e97a1c1b9543bd55cd8",
+    "recommended_headline": "druk prywatny QR Etykiety",
+    "human_reviewed": false
+  },
+  {
+    "locale": "pl-PL",
+    "scene": "rooms",
+    "archive_path": "pl-PL/05-rooms.png",
+    "source": "deliverables/validation/fire/screenshots/pl-PL-worldwide-rooms.png",
+    "sha256": "96710c095a4fc7ba908d7c48a8551d74db0e84b2935c256c0a8a1b9104f3519a",
+    "recommended_headline": "Pakiet 1 pomieszczenia w jednym czasie",
+    "human_reviewed": false
+  },
+  {
+    "locale": "pl-PL",
+    "scene": "tasks",
+    "archive_path": "pl-PL/06-tasks.png",
+    "source": "deliverables/validation/fire/screenshots/pl-PL-worldwide-tasks.png",
+    "sha256": "880362a884ef286247817a8ef700885242fd864e071c5d90f6da4c3f45e8d1d5",
+    "recommended_headline": "Trzymaj się wspólnych zadań",
+    "human_reviewed": false
+  },
+  {
+    "locale": "pl-PL",
+    "scene": "trips",
+    "archive_path": "pl-PL/07-trips.png",
+    "source": "deliverables/validation/fire/screenshots/pl-PL-worldwide-trips.png",
+    "sha256": "79d6a54ed57f9c50f2d2d82a0fa7e7d0920f2dff87793e6afb72b813c00f3fc5",
+    "recommended_headline": "Sprawdź każdą skrzynkę, kiedy przychodzi",
+    "human_reviewed": false
+  },
+  {
+    "locale": "pl-PL",
+    "scene": "budget",
+    "archive_path": "pl-PL/08-budget.png",
+    "source": "deliverables/validation/fire/screenshots/pl-PL-worldwide-budget.png",
+    "sha256": "29f6efd1a3a8724300cbf6bc0cc151213a37c0eff4c12f4ca6911a44c61db65e",
+    "recommended_headline": "Rekordowe koszty i porównanie cytatów",
+    "human_reviewed": false
+  },
+  {
+    "locale": "sv-SE",
+    "scene": "dashboard",
+    "archive_path": "sv-SE/01-dashboard.png",
+    "source": "deliverables/validation/fire/screenshots/sv-SE-worldwide-dashboard.png",
+    "sha256": "2d3d3cdffb3f97ddfb2a5e40c0563c68d36df0e114594b9c508c102255e876a9",
+    "recommended_headline": "Förbered dig för en rörlig dag",
+    "human_reviewed": false
+  },
+  {
+    "locale": "sv-SE",
+    "scene": "finder",
+    "archive_path": "sv-SE/02-finder.png",
+    "source": "deliverables/validation/fire/screenshots/sv-SE-worldwide-finder.png",
+    "sha256": "2ef785e00854c557460e5de74c627388b00f063f9d262a07c44052528046ff95",
+    "recommended_headline": "Hitta rätt låda snabbare",
+    "human_reviewed": false
+  },
+  {
+    "locale": "sv-SE",
+    "scene": "contents",
+    "archive_path": "sv-SE/03-contents.png",
+    "source": "deliverables/validation/fire/screenshots/sv-SE-worldwide-contents.png",
+    "sha256": "73bbd3ebec82ade3431cbcf374420238f89db2386253a015e6b8634467037a3b",
+    "recommended_headline": "Vet vad som finns inuti",
+    "human_reviewed": false
+  },
+  {
+    "locale": "sv-SE",
+    "scene": "label-preview",
+    "archive_path": "sv-SE/04-label-preview.png",
+    "source": "deliverables/validation/fire/screenshots/sv-SE-worldwide-label-preview.png",
+    "sha256": "3f3bdad4f2c708e788b3c886071bbdc4d8ca716fe2efdc0599f1509eb383932a",
+    "recommended_headline": "Skriv ut privat QR Etikett",
+    "human_reviewed": false
+  },
+  {
+    "locale": "sv-SE",
+    "scene": "rooms",
+    "archive_path": "sv-SE/05-rooms.png",
+    "source": "deliverables/validation/fire/screenshots/sv-SE-worldwide-rooms.png",
+    "sha256": "d44e1edca1d546b968e92af82b88a8a6ea3dc5a5160b60b37686fe6d6e2553e6",
+    "recommended_headline": "Packa ett rum på en gång",
+    "human_reviewed": false
+  },
+  {
+    "locale": "sv-SE",
+    "scene": "tasks",
+    "archive_path": "sv-SE/06-tasks.png",
+    "source": "deliverables/validation/fire/screenshots/sv-SE-worldwide-tasks.png",
+    "sha256": "89ad8e75796d0c6558b78a0a8f73b971e8d58a0c52c448219fe46b0ac440b696",
+    "recommended_headline": "Håll uppgiften rörliga tillsammans",
+    "human_reviewed": false
+  },
+  {
+    "locale": "sv-SE",
+    "scene": "trips",
+    "archive_path": "sv-SE/07-trips.png",
+    "source": "deliverables/validation/fire/screenshots/sv-SE-worldwide-trips.png",
+    "sha256": "97eabf87d003a5ed874781007906636530757f02848191d4b96f894947e6a8cc",
+    "recommended_headline": "Kontrollera varje låda när den kommer",
+    "human_reviewed": false
+  },
+  {
+    "locale": "sv-SE",
+    "scene": "budget",
+    "archive_path": "sv-SE/08-budget.png",
+    "source": "deliverables/validation/fire/screenshots/sv-SE-worldwide-budget.png",
+    "sha256": "453bde6159c623fea49ffdf75313a925ded9bddb0d924040b7ad44241f6c6961",
+    "recommended_headline": "Rekordkostnader och jämför citat",
+    "human_reviewed": false
+  },
+  {
+    "locale": "ja-JP",
+    "scene": "dashboard",
+    "archive_path": "ja-JP/01-dashboard.png",
+    "source": "deliverables/validation/fire/screenshots/ja-JP-worldwide-dashboard.png",
+    "sha256": "0a1200ca0378ea08bfc4a5ab33f96729aafb28b12bdeab9504b78a8519bf28c8",
+    "recommended_headline": "移動の日を準備",
+    "human_reviewed": false
+  },
+  {
+    "locale": "ja-JP",
+    "scene": "finder",
+    "archive_path": "ja-JP/02-finder.png",
+    "source": "deliverables/validation/fire/screenshots/ja-JP-worldwide-finder.png",
+    "sha256": "014668db176bc6991a2f337982e96a2e219b87863ffef26d3d34dac217f1ccb1",
+    "recommended_headline": "正しいボックスをもっと早く見つける",
+    "human_reviewed": false
+  },
+  {
+    "locale": "ja-JP",
+    "scene": "contents",
+    "archive_path": "ja-JP/03-contents.png",
+    "source": "deliverables/validation/fire/screenshots/ja-JP-worldwide-contents.png",
+    "sha256": "f537b3a37c99a93aac4ab708c0103cfbc124aba7e0666bd6deb120bf64c208bf",
+    "recommended_headline": "内側に何があるかわかる",
+    "human_reviewed": false
+  },
+  {
+    "locale": "ja-JP",
+    "scene": "label-preview",
+    "archive_path": "ja-JP/04-label-preview.png",
+    "source": "deliverables/validation/fire/screenshots/ja-JP-worldwide-label-preview.png",
+    "sha256": "5cb0f35900211c13e2453000ce1bb6ebe47b6089f1701e30afed7b8657a83833",
+    "recommended_headline": "印刷プライベート QR ラベル",
+    "human_reviewed": false
+  },
+  {
+    "locale": "ja-JP",
+    "scene": "rooms",
+    "archive_path": "ja-JP/05-rooms.png",
+    "source": "deliverables/validation/fire/screenshots/ja-JP-worldwide-rooms.png",
+    "sha256": "3f478bdb7db255b652609ab0ff8dd7e9035a2be5205efd69c5d985820f04c05c",
+    "recommended_headline": "1部屋を同時に包み込む",
+    "human_reviewed": false
+  },
+  {
+    "locale": "ja-JP",
+    "scene": "tasks",
+    "archive_path": "ja-JP/06-tasks.png",
+    "source": "deliverables/validation/fire/screenshots/ja-JP-worldwide-tasks.png",
+    "sha256": "125cc535ffb217b3a1f6364fde4e7e3089feed38b7a81382e96f98d22b71f428",
+    "recommended_headline": "課題を一緒に動かす",
+    "human_reviewed": false
+  },
+  {
+    "locale": "ja-JP",
+    "scene": "trips",
+    "archive_path": "ja-JP/07-trips.png",
+    "source": "deliverables/validation/fire/screenshots/ja-JP-worldwide-trips.png",
+    "sha256": "fb712b609759a4e4a4815be25238de095469b2b80db229385d69d17590465f78",
+    "recommended_headline": "到着時に各ボックスをチェック",
+    "human_reviewed": false
+  },
+  {
+    "locale": "ja-JP",
+    "scene": "budget",
+    "archive_path": "ja-JP/08-budget.png",
+    "source": "deliverables/validation/fire/screenshots/ja-JP-worldwide-budget.png",
+    "sha256": "63944b770355a657813f25913aa48704d7b1450a85650a6ab4578e371066b4f3",
+    "recommended_headline": "レコードコストと引用を比較する",
+    "human_reviewed": false
+  },
+  {
+    "locale": "hi-IN",
+    "scene": "dashboard",
+    "archive_path": "hi-IN/01-dashboard.png",
+    "source": "deliverables/validation/fire/screenshots/hi-IN-worldwide-dashboard.png",
+    "sha256": "d4b6eeb442d4b829a96d2d5c13453643254a174154264ac34ae872e81c039b0b",
+    "recommended_headline": "चलने के लिए दिन के लिए तैयार",
+    "human_reviewed": false
+  },
+  {
+    "locale": "hi-IN",
+    "scene": "finder",
+    "archive_path": "hi-IN/02-finder.png",
+    "source": "deliverables/validation/fire/screenshots/hi-IN-worldwide-finder.png",
+    "sha256": "2c502bf098876327ab88a93f4c1caa7c4cc342773a420d0232ab9ff12206dd38",
+    "recommended_headline": "सही बॉक्स को तेजी से ढूंढें",
+    "human_reviewed": false
+  },
+  {
+    "locale": "hi-IN",
+    "scene": "contents",
+    "archive_path": "hi-IN/03-contents.png",
+    "source": "deliverables/validation/fire/screenshots/hi-IN-worldwide-contents.png",
+    "sha256": "6d46e7256b65a65ee44fbba0ebbccac1611fac1efd8831bd969f626308c448c8",
+    "recommended_headline": "जानते हैं क्या है अंदर",
+    "human_reviewed": false
+  },
+  {
+    "locale": "hi-IN",
+    "scene": "label-preview",
+    "archive_path": "hi-IN/04-label-preview.png",
+    "source": "deliverables/validation/fire/screenshots/hi-IN-worldwide-label-preview.png",
+    "sha256": "284a2e037211fe554d60badf979700a0202bd00eac5e973fa12a273d606a0951",
+    "recommended_headline": "निजी प्रिंट QR लेबल",
+    "human_reviewed": false
+  },
+  {
+    "locale": "hi-IN",
+    "scene": "rooms",
+    "archive_path": "hi-IN/05-rooms.png",
+    "source": "deliverables/validation/fire/screenshots/hi-IN-worldwide-rooms.png",
+    "sha256": "f09cf0f7453305d5381ebc58f39663569c1d7d4e2c0364d4ba19917480fffc15",
+    "recommended_headline": "एक ही समय में एक कमरा पैक करें",
+    "human_reviewed": false
+  },
+  {
+    "locale": "hi-IN",
+    "scene": "tasks",
+    "archive_path": "hi-IN/06-tasks.png",
+    "source": "deliverables/validation/fire/screenshots/hi-IN-worldwide-tasks.png",
+    "sha256": "2d4adbf409dfb9c45b726317a827e9fd0336b5585817f863672598ccca61f9a6",
+    "recommended_headline": "कार्यों को एक साथ रखें",
+    "human_reviewed": false
+  },
+  {
+    "locale": "hi-IN",
+    "scene": "trips",
+    "archive_path": "hi-IN/07-trips.png",
+    "source": "deliverables/validation/fire/screenshots/hi-IN-worldwide-trips.png",
+    "sha256": "b7b4ed91c5e0b9f534867254bb79af43c3c1bf4f1eb35e4cb0791371d279ba8f",
+    "recommended_headline": "हर बॉक्स की जांच करें जब यह पहुंचता है",
+    "human_reviewed": false
+  },
+  {
+    "locale": "hi-IN",
+    "scene": "budget",
+    "archive_path": "hi-IN/08-budget.png",
+    "source": "deliverables/validation/fire/screenshots/hi-IN-worldwide-budget.png",
+    "sha256": "0466e03f873fdbdc6192be3a20cc437d7be08e9ff460ac1ecd734c5817759326",
+    "recommended_headline": "रिकॉर्ड लागत और उद्धरणों की तुलना",
+    "human_reviewed": false
+  },
+  {
+    "locale": "ar",
+    "scene": "dashboard",
+    "archive_path": "ar/01-dashboard.png",
+    "source": "deliverables/validation/fire/screenshots/ar-worldwide-dashboard.png",
+    "sha256": "e77a7b050b9bcbe2b08d435bd39317825ca07bc53505ad475a9e2d052a112bd8",
+    "recommended_headline": "استعداداً لليوم المتحرك",
+    "human_reviewed": false
+  },
+  {
+    "locale": "ar",
+    "scene": "finder",
+    "archive_path": "ar/02-finder.png",
+    "source": "deliverables/validation/fire/screenshots/ar-worldwide-finder.png",
+    "sha256": "5a116fee571296e31d3ed144ac399d5ef3a0b2331c17df80e1727154c99819bc",
+    "recommended_headline": "العثور على الصندوق الصحيح بشكل أسرع",
+    "human_reviewed": false
+  },
+  {
+    "locale": "ar",
+    "scene": "contents",
+    "archive_path": "ar/03-contents.png",
+    "source": "deliverables/validation/fire/screenshots/ar-worldwide-contents.png",
+    "sha256": "5a0bd90a06f812a1d2255647184793d25090baf9a540b5f610322f5e180c1311",
+    "recommended_headline": "تعرف على ما هو داخل",
+    "human_reviewed": false
+  },
+  {
+    "locale": "ar",
+    "scene": "label-preview",
+    "archive_path": "ar/04-label-preview.png",
+    "source": "deliverables/validation/fire/screenshots/ar-worldwide-label-preview.png",
+    "sha256": "edd93386302224a61d7c88c3e57c66035c1efa45728409cc25933a9114c7b7ab",
+    "recommended_headline": "الطباعة الخاصة QR العلامات",
+    "human_reviewed": false
+  },
+  {
+    "locale": "ar",
+    "scene": "rooms",
+    "archive_path": "ar/05-rooms.png",
+    "source": "deliverables/validation/fire/screenshots/ar-worldwide-rooms.png",
+    "sha256": "fd2d48605e1c86e9cfb3155d50168956efb19cda3373b805e9372e506d2bd635",
+    "recommended_headline": "احصل على غرفة واحدة في وقت واحد",
+    "human_reviewed": false
+  },
+  {
+    "locale": "ar",
+    "scene": "tasks",
+    "archive_path": "ar/06-tasks.png",
+    "source": "deliverables/validation/fire/screenshots/ar-worldwide-tasks.png",
+    "sha256": "1ea28cca6d2419098c767cce461b9fc63cccf974fdbd05d1a1c71eef78c76cdd",
+    "recommended_headline": "تحريك المهام معاً",
+    "human_reviewed": false
+  },
+  {
+    "locale": "ar",
+    "scene": "trips",
+    "archive_path": "ar/07-trips.png",
+    "source": "deliverables/validation/fire/screenshots/ar-worldwide-trips.png",
+    "sha256": "453842a9aad4bfca1235921c7f58ce35a20bf544441d10bb59ca0e8b53ee7042",
+    "recommended_headline": "تحقق من كل صندوق عند وصوله",
+    "human_reviewed": false
+  },
+  {
+    "locale": "ar",
+    "scene": "budget",
+    "archive_path": "ar/08-budget.png",
+    "source": "deliverables/validation/fire/screenshots/ar-worldwide-budget.png",
+    "sha256": "fc5c15d3f2f3a1055bc2dd2b08edf5103be054cd17b40fe769044dcdbd02b91b",
+    "recommended_headline": "تسجيل التكاليف ومقارنة الإقتباسات",
+    "human_reviewed": false
+  },
+  {
+    "locale": "tr-TR",
+    "scene": "dashboard",
+    "archive_path": "tr-TR/01-dashboard.png",
+    "source": "deliverables/validation/fire/screenshots/tr-TR-worldwide-dashboard.png",
+    "sha256": "52e8fdbd65695a79559bc4d76f8353a168c836eebcd099c6df6c36bbdacf4723",
+    "recommended_headline": "Hareketli gün için hazırlıklar",
+    "human_reviewed": false
+  },
+  {
+    "locale": "tr-TR",
+    "scene": "finder",
+    "archive_path": "tr-TR/02-finder.png",
+    "source": "deliverables/validation/fire/screenshots/tr-TR-worldwide-finder.png",
+    "sha256": "2390797f1cc8cf91de2fd36b3eac0eb7802b82123460bd28f8efc3dcaf191dc3",
+    "recommended_headline": "Doğru kutuyu daha hızlı bul",
+    "human_reviewed": false
+  },
+  {
+    "locale": "tr-TR",
+    "scene": "contents",
+    "archive_path": "tr-TR/03-contents.png",
+    "source": "deliverables/validation/fire/screenshots/tr-TR-worldwide-contents.png",
+    "sha256": "0abecdd3eba81c590f86d33d9db8b72fa4f42ef333d8198e74ad53e335f12b4b",
+    "recommended_headline": "İçeride neler olduğunu bilmek",
+    "human_reviewed": false
+  },
+  {
+    "locale": "tr-TR",
+    "scene": "label-preview",
+    "archive_path": "tr-TR/04-label-preview.png",
+    "source": "deliverables/validation/fire/screenshots/tr-TR-worldwide-label-preview.png",
+    "sha256": "a5057ff08bec73d76e86a38db63599c15a991db9ebb18e4ab1ed6c2f14c2e5f6",
+    "recommended_headline": "Özel baskı QR etiketleri",
+    "human_reviewed": false
+  },
+  {
+    "locale": "tr-TR",
+    "scene": "rooms",
+    "archive_path": "tr-TR/05-rooms.png",
+    "source": "deliverables/validation/fire/screenshots/tr-TR-worldwide-rooms.png",
+    "sha256": "9ab77ace27b15e630f5cb61a325da95e5c1ed1b826e43cfcde0b2c1c88149b57",
+    "recommended_headline": "Tek seferde bir oda paketleme",
+    "human_reviewed": false
+  },
+  {
+    "locale": "tr-TR",
+    "scene": "tasks",
+    "archive_path": "tr-TR/06-tasks.png",
+    "source": "deliverables/validation/fire/screenshots/tr-TR-worldwide-tasks.png",
+    "sha256": "f765695ab97a9fca5fee19ea9198e08e38b0c6dfea0f9bc7f55f03cea0a3d294",
+    "recommended_headline": "Görevleri bir araya getirmeye devam edin",
+    "human_reviewed": false
+  },
+  {
+    "locale": "tr-TR",
+    "scene": "trips",
+    "archive_path": "tr-TR/07-trips.png",
+    "source": "deliverables/validation/fire/screenshots/tr-TR-worldwide-trips.png",
+    "sha256": "7b5d9c4023569897d02572b7c38a7858a7377cd19870c07e2cc31643c3553f02",
+    "recommended_headline": "Her kutuyu geldiğinde kontrol edin.",
+    "human_reviewed": false
+  },
+  {
+    "locale": "tr-TR",
+    "scene": "budget",
+    "archive_path": "tr-TR/08-budget.png",
+    "source": "deliverables/validation/fire/screenshots/tr-TR-worldwide-budget.png",
+    "sha256": "3b46d144b540506ec3ed895bc06870b80bdd96f37f53fc3abfc01c7349c9c555",
+    "recommended_headline": "Kayıt maliyetleri ve referansları karşılaştırın",
+    "human_reviewed": false
+  },
+  {
+    "locale": "id-ID",
+    "scene": "dashboard",
+    "archive_path": "id-ID/01-dashboard.png",
+    "source": "deliverables/validation/fire/screenshots/id-ID-worldwide-dashboard.png",
+    "sha256": "e2cb076d0d1f2b1092c0711e5c5d509f53949ac8d8f76d59826c497abbecf551",
+    "recommended_headline": "Bersiaplah untuk hari bergerak",
+    "human_reviewed": false
+  },
+  {
+    "locale": "id-ID",
+    "scene": "finder",
+    "archive_path": "id-ID/02-finder.png",
+    "source": "deliverables/validation/fire/screenshots/id-ID-worldwide-finder.png",
+    "sha256": "485b48fac3361d171672d191356bc90bbe29d7f7e8d8eb80286f3e74c4a1b4d5",
+    "recommended_headline": "Temukan kotak yang tepat lebih cepat",
+    "human_reviewed": false
+  },
+  {
+    "locale": "id-ID",
+    "scene": "contents",
+    "archive_path": "id-ID/03-contents.png",
+    "source": "deliverables/validation/fire/screenshots/id-ID-worldwide-contents.png",
+    "sha256": "44e49af358efd6f388612c9ecdb4b93736eed0a392df9b786c8007604aea954c",
+    "recommended_headline": "Ketahui apa yang ada di dalam",
+    "human_reviewed": false
+  },
+  {
+    "locale": "id-ID",
+    "scene": "label-preview",
+    "archive_path": "id-ID/04-label-preview.png",
+    "source": "deliverables/validation/fire/screenshots/id-ID-worldwide-label-preview.png",
+    "sha256": "22110679e634d4972de2dab6194f355acac703fc2033656ab7b311116a9823fb",
+    "recommended_headline": "Cetak pribadi QR Label",
+    "human_reviewed": false
+  },
+  {
+    "locale": "id-ID",
+    "scene": "rooms",
+    "archive_path": "id-ID/05-rooms.png",
+    "source": "deliverables/validation/fire/screenshots/id-ID-worldwide-rooms.png",
+    "sha256": "d62e05260bf81f42d543284de7d1946520c7c1a9167c3ae76b06e8680059cb6f",
+    "recommended_headline": "Membungkus satu kamar sekaligus",
+    "human_reviewed": false
+  },
+  {
+    "locale": "id-ID",
+    "scene": "tasks",
+    "archive_path": "id-ID/06-tasks.png",
+    "source": "deliverables/validation/fire/screenshots/id-ID-worldwide-tasks.png",
+    "sha256": "07bea53cb44777d7f2c0f75b42dd94c6fcd30a0672cf68cdeb34beb7b3bfce3d",
+    "recommended_headline": "Lakukan tugas bersama",
+    "human_reviewed": false
+  },
+  {
+    "locale": "id-ID",
+    "scene": "trips",
+    "archive_path": "id-ID/07-trips.png",
+    "source": "deliverables/validation/fire/screenshots/id-ID-worldwide-trips.png",
+    "sha256": "2968e4c57b814a7a9da7a435cf2d5d35d90b36f07191f14d8a3fd1febbc91491",
+    "recommended_headline": "Periksa setiap kotak saat ia tiba",
+    "human_reviewed": false
+  },
+  {
+    "locale": "id-ID",
+    "scene": "budget",
+    "archive_path": "id-ID/08-budget.png",
+    "source": "deliverables/validation/fire/screenshots/id-ID-worldwide-budget.png",
+    "sha256": "8f44948d66a1c2c8a28b2dd19527ed90efc62b635c2d7759ae40ab10902e7162",
+    "recommended_headline": "Rekor biaya dan bandingkan kutipan",
+    "human_reviewed": false
+  },
+  {
+    "locale": "ko-KR",
+    "scene": "dashboard",
+    "archive_path": "ko-KR/01-dashboard.png",
+    "source": "deliverables/validation/fire/screenshots/ko-KR-worldwide-dashboard.png",
+    "sha256": "cb5b76b4b3012fa7d8bb8a15062f0a4a2276c3717b1056bc03d0aa6524dc019f",
+    "recommended_headline": "움직이는 날을 위한 준비",
+    "human_reviewed": false
+  },
+  {
+    "locale": "ko-KR",
+    "scene": "finder",
+    "archive_path": "ko-KR/02-finder.png",
+    "source": "deliverables/validation/fire/screenshots/ko-KR-worldwide-finder.png",
+    "sha256": "d55a8ddf6a1ced83d833904832afbb30611508a8a75e286737ad027a3db944b4",
+    "recommended_headline": "올바른 상자를 더 빨리 찾으십시오.",
+    "human_reviewed": false
+  },
+  {
+    "locale": "ko-KR",
+    "scene": "contents",
+    "archive_path": "ko-KR/03-contents.png",
+    "source": "deliverables/validation/fire/screenshots/ko-KR-worldwide-contents.png",
+    "sha256": "588f1ad2eb201d01afef24e29dcda0f30c1ab0df696075e392f67cf0619776cc",
+    "recommended_headline": "내부에 무엇이 있는지 알아",
+    "human_reviewed": false
+  },
+  {
+    "locale": "ko-KR",
+    "scene": "label-preview",
+    "archive_path": "ko-KR/04-label-preview.png",
+    "source": "deliverables/validation/fire/screenshots/ko-KR-worldwide-label-preview.png",
+    "sha256": "e0e1ebb00b4edc76d23085fd4fe02ac726d155bea61c789d5febd1333cd07827",
+    "recommended_headline": "프린트 개인 QR 라벨",
+    "human_reviewed": false
+  },
+  {
+    "locale": "ko-KR",
+    "scene": "rooms",
+    "archive_path": "ko-KR/05-rooms.png",
+    "source": "deliverables/validation/fire/screenshots/ko-KR-worldwide-rooms.png",
+    "sha256": "1407c996dd450247872f8c0b445e93da8a145e285fd0d81c87e84ee76341bf78",
+    "recommended_headline": "한 번에 하나의 방을 포장합니다.",
+    "human_reviewed": false
+  },
+  {
+    "locale": "ko-KR",
+    "scene": "tasks",
+    "archive_path": "ko-KR/06-tasks.png",
+    "source": "deliverables/validation/fire/screenshots/ko-KR-worldwide-tasks.png",
+    "sha256": "93634403e3e04e105be0ce8dec96087073ae5fe859b987d158415af795bb56d7",
+    "recommended_headline": "작업을 함께 움직이게 하라",
+    "human_reviewed": false
+  },
+  {
+    "locale": "ko-KR",
+    "scene": "trips",
+    "archive_path": "ko-KR/07-trips.png",
+    "source": "deliverables/validation/fire/screenshots/ko-KR-worldwide-trips.png",
+    "sha256": "f0fd07892ac01260e3504acab93217df63f7aed691c08e38bcba3d058f8b5fba",
+    "recommended_headline": "각 상자에 도착할 때 확인하십시오.",
+    "human_reviewed": false
+  },
+  {
+    "locale": "ko-KR",
+    "scene": "budget",
+    "archive_path": "ko-KR/08-budget.png",
+    "source": "deliverables/validation/fire/screenshots/ko-KR-worldwide-budget.png",
+    "sha256": "5d1b4610e5d3b6f4d8d9dda136861ef161ed71aa6c42dbac5142670689ec8f9a",
+    "recommended_headline": "기록 비용 및 인용을 비교",
+    "human_reviewed": false
+  },
+  {
+    "locale": "zh-Hans",
+    "scene": "dashboard",
+    "archive_path": "zh-Hans/01-dashboard.png",
+    "source": "deliverables/validation/fire/screenshots/zh-Hans-worldwide-dashboard.png",
+    "sha256": "38de3e001a028d84a682b6ba288869019a908f1ecea274005b2bd0b2efcb5844",
+    "recommended_headline": "准备好移动日",
+    "human_reviewed": false
+  },
+  {
+    "locale": "zh-Hans",
+    "scene": "finder",
+    "archive_path": "zh-Hans/02-finder.png",
+    "source": "deliverables/validation/fire/screenshots/zh-Hans-worldwide-finder.png",
+    "sha256": "7decb40b17183b73ea95a0288407afb5f10e49cffe15e283eb61a93af80bfbea",
+    "recommended_headline": "快速找到正确的盒子",
+    "human_reviewed": false
+  },
+  {
+    "locale": "zh-Hans",
+    "scene": "contents",
+    "archive_path": "zh-Hans/03-contents.png",
+    "source": "deliverables/validation/fire/screenshots/zh-Hans-worldwide-contents.png",
+    "sha256": "7bf195d9245cbb0b812281fcffe3eba4c5bafd9310ce63480a24378729e897a7",
+    "recommended_headline": "知道里面有什么",
+    "human_reviewed": false
+  },
+  {
+    "locale": "zh-Hans",
+    "scene": "label-preview",
+    "archive_path": "zh-Hans/04-label-preview.png",
+    "source": "deliverables/validation/fire/screenshots/zh-Hans-worldwide-label-preview.png",
+    "sha256": "c08297dc7f1a4fac7276b4b87184eb36623977489fc3c66852252ea0bb0fb42c",
+    "recommended_headline": "印刷私人 QR 标签",
+    "human_reviewed": false
+  },
+  {
+    "locale": "zh-Hans",
+    "scene": "rooms",
+    "archive_path": "zh-Hans/05-rooms.png",
+    "source": "deliverables/validation/fire/screenshots/zh-Hans-worldwide-rooms.png",
+    "sha256": "43cf1a7547146c28aebdf751c67578bb5f872736f64980d746abbae7917f9362",
+    "recommended_headline": "同时包装一间房间",
+    "human_reviewed": false
+  },
+  {
+    "locale": "zh-Hans",
+    "scene": "tasks",
+    "archive_path": "zh-Hans/06-tasks.png",
+    "source": "deliverables/validation/fire/screenshots/zh-Hans-worldwide-tasks.png",
+    "sha256": "eccc1b4cb35e168d3e239183653c876ce5bb8cb9259d628d2292241751880295",
+    "recommended_headline": "保持任务一起移动",
+    "human_reviewed": false
+  },
+  {
+    "locale": "zh-Hans",
+    "scene": "trips",
+    "archive_path": "zh-Hans/07-trips.png",
+    "source": "deliverables/validation/fire/screenshots/zh-Hans-worldwide-trips.png",
+    "sha256": "91e33b4609419e3b34dfb2c037a882cddd3d137e2b60fb3e2ca123dfb17dcc72",
+    "recommended_headline": "每次到达时,检查每个盒子。",
+    "human_reviewed": false
+  },
+  {
+    "locale": "zh-Hans",
+    "scene": "budget",
+    "archive_path": "zh-Hans/08-budget.png",
+    "source": "deliverables/validation/fire/screenshots/zh-Hans-worldwide-budget.png",
+    "sha256": "281f96cc34dfeb07a86e052901bd7d99e4a826528d9b72e0aa94533438e2050a",
+    "recommended_headline": "记录成本和比较引用",
+    "human_reviewed": false
+  },
+  {
+    "locale": "zh-Hant",
+    "scene": "dashboard",
+    "archive_path": "zh-Hant/01-dashboard.png",
+    "source": "deliverables/validation/fire/screenshots/zh-Hant-worldwide-dashboard.png",
+    "sha256": "aec63a8b13a894ae96a5f4d700f4730b24d01105a342e462f43eb8858ab29a86",
+    "recommended_headline": "準備好移動日",
+    "human_reviewed": false
+  },
+  {
+    "locale": "zh-Hant",
+    "scene": "finder",
+    "archive_path": "zh-Hant/02-finder.png",
+    "source": "deliverables/validation/fire/screenshots/zh-Hant-worldwide-finder.png",
+    "sha256": "2db77583cfaae5c893ee9d8869958639e640e7e33cd43d9a684842d6175e1b50",
+    "recommended_headline": "快速找到正確的盒子",
+    "human_reviewed": false
+  },
+  {
+    "locale": "zh-Hant",
+    "scene": "contents",
+    "archive_path": "zh-Hant/03-contents.png",
+    "source": "deliverables/validation/fire/screenshots/zh-Hant-worldwide-contents.png",
+    "sha256": "0bc97759804ae43c51978f14a85ff317d52640138de8b564735521ea1f0fbfe8",
+    "recommended_headline": "知道里面有什麼",
+    "human_reviewed": false
+  },
+  {
+    "locale": "zh-Hant",
+    "scene": "label-preview",
+    "archive_path": "zh-Hant/04-label-preview.png",
+    "source": "deliverables/validation/fire/screenshots/zh-Hant-worldwide-label-preview.png",
+    "sha256": "0176e23571b42c4c9b4ffd34b8334f64a2dbdcee332836d446caa56f370644cc",
+    "recommended_headline": "印刷私人 QR 標籤",
+    "human_reviewed": false
+  },
+  {
+    "locale": "zh-Hant",
+    "scene": "rooms",
+    "archive_path": "zh-Hant/05-rooms.png",
+    "source": "deliverables/validation/fire/screenshots/zh-Hant-worldwide-rooms.png",
+    "sha256": "67ddd470f825bada1275cc059bcac77c7276454b61fdfed5b888c0b1758c6105",
+    "recommended_headline": "同時包裝一間房間",
+    "human_reviewed": false
+  },
+  {
+    "locale": "zh-Hant",
+    "scene": "tasks",
+    "archive_path": "zh-Hant/06-tasks.png",
+    "source": "deliverables/validation/fire/screenshots/zh-Hant-worldwide-tasks.png",
+    "sha256": "e01a87323ac16c3824f405eb169e5757a5118d1d6eef957a669a7acea0e38223",
+    "recommended_headline": "保持任務一起移動",
+    "human_reviewed": false
+  },
+  {
+    "locale": "zh-Hant",
+    "scene": "trips",
+    "archive_path": "zh-Hant/07-trips.png",
+    "source": "deliverables/validation/fire/screenshots/zh-Hant-worldwide-trips.png",
+    "sha256": "24bac93f493d3df6a2b12734383bb356b1d73d0baf9e3b1f0beffaa4fbe76fe6",
+    "recommended_headline": "每次到達時,檢查每個盒子。",
+    "human_reviewed": false
+  },
+  {
+    "locale": "zh-Hant",
+    "scene": "budget",
+    "archive_path": "zh-Hant/08-budget.png",
+    "source": "deliverables/validation/fire/screenshots/zh-Hant-worldwide-budget.png",
+    "sha256": "2ab05f498ae9349294dfe6a45984480ff787848ea5ccf05cb7ad240d30643948",
+    "recommended_headline": "記錄成本和比較引用",
+    "human_reviewed": false
+  }
+]

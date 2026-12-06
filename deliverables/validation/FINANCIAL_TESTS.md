@@ -1,18 +1,7 @@
-# Financial calculation validation
+# Financial validation
 
-**PASS** — JVM tests verify:
+JVM tests cover decimal-exact subtraction, 68% progress, unknown-total handling, separate currency totals, quote differences, currency-specific precision and formatting (including JPY and KWD). Locale-aware entry accepts local digits and separators; financial repository calls validate currency precision.
 
-| Case | Result |
-|---|---|
-| 34 / 50 planned boxes | 68% |
-| 17 / 25 tasks | 68% |
-| 10 packed, unknown planned total | No invented percentage |
-| £1,000 budget − £840 recorded spending | £160 |
-| £650 quote − £150 deposit − £500 final payment | £0 outstanding |
-| £820 − £650 quotations | £170 |
-| £300 and €450 expenses | Separate GBP and EUR totals |
-| 0.30 − 0.10 − 0.20 | Exactly 0.00 |
+Native operations tests persist quote payments/refunds, enforce net balances between zero and quote total, reject currency mismatch and distinguish idempotent repeats from conflicting IDs. Unknown item value remains absent rather than becoming an invented zero. Reports include private/value fields only when selected.
 
-Financial arithmetic uses BigDecimal; floating point is used only for graphics/physical label geometry. Negative, scientific-notation and more-than-two-decimal amount input is rejected.
-
-**NOT TESTED** — Full expense/quotation UI journeys, deposit/payment persistence, refunds, scope comparison, currency-specific decimal precision and localized decimal input. The app currently supports at most two decimal places. Do not infer full finance-workflow completion from arithmetic unit tests.
+Full expense/quotation form journeys, all localized keyboards, comparable-service pricing and payment-history editing policy remain incomplete or untested. No real payments or purchases are taken.

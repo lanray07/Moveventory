@@ -1,7 +1,7 @@
 # Backup and restore validation
 
-**PASS** — Both device configurations execute AES-GCM encrypted snapshot round-trip, wrong-password rejection, modified-ciphertext rejection, preservation of box UUIDs/history/search and invalid relational restore rollback. Persisted database reopening resolves the same QR identifier.
+Native regressions exercise AES-GCM round-trip, wrong-password/tamper rejection, UUID/history/search preservation, relational rollback, legacy v1-to-v2 database migration, encrypted attachment restore under independent keys, private file-reference rejection and attachment lifecycle cleanup. Attachment boundary regressions cover up to 5 MiB.
 
-**PASS** — Restore validates before replacing records and uses a Room transaction. Version header and size limits are checked. Both export and import enforce a 30 MiB limit. Passwords must have at least 12 characters; password CharArray copies are cleared after key derivation/use.
+The password backup envelope is capped at 30 MiB on import/export; passwords require at least 12 characters. Portable backups contain attachment bytes inside the password-encrypted envelope; destination files are re-encrypted with the local Keystore key. Source-private file references are not portable backup content.
 
-**NOT TESTED** — Complete document-provider selection/cancellation/overwrite journeys, huge or adversarial backups, attachment transfer, all future schema migrations and actual cross-device manual transfer. Attachments are not implemented. Room storage itself is not separately encrypted. External backup copies require the user’s password and appropriate handling; there is no automatic cloud sync.
+Complete document-provider selection/cancel/overwrite journeys, huge/adversarial backups, actual manual cross-device transfer and future migrations remain untested. Room metadata is not separately encrypted. There is no automatic cloud sync.
