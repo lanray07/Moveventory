@@ -24,9 +24,10 @@ python tools/inspect_pdfs.py deliverables/validation/fire/validation
 ```
 
 - **PASS** — 21 JVM domain tests, zero failures.
+- **PASS** — Fresh Linux [GitHub Actions run 47630112249](https://github.com/lanray07/Moveventory/actions/runs/47630112249) built and checked source commit `ea3c2a8` successfully. Subsequent handover-only changes do not alter application code.
 - **PASS** — 17 instrumentation/Compose tests on Amazon `KFTRWI`, API 28, zero failures. Landscape captures are 1920 × 1200, density 240.
 - **PASS** — Android lint: zero errors, 62 warnings. Warnings remain for follow-up; no lint baseline hides errors.
-- **NOT TESTED** — API 36 portrait emulator run was pending when this report was first packaged; its final log is recorded separately if available.
+- **PASS** — 17 tests on the API 36 Android emulator in 1080 × 1920 / 420 dpi portrait layout, zero failures, with airplane mode enabled. Total: 55 passing checks across the JVM suite and both device configurations.
 - **NOT TESTED** — Complete accessibility/screen-reader, performance, stress, crash recovery, rotation and all-device regression matrices.
 
 The Fire run caught and fixed a real portability bug: explicit FTS `AND` returned no matches on its SQLite build. The populated index returned matches using whitespace intersection. A focused device regression now checks portable multi-word matching. PDF page dimensions now round to the nearest point and are checked against nominal millimetres with a 0.51-point tolerance.
