@@ -6,6 +6,8 @@ Effective 6 December 2026. This notice describes development version 0.5.0. The 
 
 Moveventory stores the moving records you choose to enter on your device. These can include household names, property addresses, box contents and locations, tasks, removal-company contacts, expenses, quotations, payment records, photos and documents. Recorded locations and delivery states are entered or confirmed by you; the app does not track a live physical location.
 
+Recent and saved searches and search filters can also be stored locally. Use More > Preferences > Clear search history to remove that search state.
+
 This version has no mandatory account, remote app backend, advertising or analytics service. The app does not request Android's INTERNET permission or a location permission. These facts do not prevent separately selected device services or user-requested exports from sending information elsewhere.
 
 ## Device storage and backups
@@ -32,7 +34,7 @@ Optional reminders use generic notification text rather than household task deta
 
 ## Retention and deletion
 
-Records remain locally until you remove them, clear moving data through the app, clear Android app storage or uninstall the app. Deleting app records does not delete copies you exported, printed, shared or backed up elsewhere. Manage those copies separately. There is no remote Moveventory account to delete in this version.
+Records remain locally until you remove them, clear moving data through the app, clear Android app storage or uninstall the app. [Step-by-step data deletion instructions](https://github.com/lanray07/Moveventory/blob/codex/smart-finder-qr-labels/DELETE_DATA.md) explain the in-app controls and their scope. Deleting app records does not delete copies you exported, printed, shared or backed up elsewhere. Manage those copies separately. There is no remote Moveventory account to delete in this version.
 
 ## Questions and changes
 
