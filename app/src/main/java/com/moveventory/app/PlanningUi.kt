@@ -1,0 +1,143 @@
+@file:OptIn(androidx.compose.foundation.layout.ExperimentalLayoutApi::class)
+package com.moveventory.app
+
+import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.outlined.*
+import androidx.compose.material3.*
+import androidx.compose.runtime.*
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.unit.dp
+import com.moveventory.app.data.*
+import com.moveventory.app.domain.Money
+import java.text.NumberFormat
+import java.time.LocalDate
+import androidx.room.withTransaction
+
+@Composable fun RoomsScreen(data: Snapshot, project: Project, vm: AppViewModel) {
+    var add by remember { mutableStateOf(false) }; var name by remember { mutableStateOf("") }
+    val rooms = data.rooms.filter { it.projectId == project.id }
+    LazyColumn(contentPadding = PaddingValues(22.dp), verticalArrangement = Arrangement.spacedBy(16.dp)) {
+        item { PageTitle(tr(R.string.rooms), tr(R.string.empty_rooms)); Button({ add = true }) { Icon(Icons.Outlined.Add, null); Text(tr(R.string.new_room)) } }
+        items(rooms, key = { it.id }) { room ->
+            val boxes = data.boxes.filter { it.projectId == project.id && (it.sourceRoom == room.name || it.destination == room.name) }
+            val packed = boxes.count { it.status !in listOf("PLANNED", "PACKING", "ARCHIVED") }
+            Panel { Text(room.name, style = MaterialTheme.typography.titleLarge); Text(tr(R.string.room_progress, packed, boxes.size))
+                if(boxes.isNotEmpty()) LinearProgressIndicator(progress = { packed.toFloat() / boxes.size }, Modifier.fillMaxWidth())
+                boxes.take(4).forEach { box -> TextButton({ vm.openedBox.value = box.id }) { Text("${box.code} · ${box.name}") } }
+            }
+        }
+    }
+    if(add) FormDialog(tr(R.string.new_room), { add = false }, { vm.run { vm.repository.dao.room(RoomRecord(projectId = project.id, name = name.trim())) }; name = ""; add = false }, valid = name.isNotBlank()) {
+        Field(tr(R.string.room_name), name, { name = it })
+    }
+}
+
+@Composable fun TasksScreen(data: Snapshot, project: Project, vm: AppViewModel) {
+    var add by remember { mutableStateOf(false) }; var edit by remember { mutableStateOf<MovingTask?>(null) }
+    var delete by remember { mutableStateOf<MovingTask?>(null) }
+    val tasks = data.tasks.filter { it.projectId == project.id }
+    LazyColumn(contentPadding = PaddingValues(22.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+        item { PageTitle(tr(R.string.tasks), tr(R.string.task_progress, tasks.count { it.done }, tasks.size)); Button({ add = true }) { Text(tr(R.string.new_task)) } }
+        if(tasks.isEmpty()) item { Text(tr(R.string.empty_tasks)) }
+        items(tasks, key = { it.id }) { task -> Panel {
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Checkbox(task.done, { vm.run { vm.repository.dao.task(task.copy(done = it)) } })
+                Column(Modifier.weight(1f)) { Text(task.title); if(task.dueDate.isNotBlank()) Text(runCatching { java.time.format.DateTimeFormatter.ofLocalizedDate(java.time.format.FormatStyle.MEDIUM).format(LocalDate.parse(task.dueDate)) }.getOrDefault(task.dueDate), style = MaterialTheme.typography.bodySmall) }
+                IconButton({ edit = task }) { Icon(Icons.Outlined.Edit, tr(R.string.edit)) }
+                IconButton({ delete = task }) { Icon(Icons.Outlined.DeleteOutline, tr(R.string.delete)) }
+            }
+        } }
+    }
+    if(add || edit != null) {
+        var title by remember(edit) { mutableStateOf(edit?.title ?: "") }; var due by remember(edit) { mutableStateOf(edit?.dueDate ?: "") }
+        FormDialog(tr(R.string.new_task), { add = false; edit = null }, {
+            val task = (edit ?: MovingTask(projectId = project.id, title = title)).copy(title = title.trim(), dueDate = due)
+            vm.run { vm.repository.dao.task(task) }; add = false; edit = null
+        }, valid = title.isNotBlank() && (due.isBlank() || runCatching { LocalDate.parse(due) }.isSuccess)) {
+            Field(tr(R.string.task_title), title, { title = it }); Field(tr(R.string.due_date), due, { due = it })
+        }
+    }
+    delete?.let { task -> Confirm(tr(R.string.delete), tr(R.string.confirm_delete), { delete = null }) { vm.run { vm.repository.dao.deleteTask(task) }; delete = null } }
+}
+
+@Composable fun MoreScreen(data: Snapshot, project: Project, vm: AppViewModel, activity: MainActivity) {
+    val settings by vm.settings.collectAsState()
+    var expense by remember { mutableStateOf(false) }; var quote by remember { mutableStateOf(false) }; var backup by remember { mutableStateOf<Boolean?>(null) }
+    var deleteAll by remember { mutableStateOf(false) }; var editProject by remember { mutableStateOf(false) }; var plan by remember { mutableStateOf(false) }
+    val expenses = data.expenses.filter { it.projectId == project.id }; val quotes = data.quotes.filter { it.projectId == project.id }
+    LazyColumn(contentPadding = PaddingValues(22.dp), verticalArrangement = Arrangement.spacedBy(18.dp)) {
+        item { PageTitle(tr(R.string.more), tr(R.string.offline)) }
+        item { Panel { Text(tr(R.string.project), style = MaterialTheme.typography.titleLarge)
+            Text(project.name); FlowRow { TextButton({ editProject = true }) { Text(tr(R.string.edit_project)) }
+                TextButton({ vm.run { vm.repository.dao.project(project.copy(archived = !project.archived)) } }) { Text(tr(R.string.archive_project)) } }
+        } }
+        item { Panel {
+            Text(tr(R.string.budget_title), style = MaterialTheme.typography.titleLarge)
+            Text("${tr(R.string.budget)}: ${moneyFormat(project.budget, project.currency)}")
+            val actual = expenses.filter { !it.estimated }
+            Money.totals(actual.map { it.currency to it.amount }).forEach { (currency,total) -> Text("${tr(R.string.actual)}: ${moneyFormat(total.toPlainString(), currency)}") }
+            Money.totals(expenses.filter { it.estimated }.map { it.currency to it.amount }).forEach { (currency,total) -> Text("${tr(R.string.estimate)}: ${moneyFormat(total.toPlainString(), currency)}") }
+            Text("${tr(R.string.remaining)}: ${moneyFormat(Money.remaining(project.budget, actual.filter { it.currency == project.currency }.map { it.amount }).toPlainString(), project.currency)}")
+            if(expenses.isEmpty()) Text(tr(R.string.no_expenses))
+            expenses.forEach { e -> Text("${e.title} · ${moneyFormat(e.amount, e.currency)} · ${tr(if(e.estimated) R.string.estimate else R.string.actual)}") }
+            OutlinedButton({ expense = true }) { Text(tr(R.string.new_expense)) }
+        } }
+        item { Panel { Text(tr(R.string.quotes), style = MaterialTheme.typography.titleLarge); Text(tr(R.string.quote_note), style = MaterialTheme.typography.bodySmall)
+            if(quotes.isEmpty()) Text(tr(R.string.no_quotes))
+            quotes.sortedWith(compareBy<Quote> { it.currency }.thenBy { java.math.BigDecimal(it.amount) }).forEach { q ->
+                Text("${q.company} · ${moneyFormat(q.amount, q.currency)}", style = MaterialTheme.typography.titleMedium); Text(q.services)
+            }; OutlinedButton({ quote = true }) { Text(tr(R.string.new_quote)) }
+        } }
+        item { Panel { Text(tr(R.string.local_assistant), style = MaterialTheme.typography.titleLarge); Text(tr(R.string.plan_note)); Button({ plan = true }) { Text(tr(R.string.local_assistant)) } } }
+        item { Panel { Text(tr(R.string.settings), style = MaterialTheme.typography.titleLarge)
+            Choice(tr(R.string.language), settings.locale, listOf("" to tr(R.string.system_language), "en-GB" to "English (UK)", "en-US" to "English (US)", "fr-FR" to "Français", "es-ES" to "Español", "de-DE" to "Deutsch", "ar" to "العربية")) { vm.setting("locale", it) }
+            Toggle(tr(R.string.dark_mode), settings.dark, { vm.setting("dark", it) }); Toggle(tr(R.string.speak_enabled), settings.spoken, { vm.setting("spoken", it) })
+            TextButton({ vm.clearSearches() }) { Text(tr(R.string.clear_searches)) }
+        } }
+        item { Panel { Text(tr(R.string.backup), style = MaterialTheme.typography.titleLarge); Text(tr(R.string.backup_note), style = MaterialTheme.typography.bodySmall)
+            FlowRow(horizontalArrangement = Arrangement.spacedBy(10.dp)) { OutlinedButton({ backup = false }) { Text(tr(R.string.backup)) }; OutlinedButton({ backup = true }) { Text(tr(R.string.restore)) } }
+        } }
+        item { Panel { Text(tr(R.string.premium), style = MaterialTheme.typography.titleLarge); Text(tr(R.string.premium_note)) } }
+        item { Panel { Text(tr(R.string.privacy), style = MaterialTheme.typography.titleLarge); Text(tr(R.string.privacy_body)); TextButton({ deleteAll = true }) { Text(tr(R.string.delete_all), color = MaterialTheme.colorScheme.error) }; Text(tr(R.string.legal_note), style = MaterialTheme.typography.bodySmall) } }
+    }
+    if(editProject) ProjectForm(project, { editProject = false }) { name, date, planned, currency, budget -> vm.run { vm.repository.dao.project(project.copy(name = name, movingDate = date, plannedBoxes = planned.toIntOrNull(), currency = currency, budget = budget)) }; editProject = false }
+    if(expense || quote) {
+        var title by remember { mutableStateOf("") }; var amount by remember { mutableStateOf("") }; var currency by remember { mutableStateOf(project.currency) }
+        var services by remember { mutableStateOf("") }; var estimated by remember { mutableStateOf(false) }
+        FormDialog(tr(if(quote) R.string.new_quote else R.string.new_expense), { expense = false; quote = false }, {
+            val isQuote = quote; vm.run { if(isQuote) vm.repository.dao.quote(Quote(projectId = project.id, company = title, amount = Money.parse(amount).toPlainString(), currency = currency, services = services))
+                else vm.repository.dao.expense(Expense(projectId = project.id, title = title, amount = Money.parse(amount).toPlainString(), currency = currency, estimated = estimated)) }
+            expense = false; quote = false
+        }, valid = title.isNotBlank() && runCatching { Money.parse(amount); java.util.Currency.getInstance(currency) }.isSuccess) {
+            Field(tr(if(quote) R.string.company else R.string.expense_title), title, { title = it }); Field(tr(R.string.amount), amount, { amount = it }, true)
+            Field(tr(R.string.currency), currency, { currency = it.uppercase(java.util.Locale.ROOT) })
+            if(quote) Field(tr(R.string.services), services, { services = it }) else Toggle(tr(R.string.estimate), estimated, { estimated = it })
+        }
+    }
+    backup?.let { restore ->
+        var pass by remember { mutableStateOf("") }
+        FormDialog(tr(if(restore) R.string.restore else R.string.backup), { backup = null }, { activity.backup(pass, restore); pass = ""; backup = null }, valid = pass.length >= 12) {
+            Text(tr(R.string.backup_note)); Field(tr(R.string.password), pass, { pass = it }, password = true)
+        }
+    }
+    if(deleteAll) Confirm(tr(R.string.delete_all), tr(R.string.confirm_delete), { deleteAll = false }) {
+        vm.run { vm.repository.database.withTransactionDelete(); vm.clearSearches(); vm.openedBox.value = null }; deleteAll = false
+    }
+    if(plan) {
+        val suggestions = data.rooms.filter { it.projectId == project.id }.map { tr(R.string.plan_task, it.name) }
+        FormDialog(tr(R.string.local_assistant), { plan = false }, { vm.run {
+            val existing = data.tasks.filter { it.projectId == project.id }.map { it.title }.toSet()
+            suggestions.filter { it !in existing }.forEach { vm.repository.dao.task(MovingTask(projectId = project.id, title = it)) }
+        }; plan = false }, tr(R.string.add_plan), valid = suggestions.isNotEmpty()) { Text(tr(R.string.plan_note)); suggestions.forEach { Text(it) } }
+    }
+}
+
+private suspend fun InventoryDatabase.withTransactionDelete() = withTransaction { dao().deleteAll(); dao().clearSearch() }
+@Composable fun moneyFormat(amount: String, currency: String): String {
+    val locale = appLocale()
+    return runCatching { NumberFormat.getCurrencyInstance(locale).apply { this.currency = java.util.Currency.getInstance(currency) }.format(java.math.BigDecimal(amount)) }.getOrDefault("$currency $amount")
+}

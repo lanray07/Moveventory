@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <plurals name="days_until_count">
+    <item quantity="zero">الأيام المتبقية للانتقال: %1$d</item>
+    <item quantity="one">الأيام المتبقية للانتقال: %1$d</item>
+    <item quantity="two">الأيام المتبقية للانتقال: %1$d</item>
+    <item quantity="few">الأيام المتبقية للانتقال: %1$d</item>
+    <item quantity="many">الأيام المتبقية للانتقال: %1$d</item>
+    <item quantity="other">الأيام المتبقية للانتقال: %1$d</item>
+  </plurals>
+  <plurals name="days_since_count">
+    <item quantity="zero">الأيام منذ الانتقال: %1$d</item>
+    <item quantity="one">الأيام منذ الانتقال: %1$d</item>
+    <item quantity="two">الأيام منذ الانتقال: %1$d</item>
+    <item quantity="few">الأيام منذ الانتقال: %1$d</item>
+    <item quantity="many">الأيام منذ الانتقال: %1$d</item>
+    <item quantity="other">الأيام منذ الانتقال: %1$d</item>
+  </plurals>
+  <plurals name="boxes_count">
+    <item quantity="zero">الصناديق المسجلة: %1$d</item>
+    <item quantity="one">الصناديق المسجلة: %1$d</item>
+    <item quantity="two">الصناديق المسجلة: %1$d</item>
+    <item quantity="few">الصناديق المسجلة: %1$d</item>
+    <item quantity="many">الصناديق المسجلة: %1$d</item>
+    <item quantity="other">الصناديق المسجلة: %1$d</item>
+  </plurals>
+  <plurals name="selected_boxes_count">
+    <item quantity="zero">الصناديق المحددة: %1$d</item>
+    <item quantity="one">الصناديق المحددة: %1$d</item>
+    <item quantity="two">الصناديق المحددة: %1$d</item>
+    <item quantity="few">الصناديق المحددة: %1$d</item>
+    <item quantity="many">الصناديق المحددة: %1$d</item>
+    <item quantity="other">الصناديق المحددة: %1$d</item>
+  </plurals>
+</resources>

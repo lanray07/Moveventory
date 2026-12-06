@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <plurals name="days_until_count">
+    <item quantity="one">%1$d jour avant le déménagement</item>
+    <item quantity="other">%1$d jours avant le déménagement</item>
+  </plurals>
+  <plurals name="days_since_count">
+    <item quantity="one">%1$d jour depuis le déménagement</item>
+    <item quantity="other">%1$d jours depuis le déménagement</item>
+  </plurals>
+  <plurals name="boxes_count">
+    <item quantity="one">%1$d carton enregistré</item>
+    <item quantity="other">%1$d cartons enregistrés</item>
+  </plurals>
+  <plurals name="selected_boxes_count">
+    <item quantity="one">%1$d carton sélectionné</item>
+    <item quantity="other">%1$d cartons sélectionnés</item>
+  </plurals>
+</resources>

@@ -1,0 +1,376 @@
+D:\App Projects\Moveventory\app\build.gradle.kts:13: Warning: Not targeting the latest versions of Android; compatibility modes apply. Consider testing and updating this version. Consult the android.os.Build.VERSION_CODES javadoc for details. [OldTargetApi]
+        targetSdk = 35
+        ~~~~~~~~~~~~~~
+
+   Explanation for issues of type "OldTargetApi":
+   When your application or sdk runs on a version of Android that is more
+   recent than your targetSdkVersion specifies that it has been tested with,
+   various compatibility modes kick in. This ensures that your application
+   continues to work, but it may look out of place. For example, if the
+   targetSdkVersion is less than 14, your app may get an option button in the
+   UI.
+
+   To fix this issue, set the targetSdkVersion to the highest available value.
+   Then test your app to make sure everything works correctly. You may want to
+   consult the compatibility notes to see what changes apply to each version
+   you are adding support for:
+   https://developer.android.com/reference/android/os/Build.VERSION_CODES.html
+   as well as follow this guide:
+   https://developer.android.com/distribute/best-practices/develop/target-sdk.
+   html
+
+   https://developer.android.com/distribute/best-practices/develop/target-sdk.html
+
+D:\App Projects\Moveventory\app\src\main\java\com\moveventory\app\MoveventoryUi.kt:70: Warning: Found dynamic locale changes, but did not find corresponding Play Core library calls for downloading languages and splitting by language is not disabled in the bundle configuration [AppBundleLocaleChanges]
+    val configuration = Configuration(LocalConfiguration.current).apply { if (settings.locale.isNotBlank()) setLocale(Locale.forLanguageTag(settings.locale)) }
+                                                                                                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "AppBundleLocaleChanges":
+   When changing locales at runtime (e.g. to provide an in-app language
+   switcher), the Android App Bundle must be configured to not split by locale
+   or the Play Core library must be used to download additional locales at
+   runtime.
+
+   https://developer.android.com/guide/app-bundle/configure-base#handling_language_changes
+
+D:\App Projects\Moveventory\app\build.gradle.kts:28: Warning: A newer version of androidx.compose:compose-bom than 2025.06.01 is available: 2026.12.00 [GradleDependency]
+    implementation(platform("androidx.compose:compose-bom:2025.06.01"))
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\build.gradle.kts:29: Warning: A newer version of androidx.compose:compose-bom than 2025.06.01 is available: 2026.12.00 [GradleDependency]
+    androidTestImplementation(platform("androidx.compose:compose-bom:2025.06.01"))
+                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\build.gradle.kts:30: Warning: A newer version of androidx.activity:activity-compose than 1.10.1 is available: 1.13.0 [GradleDependency]
+    implementation("androidx.activity:activity-compose:1.10.1")
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\build.gradle.kts:35: Warning: A newer version of androidx.lifecycle:lifecycle-viewmodel-compose than 2.8.7 is available: 2.11.1 [GradleDependency]
+    implementation("androidx.lifecycle:lifecycle-viewmodel-compose:2.8.7")
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\build.gradle.kts:36: Warning: A newer version of androidx.lifecycle:lifecycle-runtime-compose than 2.8.7 is available: 2.11.1 [GradleDependency]
+    implementation("androidx.lifecycle:lifecycle-runtime-compose:2.8.7")
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\build.gradle.kts:37: Warning: A newer version of androidx.room:room-runtime than 2.6.1 is available: 2.8.5 [GradleDependency]
+    implementation("androidx.room:room-runtime:2.6.1")
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\build.gradle.kts:38: Warning: A newer version of androidx.room:room-ktx than 2.6.1 is available: 2.8.5 [GradleDependency]
+    implementation("androidx.room:room-ktx:2.6.1")
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\build.gradle.kts:39: Warning: A newer version of androidx.room:room-compiler than 2.6.1 is available: 2.8.5 [GradleDependency]
+    ksp("androidx.room:room-compiler:2.6.1")
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\build.gradle.kts:40: Warning: A newer version of androidx.datastore:datastore-preferences than 1.1.1 is available: 1.3.0 [GradleDependency]
+    implementation("androidx.datastore:datastore-preferences:1.1.1")
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\build.gradle.kts:45: Warning: A newer version of androidx.test:runner than 1.6.2 is available: 1.7.0 [GradleDependency]
+    androidTestImplementation("androidx.test:runner:1.6.2")
+                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\build.gradle.kts:46: Warning: A newer version of androidx.test.ext:junit than 1.2.1 is available: 1.3.0 [GradleDependency]
+    androidTestImplementation("androidx.test.ext:junit:1.2.1")
+                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "GradleDependency":
+   This detector looks for usages of libraries where the version you are using
+   is not the current stable release. Using older versions is fine, and there
+   are cases where you deliberately want to stick with an older version.
+   However, you may simply not be aware that a more recent version is
+   available, and that is what this lint check helps find.
+
+D:\App Projects\Moveventory\app\src\main\res\values-es\plurals.xml:3: Warning: For locale "es" (Spanish) the following quantity should also be defined: many [MissingQuantity]
+  <plurals name="days_until_count">
+  ^
+D:\App Projects\Moveventory\app\src\main\res\values-fr\plurals.xml:3: Warning: For locale "fr" (French) the following quantity should also be defined: many (e.g. "1000000 de jours") [MissingQuantity]
+  <plurals name="days_until_count">
+  ^
+D:\App Projects\Moveventory\app\src\main\res\values-es\plurals.xml:7: Warning: For locale "es" (Spanish) the following quantity should also be defined: many [MissingQuantity]
+  <plurals name="days_since_count">
+  ^
+D:\App Projects\Moveventory\app\src\main\res\values-fr\plurals.xml:7: Warning: For locale "fr" (French) the following quantity should also be defined: many (e.g. "1000000 de jours") [MissingQuantity]
+  <plurals name="days_since_count">
+  ^
+D:\App Projects\Moveventory\app\src\main\res\values-es\plurals.xml:11: Warning: For locale "es" (Spanish) the following quantity should also be defined: many [MissingQuantity]
+  <plurals name="boxes_count">
+  ^
+D:\App Projects\Moveventory\app\src\main\res\values-fr\plurals.xml:11: Warning: For locale "fr" (French) the following quantity should also be defined: many (e.g. "1000000 de jours") [MissingQuantity]
+  <plurals name="boxes_count">
+  ^
+D:\App Projects\Moveventory\app\src\main\res\values-es\plurals.xml:15: Warning: For locale "es" (Spanish) the following quantity should also be defined: many [MissingQuantity]
+  <plurals name="selected_boxes_count">
+  ^
+D:\App Projects\Moveventory\app\src\main\res\values-fr\plurals.xml:15: Warning: For locale "fr" (French) the following quantity should also be defined: many (e.g. "1000000 de jours") [MissingQuantity]
+  <plurals name="selected_boxes_count">
+  ^
+
+   Explanation for issues of type "MissingQuantity":
+   Different languages have different rules for grammatical agreement with
+   quantity. In English, for example, the quantity 1 is a special case. We
+   write "1 book", but for any other quantity we'd write "n books". This
+   distinction between singular and plural is very common, but other languages
+   make finer distinctions.
+
+   This lint check looks at each translation of a <plural> and makes sure that
+   all the quantity strings considered by the given language are provided by
+   this translation.
+
+   For example, an English translation must provide a string for
+   quantity="one". Similarly, a Czech translation must provide a string for
+   quantity="few".
+
+   https://developer.android.com/guide/topics/resources/string-resource.html#Plurals
+
+D:\App Projects\Moveventory\app\src\main\res\values-de\plurals.xml:8: Warning: "seit dem" is a common misspelling; did you mean "seitdem"? [Typos]
+    <item quantity="one">%1$d Tag seit dem Umzug</item>
+                                  ^
+D:\App Projects\Moveventory\app\src\main\res\values-de\plurals.xml:9: Warning: "seit dem" is a common misspelling; did you mean "seitdem"? [Typos]
+    <item quantity="other">%1$d Tage seit dem Umzug</item>
+                                     ^
+D:\App Projects\Moveventory\app\src\main\res\values-de\strings.xml:115: Warning: "seit dem" is a common misspelling; did you mean "seitdem"? [Typos]
+  <string name="days_since">%1$d Tage seit dem Umzug</string>
+                                      ^
+
+   Explanation for issues of type "Typos":
+   This check looks through the string definitions, and if it finds any words
+   that look like likely misspellings, they are flagged.
+
+D:\App Projects\Moveventory\app\src\main\res\values\strings.xml:73: Warning: Formatting %d followed by words ("boxes"): This should probably be a plural rather than a string [PluralsCandidate]
+  <string name="selected_count">%1$d boxes selected</string>
+  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values\strings.xml:114: Warning: Formatting %d followed by words ("days"): This should probably be a plural rather than a string [PluralsCandidate]
+  <string name="days_until">%1$d days to moving day</string>
+  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values\strings.xml:115: Warning: Formatting %d followed by words ("days"): This should probably be a plural rather than a string [PluralsCandidate]
+  <string name="days_since">%1$d days since moving day</string>
+  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values\strings.xml:121: Warning: Formatting %d followed by words ("boxes"): This should probably be a plural rather than a string [PluralsCandidate]
+  <string name="box_count">%1$d boxes recorded</string>
+  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values\strings.xml:122: Warning: Formatting %d followed by words ("planned"): This should probably be a plural rather than a string [PluralsCandidate]
+  <string name="progress">%1$d of %2$d planned boxes packed</string>
+  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values\strings.xml:123: Warning: Formatting %d followed by words ("packed"): This should probably be a plural rather than a string [PluralsCandidate]
+  <string name="unknown_total">%1$d packed · planned total not set</string>
+  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values\strings.xml:135: Warning: Formatting %d followed by words ("packed"): This should probably be a plural rather than a string [PluralsCandidate]
+  <string name="room_progress">%1$d packed · %2$d recorded boxes</string>
+  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values\strings.xml:161: Warning: Formatting %d followed by words ("moves"): This should probably be a plural rather than a string [PluralsCandidate]
+  <string name="restore_detail">The backup contains %1$d moves and %2$d boxes. Existing local records will be replaced. QR identifiers will be preserved.</string>
+  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values\strings.xml:200: Warning: Formatting %d followed by words ("tasks"): This should probably be a plural rather than a string [PluralsCandidate]
+  <string name="task_progress">%1$d of %2$d tasks completed</string>
+  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values\strings.xml:211: Warning: Formatting %d followed by words ("labels"): This should probably be a plural rather than a string [PluralsCandidate]
+  <string name="label_pages">%1$d labels per page · %2$d pages</string>
+  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "PluralsCandidate":
+   This lint check looks for potential errors in internationalization where
+   you have translated a message which involves a quantity and it looks like
+   other parts of the string may need grammatical changes.
+
+   For example, rather than something like this:
+     <string name="try_again">Try again in %d seconds.</string>
+   you should be using a plural:
+      <plurals name="try_again">
+           <item quantity="one">Try again in %d second</item>
+           <item quantity="other">Try again in %d seconds</item>
+       </plurals>
+   This will ensure that in other languages the right set of translations are
+   provided for the different quantity classes.
+
+   (This check depends on some heuristics, so it may not accurately determine
+   whether a string really should be a quantity. You can use tools:ignore to
+   filter out false positives.
+
+   https://developer.android.com/guide/topics/resources/string-resource.html#Plurals
+
+D:\App Projects\Moveventory\app\src\main\AndroidManifest.xml:9: Warning: The attribute android:allowBackup is deprecated from Android 12 and higher and may be removed in future versions. Consider adding the attribute android:dataExtractionRules specifying an @xml resource which configures cloud backups and device transfers on Android 12 and higher. [DataExtractionRules]
+    <application android:label="@string/app_name" android:icon="@mipmap/ic_launcher" android:theme="@style/AppTheme" android:allowBackup="false" android:supportsRtl="true">
+                                                                                                                                          ~~~~~
+
+   Explanation for issues of type "DataExtractionRules":
+   Before Android 12, the attributes android:allowBackup and
+   android:fullBackupContent were used to configure all forms of backup,
+   including cloud backups, device-to-device transfers and adb backup.
+
+   In Android 12 and higher, these attributes have been deprecated and will
+   only apply to cloud backups. You should instead use the attribute
+   android:dataExtractionRules, specifying an @xml resource that configures
+   which files to back up, for cloud backups and for device-to-device
+   transfers, separately. If your minSdkVersion supports older versions,
+   you'll still want to specify an android:fullBackupContent resource if the
+   default behavior is not right for your app.
+
+   https://developer.android.com/about/versions/12/backup-restore#xml-changes
+   https://goo.gle/DataExtractionRules
+
+D:\App Projects\Moveventory\app\src\main\res\mipmap-anydpi-v26: Warning: This folder configuration (v26) is unnecessary; minSdkVersion is 26. Merge all the resources in this folder into mipmap-anydpi. [ObsoleteSdkInt]
+
+   Explanation for issues of type "ObsoleteSdkInt":
+   This check flags version checks that are not necessary, because the
+   minSdkVersion (or surrounding known API level) is already at least as high
+   as the version checked for.
+
+   Similarly, it also looks for resources in -vNN folders, such as values-v14
+   where the version qualifier is less than or equal to the minSdkVersion,
+   where the contents should be merged into the best folder.
+
+D:\App Projects\Moveventory\app\src\main\res\values\strings.xml:19: Warning: The resource R.string.create appears to be unused [UnusedResources]
+  <string name="create">Create</string>
+          ~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values\strings.xml:55: Warning: The resource R.string.recent_searches appears to be unused [UnusedResources]
+  <string name="recent_searches">Recent searches</string>
+          ~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values\strings.xml:56: Warning: The resource R.string.saved_searches appears to be unused [UnusedResources]
+  <string name="saved_searches">Saved searches</string>
+          ~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values\strings.xml:73: Warning: The resource R.string.selected_count appears to be unused [UnusedResources]
+  <string name="selected_count">%1$d boxes selected</string>
+          ~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values\strings.xml:103: Warning: The resource R.string.manual_code appears to be unused [UnusedResources]
+  <string name="manual_code">Or type a box code in Smart Box Finder.</string>
+          ~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values\strings.xml:114: Warning: The resource R.string.days_until appears to be unused [UnusedResources]
+  <string name="days_until">%1$d days to moving day</string>
+          ~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values\strings.xml:115: Warning: The resource R.string.days_since appears to be unused [UnusedResources]
+  <string name="days_since">%1$d days since moving day</string>
+          ~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values\strings.xml:117: Warning: The resource R.string.packed appears to be unused [UnusedResources]
+  <string name="packed">Packed</string>
+          ~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values\strings.xml:121: Warning: The resource R.string.box_count appears to be unused [UnusedResources]
+  <string name="box_count">%1$d boxes recorded</string>
+          ~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values\strings.xml:130: Warning: The resource R.string.complete appears to be unused [UnusedResources]
+  <string name="complete">Complete</string>
+          ~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values\strings.xml:131: Warning: The resource R.string.reopen appears to be unused [UnusedResources]
+  <string name="reopen">Reopen</string>
+          ~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values\strings.xml:173: Warning: The resource R.string.working appears to be unused [UnusedResources]
+  <string name="working">Working…</string>
+          ~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values\strings.xml:181: Warning: The resource R.string.box_details appears to be unused [UnusedResources]
+  <string name="box_details">Box details</string>
+          ~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values\strings.xml:198: Warning: The resource R.string.update_move appears to be unused [UnusedResources]
+  <string name="update_move">Update move</string>
+          ~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values\strings.xml:204: Warning: The resource R.string.duplicate_hint appears to be unused [UnusedResources]
+  <string name="duplicate_hint">Similar names can appear in more than one box. Each result shows its own recorded box.</string>
+          ~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values\strings.xml:209: Warning: The resource R.string.move_date_invalid appears to be unused [UnusedResources]
+  <string name="move_date_invalid">Use a valid date in YYYY-MM-DD format.</string>
+          ~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values\strings.xml:212: Warning: The resource R.string.summary appears to be unused [UnusedResources]
+  <string name="summary">Recorded overview</string>
+          ~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values\strings.xml:215: Warning: The resource R.string.no_projects appears to be unused [UnusedResources]
+  <string name="no_projects">Create your first moving project.</string>
+          ~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values\strings.xml:216: Warning: The resource R.string.save_location appears to be unused [UnusedResources]
+  <string name="save_location">Update location</string>
+          ~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values\strings.xml:217: Warning: The resource R.string.private_export appears to be unused [UnusedResources]
+  <string name="private_export">Review visible information before sharing.</string>
+          ~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values\strings.xml:219: Warning: The resource R.string.done appears to be unused [UnusedResources]
+  <string name="done">Done</string>
+          ~~~~~~~~~~~
+
+   Explanation for issues of type "UnusedResources":
+   Unused resources make applications larger and slow down builds.
+
+
+   The unused resource check can ignore tests. If you want to include
+   resources that are only referenced from tests, consider packaging them in a
+   test source set instead.
+
+   You can include test sources in the unused resource check by setting the
+   system property lint.unused-resources.include-tests =true, and to exclude
+   them (usually for performance reasons), use
+   lint.unused-resources.exclude-tests =true.
+   ,
+
+D:\App Projects\Moveventory\app\src\main\res\mipmap-anydpi-v26\ic_launcher.xml:1: Warning: The application adaptive icon is missing a monochrome tag [MonochromeLauncherIcon]
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android"><background android:drawable="@color/icon_background"/><foreground android:drawable="@drawable/ic_launcher"/></adaptive-icon>
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "MonochromeLauncherIcon":
+   If android:roundIcon and android:icon are both in your manifest, you must
+   either remove the reference to android:roundIcon if it is not needed; or,
+   supply the monochrome icon in the drawable defined by the android:roundIcon
+   and android:icon attribute.
+
+   For example, if android:roundIcon and android:icon are both in the
+   manifest, a launcher might choose to use android:roundIcon over
+   android:icon to display the adaptive app icon. Therefore, your themed
+   application iconwill not show if your monochrome attribute is not also
+   specified in android:roundIcon.
+
+D:\App Projects\Moveventory\app\src\main\java\com\moveventory\app\labels\LabelRenderer.kt:34: Warning: Use the KTX function createBitmap instead? [UseKtx]
+        return Bitmap.createBitmap(matrix.width * scale, matrix.height * scale, Bitmap.Config.ARGB_8888).also { bitmap ->
+               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\java\com\moveventory\app\labels\LabelRenderer.kt:49: Warning: Use the KTX extension function Canvas.withTranslation instead? [UseKtx]
+        canvas.save(); canvas.translate(x, y); layout.draw(canvas); canvas.restore()
+        ~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\java\com\moveventory\app\labels\LabelRenderer.kt:85: Warning: Use the KTX function createBitmap instead? [UseKtx]
+        val bitmap = Bitmap.createBitmap((layout.labelWidthMm * PT_PER_MM * scale).toInt(),
+                     ^
+D:\App Projects\Moveventory\app\src\main\java\com\moveventory\app\labels\LabelRenderer.kt:106: Warning: Use the KTX extension function Canvas.withTranslation instead? [UseKtx]
+                    canvas.save()
+                    ~~~~~~~~~~~~~
+
+   Explanation for issues of type "UseKtx":
+   The Android KTX libraries decorates the Android platform SDK as well as
+   various libraries with more convenient extension functions available from
+   Kotlin, allowing you to use default parameters, named parameters, and
+   more.
+
+   Available options:
+
+   **remove-defaults** (default is true):
+   Whether to skip arguments that match the defaults provided by the extension.
+
+   Extensions often provide default values for some of the parameters. For example:
+   ```kotlin
+   fun Path.readLines(charset: Charset = Charsets.UTF_8): List<String> { return Files.readAllLines(this, charset) }
+   ```
+   This lint check will by default automatically omit parameters that match the default, so if your code was calling ```kotlin
+   Files.readAllLines(file, Charset.UTF_8)
+   ```
+   lint would replace this with
+   ```kotlin
+   file.readLines()
+   ```
+   rather than
+   ```kotlin
+   file.readLines(Charset.UTF_8
+   ```
+   You can turn this behavior off using this option.
+
+   To configure this option, use a `lint.xml` file with an <option> like this:
+
+   ```xml
+   <lint>
+       <issue id="UseKtx">
+           <option name="remove-defaults" value="true" />
+       </issue>
+   </lint>
+   ```
+
+   **require-present** (default is true):
+   Whether to only offer extensions already available.
+
+   This option lets you only have lint suggest extension replacements if those extensions are already available on the class path (in other words, you're already depending on the library containing the extension method.)
+
+   To configure this option, use a `lint.xml` file with an <option> like this:
+
+   ```xml
+   <lint>
+       <issue id="UseKtx">
+           <option name="require-present" value="true" />
+       </issue>
+   </lint>
+   ```
+
+0 errors, 62 warnings

@@ -1,0 +1,8 @@
+
+com.moveventory.app.CapabilityTest:..
+com.moveventory.app.InventoryInstrumentedTest:...........
+com.moveventory.app.UiJourneyTest:....
+
+Time: 51.293
+
+OK (17 tests)

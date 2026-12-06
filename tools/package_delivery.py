@@ -1,0 +1,60 @@
+"""Copy verified local artifacts and produce a hash manifest. Does not build or publish."""
+import csv
+import hashlib
+from pathlib import Path
+import shutil
+import xml.etree.ElementTree as ET
+
+ROOT=Path(__file__).resolve().parents[1]
+OUT=ROOT/'deliverables'
+
+def copy(source, target):
+    source=ROOT/source; target=OUT/target
+    if source.is_file():
+        target.parent.mkdir(parents=True,exist_ok=True); shutil.copy2(source,target)
+
+copy('app/build/outputs/apk/debug/app-debug.apk','android/debug/Moveventory-debug.apk')
+copy('app/build/outputs/apk/release/app-release-unsigned.apk','android/release/Moveventory-release-unsigned.apk')
+sample_source='deliverables/validation/fire/validation/'
+for name in ['A4','Letter','Single','Used-sheet']:
+    copy(sample_source+f'Moveventory-{name}.pdf',f'qr-labels/sample-pdf-sheets/Moveventory-{name}.pdf')
+copy(sample_source+'Moveventory-label.png','qr-labels/sample-labels/Moveventory-label.png')
+screenshots=[]
+for device in ['fire','emulator']:
+    folder=OUT/'validation'/device/'screenshots'
+    for file in sorted(folder.glob('*.png')):
+        locale=next((tag for tag in ['fr-FR','es-ES','de-DE','ar'] if file.name.startswith(tag+'-')),'en-GB')
+        screenshots.append({'device':device,'locale':locale,'file':file.relative_to(OUT).as_posix(),'use':'raw validation capture; not submission-approved'})
+folder=OUT/'store-assets/screenshots'; folder.mkdir(parents=True,exist_ok=True)
+with (folder/'SCREENSHOT_MANIFEST.csv').open('w',encoding='utf-8',newline='') as file:
+    writer=csv.DictWriter(file,fieldnames=['device','locale','file','use']); writer.writeheader(); writer.writerows(screenshots)
+for name in ['final-build.log','release-checks.log','capture-check-build.log','fire-tests.log','emulator-tests.log','localization-check.log']:
+    file=ROOT/name
+    if file.is_file():
+        raw=file.read_bytes()
+        encoding='utf-16' if raw.startswith((b'\xff\xfe',b'\xfe\xff')) else 'utf-8-sig'
+        target=OUT/'android/build-logs'/name; target.parent.mkdir(parents=True,exist_ok=True)
+        content=raw.decode(encoding,errors='replace').replace('\r','')
+        target.write_text('\n'.join(line.rstrip() for line in content.splitlines()).rstrip()+'\n',encoding='utf-8',newline='\n')
+for file in (ROOT/'app/build/test-results/testDebugUnitTest').glob('*.xml'):
+    target=OUT/'validation/unit'/file.name; target.parent.mkdir(parents=True,exist_ok=True)
+    tree=ET.parse(file)
+    if 'hostname' in tree.getroot().attrib: tree.getroot().set('hostname','local-build-host')
+    tree.write(target,encoding='utf-8',xml_declaration=True)
+for filename in ['lint-results-debug.txt','lint-results-debug.html','lint-results-debug.xml']:
+    copy('app/build/reports/'+filename,'validation/lint/'+filename)
+
+for file in OUT.rglob('*'):
+    if file.is_file() and file.suffix.lower() in {'.log','.txt','.html','.xml','.json','.csv','.md','.svg'}:
+        content=file.read_text(encoding='utf-8-sig').replace('\r','')
+        file.write_text('\n'.join(line.rstrip() for line in content.splitlines()).rstrip()+'\n',encoding='utf-8',newline='\n')
+
+rows=[]
+for file in sorted(OUT.rglob('*')):
+    if not file.is_file() or file.name=='DELIVERABLES_MANIFEST.csv': continue
+    data=file.read_bytes()
+    rows.append({'path':file.relative_to(OUT).as_posix(),'bytes':len(data),'sha256':hashlib.sha256(data).hexdigest()})
+OUT.mkdir(exist_ok=True)
+with (OUT/'DELIVERABLES_MANIFEST.csv').open('w',encoding='utf-8',newline='') as file:
+    writer=csv.DictWriter(file,fieldnames=['path','bytes','sha256']); writer.writeheader(); writer.writerows(rows)
+print(f'Manifest contains {len(rows)} existing files.')

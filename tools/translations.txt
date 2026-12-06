@@ -1,0 +1,219 @@
+# Agent-drafted translations. Native-speaker review remains outstanding.
+app_name|Moveventory|Moveventory|Moveventory|Moveventory
+tagline|Un déménagement serein, carton après carton.|Una mudanza tranquila, caja a caja.|Entspannt umziehen, Karton für Karton.|انتقال أهدأ، صندوقًا تلو الآخر.
+dashboard|Votre déménagement|Tu mudanza|Dein Umzug|انتقالك
+boxes|Cartons|Cajas|Kartons|الصناديق
+rooms|Pièces|Habitaciones|Räume|الغرف
+tasks|Tâches|Tareas|Aufgaben|المهام
+more|Plus|Más|Mehr|المزيد
+finder|Retrouver un carton|Buscador de cajas|Kartonsuche|البحث عن الصناديق
+finder_hint|Objet, carton, pièce ou étiquette|Objeto, caja, habitación o etiqueta|Gegenstand, Karton, Raum oder Schlagwort|غرض أو صندوق أو غرفة أو وسم
+finder_note|Recherchez dans votre inventaire, même hors ligne.|Busca en tu inventario, incluso sin conexión.|Auch offline im erfassten Inventar suchen.|ابحث في مخزونك المسجل، حتى دون اتصال.
+new_project|Créer un déménagement|Crear mudanza|Umzug anlegen|إنشاء انتقال
+project_name|Nom du déménagement|Nombre de la mudanza|Name des Umzugs|اسم الانتقال
+moving_date|Date (AAAA-MM-JJ, facultative)|Fecha (AAAA-MM-DD, opcional)|Datum (JJJJ-MM-TT, optional)|التاريخ (YYYY-MM-DD، اختياري)
+planned_boxes|Cartons prévus (facultatif)|Cajas previstas (opcional)|Geplante Kartons (optional)|عدد الصناديق المخطط (اختياري)
+currency|Code de devise|Código de moneda|Währungscode|رمز العملة
+budget|Budget prévu|Presupuesto previsto|Geplantes Budget|الميزانية المخططة
+create|Créer|Crear|Erstellen|إنشاء
+save|Enregistrer|Guardar|Speichern|حفظ
+cancel|Annuler|Cancelar|Abbrechen|إلغاء
+close|Fermer|Cerrar|Schließen|إغلاق
+back|Retour|Volver|Zurück|رجوع
+edit|Modifier|Editar|Bearbeiten|تعديل
+delete|Supprimer|Eliminar|Löschen|حذف
+confirm_delete|Supprimer cet enregistrement ? Cette action est irréversible.|¿Eliminar este registro? No se puede deshacer.|Diesen Eintrag unwiderruflich löschen?|هل تريد حذف هذا السجل؟ لا يمكن التراجع.
+new_box|Nouveau carton|Nueva caja|Neuer Karton|صندوق جديد
+box_name|Nom du carton|Nombre de la caja|Kartonname|اسم الصندوق
+prefix|Préfixe (ex. KIT)|Prefijo (p. ej., KIT)|Präfix (z. B. KIT)|البادئة (مثل KIT)
+source_room|Pièce de départ|Habitación de origen|Ursprungsraum|غرفة التعبئة
+destination|Pièce de destination|Habitación de destino|Zielraum|غرفة الوجهة
+last_location|Dernier emplacement enregistré|Última ubicación registrada|Zuletzt erfasster Standort|آخر موقع مسجل
+fragile|Fragile|Frágil|Zerbrechlich|قابل للكسر
+heavy|Lourd|Pesado|Schwer|ثقيل
+open_first|Ouvrir en premier|Abrir primero|Zuerst öffnen|يُفتح أولًا
+notes|Consignes de manutention|Notas de manipulación|Handhabungshinweise|ملاحظات المناولة
+contents|Contenu|Contenido|Inhalt|المحتويات
+new_item|Ajouter des objets|Añadir objetos|Gegenstände hinzufügen|إضافة أغراض
+item_name|Nom de l’objet|Nombre del objeto|Gegenstandsname|اسم الغرض
+quantity|Quantité|Cantidad|Anzahl|الكمية
+category|Catégorie|Categoría|Kategorie|الفئة
+tags|Étiquettes|Etiquetas|Schlagwörter|الوسوم
+description|Description|Descripción|Beschreibung|الوصف
+empty_boxes|Tout commence par un carton.|Tu mudanza empieza con una caja.|Dein Umzug beginnt mit einem Karton.|يبدأ انتقالك بصندوق واحد.
+empty_boxes_body|Nommez-le, ajoutez son contenu et imprimez une étiquette à scanner.|Ponle nombre, añade su contenido e imprime una etiqueta para escanear.|Benennen, Inhalt erfassen und ein scanbares Etikett drucken.|سمّه وأضف محتوياته ثم اطبع ملصقًا لمسحه لاحقًا.
+no_matches|Aucun résultat enregistré|Sin coincidencias registradas|Keine erfassten Treffer|لا توجد نتائج مسجلة
+no_matches_body|Essayez un mot plus court, un code ou une autre pièce. Vérifiez les filtres.|Prueba una palabra más corta, un código u otra habitación. Revisa los filtros.|Kürzeres Wort, Kartoncode oder anderen Raum versuchen. Filter prüfen.|جرّب كلمة أقصر أو رمز صندوق أو غرفة أخرى، وراجع عوامل التصفية.
+all_boxes|Tous les cartons|Todas las cajas|Alle Kartons|كل الصناديق
+outstanding|Livraison non enregistrée|Pendientes de entrega|Zustellung ausstehend|بانتظار التسليم
+filters|Filtres|Filtros|Filter|عوامل التصفية
+reset|Réinitialiser|Restablecer|Zurücksetzen|إعادة ضبط
+save_filter|Enregistrer les filtres|Guardar filtros|Filter speichern|حفظ عوامل التصفية
+load_filter|Appliquer les filtres enregistrés|Aplicar filtros guardados|Gespeicherte Filter laden|تطبيق عوامل التصفية المحفوظة
+save_search|Enregistrer la recherche|Guardar búsqueda|Suche speichern|حفظ البحث
+recent_searches|Recherches récentes|Búsquedas recientes|Letzte Suchen|عمليات البحث الأخيرة
+saved_searches|Recherches enregistrées|Búsquedas guardadas|Gespeicherte Suchen|عمليات البحث المحفوظة
+clear_searches|Effacer l’historique de recherche|Borrar historial de búsqueda|Suchverlauf löschen|مسح سجل البحث
+room_filter|Filtrer par destination|Filtrar por destino|Nach Zielraum filtern|تصفية حسب الوجهة
+status_filter|Filtrer par état|Filtrar por estado|Nach Status filtern|تصفية حسب الحالة
+any|Tous|Cualquiera|Alle|الكل
+status|État enregistré|Estado registrado|Erfasster Status|الحالة المسجلة
+status_change|Mettre à jour l’état|Actualizar estado|Status aktualisieren|تحديث الحالة المسجلة
+confirm_status|Enregistrer cet état et cet emplacement dans l’historique ?|¿Guardar este estado y ubicación en el historial?|Status und Standort im Verlauf speichern?|هل تريد حفظ هذه الحالة والموقع في سجل الحركة؟
+history|Historique des mouvements|Historial de movimientos|Bewegungsverlauf|سجل الحركة
+no_history|Aucun mouvement enregistré.|Sin movimientos registrados.|Noch keine Bewegung erfasst.|لم تُسجل أي حركة بعد.
+transfer|Déplacer des objets|Mover objetos|Gegenstände verschieben|نقل الأغراض
+transfer_to|Carton de destination|Caja de destino|Zielkarton|صندوق الوجهة
+transfer_note|Déplacez tout ou répartissez la quantité entre les cartons.|Mueve toda la cantidad o repártela entre cajas.|Gesamte Anzahl verschieben oder aufteilen.|انقل الكمية كاملة أو قسّمها بين الصناديق.
+no_other_box|Créez un autre carton dans ce déménagement.|Crea otra caja en esta mudanza.|Einen weiteren Karton für diesen Umzug anlegen.|أنشئ صندوقًا آخر في هذا الانتقال لنقل الأغراض.
+labels|Atelier d’étiquettes|Estudio de etiquetas|Etikettenstudio|استوديو الملصقات
+labels_hint|Des étiquettes prêtes pour votre déménagement.|Etiquetas a la altura de tu mudanza.|Etiketten, die beim Umzug helfen.|ملصقات تسهّل انتقالك.
+select_boxes|Choisir les cartons|Seleccionar cajas|Kartons auswählen|اختيار الصناديق
+selected_count|%1$d cartons sélectionnés|%1$d cajas seleccionadas|%1$d Kartons ausgewählt|الصناديق المحددة: %1$d
+select_all|Tout sélectionner|Seleccionar todo|Alle auswählen|تحديد الكل
+paper|Papier et disposition|Papel y diseño|Papier und Anordnung|الورق والتخطيط
+a4|A4 · 4 étiquettes|A4 · 4 etiquetas|A4 · 4 Etiketten|A4 · أربعة ملصقات
+letter|US Letter · 4 étiquettes|US Letter · 4 etiquetas|US Letter · 4 Etiketten|US Letter · أربعة ملصقات
+single|Étiquette unique · 150 × 110 mm|Etiqueta individual · 150 × 110 mm|Einzeletikett · 150 × 110 mm|ملصق واحد · 150 × 110 مم
+custom|Disposition personnalisée|Diseño personalizado|Eigene Anordnung|تخطيط مخصص
+paper_width|Largeur du papier (mm)|Ancho del papel (mm)|Papierbreite (mm)|عرض الورق (مم)
+paper_height|Hauteur du papier (mm)|Alto del papel (mm)|Papierhöhe (mm)|ارتفاع الورق (مم)
+label_width|Largeur de l’étiquette (mm)|Ancho de etiqueta (mm)|Etikettenbreite (mm)|عرض الملصق (مم)
+label_height|Hauteur de l’étiquette (mm)|Alto de etiqueta (mm)|Etikettenhöhe (mm)|ارتفاع الملصق (مم)
+margin|Marge de page (mm)|Margen de página (mm)|Seitenrand (mm)|هامش الصفحة (مم)
+gap|Espacement (mm)|Separación (mm)|Abstand (mm)|المسافة (مم)
+start_slot|Étiquettes utilisées à ignorer (depuis 0)|Omitir etiquetas usadas (desde 0)|Benutzte Etiketten überspringen (ab 0)|تخطي الملصقات المستخدمة (بدءًا من 0)
+invalid_layout|Ces dimensions ne conviennent pas. Minimum : 70 × 90 mm.|Las medidas no encajan. Mínimo: 70 × 90 mm.|Maße passen nicht. Etiketten mindestens 70 × 90 mm.|هذه الأبعاد غير مناسبة. الحد الأدنى 70 × 90 مم.
+branding|Inclure la marque Moveventory|Incluir marca Moveventory|Moveventory-Marke einfügen|تضمين علامة Moveventory
+room_colour|Utiliser l’accent vert|Usar acento verde azulado|Grünen Akzent verwenden|استخدام اللون الأخضر المزرق
+include_contents|Inclure le résumé privé du contenu|Incluir resumen privado del contenido|Private Inhaltsübersicht einfügen|تضمين ملخص المحتويات الخاص
+include_notes|Inclure les consignes|Incluir notas de manipulación|Handhabungshinweise einfügen|تضمين ملاحظات المناولة
+privacy_label|Confidentialité : le QR contient uniquement un identifiant aléatoire. Le contenu est exclu sauf si vous choisissez de l’inclure.|Privacidad: el QR solo contiene un identificador aleatorio. El contenido se excluye salvo que lo elijas.|Datenschutz: Der QR-Code enthält nur eine zufällige ID. Inhalte erscheinen nur nach deiner Auswahl.|للخصوصية: يحتوي رمز QR على معرّف عشوائي فقط. لا تُضمّن المحتويات إلا باختيارك.
+export_pdf|Exporter le PDF|Exportar PDF|PDF exportieren|تصدير PDF
+export_png|Exporter cette étiquette en PNG|Exportar esta etiqueta como PNG|Dieses Etikett als PNG exportieren|تصدير هذا الملصق بصيغة PNG
+print|Imprimer les étiquettes|Imprimir etiquetas|Etiketten drucken|طباعة الملصقات
+preview|Aperçu de l’étiquette|Vista previa de etiqueta|Etikettenvorschau|معاينة الملصق
+print_advice|Imprimez à 100 %, sans ajustement à la page. Testez une feuille : marges et adhésifs varient.|Imprime al 100 %, sin ajustar a página. Prueba una hoja: los márgenes y adhesivos varían.|Mit 100 % ohne Seitenanpassung drucken. Erst ein Blatt testen; Ränder und Etikettenpapier variieren.|اطبع بالحجم الفعلي 100٪ دون ملاءمة للصفحة. اختبر ورقة أولًا؛ تختلف هوامش الطابعات والملصقات.
+export_confirm|Exporter les étiquettes sélectionnées ?|¿Exportar las etiquetas seleccionadas?|Ausgewählte Etiketten exportieren?|هل تريد تصدير الملصقات المحددة؟
+export_warning|Les noms et pièces seront visibles, ainsi que le contenu et les notes sélectionnés. Partagez avec des personnes de confiance.|Los nombres, destinos y cualquier contenido o nota seleccionados serán visibles. Comparte solo con personas de confianza.|Kartonnamen, Zielräume und ausgewählte Inhalte und Hinweise sind sichtbar. Nur mit vertrauten Personen teilen.|ستظهر أسماء الصناديق وغرف الوجهة وأي محتويات وملاحظات اخترتها. شارك مع من تثق بهم فقط.
+proceed|Continuer|Continuar|Weiter|متابعة
+scan|Scanner un QR|Escanear QR|QR scannen|مسح رمز QR
+scan_prompt|Scannez une étiquette Moveventory. Les données locales sont accessibles hors ligne.|Escanea una etiqueta Moveventory. Los registros locales no necesitan internet.|Moveventory-Etikett scannen. Lokale Datensätze sind ohne Internet abrufbar.|امسح ملصق Moveventory. لا تحتاج السجلات المحلية إلى الإنترنت.
+manual_code|Ou saisissez le code du carton dans la recherche.|O escribe el código en el buscador de cajas.|Oder Kartoncode in der Kartonsuche eingeben.|أو اكتب رمز الصندوق في البحث.
+scan_unavailable|Étiquette introuvable. Utilisez un QR Moveventory V1 associé à un carton sur cet appareil. Sans caméra, la recherche manuelle reste disponible.|No se pudo resolver la etiqueta. Usa un QR Moveventory V1 con un registro en este dispositivo. Si no hay cámara, usa la búsqueda manual.|Etikett nicht gefunden. Moveventory-V1-Etikett mit lokalem Datensatz verwenden. Ohne Kamera bleibt die manuelle Suche verfügbar.|تعذر العثور على سجل الملصق. استخدم رمز Moveventory V1 لصندوق مسجل على هذا الجهاز. إذا تعذرت الكاميرا، يمكنك البحث يدويًا.
+voice|Recherche vocale|Búsqueda por voz|Sprachsuche|البحث الصوتي
+voice_notice|Le service vocal de l’appareil traite votre voix et peut utiliser Internet. Moveventory ne conserve pas l’audio. Vérifiez le texte avant la recherche.|El servicio de voz procesa tu voz y puede usar internet. Moveventory no guarda audio. Revisa el texto antes de buscar.|Der Sprachdienst verarbeitet deine Stimme und nutzt möglicherweise Internet. Moveventory speichert kein Audio. Text vor der Suche prüfen.|تعالج خدمة الكلام في جهازك صوتك وقد تستخدم الإنترنت. لا يحفظ Moveventory الصوت. راجع النص قبل البحث.
+voice_unavailable|La voix est indisponible pour cet appareil ou cette langue, ou l’autorisation a été refusée. Saisissez votre recherche.|La voz no está disponible para este dispositivo o idioma, o se denegó el permiso. Escribe tu búsqueda.|Sprachdienst für Gerät oder Sprache nicht verfügbar oder Zugriff verweigert. Suche bitte eintippen.|الكلام غير متاح لهذا الجهاز أو اللغة، أو تم رفض الإذن. يمكنك كتابة البحث.
+listening|Écoute…|Escuchando…|Hört zu…|جارٍ الاستماع…
+stop|Arrêter|Detener|Stoppen|إيقاف
+transcript|Vérifier la recherche vocale|Revisar búsqueda por voz|Sprachsuche prüfen|مراجعة البحث الصوتي
+read_aloud|Lire ce carton à voix haute|Leer esta caja en voz alta|Karton vorlesen|قراءة هذا الصندوق بصوت عالٍ
+speak_enabled|Activer la lecture vocale|Activar lectura en voz alta|Sprachausgabe aktivieren|تفعيل القراءة الصوتية
+offline|Stocké sur cet appareil|Guardado en este dispositivo|Auf diesem Gerät gespeichert|محفوظ على هذا الجهاز
+days_until|%1$d jours avant le déménagement|%1$d días para la mudanza|%1$d Tage bis zum Umzug|الأيام المتبقية للانتقال: %1$d
+days_since|%1$d jours depuis le déménagement|%1$d días desde la mudanza|%1$d Tage seit dem Umzug|الأيام منذ الانتقال: %1$d
+no_date|Un déménagement à votre rythme|Una mudanza a tu ritmo|Umziehen im eigenen Tempo|انتقال حسب وتيرتك
+packed|Emballés|Embaladas|Gepackt|معبأة
+loaded|Chargés|Cargadas|Verladen|محمّلة
+delivered|Livrés|Entregadas|Zugestellt|مسلّمة
+unpacked|Déballés|Desembaladas|Ausgepackt|أُفرغت
+box_count|%1$d cartons enregistrés|%1$d cajas registradas|%1$d Kartons erfasst|الصناديق المسجلة: %1$d
+progress|%1$d cartons emballés sur %2$d prévus|%1$d de %2$d cajas previstas embaladas|%1$d von %2$d geplanten Kartons gepackt|المعبأ: %1$d من %2$d صندوق مخطط
+unknown_total|%1$d emballés · total prévu non défini|%1$d embaladas · total previsto sin definir|%1$d gepackt · Gesamtzahl nicht geplant|المعبأ: %1$d · الإجمالي المخطط غير محدد
+readiness|Avancement de l’emballage|Progreso del embalaje|Packfortschritt|تقدم التعبئة
+next_tasks|Prochaines étapes|Próximas tareas|Als Nächstes|المهام التالية
+empty_tasks|Un peu d’organisation aide. Ajoutez votre première tâche.|Planificar ayuda. Añade tu primera tarea.|Etwas Planung hilft. Erste Aufgabe hinzufügen.|يساعدك التخطيط. أضف أول مهمة للانتقال.
+new_task|Ajouter une tâche|Añadir tarea|Aufgabe hinzufügen|إضافة مهمة
+task_title|Nom de la tâche|Nombre de la tarea|Aufgabenname|اسم المهمة
+due_date|Échéance (AAAA-MM-JJ, facultative)|Fecha límite (AAAA-MM-DD, opcional)|Fällig am (JJJJ-MM-TT, optional)|الموعد النهائي (YYYY-MM-DD، اختياري)
+complete|Terminer|Completar|Abschließen|إكمال
+reopen|Rouvrir|Reabrir|Wieder öffnen|إعادة فتح
+empty_rooms|Créez les pièces de votre déménagement.|Crea las habitaciones de tu mudanza.|Räume für deinen Umzug anlegen.|أنشئ غرف انتقالك.
+new_room|Ajouter une pièce|Añadir habitación|Raum hinzufügen|إضافة غرفة
+room_name|Nom de la pièce|Nombre de la habitación|Raumname|اسم الغرفة
+room_progress|%1$d emballés · %2$d cartons enregistrés|%1$d embaladas · %2$d cajas registradas|%1$d gepackt · %2$d Kartons erfasst|المعبأ: %1$d · الصناديق المسجلة: %2$d
+project|Déménagement|Proyecto de mudanza|Umzugsprojekt|مشروع الانتقال
+edit_project|Modifier le déménagement|Editar mudanza|Umzug bearbeiten|تعديل الانتقال
+archive_project|Archiver / restaurer|Archivar / restaurar|Archivieren / wiederherstellen|أرشفة / استعادة الانتقال
+archived|Archivé|Archivado|Archiviert|مؤرشف
+budget_title|Budget du déménagement|Presupuesto de mudanza|Umzugsbudget|ميزانية الانتقال
+new_expense|Ajouter une dépense|Añadir gasto|Ausgabe hinzufügen|إضافة مصروف
+amount|Montant (ex. 50.00)|Importe (p. ej., 50.00)|Betrag (z. B. 50.00)|المبلغ (مثل 50.00)
+expense_title|Nom de la dépense|Nombre del gasto|Ausgabenname|اسم المصروف
+estimate|Coût estimé|Coste estimado|Geschätzte Kosten|تكلفة تقديرية
+actual|Dépenses enregistrées|Gastos registrados|Erfasste Ausgaben|المصروفات المسجلة
+remaining|Budget enregistré restant|Presupuesto registrado restante|Verbleibendes erfasstes Budget|المتبقي من الميزانية المسجلة
+quotes|Devis de déménageurs|Presupuestos de mudanza|Umzugsangebote|عروض شركات النقل
+new_quote|Ajouter un devis|Añadir presupuesto|Angebot hinzufügen|إضافة عرض سعر
+company|Nom de l’entreprise|Nombre de empresa|Firmenname|اسم الشركة
+services|Services inclus / exclusions|Servicios incluidos / exclusiones|Enthaltene Leistungen / Ausschlüsse|الخدمات المشمولة / المستثناة
+quote_note|Comparez les prestations et le prix. Ces devis sont saisis par vous.|Compara servicios y precio. Los presupuestos los introduce el usuario.|Leistungsumfang und Preis vergleichen. Angebote werden selbst erfasst.|قارن الخدمات والسعر. عروض الأسعار سجلات يدخلها المستخدم.
+settings|Préférences|Preferencias|Einstellungen|التفضيلات
+language|Langue de l’application|Idioma de la aplicación|App-Sprache|لغة التطبيق
+system_language|Langue de l’appareil|Idioma del dispositivo|Gerätesprache|لغة الجهاز
+dark_mode|Thème sombre|Tema oscuro|Dunkles Design|المظهر الداكن
+backup|Sauvegarde chiffrée|Copia cifrada|Verschlüsselte Sicherung|نسخة احتياطية مشفرة
+restore|Restaurer une sauvegarde|Restaurar copia|Sicherung wiederherstellen|استعادة نسخة احتياطية
+password|Mot de passe (12 caractères minimum)|Contraseña (12 caracteres o más)|Passwort (mindestens 12 Zeichen)|كلمة مرور النسخة (12 حرفًا على الأقل)
+backup_note|Conservez ce mot de passe : il est irrécupérable. La sauvegarde contient inventaire et finances. La restauration remplace les données après confirmation.|Guarda la contraseña: no se puede recuperar. La copia incluye inventario y finanzas. Restaurar reemplaza los datos tras confirmar.|Passwort sicher aufbewahren; es ist nicht wiederherstellbar. Sicherung enthält Inventar und Finanzen. Wiederherstellung ersetzt Daten nach Bestätigung.|احفظ كلمة المرور؛ لا يمكن استعادتها. تشمل النسخة المخزون والمالية. تستبدل الاستعادة السجلات الحالية بعد تأكيدك.
+restore_confirm|Remplacer toutes les données locales ?|¿Reemplazar todos los registros locales?|Alle lokalen Einträge ersetzen?|هل تريد استبدال كل السجلات المحلية؟
+restore_detail|La sauvegarde contient %1$d déménagements et %2$d cartons. Les données locales seront remplacées. Les identifiants QR seront conservés.|La copia contiene %1$d mudanzas y %2$d cajas. Se reemplazarán los registros locales. Se conservarán los identificadores QR.|Sicherung enthält %1$d Umzüge und %2$d Kartons. Lokale Daten werden ersetzt. QR-IDs bleiben erhalten.|تحتوي النسخة على %1$d انتقالات و%2$d صناديق. ستُستبدل السجلات المحلية وتُحفظ معرّفات QR.
+privacy|Confidentialité et données|Privacidad y datos|Datenschutz und Daten|الخصوصية وبياناتك
+privacy_body|Vos données restent dans le stockage privé de l’application. Aucun compte, publicité, suivi analytique ni envoi cloud. Vous seul déclenchez le partage des PDF et sauvegardes. Les services vocaux ont leurs propres politiques. La suppression est définitive.|Tus datos quedan en el almacenamiento privado de la app. Sin cuentas, anuncios, analítica ni envíos a la nube. Solo se comparten PDF y copias cuando lo decides. Los servicios de voz tienen sus propias políticas. El borrado es permanente.|Daten bleiben im privaten App-Speicher. Keine Konten, Werbung, Analysen oder Cloud-Uploads. PDF und Sicherungen werden nur auf deine Aktion geteilt. Sprachdienste haben eigene Regeln. Löschen ist endgültig.|تبقى سجلاتك في مساحة التطبيق الخاصة. لا حساب ولا إعلانات ولا تحليلات ولا رفع سحابي. تُشارك الملفات فقط بإجراء منك. لخدمات الكلام سياسات بيانات خاصة بها. حذف السجلات نهائي.
+delete_all|Supprimer toutes les données locales|Eliminar todos los registros locales|Alle lokalen Daten löschen|حذف جميع السجلات المحلية
+premium|Moveventory Premium|Moveventory Premium|Moveventory Premium|Moveventory Premium
+premium_note|Les achats ne sont pas disponibles dans cette version de développement. Aucun paiement. Tarifs et limites sont à l’étude. Recherche et étiquettes sont accessibles pour les tests.|Las compras no están disponibles en esta versión de desarrollo. No se cobra nada. Precios y límites están en evaluación. El buscador y las etiquetas se pueden probar.|Käufe sind in dieser Entwicklungsversion nicht verfügbar. Keine Zahlung. Preise und Grenzen werden geprüft. Suche und Etiketten sind zum Testen verfügbar.|الشراء غير متاح في نسخة التطوير هذه، ولا تُحصّل أي مبالغ. الأسعار والحدود قيد التقييم. أدوات البحث والملصقات متاحة للاختبار.
+local_assistant|Plan d’emballage|Plan de embalaje|Packplan|خطة التعبئة
+plan_note|Modèle local modifiable basé sur vos pièces. Vérifiez les suggestions avant de les ajouter. Aucun service d’IA externe connecté.|Plantilla local editable basada en tus habitaciones. Revisa las sugerencias antes de añadirlas. Sin IA externa conectada.|Bearbeitbare lokale Vorlage anhand deiner Räume. Vorschläge vor dem Hinzufügen prüfen. Kein externer KI-Dienst verbunden.|قالب محلي قابل للتعديل بناءً على غرفك المسجلة. راجع الاقتراحات قبل إضافتها. لا توجد خدمة ذكاء اصطناعي خارجية متصلة.
+plan_task|Emballer et étiqueter : %1$s|Embalar y etiquetar: %1$s|Packen und beschriften: %1$s|تعبئة ووضع ملصق: %1$s
+add_plan|Ajouter les tâches proposées|Añadir tareas sugeridas|Vorgeschlagene Aufgaben hinzufügen|إضافة المهام المقترحة
+error_title|Action impossible|No se pudo completar la acción|Aktion nicht möglich|تعذر إكمال الإجراء
+error_body|Vérifiez les champs et l’espace disponible. Pour une sauvegarde, vérifiez mot de passe et version. Un échec de restauration ne remplace pas vos données.|Revisa los datos y el espacio disponible. Para copias, comprueba contraseña y versión. Una restauración fallida no reemplaza los datos existentes.|Eingaben und Speicher prüfen. Bei Sicherungen Passwort und Dateiversion prüfen. Fehlgeschlagene Wiederherstellungen ersetzen keine vorhandenen Daten.|تحقق من المدخلات والمساحة المتاحة. للنسخ الاحتياطية، تحقق من كلمة المرور والإصدار. لا تستبدل الاستعادة الفاشلة سجلاتك الحالية.
+working|En cours…|Procesando…|Wird verarbeitet…|جارٍ العمل…
+welcome|Chaque objet a sa place.|Cada objeto tiene su lugar.|Jeder Gegenstand. Ein Platz.|لكل غرض مكان.
+welcome_body|Planifiez, notez le contenu de vos cartons et retrouvez vos objets au bon moment. Sans compte.|Planifica tu mudanza, registra cada caja y encuentra tus objetos cuando los necesites. Sin cuenta.|Umzug planen, Kartoninhalte merken und alles bei Bedarf finden. Kein Konto nötig.|خطط لانتقالك، وسجل محتويات الصناديق، واعثر عليها عند الحاجة. لا يلزم حساب.
+label_private|Données locales privées · scanner avec Moveventory|Registro local privado · escanea con Moveventory|Privater lokaler Eintrag · mit Moveventory scannen|سجل محلي خاص · امسح باستخدام Moveventory
+label_destination|LIVRER À|ENTREGAR EN|ZIELRAUM|يُسلّم إلى
+label_fragile|FRAGILE|FRÁGIL|ZERBRECHLICH|قابل للكسر
+label_heavy|LOURD|PESADO|SCHWER|ثقيل
+label_open_first|OUVRIR EN PREMIER|ABRIR PRIMERO|ZUERST ÖFFNEN|يُفتح أولًا
+box_details|Détails du carton|Detalles de la caja|Kartondetails|تفاصيل الصندوق
+status_PLANNED|Prévu|Prevista|Geplant|مخطط
+status_PACKING|Emballage en cours|En embalaje|Wird gepackt|جارٍ التعبئة
+status_PACKED|Emballé|Embalada|Gepackt|معبأ
+status_SEALED|Fermé|Sellada|Versiegelt|مغلق
+status_READY|Prêt au chargement|Lista para cargar|Bereit zum Verladen|جاهز للتحميل
+status_LOADED|Chargé|Cargada|Verladen|محمّل
+status_IN_TRANSIT|En transit|En tránsito|Unterwegs|قيد النقل
+status_DELIVERED|Livré|Entregada|Zugestellt|مسلّم
+status_STORAGE|En stockage temporaire|En almacenamiento temporal|Zwischengelagert|في التخزين المؤقت
+status_UNPACKING|Déballage en cours|En desembalaje|Wird ausgepackt|جارٍ التفريغ
+status_UNPACKED|Déballé|Desembalada|Ausgepackt|أُفرغ
+status_UNACCOUNTED|Pas encore localisé dans les registres|Aún sin registrar ubicación|Noch nicht zugeordnet|لم يُسجل موقعه بعد
+status_DAMAGED|Endommagé|Dañada|Beschädigt|متضرر
+status_ARCHIVED|Archivé|Archivada|Archiviert|مؤرشف
+no_contents|Aucun contenu enregistré pour le moment.|Aún no hay contenido registrado.|Noch kein Inhalt erfasst.|لم تُسجل محتويات بعد.
+label_select|Choisissez au moins un carton pour l’aperçu et l’export.|Selecciona al menos una caja para previsualizar y exportar.|Mindestens einen Karton für Vorschau und Export wählen.|حدد صندوقًا واحدًا على الأقل لمعاينة الملصقات وتصديرها.
+update_move|Mettre à jour le déménagement|Actualizar mudanza|Umzug aktualisieren|تحديث الانتقال
+today|C’est le jour du déménagement|Hoy es el día de la mudanza|Heute ist Umzugstag|حان يوم الانتقال
+task_progress|%1$d tâches terminées sur %2$d|%1$d de %2$d tareas completadas|%1$d von %2$d Aufgaben erledigt|المهام المكتملة: %1$d من %2$d
+offline_search_note|Les emplacements sont ceux que vous avez enregistrés. L’application ne localise pas physiquement vos objets.|Las ubicaciones son las que registraste. La app no localiza físicamente objetos.|Standorte wurden von dir erfasst. Die App ortet keine Gegenstände.|المواقع هي آخر ما سجلته أنت. لا يحدد التطبيق الموقع الفعلي للأغراض.
+recorded_location_unknown|Emplacement non enregistré|Ubicación no registrada|Standort nicht erfasst|الموقع غير مسجل
+room_unknown|Pièce non attribuée|Habitación sin asignar|Kein Raum zugewiesen|الغرفة غير محددة
+duplicate_hint|Des objets similaires peuvent se trouver dans plusieurs cartons. Chaque résultat indique son carton.|Los nombres similares pueden estar en varias cajas. Cada resultado muestra su caja.|Ähnliche Namen können in mehreren Kartons vorkommen. Jeder Treffer zeigt seinen Karton.|قد تتكرر الأسماء في عدة صناديق. تعرض كل نتيجة صندوقها المسجل.
+sort_relevance|Résultats les plus pertinents d’abord|Mejores coincidencias primero|Beste Treffer zuerst|النتائج الأقرب أولًا
+legal_note|Version de développement · Appareils Fire, achats et impression physique non encore validés.|Versión de desarrollo · Hardware Fire, compras e impresión física aún sin verificar.|Entwicklungsversion · Fire-Geräte, Käufe und physischer Druck noch nicht verifiziert.|نسخة تطوير · لم يُتحقق بعد من أجهزة Fire والشراء والطباعة الفعلية.
+copy_structure|Dupliquer le carton vide|Duplicar caja vacía|Leeren Karton duplizieren|تكرار الصندوق فارغًا
+confirm_transfer|Confirmer le déplacement|Confirmar traslado|Verschieben bestätigen|تأكيد نقل الأغراض
+move_date_invalid|Saisissez une date valide au format AAAA-MM-JJ.|Introduce una fecha válida en formato AAAA-MM-DD.|Gültiges Datum im Format JJJJ-MM-TT eingeben.|استخدم تاريخًا صالحًا بتنسيق YYYY-MM-DD.
+search_button|Rechercher|Buscar|Suchen|بحث
+label_pages|%1$d étiquettes par page · %2$d pages|%1$d etiquetas por página · %2$d páginas|%1$d Etiketten pro Seite · %2$d Seiten|الملصقات في الصفحة: %1$d · الصفحات: %2$d
+summary|Vue d’ensemble enregistrée|Resumen registrado|Erfasste Übersicht|ملخص السجلات
+no_expenses|Aucune dépense enregistrée.|Sin gastos registrados.|Keine Ausgaben erfasst.|لم تُسجل مصروفات.
+no_quotes|Aucun devis enregistré.|Sin presupuestos registrados.|Keine Angebote erfasst.|لم تُسجل عروض أسعار.
+no_projects|Créez votre premier déménagement.|Crea tu primera mudanza.|Ersten Umzug anlegen.|أنشئ مشروع انتقالك الأول.
+save_location|Mettre à jour l’emplacement|Actualizar ubicación|Standort aktualisieren|تحديث الموقع
+private_export|Vérifiez les informations visibles avant de partager.|Revisa la información visible antes de compartir.|Sichtbare Angaben vor dem Teilen prüfen.|راجع المعلومات الظاهرة قبل المشاركة.
+project_selection|Choisir un déménagement|Elegir mudanza|Umzug auswählen|اختيار انتقال
+done|Terminé|Hecho|Fertig|تم
+correct_status|Corriger un état précédent (historique conservé)|Corregir un estado anterior (conserva el historial)|Früheren Status korrigieren (Verlauf bleibt)|تصحيح حالة سابقة (مع حفظ السجل)

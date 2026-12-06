@@ -1,0 +1,12 @@
+.gradle/
+.kotlin/
+**/build/
+local.properties
+*.jks
+*.keystore
+.idea/
+.env
+tmp/
+/*.log
+deliverables/android/debug/*.apk
+deliverables/android/release/*.apk

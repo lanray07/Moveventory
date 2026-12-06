@@ -1,0 +1,57 @@
+package com.moveventory.app.data
+
+import android.content.Context
+import androidx.room.*
+import kotlinx.coroutines.flow.Flow
+
+@Dao interface InventoryDao {
+    @Query("SELECT * FROM Project ORDER BY archived, name") fun projects(): Flow<List<Project>>
+    @Query("SELECT * FROM Box ORDER BY code") fun boxes(): Flow<List<Box>>
+    @Query("SELECT * FROM Item ORDER BY name") fun items(): Flow<List<Item>>
+    @Query("SELECT * FROM RoomRecord ORDER BY name") fun rooms(): Flow<List<RoomRecord>>
+    @Query("SELECT * FROM MovingTask ORDER BY done, dueDate, title") fun tasks(): Flow<List<MovingTask>>
+    @Query("SELECT * FROM Expense") fun expenses(): Flow<List<Expense>>
+    @Query("SELECT * FROM Quote") fun quotes(): Flow<List<Quote>>
+    @Query("SELECT * FROM Movement ORDER BY timestamp DESC") fun movements(): Flow<List<Movement>>
+    @Query("SELECT * FROM ItemTransfer ORDER BY timestamp DESC") fun transfers(): Flow<List<ItemTransfer>>
+    @Upsert suspend fun project(value: Project)
+    @Insert suspend fun box(value: Box)
+    @Update suspend fun updateBox(value: Box)
+    @Upsert suspend fun item(value: Item)
+    @Upsert suspend fun room(value: RoomRecord)
+    @Upsert suspend fun task(value: MovingTask)
+    @Upsert suspend fun expense(value: Expense)
+    @Upsert suspend fun quote(value: Quote)
+    @Insert suspend fun movement(value: Movement)
+    @Insert suspend fun transfer(value: ItemTransfer)
+    @Delete suspend fun deleteItem(value: Item)
+    @Delete suspend fun deleteBox(value: Box)
+    @Delete suspend fun deleteTask(value: MovingTask)
+    @Query("SELECT * FROM Box WHERE id=:id") suspend fun boxById(id: String): Box?
+    @Query("SELECT * FROM Item WHERE id=:id") suspend fun itemById(id: String): Item?
+    @Query("SELECT * FROM Item WHERE boxId=:id") suspend fun contents(id: String): List<Item>
+    @Query("SELECT * FROM Box WHERE projectId=:projectId") suspend fun projectBoxes(projectId: String): List<Box>
+    @Query("DELETE FROM search_index WHERE boxId=:id") suspend fun clearIndex(id: String)
+    @Insert suspend fun index(documents: List<SearchDocument>)
+    @Query("SELECT boxId FROM search_index WHERE terms MATCH :query") suspend fun search(query: String): List<String>
+    @Query("DELETE FROM Project") suspend fun deleteAll()
+    @Query("SELECT * FROM Project") suspend fun allProjects(): List<Project>
+    @Query("SELECT * FROM RoomRecord") suspend fun allRooms(): List<RoomRecord>
+    @Query("SELECT * FROM Box") suspend fun allBoxes(): List<Box>
+    @Query("SELECT * FROM Item") suspend fun allItems(): List<Item>
+    @Query("SELECT * FROM Movement") suspend fun allMovements(): List<Movement>
+    @Query("SELECT * FROM ItemTransfer") suspend fun allTransfers(): List<ItemTransfer>
+    @Query("SELECT * FROM MovingTask") suspend fun allTasks(): List<MovingTask>
+    @Query("SELECT * FROM Expense") suspend fun allExpenses(): List<Expense>
+    @Query("SELECT * FROM Quote") suspend fun allQuotes(): List<Quote>
+    @Query("DELETE FROM search_index") suspend fun clearSearch()
+}
+
+@Database(entities = [Project::class, RoomRecord::class, Box::class, Item::class, Movement::class, ItemTransfer::class,
+    MovingTask::class, Expense::class, Quote::class, SearchDocument::class], version = 1, exportSchema = true)
+abstract class InventoryDatabase : RoomDatabase() {
+    abstract fun dao(): InventoryDao
+    companion object {
+        fun open(context: Context) = Room.databaseBuilder(context, InventoryDatabase::class.java, "moveventory.db").build()
+    }
+}

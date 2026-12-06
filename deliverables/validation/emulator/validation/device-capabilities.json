@@ -1,0 +1,11 @@
+{
+  "manufacturer": "unknown",
+  "model": "Android SDK built for x86_64",
+  "sdk": 36,
+  "cameraHardware": true,
+  "speechRecognitionServiceAvailable": false,
+  "printingFrameworkAvailable": true,
+  "microphonePermissionGranted": false,
+  "cameraPermissionGranted": false,
+  "cameraScanPhysicalPrintAndSpokenLanguageTests": "NOT TESTED"
+}

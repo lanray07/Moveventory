@@ -1,0 +1,27 @@
+device,locale,file,use
+fire,en-GB,validation/fire/screenshots/01-command-centre.png,raw validation capture; not submission-approved
+fire,en-GB,validation/fire/screenshots/02-smart-box-finder.png,raw validation capture; not submission-approved
+fire,en-GB,validation/fire/screenshots/03-box-contents.png,raw validation capture; not submission-approved
+fire,en-GB,validation/fire/screenshots/04-print-studio.png,raw validation capture; not submission-approved
+fire,en-GB,validation/fire/screenshots/05-label-preview.png,raw validation capture; not submission-approved
+fire,ar,validation/fire/screenshots/ar-finder.png,raw validation capture; not submission-approved
+fire,ar,validation/fire/screenshots/ar-label-preview.png,raw validation capture; not submission-approved
+fire,de-DE,validation/fire/screenshots/de-DE-finder.png,raw validation capture; not submission-approved
+fire,de-DE,validation/fire/screenshots/de-DE-label-preview.png,raw validation capture; not submission-approved
+fire,es-ES,validation/fire/screenshots/es-ES-finder.png,raw validation capture; not submission-approved
+fire,es-ES,validation/fire/screenshots/es-ES-label-preview.png,raw validation capture; not submission-approved
+fire,fr-FR,validation/fire/screenshots/fr-FR-finder.png,raw validation capture; not submission-approved
+fire,fr-FR,validation/fire/screenshots/fr-FR-label-preview.png,raw validation capture; not submission-approved
+emulator,en-GB,validation/emulator/screenshots/01-command-centre.png,raw validation capture; not submission-approved
+emulator,en-GB,validation/emulator/screenshots/02-smart-box-finder.png,raw validation capture; not submission-approved
+emulator,en-GB,validation/emulator/screenshots/03-box-contents.png,raw validation capture; not submission-approved
+emulator,en-GB,validation/emulator/screenshots/04-print-studio.png,raw validation capture; not submission-approved
+emulator,en-GB,validation/emulator/screenshots/05-label-preview.png,raw validation capture; not submission-approved
+emulator,ar,validation/emulator/screenshots/ar-finder.png,raw validation capture; not submission-approved
+emulator,ar,validation/emulator/screenshots/ar-label-preview.png,raw validation capture; not submission-approved
+emulator,de-DE,validation/emulator/screenshots/de-DE-finder.png,raw validation capture; not submission-approved
+emulator,de-DE,validation/emulator/screenshots/de-DE-label-preview.png,raw validation capture; not submission-approved
+emulator,es-ES,validation/emulator/screenshots/es-ES-finder.png,raw validation capture; not submission-approved
+emulator,es-ES,validation/emulator/screenshots/es-ES-label-preview.png,raw validation capture; not submission-approved
+emulator,fr-FR,validation/emulator/screenshots/fr-FR-finder.png,raw validation capture; not submission-approved
+emulator,fr-FR,validation/emulator/screenshots/fr-FR-label-preview.png,raw validation capture; not submission-approved

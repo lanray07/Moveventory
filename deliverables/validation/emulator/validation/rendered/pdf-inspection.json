@@ -1,0 +1,38 @@
+[
+  {
+    "file": "Moveventory-A4.pdf",
+    "pages": 2,
+    "width_pt": 595.0,
+    "height_pt": 842.0,
+    "sha256": "bd505130056c63bbb72f0df3a366db8ffc7d62e81c7866d169a1cdee325fb59a",
+    "private_summary_excluded": true,
+    "status": "PASS"
+  },
+  {
+    "file": "Moveventory-Letter.pdf",
+    "pages": 2,
+    "width_pt": 612.0,
+    "height_pt": 792.0,
+    "sha256": "e982363d966ad57e59979eb5e28b21f25f69fbf80d02ddc6eaf6a4eac6c59024",
+    "private_summary_excluded": true,
+    "status": "PASS"
+  },
+  {
+    "file": "Moveventory-Single.pdf",
+    "pages": 5,
+    "width_pt": 425.0,
+    "height_pt": 312.0,
+    "sha256": "6647439b9454fc8930a800760de8cc13f996f49becd3427795f2cf1c6a9ae17c",
+    "private_summary_excluded": true,
+    "status": "PASS"
+  },
+  {
+    "file": "Moveventory-Used-sheet.pdf",
+    "pages": 2,
+    "width_pt": 595.0,
+    "height_pt": 842.0,
+    "sha256": "04949e63f1b48790eae142889123f470add73f686f6c6d64e72274ae998df810",
+    "private_summary_excluded": true,
+    "status": "PASS"
+  }
+]

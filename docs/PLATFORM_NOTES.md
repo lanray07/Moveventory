@@ -1,0 +1,11 @@
+# Platform evidence and release checks
+
+Reviewed 6 December 2026. These are documentation findings; they do not replace device tests, store review, trademark clearance or account-specific console validation.
+
+- Amazon ended Appstore distribution on non-Amazon Android devices on 20 August 2025. Fire tablets and Fire TV remain supported. Moveventory targets Fire tablets, not Fire TV; remote-first TV UX is not implemented. A separate distribution route is required for other Android devices. [Amazon announcement](https://developer.amazon.com/apps-and-games/blogs/2025/02/upcoming-changes-to-amazon-appstore-for-android-devices-and-coins-program)
+- Android custom printing requires PDF output through `PrintDocumentAdapter`, with layout, page selection and cancellation handling. Framework availability does not prove installed printer services or physical alignment. [Android printing documentation](https://developer.android.com/training/printing/custom-docs)
+- Actual Fire testing found that explicit `AND` in FTS4 returned no matches while whitespace-separated terms resolved the same populated index. Search now uses the portable implicit intersection supported by both standard and enhanced FTS syntax. SQLite documents the compile-time differences. [SQLite FTS documentation](https://www.sqlite.org/fts3.html)
+- Amazon listing images and metadata must be checked in the current submission workflow. The documentation describes 114 px small and 512 px large icons and separate screenshots/promotional images. Do not treat the raw validation captures as approved store compositions. [Amazon store listing documentation](https://developer.amazon.com/docs/app-submission/add-store-listing-information)
+- The provisional product name, £4.99 price, lifetime SKU and free-tier limits have not been approved or commercially validated. No account product has been registered, no payment has been initiated and no store submission has been made.
+
+Before release: verify the intended Fire OS/device matrix, marketplace and listing language options, content ratings, privacy policy and support contact, target API rules, binary signing, IAP SDK and receipt-verification requirements, localized prices, entitlement restore/failure cases, camera permission behaviour, actual QR capture, printer services and physical labels.

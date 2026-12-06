@@ -1,0 +1,11 @@
+{
+  "manufacturer": "Amazon",
+  "model": "KFTRWI",
+  "sdk": 28,
+  "cameraHardware": true,
+  "speechRecognitionServiceAvailable": false,
+  "printingFrameworkAvailable": true,
+  "microphonePermissionGranted": false,
+  "cameraPermissionGranted": false,
+  "cameraScanPhysicalPrintAndSpokenLanguageTests": "NOT TESTED"
+}

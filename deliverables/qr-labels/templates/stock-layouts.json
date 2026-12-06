@@ -1,0 +1,12 @@
+{
+  "units": "millimetres",
+  "commercial_stock_compatibility": "NOT TESTED",
+  "templates": [
+    {"id":"a4","paper":[210,297],"label":[92,128],"margin":10,"gap":6},
+    {"id":"letter","paper":[215.9,279.4],"label":[94,124],"margin":10,"gap":6},
+    {"id":"single","paper":[150,110],"label":[140,100],"margin":5,"gap":0}
+  ],
+  "qr": {"format":"MOVEVENTORY:V1:<UUID-v4>","error_correction":"M","quiet_zone_modules":4},
+  "defaults": {"include_contents":false,"include_notes":false,"branding":true},
+  "print_scale": "100% / actual size"
+}
