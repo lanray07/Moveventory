@@ -553,4 +553,9 @@
   <string name="supply_checklist">Embalagem de lista de checklist</string>
   <string name="enquiry_template">Olá, poderiam enviar um orçamento por escrito para uma mudança em %1$s? Detalhem embalagem, carregamento, transporte, descarregamento, armazenamento, seguro, exclusões, cancelamento e taxas adicionais. Obrigado.</string>
   <string name="assistant_local_note">Estas ferramentas usam seus dados e modelos editáveis neste dispositivo. Nenhum serviço externo de IA está conectado. Confira cada sugestão antes de fazer alterações.</string>
+  <string name="command_search">Buscar</string>
+  <string name="command_add">Adicionar</string>
+  <string name="command_status">Estado</string>
+  <string name="voice_command_help">Comandos: “%1$s xícaras”, “%2$s 3 xícaras” ou “%3$s KIT-001” seguido de um status exibido. Use algarismos nas quantidades. Revise e confirme cada sugestão.</string>
+  <string name="review_command">Revisar comando</string>
 </resources>

@@ -66,6 +66,17 @@ def translate(locale):
         translated[key] = result
     write_android('b+'+locale.replace('-','+'),translated)
 
+def validate_status_labels(translations,locale):
+    import unicodedata
+    groups={}
+    for key,value in translations.items():
+        if not re.fullmatch(r'status_[A-Z_]+',key): continue
+        text=''.join(c for c in unicodedata.normalize('NFKD',value) if not unicodedata.category(c).startswith('M')).lower()
+        text=re.sub(r'[\W_]+',' ',text).strip()
+        if text in groups: raise ValueError('Indistinguishable status labels: '+locale+': '+groups[text]+' / '+key)
+        groups[text]=key
+    return len(groups)
+
 def validate():
     editorial=json.loads((ROOT/'tools/plural-editorial.json').read_text(encoding='utf-8'))
     plural_source = {e.attrib['name']: e for e in ET.parse(ROOT/'app/src/main/res/values/plurals.xml').getroot()}
@@ -94,11 +105,12 @@ def validate():
         missing = sorted(set(SOURCE)-set(translations))
         empty=[key for key,value in translations.items() if not value.strip()]
         if empty: raise ValueError('Empty translations: '+locale+': '+str(empty))
+        status_count=validate_status_labels(translations,locale)
         errors = [k for k,v in translations.items() if k in SOURCE and sorted(PLACEHOLDER.findall(v)) != sorted(PLACEHOLDER.findall(SOURCE[k]))]
         plural_file=next((ROOT/'app/src/main/res'/c/'plurals.xml' for c in candidates if (ROOT/'app/src/main/res'/c/'plurals.xml').exists()),None)
         plural_missing=[] if locale.startswith('en') else sorted(set(plural_source)-({e.attrib['name'] for e in ET.parse(plural_file).getroot()} if plural_file else set()))
         report.append({'locale':locale,'translated':len(SOURCE)-len(missing),'total':len(SOURCE),'missing':missing,'placeholder_errors':errors,'missing_plurals':plural_missing,
-            'human_reviewed':False,'status':'PASS' if not missing and not errors and not plural_missing else 'BLOCKED'})
+            'distinct_status_labels':status_count,'human_reviewed':False,'status':'PASS' if not missing and not errors and not plural_missing else 'BLOCKED'})
     folder = ROOT/'deliverables/localization/validation'; folder.mkdir(parents=True,exist_ok=True)
     (folder/'coverage.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')
     print('\n'.join(f"{r['locale']}: {r['translated']}/{r['total']} strings, {len(r['placeholder_errors'])} placeholder errors; {r['status']}; human review outstanding" for r in report))

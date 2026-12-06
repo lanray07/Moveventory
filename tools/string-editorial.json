@@ -31,7 +31,12 @@
     "assistant_local_note": "Ces outils utilisent vos données et des modèles modifiables sur cet appareil. Aucun service d’IA externe n’est connecté. Vérifiez chaque suggestion avant toute modification.",
     "storage_arrival_note": "Confirmez l’arrivée des objets au lieu de stockage choisi. Il s’agit de votre déclaration, sans suivi en direct.",
     "retrieval_note": "Confirmez le retrait et indiquez la destination. Cette déclaration ne vérifie pas la livraison de façon indépendante.",
-    "box_loose_note": "Vérifiez le carton et la quantité à retirer des objets non emballés. Récupérez d’abord les objets stockés."
+    "box_loose_note": "Vérifiez le carton et la quantité à retirer des objets non emballés. Récupérez d’abord les objets stockés.",
+    "command_search": "Chercher",
+    "command_add": "Ajouter",
+    "command_status": "État",
+    "voice_command_help": "Commandes : « %1$s tasses », « %2$s 3 tasses » ou « %3$s KIT-001 » suivi d’un statut affiché. Utilisez des chiffres pour les quantités. Vérifiez et confirmez chaque proposition.",
+    "review_command": "Vérifier la commande"
   },
   "es": {
     "plan_reminder": "Recordatorios",
@@ -65,7 +70,12 @@
     "assistant_local_note": "Estas herramientas usan tus datos y plantillas editables en este dispositivo. No hay ningún servicio de IA externo conectado. Revisa cada sugerencia antes de hacer cambios.",
     "storage_arrival_note": "Confirma que los objetos han llegado al almacén elegido. Se registra tu confirmación, sin seguimiento en directo.",
     "retrieval_note": "Confirma la retirada e indica el destino. Este registro no verifica la entrega de forma independiente.",
-    "box_loose_note": "Revisa la caja y la cantidad que se retirará de los objetos sueltos. Recupera primero los objetos almacenados."
+    "box_loose_note": "Revisa la caja y la cantidad que se retirará de los objetos sueltos. Recupera primero los objetos almacenados.",
+    "command_search": "Buscar",
+    "command_add": "Añadir",
+    "command_status": "Estado",
+    "voice_command_help": "Comandos: «%1$s tazas», «%2$s 3 tazas» o «%3$s KIT-001» seguido de un estado mostrado. Usa cifras para las cantidades. Revisa y confirma cada propuesta.",
+    "review_command": "Revisar comando"
   },
   "de": {
     "plan_reminder": "Erinnerungen",
@@ -82,7 +92,7 @@
     "plan_reassembly": "Montage",
     "plan_storage": "Einlagerung",
     "plan_materials": "Verpackungsmaterial",
-    "quote_note": "Vergleichen Sie Preis und enthaltene Leistungen. Umzugsangebote werden von Ihnen eingetragen.",
+    "quote_note": "Vergleiche Preise und enthaltene Leistungen. Deine Umzugsangebote trägst du selbst ein.",
     "supplies_template": "Umzugskartons\nPackband\nPapier oder Schutzmaterial\nKartonetiketten\nMarkierstifte\nMaßband",
     "assigned_rooms": "Zugewiesene Zimmer",
     "record_storage_arrival": "Einlagerung bestätigen",
@@ -96,10 +106,15 @@
     "labels_hint": "Klare Etiketten für jede Kiste.",
     "room_colour": "Türkisfarbene Akzente verwenden",
     "enquiry_template": "Guten Tag, bitte senden Sie mir ein schriftliches Umzugsangebot für den %1$s. Führen Sie Einpacken, Beladen, Transport, Entladen, Einlagerung, Versicherung, Ausschlüsse, Stornobedingungen und Zusatzkosten einzeln auf. Vielen Dank.",
-    "assistant_local_note": "Diese Werkzeuge verwenden Ihre gespeicherten Daten und bearbeitbare Vorlagen auf diesem Gerät. Es ist kein externer KI-Dienst verbunden. Prüfen Sie jeden Vorschlag vor Änderungen.",
+    "assistant_local_note": "Bearbeitbare lokale Vorlage anhand deiner Räume. Prüfe Vorschläge vor dem Hinzufügen. Es ist kein externer KI-Dienst verbunden.",
     "storage_arrival_note": "Bestätigen Sie die Ankunft am gewählten Lagerort. Erfasst wird Ihre Angabe, kein Live-Tracking.",
     "retrieval_note": "Bestätigen Sie die Abholung und geben Sie das Ziel an. Dieser Eintrag ist keine unabhängige Lieferbestätigung.",
-    "box_loose_note": "Prüfen Sie Kiste und Menge, die aus dem losen Bestand entnommen wird. Holen Sie eingelagerte Gegenstände zuerst ab."
+    "box_loose_note": "Prüfen Sie Kiste und Menge, die aus dem losen Bestand entnommen wird. Holen Sie eingelagerte Gegenstände zuerst ab.",
+    "command_search": "Suchen",
+    "command_add": "Hinzufügen",
+    "command_status": "Status",
+    "voice_command_help": "Befehle: „%1$s Tassen“, „%2$s 3 Tassen“ oder „%3$s KIT-001“ gefolgt von einem angezeigten Status. Mengen als Ziffern eingeben. Jeden Vorschlag prüfen und bestätigen.",
+    "review_command": "Befehl prüfen"
   },
   "it": {
     "plan_reminder": "Promemoria",
@@ -133,7 +148,12 @@
     "assistant_local_note": "Questi strumenti usano i tuoi dati e modelli modificabili sul dispositivo. Nessun servizio di IA esterno è collegato. Controlla ogni suggerimento prima di apportare modifiche.",
     "storage_arrival_note": "Conferma l’arrivo degli oggetti nel deposito scelto. Si registra la tua conferma, senza tracciamento in tempo reale.",
     "retrieval_note": "Conferma il ritiro e indica la destinazione. Questa registrazione non verifica la consegna in modo indipendente.",
-    "box_loose_note": "Controlla scatola e quantità da togliere dagli oggetti sfusi. Ritira prima gli oggetti in deposito."
+    "box_loose_note": "Controlla scatola e quantità da togliere dagli oggetti sfusi. Ritira prima gli oggetti in deposito.",
+    "command_search": "Cerca",
+    "command_add": "Aggiungi",
+    "command_status": "Stato",
+    "voice_command_help": "Comandi: «%1$s tazze», «%2$s 3 tazze» o «%3$s KIT-001» seguito da uno stato visualizzato. Usa cifre per le quantità. Controlla e conferma ogni proposta.",
+    "review_command": "Controlla comando"
   },
   "pt": {
     "plan_reminder": "Lembretes",
@@ -167,7 +187,12 @@
     "assistant_local_note": "Estas ferramentas usam seus dados e modelos editáveis neste dispositivo. Nenhum serviço externo de IA está conectado. Confira cada sugestão antes de fazer alterações.",
     "storage_arrival_note": "Confirme a chegada dos objetos ao local de armazenamento escolhido. É um registro da sua confirmação, sem rastreamento ao vivo.",
     "retrieval_note": "Confirme a retirada e informe o destino. Este registro não verifica a entrega de forma independente.",
-    "box_loose_note": "Confira a caixa e a quantidade a retirar dos objetos avulsos. Retire primeiro os objetos armazenados."
+    "box_loose_note": "Confira a caixa e a quantidade a retirar dos objetos avulsos. Retire primeiro os objetos armazenados.",
+    "command_search": "Procurar",
+    "command_add": "Adicionar",
+    "command_status": "Estado",
+    "voice_command_help": "Comandos: “%1$s chávenas”, “%2$s 3 chávenas” ou “%3$s KIT-001” seguido de um estado apresentado. Use algarismos nas quantidades. Reveja e confirme cada sugestão.",
+    "review_command": "Rever comando"
   },
   "nl": {
     "plan_reminder": "Herinneringen",
@@ -201,7 +226,12 @@
     "assistant_local_note": "Deze hulpmiddelen gebruiken je opgeslagen gegevens en bewerkbare sjablonen op dit apparaat. Er is geen externe AI-dienst verbonden. Controleer elk voorstel voordat je iets wijzigt.",
     "storage_arrival_note": "Bevestig de aankomst op de gekozen opslaglocatie. Dit legt jouw melding vast, zonder live tracking.",
     "retrieval_note": "Bevestig het ophalen en vul de bestemming in. Deze registratie is geen onafhankelijke afleverbevestiging.",
-    "box_loose_note": "Controleer de doos en de hoeveelheid die uit de losse voorraad verdwijnt. Haal opgeslagen spullen eerst op."
+    "box_loose_note": "Controleer de doos en de hoeveelheid die uit de losse voorraad verdwijnt. Haal opgeslagen spullen eerst op.",
+    "command_search": "Zoeken",
+    "command_add": "Toevoegen",
+    "command_status": "Status",
+    "voice_command_help": "Opdrachten: ‘%1$s mokken’, ‘%2$s 3 mokken’ of ‘%3$s KIT-001’ gevolgd door een getoonde status. Gebruik cijfers voor aantallen. Controleer en bevestig elk voorstel.",
+    "review_command": "Opdracht controleren"
   },
   "pl": {
     "plan_reminder": "Przypomnienia",
@@ -235,7 +265,12 @@
     "assistant_local_note": "Te narzędzia korzystają z Twoich danych i edytowalnych szablonów na tym urządzeniu. Nie połączono zewnętrznej usługi AI. Sprawdź każdą sugestię przed wprowadzeniem zmian.",
     "storage_arrival_note": "Potwierdź przyjęcie rzeczy do wybranego magazynu. To zapis Twojego potwierdzenia, bez śledzenia na żywo.",
     "retrieval_note": "Potwierdź odbiór i wpisz miejsce docelowe. Ten zapis nie jest niezależnym potwierdzeniem dostawy.",
-    "box_loose_note": "Sprawdź pudło i ilość odejmowaną z rzeczy luzem. Najpierw odbierz rzeczy z magazynu."
+    "box_loose_note": "Sprawdź pudło i ilość odejmowaną z rzeczy luzem. Najpierw odbierz rzeczy z magazynu.",
+    "command_search": "Szukaj",
+    "command_add": "Dodaj",
+    "command_status": "Status",
+    "voice_command_help": "Polecenia: „%1$s kubki”, „%2$s 3 kubki” lub „%3$s KIT-001”, a następnie wyświetlany status. Ilości zapisuj cyframi. Sprawdź i potwierdź każdą propozycję.",
+    "review_command": "Sprawdź polecenie"
   },
   "sv": {
     "plan_reminder": "Påminnelser",
@@ -269,7 +304,12 @@
     "assistant_local_note": "Verktygen använder dina sparade uppgifter och redigerbara mallar på den här enheten. Ingen extern AI-tjänst är ansluten. Granska varje förslag innan du gör ändringar.",
     "storage_arrival_note": "Bekräfta ankomsten till den valda förvaringsplatsen. Din uppgift registreras, utan spårning i realtid.",
     "retrieval_note": "Bekräfta hämtningen och ange destinationen. Registreringen är ingen oberoende leveransbekräftelse.",
-    "box_loose_note": "Kontrollera lådan och antalet som tas från lösa saker. Hämta magasinerade saker först."
+    "box_loose_note": "Kontrollera lådan och antalet som tas från lösa saker. Hämta magasinerade saker först.",
+    "command_search": "Sök",
+    "command_add": "Lägg till",
+    "command_status": "Status",
+    "voice_command_help": "Kommandon: ”%1$s muggar”, ”%2$s 3 muggar” eller ”%3$s KIT-001” följt av en visad status. Använd siffror för antal. Granska och bekräfta varje förslag.",
+    "review_command": "Granska kommando"
   },
   "ja": {
     "plan_reminder": "リマインダー",
@@ -304,7 +344,28 @@
     "assistant_local_note": "この端末に保存した記録と編集できるテンプレートを使用します。外部のAIサービスには接続していません。変更する前に、提案の内容をご確認ください。",
     "storage_arrival_note": "選んだ保管場所に荷物が届いたことを確認します。ユーザーの申告を記録するもので、リアルタイム追跡ではありません。",
     "retrieval_note": "引き取りを確認し、移動先を入力してください。この記録は第三者による配達の確認ではありません。",
-    "box_loose_note": "箱と数量を確認してください。箱に入れない荷物の数量が減ります。保管中の荷物は先に引き取りを記録してください。"
+    "box_loose_note": "箱と数量を確認してください。箱に入れない荷物の数量が減ります。保管中の荷物は先に引き取りを記録してください。",
+    "command_search": "検索",
+    "command_add": "追加",
+    "command_status": "状態",
+    "voice_command_help": "コマンド例：「%1$s マグカップ」「%2$s 3 マグカップ」、または「%3$s KIT-001」の後に表示された状態を入力します。数量には数字を使い、提案内容を確認して確定してください。",
+    "review_command": "コマンドを確認",
+    "status_PLANNED": "計画中",
+    "status_PACKING": "梱包中",
+    "status_PACKED": "梱包済み",
+    "status_SEALED": "封かん済み",
+    "status_READY": "積み込み準備完了",
+    "status_LOADED": "積み込み済み",
+    "status_IN_TRANSIT": "輸送中",
+    "status_DELIVERED": "到着済み",
+    "status_STORAGE": "一時保管中",
+    "status_UNPACKING": "荷ほどき中",
+    "status_UNPACKED": "荷ほどき完了",
+    "status_UNACCOUNTED": "所在未確認",
+    "status_DAMAGED": "破損あり",
+    "status_ARCHIVED": "アーカイブ済み",
+    "status_filter": "状態で絞り込む",
+    "status_change": "記録した状態を更新"
   },
   "hi": {
     "plan_reminder": "अनुस्मारक",
@@ -340,7 +401,22 @@
     "assistant_local_note": "ये उपकरण इस डिवाइस पर सहेजे गए आपके रिकॉर्ड और संपादित किए जा सकने वाले नमूनों का उपयोग करते हैं। कोई बाहरी AI सेवा जुड़ी नहीं है। बदलाव करने से पहले हर सुझाव जाँचें।",
     "storage_arrival_note": "चुने गए भंडारण स्थान पर सामान पहुँचने की पुष्टि करें। यह आपकी पुष्टि का रिकॉर्ड है, लाइव ट्रैकिंग नहीं।",
     "retrieval_note": "सामान वापस लेने की पुष्टि करें और गंतव्य दर्ज करें। यह रिकॉर्ड किसी स्वतंत्र पक्ष द्वारा डिलीवरी की पुष्टि नहीं है।",
-    "box_loose_note": "डिब्बा और खुले सामान में से कम की जाने वाली मात्रा जाँचें। भंडारण में रखा सामान पहले वापस लें।"
+    "box_loose_note": "डिब्बा और खुले सामान में से कम की जाने वाली मात्रा जाँचें। भंडारण में रखा सामान पहले वापस लें।",
+    "command_search": "खोजें",
+    "command_add": "जोड़ें",
+    "command_status": "स्थिति",
+    "voice_command_help": "कमांड: “%1$s कप”, “%2$s 3 कप” या “%3$s KIT-001” के बाद दिखाई गई स्थिति लिखें। मात्रा के लिए अंकों का उपयोग करें। हर सुझाव की जाँच करके पुष्टि करें।",
+    "review_command": "कमांड की समीक्षा करें",
+    "status_change": "दर्ज स्थिति बदलें",
+    "status_PACKING": "पैकिंग जारी है",
+    "status_PACKED": "पैक किया गया",
+    "status_LOADED": "लोड किया गया",
+    "status_DELIVERED": "पहुँचाया गया",
+    "status_UNPACKING": "सामान निकाला जा रहा है",
+    "status_UNPACKED": "सामान निकाल लिया गया",
+    "status_UNACCOUNTED": "स्थान की पुष्टि बाकी है",
+    "status_DAMAGED": "क्षतिग्रस्त",
+    "status_ARCHIVED": "संग्रहीत"
   },
   "ar": {
     "plan_reminder": "التذكيرات",
@@ -374,7 +450,12 @@
     "assistant_local_note": "تستخدم هذه الأدوات سجلاتك وقوالب قابلة للتعديل على هذا الجهاز. لا توجد خدمة ذكاء اصطناعي خارجية متصلة. راجع كل اقتراح قبل إجراء أي تغيير.",
     "storage_arrival_note": "أكّد وصول المقتنيات إلى موقع التخزين المحدد. يُسجّل تأكيدك فقط، دون تتبّع مباشر.",
     "retrieval_note": "أكّد استرجاع المقتنيات وأدخل الوجهة. هذا السجل ليس تحققًا مستقلاً من التسليم.",
-    "box_loose_note": "راجع الصندوق والكمية التي ستُخصم من المقتنيات غير المعبأة. استرجع المقتنيات المخزّنة أولاً."
+    "box_loose_note": "راجع الصندوق والكمية التي ستُخصم من المقتنيات غير المعبأة. استرجع المقتنيات المخزّنة أولاً.",
+    "command_search": "ابحث",
+    "command_add": "أضف",
+    "command_status": "حالة",
+    "voice_command_help": "الأوامر: «%1$s أكواب» أو «%2$s 3 أكواب» أو «%3$s KIT-001» متبوعًا بإحدى الحالات المعروضة. استخدم الأرقام للكميات. راجع كل اقتراح وأكّده.",
+    "review_command": "مراجعة الأمر"
   },
   "tr": {
     "plan_reminder": "Hatırlatıcılar",
@@ -408,7 +489,12 @@
     "assistant_local_note": "Bu araçlar, bu cihazdaki kayıtlarınızı ve düzenlenebilir şablonları kullanır. Harici bir yapay zekâ hizmeti bağlı değildir. Değişiklik yapmadan önce her öneriyi gözden geçirin.",
     "storage_arrival_note": "Eşyaların seçilen depoya vardığını onaylayın. Bu kayıt sizin beyanınızdır; canlı takip yapılmaz.",
     "retrieval_note": "Depodan alımı onaylayın ve hedefi girin. Bu kayıt bağımsız bir teslimat doğrulaması değildir.",
-    "box_loose_note": "Kutuyu ve kutusuz eşyalardan düşülecek miktarı kontrol edin. Depolanan eşyaları önce teslim alın."
+    "box_loose_note": "Kutuyu ve kutusuz eşyalardan düşülecek miktarı kontrol edin. Depolanan eşyaları önce teslim alın.",
+    "command_search": "Ara",
+    "command_add": "Ekle",
+    "command_status": "Durum",
+    "voice_command_help": "Komutlar: “%1$s kupalar”, “%2$s 3 kupa” veya “%3$s KIT-001” ardından gösterilen bir durum. Miktarlar için rakam kullanın. Her öneriyi inceleyip onaylayın.",
+    "review_command": "Komutu incele"
   },
   "id": {
     "plan_reminder": "Pengingat",
@@ -442,7 +528,12 @@
     "assistant_local_note": "Alat ini menggunakan catatan dan templat yang dapat diedit di perangkat ini. Tidak ada layanan AI eksternal yang terhubung. Tinjau setiap saran sebelum membuat perubahan.",
     "storage_arrival_note": "Konfirmasikan kedatangan barang di lokasi penyimpanan yang dipilih. Ini mencatat konfirmasi Anda, bukan pelacakan langsung.",
     "retrieval_note": "Konfirmasikan pengambilan dan masukkan tujuan. Catatan ini bukan verifikasi penyerahan oleh pihak independen.",
-    "box_loose_note": "Periksa kotak dan jumlah yang akan dikurangi dari barang lepas. Ambil barang dari penyimpanan terlebih dahulu."
+    "box_loose_note": "Periksa kotak dan jumlah yang akan dikurangi dari barang lepas. Ambil barang dari penyimpanan terlebih dahulu.",
+    "command_search": "Cari",
+    "command_add": "Tambah",
+    "command_status": "Status",
+    "voice_command_help": "Perintah: “%1$s cangkir”, “%2$s 3 cangkir”, atau “%3$s KIT-001” diikuti status yang ditampilkan. Gunakan angka untuk jumlah. Tinjau dan konfirmasikan setiap saran.",
+    "review_command": "Tinjau perintah"
   },
   "ko": {
     "plan_reminder": "알림",
@@ -477,7 +568,28 @@
     "assistant_local_note": "이 도구는 기기에 저장된 기록과 수정 가능한 서식을 사용합니다. 외부 AI 서비스에 연결되어 있지 않습니다. 변경하기 전에 모든 제안을 검토하세요.",
     "storage_arrival_note": "선택한 보관 장소에 물품이 도착했는지 확인하세요. 사용자의 확인을 기록하며 실시간 추적은 하지 않습니다.",
     "retrieval_note": "물품 회수를 확인하고 목적지를 입력하세요. 이 기록은 독립적인 배송 확인이 아닙니다.",
-    "box_loose_note": "상자와 개별 물품에서 차감할 수량을 확인하세요. 보관 중인 물품은 먼저 회수해야 합니다."
+    "box_loose_note": "상자와 개별 물품에서 차감할 수량을 확인하세요. 보관 중인 물품은 먼저 회수해야 합니다.",
+    "command_search": "검색",
+    "command_add": "추가",
+    "command_status": "상태",
+    "voice_command_help": "명령 예: “%1$s 머그컵”, “%2$s 3 머그컵” 또는 “%3$s KIT-001” 뒤에 표시된 상태를 입력하세요. 수량에는 숫자를 사용하고 모든 제안을 검토한 뒤 확인하세요.",
+    "review_command": "명령 검토",
+    "status_PLANNED": "계획됨",
+    "status_PACKING": "포장 중",
+    "status_PACKED": "포장 완료",
+    "status_SEALED": "밀봉 완료",
+    "status_READY": "상차 준비 완료",
+    "status_LOADED": "상차 완료",
+    "status_IN_TRANSIT": "운송 중",
+    "status_DELIVERED": "도착 완료",
+    "status_STORAGE": "임시 보관 중",
+    "status_UNPACKING": "짐 푸는 중",
+    "status_UNPACKED": "짐 풀기 완료",
+    "status_UNACCOUNTED": "위치 미확인",
+    "status_DAMAGED": "파손됨",
+    "status_ARCHIVED": "기록 보관됨",
+    "status_filter": "상태 필터",
+    "status_change": "기록된 상태 변경"
   },
   "zh": {
     "plan_reminder": "提醒",
@@ -512,7 +624,28 @@
     "assistant_local_note": "这些工具使用此设备上的记录和可编辑模板，未连接任何外部 AI 服务。请在修改前检查每条建议。",
     "storage_arrival_note": "请确认物品已到达所选仓储地点。此操作仅记录您的确认，不提供实时追踪。",
     "retrieval_note": "请确认已取回物品并输入目的地。此记录不代表独立的交付验证。",
-    "box_loose_note": "请检查箱子和将从散件清单中扣除的数量。仓储中的物品须先记录取回。"
+    "box_loose_note": "请检查箱子和将从散件清单中扣除的数量。仓储中的物品须先记录取回。",
+    "command_search": "查找",
+    "command_add": "添加",
+    "command_status": "状态",
+    "voice_command_help": "命令示例：“%1$s 杯子”、“%2$s 3 杯子”，或在“%3$s KIT-001”后输入界面显示的状态。数量请使用数字。请检查并确认每项建议。",
+    "review_command": "检查命令",
+    "status_PLANNED": "规划中",
+    "status_PACKING": "装箱中",
+    "status_PACKED": "已装箱",
+    "status_SEALED": "已封箱",
+    "status_READY": "待装车",
+    "status_LOADED": "已装车",
+    "status_IN_TRANSIT": "运输中",
+    "status_DELIVERED": "已送达",
+    "status_STORAGE": "临时存放",
+    "status_UNPACKING": "拆箱整理中",
+    "status_UNPACKED": "拆箱整理完成",
+    "status_UNACCOUNTED": "位置待确认",
+    "status_DAMAGED": "有损坏",
+    "status_ARCHIVED": "已归档",
+    "status_filter": "按状态筛选",
+    "status_change": "更新记录状态"
   },
   "pt-PT": {
     "settings": "Definições",
@@ -553,5 +686,46 @@
     "store_box": "Entreposer ce carton",
     "monthly_cost": "Coût mensuel enregistré",
     "currency": "Devise"
+  },
+  "en": {
+    "command_search": "Search",
+    "command_add": "Add",
+    "command_status": "Mark",
+    "voice_command_help": "Commands: “%1$s mugs”, “%2$s 3 mugs”, or “%3$s KIT-001” followed by a displayed status. Use digits for quantities. Review and confirm every suggestion.",
+    "review_command": "Review command"
+  },
+  "pt-BR": {
+    "command_search": "Buscar",
+    "command_add": "Adicionar",
+    "command_status": "Estado",
+    "voice_command_help": "Comandos: “%1$s xícaras”, “%2$s 3 xícaras” ou “%3$s KIT-001” seguido de um status exibido. Use algarismos nas quantidades. Revise e confirme cada sugestão.",
+    "review_command": "Revisar comando"
+  },
+  "zh-Hant": {
+    "command_search": "查找",
+    "command_add": "新增",
+    "command_status": "狀態",
+    "voice_command_help": "指令範例：「%1$s 杯子」、「%2$s 3 杯子」，或在「%3$s KIT-001」後輸入畫面顯示的狀態。數量請使用數字。請檢查並確認每項建議。",
+    "review_command": "檢查指令",
+    "status_PLANNED": "規劃中",
+    "status_PACKING": "裝箱中",
+    "status_PACKED": "已裝箱",
+    "status_SEALED": "已封箱",
+    "status_READY": "待裝車",
+    "status_LOADED": "已裝車",
+    "status_IN_TRANSIT": "運送中",
+    "status_DELIVERED": "已送達",
+    "status_STORAGE": "暫時存放",
+    "status_UNPACKING": "拆箱整理中",
+    "status_UNPACKED": "拆箱整理完成",
+    "status_UNACCOUNTED": "位置待確認",
+    "status_DAMAGED": "有損壞",
+    "status_ARCHIVED": "已封存",
+    "status_filter": "依狀態篩選",
+    "status_change": "更新記錄狀態"
+  },
+  "es-419": {
+    "command_add": "Agregar",
+    "voice_command_help": "Comandos: «%1$s tazas», «%2$s 3 tazas» o «%3$s KIT-001» seguido de un estado de la pantalla. Usa dígitos para las cantidades. Revisa y confirma cada propuesta."
   }
 }

@@ -553,4 +553,9 @@
   <string name="supply_checklist">Pembungkusan Supply Checklist</string>
   <string name="enquiry_template">Halo, bisakah Anda mengirim penawaran biaya tertulis untuk pindahan pada %1$s? Rincikan pengemasan, pemuatan, pengangkutan, pembongkaran muatan, penyimpanan, asuransi, pengecualian, ketentuan pembatalan, dan biaya tambahan secara terpisah. Terima kasih.</string>
   <string name="assistant_local_note">Alat ini menggunakan catatan dan templat yang dapat diedit di perangkat ini. Tidak ada layanan AI eksternal yang terhubung. Tinjau setiap saran sebelum membuat perubahan.</string>
+  <string name="command_search">Cari</string>
+  <string name="command_add">Tambah</string>
+  <string name="command_status">Status</string>
+  <string name="voice_command_help">Perintah: “%1$s cangkir”, “%2$s 3 cangkir”, atau “%3$s KIT-001” diikuti status yang ditampilkan. Gunakan angka untuk jumlah. Tinjau dan konfirmasikan setiap saran.</string>
+  <string name="review_command">Tinjau perintah</string>
 </resources>

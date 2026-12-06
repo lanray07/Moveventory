@@ -553,4 +553,9 @@
   <string name="supply_checklist">Pakiet zapasowy Checklist</string>
   <string name="enquiry_template">Dzień dobry, proszę o pisemną ofertę przeprowadzki na %1$s. Proszę osobno podać pakowanie, załadunek, transport, rozładunek, przechowywanie, ubezpieczenie, wyłączenia, warunki anulowania i dodatkowe opłaty. Dziękuję.</string>
   <string name="assistant_local_note">Te narzędzia korzystają z Twoich danych i edytowalnych szablonów na tym urządzeniu. Nie połączono zewnętrznej usługi AI. Sprawdź każdą sugestię przed wprowadzeniem zmian.</string>
+  <string name="command_search">Szukaj</string>
+  <string name="command_add">Dodaj</string>
+  <string name="command_status">Status</string>
+  <string name="voice_command_help">Polecenia: „%1$s kubki”, „%2$s 3 kubki” lub „%3$s KIT-001”, a następnie wyświetlany status. Ilości zapisuj cyframi. Sprawdź i potwierdź każdą propozycję.</string>
+  <string name="review_command">Sprawdź polecenie</string>
 </resources>

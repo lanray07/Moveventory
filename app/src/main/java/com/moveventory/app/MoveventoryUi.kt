@@ -57,15 +57,14 @@ val Ivory = Color(0xFFFAF8F3)
     return LocalContext.current.resources.getQuantityString(id, count, count)
 }
 
-@Composable fun statusText(status: String): String {
-    val id = when(status) {
+fun statusResource(status:String):Int = when(status) {
         "PLANNED" -> R.string.status_PLANNED; "PACKING" -> R.string.status_PACKING; "PACKED" -> R.string.status_PACKED
         "SEALED" -> R.string.status_SEALED; "READY" -> R.string.status_READY; "LOADED" -> R.string.status_LOADED
         "IN_TRANSIT" -> R.string.status_IN_TRANSIT; "DELIVERED" -> R.string.status_DELIVERED; "STORAGE" -> R.string.status_STORAGE
         "UNPACKING" -> R.string.status_UNPACKING; "UNPACKED" -> R.string.status_UNPACKED; "DAMAGED" -> R.string.status_DAMAGED
         "ARCHIVED" -> R.string.status_ARCHIVED; else -> R.string.status_UNACCOUNTED
-    }; return tr(id)
-}
+    }
+@Composable fun statusText(status: String): String = tr(statusResource(status))
 
 @Composable fun MoveventoryApp(vm: AppViewModel, activity: MainActivity) {
     val settings by vm.settings.collectAsStateWithLifecycle()
@@ -162,9 +161,14 @@ val Ivory = Color(0xFFFAF8F3)
         confirmButton = { TextButton({ activity.cancelVoice() }) { Text(tr(R.string.stop)) } })
     if(activity.voiceUnavailable) Notice(tr(R.string.voice), tr(R.string.voice_unavailable)) { activity.voiceUnavailable = false; openFinder() }
     activity.transcript?.let { value ->
-        var edited by remember(value) { mutableStateOf(value) }; var action by remember(value) { mutableStateOf("SEARCH") }
         val boxes=data.boxes.filter { it.projectId==project?.id && it.status!="ARCHIVED" }
-        var target by remember(value) { mutableStateOf(boxId ?: boxes.firstOrNull()?.id.orEmpty()) }; var quantity by remember(value) { mutableStateOf("1") }; var status by remember(value) { mutableStateOf("PACKING") }
+        val searchCommand=tr(R.string.command_search); val addCommand=tr(R.string.command_add); val statusCommand=tr(R.string.command_status)
+        val statusLabels=BoxStatus.entries.associate { it.name to statusText(it.name) }
+        val proposal=remember(value,appLocale(),project?.id) { com.moveventory.app.domain.VoiceCommands.parse(value,
+            com.moveventory.app.domain.VoiceLexicon(searchCommand,addCommand,statusCommand,statusLabels),boxes.map { it.code }) }
+        var edited by remember(value) { mutableStateOf(proposal?.text?.takeIf { it.isNotEmpty() } ?: value) }; var action by remember(value) { mutableStateOf(proposal?.action ?: "SEARCH") }
+        var target by remember(value) { mutableStateOf(boxes.find { it.code==proposal?.boxCode }?.id ?: boxId ?: boxes.firstOrNull()?.id.orEmpty()) }
+        var quantity by remember(value) { mutableStateOf(proposal?.quantity?.toString() ?: "1") }; var status by remember(value) { mutableStateOf(proposal?.status ?: "PACKING") }
         val box=boxes.find { it.id==target }
         val valid=edited.isNotBlank() && (action=="SEARCH" || (box!=null && (action!="ADD" || (edited.length<=160 && quantity.toIntOrNull() in 1..1000000)) && (action!="STATUS" || MovementPolicy.allowed(box.status,status,false))))
         FormDialog(tr(R.string.transcript), { activity.transcript = null }, {
@@ -174,6 +178,8 @@ val Ivory = Color(0xFFFAF8F3)
                 else->{ vm.query.value=edited.take(160); openFinder() }
             }; activity.transcript=null
         },tr(if(action=="SEARCH") R.string.search_button else R.string.save),valid=valid) {
+            if(proposal!=null) Text(tr(R.string.transcript)+": "+value)
+            Text(tr(R.string.voice_command_help,searchCommand,addCommand,statusCommand))
             Text(tr(R.string.voice_action_note)); Choice(tr(R.string.voice_action),action,listOf("SEARCH" to tr(R.string.search_button),"ADD" to tr(R.string.new_item),"STATUS" to tr(R.string.status_change))) { action=it }
             Field(tr(if(action=="ADD") R.string.item_name else R.string.transcript), edited, { edited = it })
             if(action!="SEARCH") Choice(tr(R.string.boxes),target,boxes.map { it.id to "${it.code} · ${it.name}" }) { target=it }

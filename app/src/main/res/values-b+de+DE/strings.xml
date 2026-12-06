@@ -148,7 +148,7 @@
   <string name="new_quote">Umzugsangebot hinzufügen</string>
   <string name="company">Firmenname</string>
   <string name="services">Enthaltene Leistungen / Ausschlüsse</string>
-  <string name="quote_note">Vergleichen Sie Preis und enthaltene Leistungen. Umzugsangebote werden von Ihnen eingetragen.</string>
+  <string name="quote_note">Vergleiche Preise und enthaltene Leistungen. Deine Umzugsangebote trägst du selbst ein.</string>
   <string name="settings">Einstellungen</string>
   <string name="language">App-Sprache</string>
   <string name="system_language">Gerätesprache</string>
@@ -552,5 +552,10 @@
   <string name="sequence_note">Basierend auf Ihren ausgewählten Prioritäten und restlichen Bestandteilen. Überprüfen und anpassen Sie diese lokale Vorschlag.</string>
   <string name="supply_checklist">Verpackung Liefercheckliste</string>
   <string name="enquiry_template">Guten Tag, bitte senden Sie mir ein schriftliches Umzugsangebot für den %1$s. Führen Sie Einpacken, Beladen, Transport, Entladen, Einlagerung, Versicherung, Ausschlüsse, Stornobedingungen und Zusatzkosten einzeln auf. Vielen Dank.</string>
-  <string name="assistant_local_note">Diese Werkzeuge verwenden Ihre gespeicherten Daten und bearbeitbare Vorlagen auf diesem Gerät. Es ist kein externer KI-Dienst verbunden. Prüfen Sie jeden Vorschlag vor Änderungen.</string>
+  <string name="assistant_local_note">Bearbeitbare lokale Vorlage anhand deiner Räume. Prüfe Vorschläge vor dem Hinzufügen. Es ist kein externer KI-Dienst verbunden.</string>
+  <string name="command_search">Suchen</string>
+  <string name="command_add">Hinzufügen</string>
+  <string name="command_status">Status</string>
+  <string name="voice_command_help">Befehle: „%1$s Tassen“, „%2$s 3 Tassen“ oder „%3$s KIT-001“ gefolgt von einem angezeigten Status. Mengen als Ziffern eingeben. Jeden Vorschlag prüfen und bestätigen.</string>
+  <string name="review_command">Befehl prüfen</string>
 </resources>

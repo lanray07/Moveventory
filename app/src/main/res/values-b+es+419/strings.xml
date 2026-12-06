@@ -553,4 +553,9 @@
   <string name="supply_checklist">El paquete de la lista de verificación de suministro</string>
   <string name="enquiry_template">Hola, ¿podrían enviarme un presupuesto por escrito para una mudanza el %1$s? Detallen el embalaje, la carga, el transporte, la descarga, el almacenamiento, el seguro, las exclusiones, la cancelación y los cargos adicionales.</string>
   <string name="assistant_local_note">Estas herramientas usan tus datos y plantillas editables en este dispositivo. No hay ningún servicio de IA externo conectado. Revisa cada sugerencia antes de hacer cambios.</string>
+  <string name="command_search">Buscar</string>
+  <string name="command_add">Agregar</string>
+  <string name="command_status">Estado</string>
+  <string name="voice_command_help">Comandos: «%1$s tazas», «%2$s 3 tazas» o «%3$s KIT-001» seguido de un estado de la pantalla. Usa dígitos para las cantidades. Revisa y confirma cada propuesta.</string>
+  <string name="review_command">Revisar comando</string>
 </resources>

@@ -553,4 +553,9 @@
   <string name="supply_checklist">قائمة التحقق من العرض</string>
   <string name="enquiry_template">مرحبًا، هل يمكنكم إرسال عرض سعر مكتوب لنقل الأثاث بتاريخ %1$s؟ يرجى تفصيل التغليف والتحميل والنقل والتفريغ والتخزين والتأمين والاستثناءات وشروط الإلغاء والرسوم الإضافية. شكرًا.</string>
   <string name="assistant_local_note">تستخدم هذه الأدوات سجلاتك وقوالب قابلة للتعديل على هذا الجهاز. لا توجد خدمة ذكاء اصطناعي خارجية متصلة. راجع كل اقتراح قبل إجراء أي تغيير.</string>
+  <string name="command_search">ابحث</string>
+  <string name="command_add">أضف</string>
+  <string name="command_status">حالة</string>
+  <string name="voice_command_help">الأوامر: «%1$s أكواب» أو «%2$s 3 أكواب» أو «%3$s KIT-001» متبوعًا بإحدى الحالات المعروضة. استخدم الأرقام للكميات. راجع كل اقتراح وأكّده.</string>
+  <string name="review_command">مراجعة الأمر</string>
 </resources>

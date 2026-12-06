@@ -88,7 +88,7 @@
   <string name="status_filter">स्थिति फ़िल्टर</string>
   <string name="any">किसी भी</string>
   <string name="status">रिकॉर्ड रिकॉर्ड</string>
-  <string name="status_change">रिकॉर्ड रिकॉर्ड</string>
+  <string name="status_change">दर्ज स्थिति बदलें</string>
   <string name="confirm_status">इस स्थिति और स्थान को आंदोलन इतिहास में बचाएं?</string>
   <string name="history">आंदोलन का इतिहास</string>
   <string name="no_history">अभी तक कोई आंदोलन रिकॉर्ड नहीं किया गया है।</string>
@@ -202,19 +202,19 @@
   <string name="label_open_first">पहले खुले</string>
   <string name="box_details">बॉक्स विवरण</string>
   <string name="status_PLANNED">योजनाबद्ध</string>
-  <string name="status_PACKING">पैकिंग</string>
-  <string name="status_PACKED">पैकेजिंग</string>
+  <string name="status_PACKING">पैकिंग जारी है</string>
+  <string name="status_PACKED">पैक किया गया</string>
   <string name="status_SEALED">सील</string>
   <string name="status_READY">लोड करने के लिए तैयार</string>
-  <string name="status_LOADED">लोड</string>
+  <string name="status_LOADED">लोड किया गया</string>
   <string name="status_IN_TRANSIT">ट्रांजिट में</string>
-  <string name="status_DELIVERED">वितरण</string>
+  <string name="status_DELIVERED">पहुँचाया गया</string>
   <string name="status_STORAGE">अस्थायी भंडारण में</string>
-  <string name="status_UNPACKING">अनपेकिंग</string>
-  <string name="status_UNPACKED">अनपेक</string>
-  <string name="status_UNACCOUNTED">अभी तक गिनती नहीं की गई</string>
-  <string name="status_DAMAGED">नुकसान</string>
-  <string name="status_ARCHIVED">संग्रह</string>
+  <string name="status_UNPACKING">सामान निकाला जा रहा है</string>
+  <string name="status_UNPACKED">सामान निकाल लिया गया</string>
+  <string name="status_UNACCOUNTED">स्थान की पुष्टि बाकी है</string>
+  <string name="status_DAMAGED">क्षतिग्रस्त</string>
+  <string name="status_ARCHIVED">संग्रहीत</string>
   <string name="no_contents">अभी तक अंदर कुछ नहीं रिकॉर्ड किया गया है।</string>
   <string name="label_select">लेबल को पूर्वावलोकन और निर्यात करने के लिए कम से कम एक बॉक्स चुनें।</string>
   <string name="update_move">अद्यतन आंदोलन</string>
@@ -553,4 +553,9 @@
   <string name="supply_checklist">पैकेजिंग आपूर्ति चेकलिस्ट</string>
   <string name="enquiry_template">नमस्ते, कृपया %1$s को घर बदलने के लिए लिखित खर्च का अनुमान भेजें। पैकिंग, सामान चढ़ाना, परिवहन, सामान उतारना, भंडारण, बीमा, शामिल न होने वाली सेवाएँ, रद्द करने की शर्तें और अतिरिक्त शुल्क अलग-अलग बताएँ। धन्यवाद।</string>
   <string name="assistant_local_note">ये उपकरण इस डिवाइस पर सहेजे गए आपके रिकॉर्ड और संपादित किए जा सकने वाले नमूनों का उपयोग करते हैं। कोई बाहरी AI सेवा जुड़ी नहीं है। बदलाव करने से पहले हर सुझाव जाँचें।</string>
+  <string name="command_search">खोजें</string>
+  <string name="command_add">जोड़ें</string>
+  <string name="command_status">स्थिति</string>
+  <string name="voice_command_help">कमांड: “%1$s कप”, “%2$s 3 कप” या “%3$s KIT-001” के बाद दिखाई गई स्थिति लिखें। मात्रा के लिए अंकों का उपयोग करें। हर सुझाव की जाँच करके पुष्टि करें।</string>
+  <string name="review_command">कमांड की समीक्षा करें</string>
 </resources>

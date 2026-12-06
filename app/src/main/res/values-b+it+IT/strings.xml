@@ -553,4 +553,9 @@
   <string name="supply_checklist">Elenco dei checklist di fornitura</string>
   <string name="enquiry_template">Buongiorno, potreste inviarmi un preventivo scritto per un trasloco il %1$s? Indicate separatamente imballaggio, carico, trasporto, scarico, deposito, assicurazione, esclusioni, annullamento e costi aggiuntivi. Grazie.</string>
   <string name="assistant_local_note">Questi strumenti usano i tuoi dati e modelli modificabili sul dispositivo. Nessun servizio di IA esterno è collegato. Controlla ogni suggerimento prima di apportare modifiche.</string>
+  <string name="command_search">Cerca</string>
+  <string name="command_add">Aggiungi</string>
+  <string name="command_status">Stato</string>
+  <string name="voice_command_help">Comandi: «%1$s tazze», «%2$s 3 tazze» o «%3$s KIT-001» seguito da uno stato visualizzato. Usa cifre per le quantità. Controlla e conferma ogni proposta.</string>
+  <string name="review_command">Controlla comando</string>
 </resources>

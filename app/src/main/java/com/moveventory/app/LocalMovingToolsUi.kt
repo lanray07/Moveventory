@@ -33,8 +33,15 @@ import com.moveventory.app.data.*
     val number=java.text.NumberFormat.getIntegerInstance(appLocale()); val overview=unpackingOverview(s,p.id)
     val tasks=s.tasks.filter { it.projectId==p.id && !it.done }
     var supplies by remember { mutableStateOf(false) }; var enquiry by remember { mutableStateOf(false) }
+    var commandText by remember { mutableStateOf("") }
+    val commandHelp=tr(R.string.voice_command_help,tr(R.string.command_search),tr(R.string.command_add),tr(R.string.command_status))
     LazyColumn(contentPadding=PaddingValues(22.dp),verticalArrangement=Arrangement.spacedBy(16.dp)) {
         item { TextButton(back) { Text(tr(R.string.back)) }; PageTitle(tr(R.string.local_tools),tr(R.string.assistant_local_note)) }
+        item { Panel {
+            Text(commandHelp)
+            Field(tr(R.string.review_command),commandText,{ commandText=it })
+            OutlinedButton({ activity.transcript=commandText },enabled=commandText.isNotBlank() && commandText.length<=512) { Text(tr(R.string.review_command)) }
+        } }
         item { Panel { Text(tr(R.string.summary),style=MaterialTheme.typography.titleLarge)
             Text("${tr(R.string.boxes)}: ${number.format(s.boxes.count { it.projectId==p.id && it.status!="ARCHIVED" })}")
             Text("${tr(R.string.remaining_items)}: ${number.format(overview.remaining)}")

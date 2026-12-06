@@ -553,4 +553,9 @@
   <string name="supply_checklist">Verpakkingsvoorziening checklist</string>
   <string name="enquiry_template">Goedendag, kunt u een schriftelijke verhuisofferte sturen voor %1$s? Vermeld inpakken, laden, vervoer, lossen, opslag, verzekering, uitsluitingen, annulering en extra kosten afzonderlijk. Dank u.</string>
   <string name="assistant_local_note">Deze hulpmiddelen gebruiken je opgeslagen gegevens en bewerkbare sjablonen op dit apparaat. Er is geen externe AI-dienst verbonden. Controleer elk voorstel voordat je iets wijzigt.</string>
+  <string name="command_search">Zoeken</string>
+  <string name="command_add">Toevoegen</string>
+  <string name="command_status">Status</string>
+  <string name="voice_command_help">Opdrachten: ‘%1$s mokken’, ‘%2$s 3 mokken’ of ‘%3$s KIT-001’ gevolgd door een getoonde status. Gebruik cijfers voor aantallen. Controleer en bevestig elk voorstel.</string>
+  <string name="review_command">Opdracht controleren</string>
 </resources>

@@ -35,6 +35,9 @@ class LocalizationValidationTest(unittest.TestCase):
     def test_empty_copy_is_rejected(self):
         self.write(self.strings.replace('Cartons',''))
         with self.assertRaisesRegex(ValueError,'Empty'): self.validate()
+    def test_indistinguishable_workflow_statuses_are_rejected(self):
+        self.write(self.strings.replace('</resources>','<string name="status_PACKING">Emballé</string><string name="status_PACKED">Emballe</string></resources>'))
+        with self.assertRaisesRegex(ValueError,'Indistinguishable status'):self.validate()
     def test_android_multiline_templates_preserve_line_breaks(self):
         localization.write_android('b+fr+FR',{'title':'Premier\nDeuxième','detail':'%1$d enregistrés'})
         import xml.etree.ElementTree as ET

@@ -553,4 +553,9 @@
   <string name="supply_checklist">Teklif kontrol listesi</string>
   <string name="enquiry_template">Merhaba, %1$s tarihindeki taşınma için yazılı teklif gönderebilir misiniz? Paketleme, yükleme, taşıma, boşaltma, depolama, sigorta, kapsam dışı hizmetler, iptal koşulları ve ek ücretleri ayrı ayrı belirtin. Teşekkürler.</string>
   <string name="assistant_local_note">Bu araçlar, bu cihazdaki kayıtlarınızı ve düzenlenebilir şablonları kullanır. Harici bir yapay zekâ hizmeti bağlı değildir. Değişiklik yapmadan önce her öneriyi gözden geçirin.</string>
+  <string name="command_search">Ara</string>
+  <string name="command_add">Ekle</string>
+  <string name="command_status">Durum</string>
+  <string name="voice_command_help">Komutlar: “%1$s kupalar”, “%2$s 3 kupa” veya “%3$s KIT-001” ardından gösterilen bir durum. Miktarlar için rakam kullanın. Her öneriyi inceleyip onaylayın.</string>
+  <string name="review_command">Komutu incele</string>
 </resources>

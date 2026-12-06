@@ -2,6 +2,8 @@
 
 Native, offline-first Android moving inventory app. The development priority is an accurate Smart Box Finder and private, printable QR labels. This is a development build, with release blockers recorded in `deliverables/reports/RELEASE_READINESS.md`.
 
+[Privacy notice](PRIVACY.md) · [Support and general questions](https://github.com/lanray07/Moveventory/issues). GitHub issues are public; do not post household data or backup files.
+
 ## Run
 
 Install JDK 17 and Android SDK Platform 35. Set `ANDROID_HOME` or create an untracked `local.properties` containing `sdk.dir=C:/path/to/Android/Sdk`. Gradle 8.13 is bootstrapped by the committed wrapper.
@@ -40,7 +42,7 @@ Print studio offers A4, US Letter, individual and custom layouts, partial-sheet 
 
 Records remain in private Android storage, with automatic Android backups disabled. Password-encrypted local backups preserve IDs and are validated before a confirmed transactional replacement. The database itself is not separately encrypted. No app INTERNET permission, analytics or remote AI is configured.
 
-553 interface strings and required plural quantities cover 22 locale variants: en-GB, en-US, en-AU, es-ES, es-419, fr-FR, fr-CA, de-DE, it-IT, pt-BR, pt-PT, nl-NL, pl-PL, sv-SE, ja-JP, hi-IN, ar, tr-TR, id-ID, ko-KR, zh-Hans and zh-Hant. Translations are drafts awaiting native-language review. Arabic uses RTL layout. Users can select a language or use device defaults; unsupported languages fall back to English. Numeric fields accept local digits and separators; financial validation respects currency precision.
+558 interface strings and required plural quantities cover 22 locale variants: en-GB, en-US, en-AU, es-ES, es-419, fr-FR, fr-CA, de-DE, it-IT, pt-BR, pt-PT, nl-NL, pl-PL, sv-SE, ja-JP, hi-IN, ar, tr-TR, id-ID, ko-KR, zh-Hans and zh-Hant. Translations are drafts awaiting native-language review. Arabic uses RTL layout. Users can select a language or use device defaults; unsupported languages fall back to English. Numeric fields accept local digits and separators; financial validation respects currency precision.
 
 Offline translation regeneration is optional: install `requirements-localization.txt`, run `python tools/prepare_translation_model.py`, then `python tools/translate_local.py`. The pinned development model processes public interface copy only. Model weights stay in ignored `tmp/` and are not bundled in the APK. No translation credentials or paid provider are required. Regional adaptation and grammar still need review.
 
@@ -54,7 +56,7 @@ Tasks support household assignments, notes, fixed dates, moving-date offsets, an
 
 The thirteen report categories export to PDF, CSV, or text through Android's document/share UI. Notes, addresses, values, member names and contacts are optional and excluded by default. Exports require confirmation and are not encrypted. CSV cells receive spreadsheet-formula protection. Inventory CSV interchange is also available.
 
-Voice provides push-to-talk search transcription for review and optional user-initiated box readout. Android speech/TTS availability depends on the device, engine and locale. The device speech service may use the internet; permission and privacy explanations precede microphone use. Text and touch remain available. Reviewed transcripts can be used for search, adding a belonging or changing the selected box status after confirmation. Free-form command interpretation is not connected.
+Voice provides push-to-talk search transcription for review and optional user-initiated box readout. Android speech/TTS availability depends on the device, engine and locale. The device speech service may use the internet; permission and privacy explanations precede microphone use. Text and touch remain available. Reviewed transcripts can be used for search, adding a belonging or changing the selected box status after confirmation. Local command keywords can propose search, add-belonging quantities and recorded status changes for an exact active-project box code. Suggestions remain editable and require confirmation; unknown or ambiguous commands stay as raw text. Quantities use decimal digits. Local planning tools also accept typed commands without a speech engine. Broader free-form interpretation remains incomplete.
 
 ## Commercial configuration & release
 
@@ -73,3 +75,5 @@ The Amazon Appstore no longer distributes to non-Amazon Android devices. Fire ta
 See `docs/ARCHITECTURE.md`, `docs/IMPLEMENTATION_PLAN.md`, `docs/ASSET_PROMPTS.md`, `.env.example` and `deliverables/` for architecture, artwork provenance, optional development translation configuration and evidence.
 
 Local planning tools summarize recorded progress, flag possible duplicate names, suggest room order from user priorities, and provide editable supply lists and moving-quote enquiries. Supply tasks are added only after review. The unpacking overview separates partial progress, remaining quantities and completed rooms. Household members can have multiple assigned rooms. Loose belongings retain structured metadata through unboxing/reboxing and support confirmed storage arrival, search and retrieval. No live tracking or external AI is implied.
+
+Prepare draft Amazon field packets with `python tools/prepare_submission.py` after verified current-build Fire captures and packaging. The tool checks metadata limits and image/build hashes, and never changes an account. See `docs/SUBMISSION_WORKSHEET.md` for live-entry status and unresolved owner fields.

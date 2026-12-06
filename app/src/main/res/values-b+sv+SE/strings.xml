@@ -553,4 +553,9 @@
   <string name="supply_checklist">Förpackning av försörjningschecklista</string>
   <string name="enquiry_template">Hej, kan ni skicka en skriftlig flyttoffert för %1$s? Specificera packning, lastning, transport, lossning, magasinering, försäkring, undantag, avbokningsvillkor och extra avgifter separat. Tack.</string>
   <string name="assistant_local_note">Verktygen använder dina sparade uppgifter och redigerbara mallar på den här enheten. Ingen extern AI-tjänst är ansluten. Granska varje förslag innan du gör ändringar.</string>
+  <string name="command_search">Sök</string>
+  <string name="command_add">Lägg till</string>
+  <string name="command_status">Status</string>
+  <string name="voice_command_help">Kommandon: ”%1$s muggar”, ”%2$s 3 muggar” eller ”%3$s KIT-001” följt av en visad status. Använd siffror för antal. Granska och bekräfta varje förslag.</string>
+  <string name="review_command">Granska kommando</string>
 </resources>

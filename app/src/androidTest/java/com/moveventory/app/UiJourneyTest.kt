@@ -56,15 +56,18 @@ class UiJourneyTest {
         }
         if(::vm.isInitialized) vm.openedBox.value=null
     }
-    private fun capture(name:String) {
+    private fun capture(name:String,activeDialog:Boolean=false) {
         rule.waitForIdle()
         val automation=InstrumentationRegistry.getInstrumentation().uiAutomation
         // Window focus detects system overlays without relying on stale accessibility roots
         // observed after locale changes on Fire OS.
-        rule.waitUntil(10000) { rule.activity.window.decorView.hasWindowFocus() }
+        val context=InstrumentationRegistry.getInstrumentation().targetContext
+        rule.waitUntil(10000) {
+            if(activeDialog) automation.rootInActiveWindow?.packageName?.toString()==context.packageName
+            else rule.activity.window.decorView.hasWindowFocus()
+        }
         // Compose idleness can precede SurfaceFlinger presenting the new screen on Fire.
         automation.waitForIdle(200,2000)
-        val context=InstrumentationRegistry.getInstrumentation().targetContext
         val folder=File(context.getExternalFilesDir(null),"screenshots").apply { mkdirs() }
         automation.takeScreenshot()?.let { image ->
             try {
@@ -300,6 +303,39 @@ class UiJourneyTest {
             if(!activity.unlocked) android.os.ParcelFileDescriptor.AutoCloseInputStream(InstrumentationRegistry.getInstrumentation().uiAutomation.executeShellCommand("input keyevent 4")).use { it.readBytes() }
             rule.runOnUiThread { activity.setAppLock(false); activity.unlocked=true }
         }
+    }
+    @Test fun parsedAddCommandStaysEditableAndRequiresSave() {
+        val command="Add 3 Fixture command lantern"
+        reviewTypedCommand(command)
+        rule.onNode(hasSetTextAction() and hasText("Fixture command lantern")).assertExists()
+        rule.onNode(hasSetTextAction() and hasText("3")).assertExists()
+        org.junit.Assert.assertFalse(vm.snapshot.value.items.any { it.name=="Fixture command lantern" })
+        capture("18-local-command-review",activeDialog=true)
+        rule.onNodeWithText("Cancel").performClick()
+        org.junit.Assert.assertFalse(vm.snapshot.value.items.any { it.name=="Fixture command lantern" })
+        rule.onNode(hasText(rule.activity.getString(R.string.review_command)) and hasClickAction() and !hasSetTextAction()).performClick()
+        rule.onNodeWithText("Save").performClick()
+        rule.waitUntil(10000) { vm.snapshot.value.items.any { it.name=="Fixture command lantern" && it.quantity==3 } }
+    }
+    @Test fun parsedStatusCommandSelectsOnlyTheNamedBoxAndWaitsForConfirmation() {
+        val box=vm.snapshot.value.boxes.first { it.projectId==fixtureProjectId && it.code=="LIV-003" }
+        reviewTypedCommand("Mark LIV-003 Delivered")
+        rule.waitForIdle()
+        org.junit.Assert.assertEquals("PACKED",vm.snapshot.value.boxes.first { it.id==box.id }.status)
+        capture("19-local-status-review",activeDialog=true)
+        rule.onNodeWithText("Save").performClick()
+        rule.waitUntil(10000) { vm.snapshot.value.boxes.first { it.id==box.id }.status=="DELIVERED" }
+        org.junit.Assert.assertFalse(vm.snapshot.value.movements.any { it.boxId!=box.id && it.newStatus=="DELIVERED" })
+    }
+    private fun reviewTypedCommand(command:String) {
+        rule.onNodeWithText("More").performClick()
+        rule.onNode(hasScrollToIndexAction()).performScrollToNode(hasText(rule.activity.getString(R.string.local_tools)))
+        rule.onNode(hasText(rule.activity.getString(R.string.local_tools)) and hasClickAction()).performClick()
+        rule.onNode(hasScrollToIndexAction()).performScrollToNode(hasSetTextAction())
+        rule.onNode(hasSetTextAction()).performTextReplacement(command)
+        val review=hasText(rule.activity.getString(R.string.review_command)) and hasClickAction() and !hasSetTextAction()
+        rule.onNode(hasScrollToIndexAction()).performScrollToNode(review)
+        rule.onNode(review).performClick()
     }
     @Test fun reviewedVoiceTextAddsOnlyTheConfirmedBelonging() {
         rule.runOnUiThread { rule.activity.transcript="Fixture spoken lantern" }

@@ -553,4 +553,9 @@
   <string name="enquiry_draft">Editable moving-quote enquiry</string>
   <string name="enquiry_template">Hello,\nCould you provide a written moving quote for %1$s? Please list packing, loading, transport, unloading, storage, insurance, exclusions, cancellation terms and extra charges separately.\nThank you.</string>
   <string name="assistant_local_note">These tools use your recorded inventory and editable templates on this device. No remote AI is connected. Review every suggestion before making changes.</string>
+  <string name="command_search">Search</string>
+  <string name="command_add">Add</string>
+  <string name="command_status">Mark</string>
+  <string name="voice_command_help">Commands: “%1$s mugs”, “%2$s 3 mugs”, or “%3$s KIT-001” followed by a displayed status. Use digits for quantities. Review and confirm every suggestion.</string>
+  <string name="review_command">Review command</string>
 </resources>

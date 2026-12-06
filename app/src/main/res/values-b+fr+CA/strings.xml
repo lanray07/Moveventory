@@ -553,4 +553,9 @@
   <string name="supply_checklist">Liste de vérifications d\'approvisionnement</string>
   <string name="enquiry_template">Bonjour, pourriez-vous fournir un devis écrit pour un déménagement le %1$s ? Merci de détailler l’emballage, le chargement, le transport, le déchargement, le stockage, l’assurance, les exclusions, l’annulation et les frais supplémentaires.</string>
   <string name="assistant_local_note">Ces outils utilisent vos données et des modèles modifiables sur cet appareil. Aucun service d’IA externe n’est connecté. Vérifiez chaque suggestion avant toute modification.</string>
+  <string name="command_search">Chercher</string>
+  <string name="command_add">Ajouter</string>
+  <string name="command_status">État</string>
+  <string name="voice_command_help">Commandes : « %1$s tasses », « %2$s 3 tasses » ou « %3$s KIT-001 » suivi d’un statut affiché. Utilisez des chiffres pour les quantités. Vérifiez et confirmez chaque proposition.</string>
+  <string name="review_command">Vérifier la commande</string>
 </resources>

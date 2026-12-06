@@ -42,7 +42,7 @@ for device in ['fire','emulator']:
 folder=OUT/'store-assets/screenshots'; folder.mkdir(parents=True,exist_ok=True)
 with (folder/'SCREENSHOT_MANIFEST.csv').open('w',encoding='utf-8',newline='') as file:
     writer=csv.DictWriter(file,fieldnames=['device','locale','file','use']); writer.writeheader(); writer.writerows(screenshots)
-for name in ['final-build.log','release-checks.log','household-regression-tests.log','household-ui-tests.log','fire-tests.log','emulator-tests.log','localization-check.log','localization-unit-tests.log']:
+for name in ['final-build.log','release-checks.log','household-regression-tests.log','household-ui-tests.log','command-fire-target-tests.log','command-emulator-target-tests.log','fire-tests.log','emulator-tests.log','localization-check.log','localization-unit-tests.log']:
     file=ROOT/name
     if file.is_file():
         raw=file.read_bytes()

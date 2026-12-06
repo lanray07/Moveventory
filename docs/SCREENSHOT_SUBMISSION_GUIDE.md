@@ -23,3 +23,5 @@ The Fire exports are opaque 1920 × 1200 PNGs. Portrait emulator captures are se
 As checked on 6 December 2026, Amazon's tablet guidance permits 3–10 screenshots and lists 1920 × 1200 among supported sizes. It asks for scenes from the app, correct device experience and dummy personal information. Account-specific acceptance is still subject to review. [Amazon image asset guidelines](https://developer.amazon.com/docs/app-submission/add-store-listing-information).
 
 No packaging script fills, saves or submits an Amazon form. GitHub authorization does not by itself authorize store publication or account changes.
+
+Use `tools/prepare_submission.py` to assemble localized field packets after refreshing verified captures. It rejects stale APK/image links, maps the matching premium candidate and native alternative for each scene, and checks description limits. `SUBMISSION_WORKSHEET.md` records the current inability to access live forms; generated JSON is not evidence of saved console fields. Contents-search headlines now describe the actual lookup action, and label headlines avoid suggesting that visible box labels contain no information.
