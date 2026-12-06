@@ -2,7 +2,7 @@
   "archives": [
     {
       "file": "Moveventory-Fire-listing-drafts.zip",
-      "sha256": "a925ec7a9c1bc513adeb96152350b940ed7f05aa1204a21014ce1f8fef0a48f3",
+      "sha256": "28f0e17f3ece2142cece725c16a7066b848d352a35670b00435e5820d7b818e8",
       "archive_entries": 224,
       "images": 198,
       "locales": 22,
@@ -22,7 +22,8 @@
   "premium_source_and_apk_hashes": "PASS",
   "listing_packets": 22,
   "github_urls_mapped": true,
-  "live_forms_filled": false,
+  "live_forms_filled": true,
   "submitted": false,
-  "human_reviewed": false
+  "human_reviewed": false,
+  "console_state": "Saved draft only; see amazon-console-draft.json for exact locale coverage and outstanding fields."
 }

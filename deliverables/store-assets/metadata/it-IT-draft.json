@@ -4,14 +4,14 @@
   "human_reviewed": false,
   "validation": "Functional copy only. Native-language review, commercial approval and current account-specific metadata requirements remain outstanding. Search intents are hypotheses, not measured keyword volumes.",
   "fields": {
-    "title": "Moveventory - La scatola inventoria",
-    "short_description": "Trova gli elementi registrati, traccia le tue scatole in movimento e stampa privata QR di etichette.",
-    "description_1": "Pacchetto con un piano. Moveventory Mantenere un registro locale delle scatole e delle proprietà in movimento, senza un conto obbligatorio.",
-    "description_2": "I nomi degli oggetti di ricerca, le descrizioni, le categorie, le etichette, le camere e i codici della casella. Trova la casella registrata e la sua ultima posizione salvata. Gli elementi simili in diverse caselle rimangono separati nei risultati della ricerca.",
-    "description_3": "Stampa etichette leggibili con codici di scatola, nomi, camere di destinazione e bandiera di gestione. PDF battaglia o individuale PNG I contenuti sono esclusi per default. QR I codici contengono identificatori casuali, e un altro dispositivo ha bisogno di una banca dati restaurata per risolverli.",
+    "title": "Moveventory - Inventario del trasloco",
+    "short_description": "Trova i tuoi oggetti registrati, organizza le scatole del trasloco e stampa etichette QR.",
+    "description_1": "Organizza il trasloco con Moveventory. Conserva sul dispositivo un inventario delle tue scatole e dei tuoi oggetti, senza un account obbligatorio.",
+    "description_2": "Cerca per nome, descrizione, categoria, tag, stanza o codice della scatola. Trova la scatola corrispondente e la sua ultima posizione salvata. Gli oggetti simili conservati in scatole diverse restano separati.",
+    "description_3": "Stampa etichette con codice, nome, stanza di destinazione e indicazioni per la movimentazione. Esporta gruppi di etichette in PDF o singole etichette in PNG. Il contenuto è nascosto per impostazione predefinita. I codici QR contengono identificativi casuali; per riconoscerli su un altro dispositivo occorre ripristinare il database.",
     "description_4": "Organizza stanze, attività, viaggi, deposito e spese. Registra il carico e la consegna di ogni scatola, oltre ai pagamenti e ai rimborsi relativi ai preventivi di trasloco.",
-    "description_5": "Esportare i rapporti e gli inventari in movimento. Scegli i dettagli privati da includere. I rapporti esportati non sono crittografati. Le foto e i documenti sono crittografati sul dispositivo e inclusi nelle backup protette da password.",
-    "description_6": "Moveventory registrazione di ciò che si inserisce. non trova fisicamente scatole o fornisce tracciamento del veicolo dal vivo. la ricerca vocale e la ripresa parlata dipendono dai servizi e le lingue del dispositivo compatibili. la stampa dipende dai servizi compatibili Android e dalla stampante.",
+    "description_5": "Esporta rapporti e inventari scegliendo quali dati privati includere. I rapporti esportati non sono cifrati. Foto e documenti sono cifrati sul dispositivo e inclusi nei backup protetti da password.",
+    "description_6": "Moveventory mostra i dati che inserisci. Non localizza fisicamente le scatole e non segue i veicoli in tempo reale. La ricerca vocale e la lettura ad alta voce dipendono dai servizi e dalle lingue compatibili del dispositivo. La stampa richiede servizi Android e una stampante compatibili.",
     "headline_1": "Preparati al trasloco",
     "headline_2": "Trova gli oggetti nelle tue scatole",
     "headline_3": "Scopri cosa contiene",
@@ -21,10 +21,10 @@
     "headline_7": "Controlla le scatole all’arrivo",
     "headline_8": "Tieni traccia delle spese",
     "headline_9": "Confronta i preventivi salvati",
-    "intent_1": "Inventario della scatola di movimento",
-    "intent_2": "Pacchetto tracker",
-    "intent_3": "Trova contenuto box",
-    "intent_4": "Il checklist di movimento",
-    "intent_5": "stampabile QR L’etichetta di box"
+    "intent_1": "inventario del trasloco",
+    "intent_2": "organizzare scatole",
+    "intent_3": "trovare contenuto delle scatole",
+    "intent_4": "lista trasloco",
+    "intent_5": "stampare etichette QR"
   }
 }

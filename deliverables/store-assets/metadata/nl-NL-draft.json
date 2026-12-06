@@ -4,14 +4,14 @@
   "human_reviewed": false,
   "validation": "Functional copy only. Native-language review, commercial approval and current account-specific metadata requirements remain outstanding. Search intents are hypotheses, not measured keyword volumes.",
   "fields": {
-    "title": "Moveventory - De bewegende box inventaris",
-    "short_description": "Vind geregistreerde onderdelen, volg uw bewegende dozen en druk privé QR en etiketten.",
-    "description_1": "Pack met een plan. Moveventory behoudt een lokaal register van uw bewegende koffers en eigendommen, zonder een verplichte rekening.",
-    "description_2": "Zoek items namen, beschrijvingen, categorieën, tags, kamers en dooscodes. vind de geregistreerde doos en zijn laatste bewaard locatie. vergelijkbare eigenschappen in verschillende doos blijven gescheiden in zoekresultaten.",
-    "description_3": "Print leesbare etiketten met dooscodes, namen, bestemmingsruimten en handelsvlaggen. PDF Battes of individuele PNG Inhoud is door standaard uitgesloten. QR codes bevatten willekeurige identificatoren, en een ander apparaat heeft een herstelde database nodig om ze op te lossen.",
+    "title": "Moveventory - Inventaris voor je verhuizing",
+    "short_description": "Vind je geregistreerde spullen, organiseer verhuisdozen en print QR-etiketten.",
+    "description_1": "Bereid je verhuizing voor met Moveventory. Bewaar een lokale inventaris van je dozen en spullen op je apparaat, zonder verplicht account.",
+    "description_2": "Zoek op naam, beschrijving, categorie, tag, kamer of dooscode. Vind de bijbehorende doos en de laatst opgeslagen locatie. Vergelijkbare spullen in verschillende dozen blijven afzonderlijk zichtbaar.",
+    "description_3": "Print etiketten met dooscode, naam, bestemmingskamer en instructies voor het hanteren. Exporteer meerdere etiketten als PDF of losse etiketten als PNG. De inhoud wordt standaard verborgen. QR-codes bevatten willekeurige identificatiecodes; op een ander apparaat moet je de database herstellen om ze te herkennen.",
     "description_4": "Organiseer kamers, verhuistaken, ritten, opslag en uitgaven. Registreer het laden en afleveren van elke doos, plus betalingen en terugbetalingen bij verhuisoffertes.",
-    "description_5": "Exporteer bewegende rapporten en inventarissen.Kies welke persoonlijke details te bevatten.Exporteerde rapporten zijn niet versleuteld.Fotografieën en documenten zijn versleuteld op het apparaat en worden opgenomen in wachtwoordbeschermde backups.",
-    "description_6": "Moveventory records wat je invoert. het fysiek niet locate boxes of biedt live voertuig tracking. Voice search en gesproken readout hangt af van compatibele apparaten en talen. Printing hangt af van compatibele Android-diensten en uw printer.",
+    "description_5": "Exporteer rapporten en inventarissen en kies welke privégegevens je opneemt. Geëxporteerde rapporten zijn niet versleuteld. Foto's en documenten worden op het apparaat versleuteld en opgenomen in back-ups met wachtwoordbeveiliging.",
+    "description_6": "Moveventory toont de gegevens die je invoert. De app spoort dozen niet fysiek op en volgt geen voertuigen in realtime. Spraakzoeken en voorlezen zijn afhankelijk van geschikte apparaatdiensten en talen. Printen vereist geschikte Android-diensten en een compatibele printer.",
     "headline_1": "Bereid je verhuizing voor",
     "headline_2": "Vind je spullen in de juiste doos",
     "headline_3": "Bekijk wat erin zit",
@@ -21,10 +21,10 @@
     "headline_7": "Controleer dozen bij aankomst",
     "headline_8": "Houd je verhuiskosten bij",
     "headline_9": "Vergelijk opgeslagen verhuisoffertes",
-    "intent_1": "Beweegbox inventaris",
-    "intent_2": "Verpakking Tracker",
-    "intent_3": "Kijk naar box content",
-    "intent_4": "De bewegende checklist",
-    "intent_5": "Printbaar QR Boek etiketten"
+    "intent_1": "verhuisinventaris",
+    "intent_2": "verhuisdozen organiseren",
+    "intent_3": "inhoud van dozen zoeken",
+    "intent_4": "verhuischecklist",
+    "intent_5": "QR-etiketten printen"
   }
 }

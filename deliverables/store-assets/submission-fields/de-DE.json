@@ -1,13 +1,13 @@
 {
   "locale": "de-DE",
-  "status": "PREPARED_NOT_ENTERED_IN_CONSOLE",
+  "status": "PREPARED_OFFLINE",
   "human_reviewed": false,
   "submission_approved": false,
   "store_locale_available": null,
   "listing_fields": {
-    "display_title": "Moveventory - Bewegung Box Inventory",
-    "short_description": "Finden Sie aufgezeichneten Bestandteile, verfolgen Sie Ihre bewegenden Kisten und Drucken Sie private QR und Label.",
-    "long_description": "Packung mit einem Plan. Moveventory bewahren Sie eine lokale Aufzeichnung Ihrer bewegenden Kisten und Eigentümer, ohne ein obligatorisches Konto.\n\nSuche nach Artikelnamen, Beschreibungen, Kategorien, Tags, Räume und Box-Codes. Finden Sie die gespeicherte Box und ihre letzte gespeicherte Lage. Ähnliche Bestandteile in verschiedenen Boxen bleiben in Suchergebnissen getrennt.\n\nDrucken Sie Lesbare Etiketten mit Box-Codes, Namen, Zielräumen und Handlungsflaggen. PDF Battchen oder Einzel PNG Inhalte sind durch Default ausgeschlossen. QR Codes enthalten zufällige Identifikatoren, und ein anderes Gerät braucht eine restaurierte Datenbank, um sie zu lösen.\n\nOrganisieren Sie Räume, Umzugsaufgaben, Fahrten, Lagerung und Ausgaben. Erfassen Sie das Beladen und die Lieferung jeder Kiste sowie Zahlungen und Erstattungen zu Umzugsangeboten.\n\nExportieren bewegende Berichte und Inhalte. Wählen Sie, welche privaten Details enthalten. Exportierte Berichte sind nicht verschlüsselt. Fotos und Dokumente sind auf dem Gerät verschlüsselt und in Passwortschutz-Backups enthalten.\n\nMoveventory registrieren Sie, was Sie eingeben. Es lokalisiert nicht physisch Kisten oder bietet Live-Fahrzeug-Tracking. Voice-Suche und sprachliche Readout hängen von kompatiblen Geräte-Diensten und Sprachen ab. Druck hängt von kompatiblen Android-Diensten und Ihrem Drucker ab.",
+    "display_title": "Moveventory - Umzugskartons verwalten",
+    "short_description": "Finde deine erfassten Sachen, verwalte Umzugskartons und drucke QR-Etiketten.",
+    "long_description": "Plane deinen Umzug mit Moveventory. Erfasse Kartons und Gegenstände lokal auf deinem Gerät, ohne ein Konto anlegen zu müssen.\n\nSuche nach Namen, Beschreibungen, Kategorien, Tags, Räumen und Kartoncodes. Finde den zugehörigen Karton und seinen zuletzt gespeicherten Standort. Ähnliche Gegenstände in verschiedenen Kartons bleiben getrennt.\n\nDrucke Etiketten mit Kartoncode, Name, Zielraum und Hinweisen zur Handhabung. Exportiere PDF-Bögen oder einzelne PNG-Etiketten. Der Inhalt wird standardmäßig ausgeblendet. QR-Codes enthalten zufällige Kennungen; auf einem anderen Gerät muss die Datenbank wiederhergestellt werden, um sie zuzuordnen.\n\nVerwalte Räume, Aufgaben, Fahrten, Lagerung und Ausgaben. Erfasse Beladung und Lieferung jedes Kartons sowie Zahlungen und Erstattungen zu Umzugsangeboten.\n\nExportiere Berichte und Inventarlisten und wähle aus, welche privaten Angaben enthalten sind. Exportierte Berichte sind nicht verschlüsselt. Fotos und Dokumente werden auf dem Gerät verschlüsselt und in passwortgeschützte Sicherungen aufgenommen.\n\nMoveventory zeigt deine erfassten Angaben. Die App ortet keine Kartons und bietet keine Live-Fahrzeugverfolgung. Sprachsuche und Vorlesen erfordern kompatible Gerätedienste und Sprachen. Zum Drucken sind geeignete Android-Dienste und ein kompatibler Drucker nötig.",
     "product_feature_bullets": [
       "Finde Gegenstände in deinen Kartons",
       "Wissen, was drin ist",
@@ -15,7 +15,7 @@
       "Umzugsaufgaben im Blick behalten",
       "Umzugskosten im Blick behalten"
     ],
-    "keywords": "Bewegung Box Inventory, Verpackung Tracker, Finden Sie Box-Inhalte, Bewegung Checklist, Druckbar QR Box Etiketten"
+    "keywords": "Umzugskartons verwalten, Packliste, Kartoninhalt finden, Umzugscheckliste, QR-Etiketten drucken"
   },
   "icons": [
     {

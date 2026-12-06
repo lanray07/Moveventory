@@ -4,14 +4,14 @@
   "human_reviewed": false,
   "validation": "Functional copy only. Native-language review, commercial approval and current account-specific metadata requirements remain outstanding. Search intents are hypotheses, not measured keyword volumes.",
   "fields": {
-    "title": "Moveventory - Moving Box Inventory",
-    "short_description": "Encuentra los objetos registrados, rastrea sus cuadros en movimiento y imprime privado QR Las etiquetas.",
-    "description_1": "Pacote con un plan. Moveventory Mantener un registro local de sus cuentas y bienes en movimiento, sin una cuenta obligatoria.",
-    "description_2": "Busca los nombres de los artículos, las descripciones, las categorías, las etiquetas, las habitaciones y los códigos de la caja. Busca la caja registrada y su última ubicación salvada. Propiedades similares en diferentes cajas permanecen separadas en los resultados de búsqueda.",
-    "description_3": "Imprimir etiquetas leibles con códigos de cuadro, nombres, salas de destino y banderas de manejo. PDF Batches o individuales PNG Los contenidos están excluidos por defecto. QR Los códigos contienen identificadores aleatorios, y otro dispositivo necesita una base de datos restaurada para resolverlos.",
+    "title": "Moveventory - Inventario de mudanza",
+    "short_description": "Encuentra tus objetos registrados, organiza las cajas de la mudanza e imprime etiquetas QR.",
+    "description_1": "Organiza tu mudanza con Moveventory. Guarda un registro local de tus cajas y pertenencias, sin necesidad de crear una cuenta.",
+    "description_2": "Busca por nombre, descripción, categoría, etiqueta, habitación o código de caja. Encuentra la caja correspondiente y su última ubicación guardada. Los objetos similares guardados en cajas distintas aparecen por separado.",
+    "description_3": "Imprime etiquetas con código, nombre, habitación de destino e indicaciones de manipulación. Exporta lotes en PDF o etiquetas individuales en PNG. El contenido se oculta de forma predeterminada. Los códigos QR contienen identificadores aleatorios; para reconocerlos en otro dispositivo, debes restaurar la base de datos.",
     "description_4": "Organiza habitaciones, tareas, viajes, almacenamiento y gastos. Registra la carga y la entrega de cada caja, además de los pagos y reembolsos de los presupuestos de mudanza.",
-    "description_5": "Exporta los informes y inventarios que se mueven. Seleccione qué detalles privados para incluir. Los informes exportados no se cifran. Las fotos y los documentos se cifran en el dispositivo y se incluyen en las backups protegidas por contraseña.",
-    "description_6": "Moveventory registrar lo que usted entra. no localizan físicamente las cuerdas o proporcionan rastreamiento del vehículo en vivo. búsqueda de voz y readout hablado depende de los servicios y idiomas de dispositivos compatibles. la impresión depende de los servicios Android compatibles y su impresora.",
+    "description_5": "Exporta informes e inventarios y elige qué datos privados incluir. Los informes exportados no están cifrados. Las fotos y los documentos se cifran en el dispositivo y se incluyen en copias de seguridad protegidas con contraseña.",
+    "description_6": "Moveventory muestra los datos que introduces. No localiza físicamente las cajas ni ofrece seguimiento de vehículos en tiempo real. La búsqueda por voz y la lectura en voz alta dependen de los servicios y los idiomas compatibles del dispositivo. La impresión requiere servicios Android y una impresora compatibles.",
     "headline_1": "Prepara tu mudanza",
     "headline_2": "Encuentra objetos en tus cajas",
     "headline_3": "Consulta qué hay dentro",
@@ -21,10 +21,10 @@
     "headline_7": "Revisa cada caja al llegar",
     "headline_8": "Lleva el control de los gastos",
     "headline_9": "Compara presupuestos guardados",
-    "intent_1": "Inventario de la caja de movimiento",
-    "intent_2": "El paquete tracker",
-    "intent_3": "Encuentra contenidos de cuadro",
-    "intent_4": "Movimiento Checklist",
-    "intent_5": "impresión QR etiquetas de boxeo"
+    "intent_1": "inventario de mudanza",
+    "intent_2": "organizar cajas",
+    "intent_3": "buscar contenido de cajas",
+    "intent_4": "lista de mudanza",
+    "intent_5": "imprimir etiquetas QR"
   }
 }

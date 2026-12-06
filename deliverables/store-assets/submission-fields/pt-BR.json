@@ -1,13 +1,13 @@
 {
   "locale": "pt-BR",
-  "status": "PREPARED_NOT_ENTERED_IN_CONSOLE",
+  "status": "PREPARED_OFFLINE",
   "human_reviewed": false,
   "submission_approved": false,
   "store_locale_available": null,
   "listing_fields": {
-    "display_title": "Moveventory - Inventário de Caixa Movida",
-    "short_description": "Encontre objetos registados, rastreie as suas caixas em movimento e imprime privados QR e os etiquetas.",
-    "long_description": "Pacote com um plano. Moveventory mantém um registro local de suas caixas de movimento e pertences, sem uma conta obrigatória.\n\nBusque nomes de itens, descrições, categorias, tags, salas e códigos de caixa. Encontre a caixa registrada e sua última localização salvo. Propriedades semelhantes em diferentes caixas permanecem separadas nos resultados da pesquisa.\n\nImprimir rótulos leíveis com códigos de caixa, nomes, salas de destino e bandeiras de manutenção. PDF batalhas ou individual PNG O conteúdo é excluído por padrão. QR Os códigos contêm identificadores aleatórios, e outro dispositivo precisa de uma base de dados restaurada para resolvê-los.\n\nOrganize cômodos, tarefas, viagens, armazenamento e despesas. Registre o carregamento e a entrega de cada caixa, além dos pagamentos e reembolsos dos orçamentos de mudança.\n\nExportar relatórios movimentos e inventários. Escolha quais detalhes privados para incluir. Relatórios exportados não são criptografados. Fotos e documentos são criptografados no dispositivo e incluídos em backups protegidos com senha.\n\nMoveventory registro o que você entra. não localizará fisicamente caixas ou fornecerá rastreamento ao vivo do veículo. busca de voz e readout falado dependem dos serviços e línguas de dispositivos compatíveis. impressão depende dos serviços Android compatíveis e da sua impressora.",
+    "display_title": "Moveventory - Inventário da mudança",
+    "short_description": "Encontre seus objetos registrados, organize as caixas da mudança e imprima etiquetas QR.",
+    "long_description": "Planeje sua mudança com o Moveventory. Mantenha um inventário das caixas e dos seus objetos no dispositivo, sem precisar criar uma conta.\n\nPesquise por nome, descrição, categoria, tag, cômodo ou código da caixa. Encontre a caixa correspondente e o último local salvo. Objetos semelhantes em caixas diferentes aparecem separadamente.\n\nImprima etiquetas com código, nome, cômodo de destino e instruções de manuseio. Exporte conjuntos em PDF ou etiquetas individuais em PNG. O conteúdo fica oculto por padrão. Os códigos QR contêm identificadores aleatórios; para reconhecê-los em outro dispositivo, é preciso restaurar o banco de dados.\n\nOrganize cômodos, tarefas, viagens, armazenamento e despesas. Registre o carregamento e a entrega de cada caixa, além dos pagamentos e reembolsos dos orçamentos de mudança.\n\nExporte relatórios e inventários e escolha quais dados privados incluir. Os relatórios exportados não são criptografados. Fotos e documentos são criptografados no dispositivo e incluídos nos backups protegidos por senha.\n\nO Moveventory mostra os dados que você registra. Não localiza fisicamente as caixas nem rastreia veículos em tempo real. A pesquisa por voz e a leitura em voz alta dependem dos serviços e idiomas compatíveis do dispositivo. A impressão requer serviços Android e uma impressora compatíveis.",
     "product_feature_bullets": [
       "Encontre seus objetos nas caixas",
       "Veja o que está dentro",
@@ -15,7 +15,7 @@
       "Reúna as tarefas da mudança",
       "Acompanhe os gastos da mudança"
     ],
-    "keywords": "Inventário de Caixa Movida, Embalagem Tracker, Encontre conteúdo de caixa, Lista de checklist movimentos, Impressão QR Caixa de etiquetas"
+    "keywords": "inventário da mudança, organizar caixas, encontrar conteúdo das caixas, lista de mudança, imprimir etiquetas QR"
   },
   "icons": [
     {

@@ -4,14 +4,14 @@
   "human_reviewed": false,
   "validation": "Functional copy only. Native-language review, commercial approval and current account-specific metadata requirements remain outstanding. Search intents are hypotheses, not measured keyword volumes.",
   "fields": {
-    "title": "Moveventory - Bewegung Box Inventory",
-    "short_description": "Finden Sie aufgezeichneten Bestandteile, verfolgen Sie Ihre bewegenden Kisten und Drucken Sie private QR und Label.",
-    "description_1": "Packung mit einem Plan. Moveventory bewahren Sie eine lokale Aufzeichnung Ihrer bewegenden Kisten und Eigentümer, ohne ein obligatorisches Konto.",
-    "description_2": "Suche nach Artikelnamen, Beschreibungen, Kategorien, Tags, Räume und Box-Codes. Finden Sie die gespeicherte Box und ihre letzte gespeicherte Lage. Ähnliche Bestandteile in verschiedenen Boxen bleiben in Suchergebnissen getrennt.",
-    "description_3": "Drucken Sie Lesbare Etiketten mit Box-Codes, Namen, Zielräumen und Handlungsflaggen. PDF Battchen oder Einzel PNG Inhalte sind durch Default ausgeschlossen. QR Codes enthalten zufällige Identifikatoren, und ein anderes Gerät braucht eine restaurierte Datenbank, um sie zu lösen.",
-    "description_4": "Organisieren Sie Räume, Umzugsaufgaben, Fahrten, Lagerung und Ausgaben. Erfassen Sie das Beladen und die Lieferung jeder Kiste sowie Zahlungen und Erstattungen zu Umzugsangeboten.",
-    "description_5": "Exportieren bewegende Berichte und Inhalte. Wählen Sie, welche privaten Details enthalten. Exportierte Berichte sind nicht verschlüsselt. Fotos und Dokumente sind auf dem Gerät verschlüsselt und in Passwortschutz-Backups enthalten.",
-    "description_6": "Moveventory registrieren Sie, was Sie eingeben. Es lokalisiert nicht physisch Kisten oder bietet Live-Fahrzeug-Tracking. Voice-Suche und sprachliche Readout hängen von kompatiblen Geräte-Diensten und Sprachen ab. Druck hängt von kompatiblen Android-Diensten und Ihrem Drucker ab.",
+    "title": "Moveventory - Umzugskartons verwalten",
+    "short_description": "Finde deine erfassten Sachen, verwalte Umzugskartons und drucke QR-Etiketten.",
+    "description_1": "Plane deinen Umzug mit Moveventory. Erfasse Kartons und Gegenstände lokal auf deinem Gerät, ohne ein Konto anlegen zu müssen.",
+    "description_2": "Suche nach Namen, Beschreibungen, Kategorien, Tags, Räumen und Kartoncodes. Finde den zugehörigen Karton und seinen zuletzt gespeicherten Standort. Ähnliche Gegenstände in verschiedenen Kartons bleiben getrennt.",
+    "description_3": "Drucke Etiketten mit Kartoncode, Name, Zielraum und Hinweisen zur Handhabung. Exportiere PDF-Bögen oder einzelne PNG-Etiketten. Der Inhalt wird standardmäßig ausgeblendet. QR-Codes enthalten zufällige Kennungen; auf einem anderen Gerät muss die Datenbank wiederhergestellt werden, um sie zuzuordnen.",
+    "description_4": "Verwalte Räume, Aufgaben, Fahrten, Lagerung und Ausgaben. Erfasse Beladung und Lieferung jedes Kartons sowie Zahlungen und Erstattungen zu Umzugsangeboten.",
+    "description_5": "Exportiere Berichte und Inventarlisten und wähle aus, welche privaten Angaben enthalten sind. Exportierte Berichte sind nicht verschlüsselt. Fotos und Dokumente werden auf dem Gerät verschlüsselt und in passwortgeschützte Sicherungen aufgenommen.",
+    "description_6": "Moveventory zeigt deine erfassten Angaben. Die App ortet keine Kartons und bietet keine Live-Fahrzeugverfolgung. Sprachsuche und Vorlesen erfordern kompatible Gerätedienste und Sprachen. Zum Drucken sind geeignete Android-Dienste und ein kompatibler Drucker nötig.",
     "headline_1": "Bereit für den Umzug",
     "headline_2": "Finde Gegenstände in deinen Kartons",
     "headline_3": "Wissen, was drin ist",
@@ -21,10 +21,10 @@
     "headline_7": "Kisten bei der Ankunft prüfen",
     "headline_8": "Umzugskosten im Blick behalten",
     "headline_9": "Gespeicherte Umzugsangebote vergleichen",
-    "intent_1": "Bewegung Box Inventory",
-    "intent_2": "Verpackung Tracker",
-    "intent_3": "Finden Sie Box-Inhalte",
-    "intent_4": "Bewegung Checklist",
-    "intent_5": "Druckbar QR Box Etiketten"
+    "intent_1": "Umzugskartons verwalten",
+    "intent_2": "Packliste",
+    "intent_3": "Kartoninhalt finden",
+    "intent_4": "Umzugscheckliste",
+    "intent_5": "QR-Etiketten drucken"
   }
 }

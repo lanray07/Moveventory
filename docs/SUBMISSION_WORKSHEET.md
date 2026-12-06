@@ -1,27 +1,38 @@
 # Amazon draft submission worksheet — 6 December 2026
 
-Status: **not entered in the live console**. Browser and Windows-control runtimes failed before opening a page, including after resets, with: “failed to write kernel assets: The system cannot find the path specified. (os error 3)”. No form values or files were submitted. This worksheet is a preparation artifact, not evidence of a saved Amazon draft.
+Status: **saved in the live Amazon console; not submitted or published**. Browser access recovered. The owner supplied the public support email, which was entered without adding it to this public repository. Draft identifiers and the manual verification audit are in `deliverables/validation/amazon-console-draft.json`.
 
-## Listing fields and localized images
+## Saved and checked after reload
 
-Run `python tools/prepare_submission.py` after successful current-build Fire captures and screenshot packaging. It produces one `deliverables/store-assets/submission-fields/<locale>.json` per draft variant. Each packet contains display title, short/long descriptions, five feature bullets, keywords and nine screenshot paths in the recommended order. Matching premium compositions are preferred candidates for review; native app-only alternatives are included. The tool checks text limits and matches image/source/APK hashes, rejecting stale assets. It never calls Amazon.
+- App title: `Moveventory - Moving Box Inventory`. Amazon rejected the en dash in the original new-app title; the ASCII hyphen was accepted.
+- Category: Productivity > Organizers & Assistants.
+- Support: https://github.com/lanray07/Moveventory/issues
+- Privacy: https://github.com/lanray07/Moveventory/blob/codex/smart-finder-qr-labels/PRIVACY.md
+- Descriptions: en-US, en-GB, en-AU, de-DE, es-ES, fr-FR, it-IT, ja-JP, nl-NL, pl-PL, pt-BR, pt-PT and sv-SE. Each has a title, short description, six-paragraph long description, five feature bullets and keywords. Ten non-English titles/descriptions/keyword sets were corrected before entry. The console normalizes keywords into individual terms.
+- Tablet assets: en-US, en-GB, en-AU, de-DE, es-ES, fr-FR, it-IT, ja-JP and pt-BR. Each has two icons (512/114 px) and nine matching premium screenshots at 1920 × 1200. All nine galleries show Complete. Newly enabled locales initially copied English images; these were replaced with matching localized assets. No videos or Fire TV assets were added.
+- All 13 descriptions and nine galleries were reread after reloading the page. Text fingerprints and gallery identifiers matched the preceding observations. This proves draft persistence, not Amazon review or language approval. The browser masks the support email; re-entering the supplied value left no pending Save action.
+- Implemented languages selectable in general information were checked: Arabic, Chinese, Dutch, English, French, German, Hindi, Italian, Japanese, Korean, Polish, Portuguese and Spanish. Swedish, Turkish and Indonesian were not offered in that general language selector.
+- Eleven rating answers were entered from current application behavior: no supplied violence/cartoon violence/drug references/nudity/sexual content/intolerance/profanity; not an academic app; no ads, gambling or location-detection services. The console still reports two unanswered rating fields.
 
-The 22 interface/listing candidates are not proof that all 22 variants are offered in this account's locale selector. Match the exact actual locale; do not substitute another language or regional variant silently. All human-review and submission-approval flags remain false.
+## Actual locale and field limits
 
-[Amazon listing documentation](https://developer.amazon.com/docs/app-submission/add-store-listing-information) specifies a short description limit of 2,000 bytes, a long description limit of 4,000 characters, plain text fields, and three to five product feature bullets. The tablet image section lists 114/512-pixel transparent PNG icons and 3–10 screenshots; 1920 × 1200 is among the supported screenshot sizes. Current account fields must still be checked.
+The description selector also offers en-IN and es-MX; exact matching prepared variants are unavailable, so those were left disabled. The image selector offers fewer locales than the description selector. Dutch, Polish, Portuguese (Portugal) and Swedish image locales were not offered; Amazon's default-image fallback applies. No different regional variant was silently substituted. Other prepared interface/store candidates remain offline.
 
-## General, commercial and release fields
+The current console allows 1,200 characters for short descriptions, 4,000 for long descriptions, up to ten feature bullets, and 3–10 tablet screenshots including 1920 × 1200. Entered listings use five bullets. The generator retains its conservative 2,000-byte short-description check from Amazon documentation; actual drafts also fit the console character limit.
 
-Use Moveventory as the internal app name. The display title is in each localized packet. Productivity is a category recommendation pending the actual selector. The source package is `com.moveventory.app`; debug builds use `.debug`. The intended experience is Fire tablet touch navigation. No Fire TV or Vega compatibility is established.
+## Remaining owner and release decisions
 
-The repository is public and GitHub Issues is enabled. Use https://github.com/lanray07/Moveventory for the project website, https://github.com/lanray07/Moveventory/issues for support, and https://github.com/lanray07/Moveventory/blob/codex/smart-finder-qr-labels/PRIVACY.md for the development privacy notice. All three URLs were verified anonymously with HTTP 200 after source commit 71b0f11 was pushed; the privacy title/version are present in the public response. This follows the owner’s instruction to use GitHub URLs. Support email, approved pricing/SKU, distribution countries and owner-signed release remain unresolved. Never enter a placeholder email, unverified URL, hypothetical price, debug APK or unsigned release as a production submission. Purchasing/receipt verification still requires engineering and sandbox validation.
+- Pricing and distribution: the new draft defaults to Free and all countries/regions. These were not changed into approved commercial decisions. Optional SKU remains blank. Purchasing/receipt verification still requires engineering and sandbox validation.
+- Target audience: restricted-age default remains, with no age groups selected. The owner must decide intended audience; this differs from the content rating.
+- Rating questions left blank: “Account creation or other personal information collected?” and “User Generated Content or User to User Communication”. Private household records and optional user media require interpretation under Amazon's definitions despite the absence of account creation or built-in social communication.
+- User data privacy: “Does your app collect user data or transfer user data to third parties?” remains unanswered. No app INTERNET permission does not settle this: users can store names/addresses/media, use external speech services, and request exports/viewers.
+- Owner-signed production APK and release creation remain pending. Debug and unsigned APKs were not uploaded. No Fire TV or Vega compatibility is established.
+- Native-language, legal/privacy, trademark, commercial and broader device/provider reviews remain outstanding. No human-review or publication approval flags were set.
 
-## Policy questions require the actual wording
+## Reusable preparation
 
-Evidence available for review: no mandatory account, no app INTERNET permission, no ads/analytics SDK, no location permission or live location tracking, and no built-in social communication. Users can store household names/addresses/notes/photos/documents locally. Attachments and password backups are encrypted; the Room database is not separately encrypted. User-requested exports/viewers and the external device speech service may transfer data outside the app. Do not infer “no user data” merely from the absent INTERNET permission.
+`python tools/prepare_submission.py` assembles 22 offline field packets with current APK/image hashes and matching premium/native paths. It never contacts Amazon. `PREPARED_OFFLINE` describes packet provenance, not whether someone has used that copy in a console; the separate manual audit records observed live state. Regeneration must not overwrite manual evidence or imply that forms have not been filled.
 
-The [Amazon policy/privacy questionnaire](https://developer.amazon.com/docs/app-submission/add-policy-and-compliance-details) controls the final declarations. Map each live question to source behavior and the completed privacy policy; do not auto-answer legal, age/audience, third-party rights or data-transfer declarations from this worksheet. Draft source contains no supplied violence, gambling, sexual content or ads, but local user-entered text and media need to be considered against the exact questionnaire wording.
+The public project website is https://github.com/lanray07/Moveventory. This setup page exposed a support website field, which uses GitHub Issues; no separate project-website field was present. Existing URL checks remain in `deliverables/validation/github-urls.json`.
 
-## Resume live entry
-
-Restore the Codex browser tools, inspect the Amazon app list and open any existing Moveventory draft, and use the current verified-build packets. Fill supported factual draft fields and matching reviewed assets. Leave unresolved declarations blank and record the exact missing information. The release remains blocked; final publication is a separate action.
+Resume the existing draft, resolve pending declarations and commercial settings, then prepare the owner-signed release. Final submission/publication remains a separate authorized action.

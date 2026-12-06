@@ -1,11 +1,11 @@
 {
   "locale": "en-AU",
-  "status": "PREPARED_NOT_ENTERED_IN_CONSOLE",
+  "status": "PREPARED_OFFLINE",
   "human_reviewed": false,
   "submission_approved": false,
   "store_locale_available": null,
   "listing_fields": {
-    "display_title": "Moveventory – Moving Box Inventory",
+    "display_title": "Moveventory - Moving Box Inventory",
     "short_description": "Find recorded belongings, track your moving boxes, and print private QR labels.",
     "long_description": "Pack with a plan. Moveventory keeps a local record of your moving boxes and belongings, without a mandatory account.\n\nSearch item names, descriptions, categories, tags, rooms and box codes. Find the recorded box and its last saved location. Similar belongings in different boxes stay separate in search results.\n\nPrint readable labels with box codes, names, destination rooms and handling flags. Export PDF batches or individual PNG labels. Contents are excluded by default. QR codes contain random identifiers, and another device needs a restored database to resolve them.\n\nKeep rooms, moving tasks, trips, storage and expenses together. Record loading and delivery for each box, plus moving-quote payments and refunds.\n\nExport moving reports and inventories. Choose which private details to include. Exported reports are not encrypted. Photos and documents are encrypted on the device and included in password-protected backups.\n\nMoveventory records what you enter. It does not physically locate boxes or provide live vehicle tracking. Voice search and spoken readout depend on compatible device services and languages. Printing depends on compatible Android services and your printer.",
     "product_feature_bullets": [

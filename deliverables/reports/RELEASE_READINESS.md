@@ -30,9 +30,9 @@ Nine actual app scenes per variant produce 198 worldwide captures per configurat
 
 ## Submission forms
 
-The user authorized draft form entry and requested GitHub URLs. Both browser and Windows-control tools failed before page inspection with a missing kernel-assets path, including after resets. **No live Amazon form was filled or saved, no assets were uploaded, and nothing was submitted.** docs/SUBMISSION_WORKSHEET.md records the exact failure and supported source facts.
+The Amazon draft was saved using the owner-supplied public support email and GitHub support/privacy URLs. Thirteen description locales and nine tablet asset locales (81 premium screenshots, two icons per gallery) were entered and reread after a page reload. All description fingerprints and gallery identifiers matched. Ten non-English title/description/keyword sets received editorial corrections before entry; native-language approval remains outstanding. See docs/SUBMISSION_WORKSHEET.md and deliverables/validation/amazon-console-draft.json for exact locale mappings and persistence evidence.
 
-Offline field packets map 22 candidate locales to titles/descriptions/five feature bullets/keywords, GitHub URLs and matching premium/native asset paths. The generator checks current-build image hashes and Amazon's documented text limits. These packets do not establish that every locale is offered in the account or that a composed screenshot is accepted in a particular field. Support email, approved commercial settings, exact policy declarations, distribution and owner-signed binary remain unresolved. Restore browser tooling to inspect the app list/any existing draft and enter verified fields.
+Eleven factual rating answers were entered. Two rating questions about personal information and user-generated content, the user-data declaration, audience, pricing/distribution approval, optional SKU and owner-signed production binary remain unresolved. New-draft Free/all-country defaults were retained without treating them as approved commercial decisions. No production binary was uploaded, no release created, and nothing submitted or published. The offline packet generator records its own provenance separately from manual console activity.
 
 ## Release gates
 
@@ -47,4 +47,4 @@ No INTERNET permission, remote AI or analytics is configured. The Room database/
 
 ## Clean CI
 
-[GitHub Actions run 47677787570](https://github.com/lanray07/Moveventory/actions/runs/47677787570) passed for final source commit `fa138936523dae604d75a01c01acfb83af458bf9`. It validates localization/status distinctness/editorial synchronization, runs 14 Python and 57 JVM regressions with lint, and builds debug, instrumentation and unsigned release APKs on a clean Linux runner. Later evidence-only commits preserve this application/tooling source.
+[GitHub Actions run 47677787570](https://github.com/lanray07/Moveventory/actions/runs/47677787570) passed for final source commit `fa138936523dae604d75a01c01acfb83af458bf9`. It validates localization/status distinctness/editorial synchronization, runs 14 Python and 57 JVM regressions with lint, and builds debug, instrumentation and unsigned release APKs on a clean Linux runner. The subsequent store-copy/submission-packet update changes editorial data and offline packet provenance; application source and screenshot captures remain at that verified build.

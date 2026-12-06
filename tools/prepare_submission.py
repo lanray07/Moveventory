@@ -14,7 +14,7 @@ SCENES=['dashboard','finder','label-preview','contents','rooms','tasks','trips',
 
 def listing_fields(draft):
     fields=draft['fields']
-    result={'display_title':fields['title'],'short_description':fields['short_description'],
+    result={'display_title':fields['title'].replace('–','-'),'short_description':fields['short_description'],
         'long_description':'\n\n'.join(fields[f'description_{i}'] for i in range(1,7)),
         'product_feature_bullets':[fields[f'headline_{i}'] for i in [2,3,4,6,8]],
         'keywords':', '.join(dict.fromkeys(fields[f'intent_{i}'] for i in range(1,6)))}
@@ -55,7 +55,7 @@ def build(root=ROOT,targets=TARGETS):
                     if im.size!=(1920,1200):raise ValueError('Incorrect tablet screenshot dimensions')
             screens.append({'order':order,'scene':scene,'headline':row['headline'],'premium_candidate':row['file'],
                 'premium_sha256':row['image_sha256'],'native_alternative':row['source_capture'],'native_sha256':row['source_sha256']})
-        packet={'locale':locale,'status':'PREPARED_NOT_ENTERED_IN_CONSOLE','human_reviewed':False,'submission_approved':False,
+        packet={'locale':locale,'status':'PREPARED_OFFLINE','human_reviewed':False,'submission_approved':False,
             'store_locale_available':None,'listing_fields':fields,'icons':icons,'screenshots':screens,
             'source_apk_sha256':app,'source_test_apk_sha256':test,'limits_source':SOURCE,
             'recommended_category':'Productivity; confirm the actual console category',
@@ -64,7 +64,8 @@ def build(root=ROOT,targets=TARGETS):
                 'distribution_countries':None,'content_rating_questionnaire':None,'user_data_privacy_questionnaire':None,'owner_signed_release':None},
             'asset_note':'Premium compositions are the preferred candidates for review. Use native alternatives when the actual field requires app-only images. Console acceptance and native-language review remain unverified.'}
         (out/f'{locale}.json').write_text(json.dumps(packet,ensure_ascii=False,indent=2)+'\n',encoding='utf-8',newline='\n');packets.append(packet)
-    (out/'INDEX.json').write_text(json.dumps({'listing_candidates':len(packets),'live_forms_filled':False,'submitted':False,
+    (out/'INDEX.json').write_text(json.dumps({'listing_candidates':len(packets),'console_actions_performed_by_generator':False,
+        'manual_console_state':'See docs/SUBMISSION_WORKSHEET.md; not verified by this generator','submitted':False,
         'source_apk_sha256':app,'locales':[r['locale'] for r in packets],'account_locale_mapping':'UNVERIFIED'},indent=2)+'\n',encoding='utf-8',newline='\n')
     print(f'{len(packets)} listing packets prepared; exact build/image hashes and text limits pass. No console fields changed.')
     return packets

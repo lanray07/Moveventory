@@ -4,14 +4,14 @@
   "human_reviewed": false,
   "validation": "Functional copy only. Native-language review, commercial approval and current account-specific metadata requirements remain outstanding. Search intents are hypotheses, not measured keyword volumes.",
   "fields": {
-    "title": "Moveventory - Inventaire de boîte en mouvement",
-    "short_description": "Trouver les éléments enregistrés, suivre vos boîtes en mouvement et imprimer privé QR Les étiquettes.",
-    "description_1": "Pack avec un plan. Moveventory Gardez un registre local de vos boîtes et de vos biens en mouvement, sans compte obligatoire.",
-    "description_2": "Rechercher les noms d'objets, les descriptions, les catégories, les tags, les pièces et les codes de boîte. Trouvez la boîte enregistrée et son dernier emplacement sauvé. Propriétés similaires dans différentes boîtes demeurent séparées dans les résultats de recherche.",
-    "description_3": "Imprimer des étiquettes lisibles avec des codes de boîte, des noms, des chambres de destination et des drapeaux de gestion. PDF Battes ou individuels PNG Le contenu est exclu par défaut. QR Les codes contiennent des identifiants aléatoires, et un autre appareil a besoin d'une base de données restaurée pour les résoudre.",
+    "title": "Moveventory - Inventaire de déménagement",
+    "short_description": "Retrouvez vos objets enregistrés, organisez vos cartons et imprimez des étiquettes QR.",
+    "description_1": "Préparez votre déménagement avec Moveventory. Gardez un inventaire local de vos cartons et de vos objets, sans compte obligatoire.",
+    "description_2": "Recherchez par nom, description, catégorie, étiquette, pièce ou code de carton. Retrouvez le carton correspondant et son dernier emplacement enregistré. Les objets similaires rangés dans des cartons différents restent distincts.",
+    "description_3": "Imprimez des étiquettes avec le code du carton, son nom, la pièce de destination et les consignes de manutention. Exportez des lots en PDF ou des étiquettes individuelles en PNG. Le contenu est masqué par défaut. Les codes QR contiennent des identifiants aléatoires ; pour les reconnaître sur un autre appareil, il faut restaurer la base de données.",
     "description_4": "Regroupez pièces, tâches, trajets, stockage et dépenses. Enregistrez le chargement et la livraison de chaque carton, ainsi que les paiements et remboursements liés aux devis de déménagement.",
-    "description_5": "Exporter des rapports et des inventaires. Choisissez les détails privés à inclure. Les rapports exportés ne sont pas cryptés. Les photos et les documents sont cryptés sur l'appareil et inclus dans les sauvegardes protégées par mot de passe.",
-    "description_6": "Moveventory enregistre ce que vous entrez. Il ne localisera pas physiquement les boîtes ou ne fournira pas de suivi en direct du véhicule. La recherche vocale et la réadaptation parlée dépendent des services et des langues d'appareil compatibles.",
+    "description_5": "Exportez des rapports et des inventaires en choisissant les informations privées à inclure. Les rapports exportés ne sont pas chiffrés. Les photos et documents sont chiffrés sur l'appareil et inclus dans les sauvegardes protégées par mot de passe.",
+    "description_6": "Moveventory affiche les informations que vous saisissez. L'application ne géolocalise pas les cartons et ne suit pas les véhicules en temps réel. La recherche vocale et la lecture à voix haute dépendent des services et langues compatibles de l'appareil. L'impression nécessite des services Android et une imprimante compatibles.",
     "headline_1": "Préparez votre déménagement",
     "headline_2": "Retrouvez vos objets dans leurs cartons",
     "headline_3": "Sachez ce qu’il contient",
@@ -21,10 +21,10 @@
     "headline_7": "Vérifiez les cartons à l’arrivée",
     "headline_8": "Suivez vos frais de déménagement",
     "headline_9": "Comparez vos devis enregistrés",
-    "intent_1": "Inventaire de boîte de mouvement",
-    "intent_2": "Package de tracker",
-    "intent_3": "Trouvez le contenu de boîte",
-    "intent_4": "Liste de vérifications en mouvement",
-    "intent_5": "Imprimable QR Les étiquettes boîtes"
+    "intent_1": "inventaire de déménagement",
+    "intent_2": "organisation des cartons",
+    "intent_3": "retrouver le contenu des cartons",
+    "intent_4": "liste de déménagement",
+    "intent_5": "étiquettes QR à imprimer"
   }
 }

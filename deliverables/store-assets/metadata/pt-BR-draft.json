@@ -4,14 +4,14 @@
   "human_reviewed": false,
   "validation": "Functional copy only. Native-language review, commercial approval and current account-specific metadata requirements remain outstanding. Search intents are hypotheses, not measured keyword volumes.",
   "fields": {
-    "title": "Moveventory - Inventário de Caixa Movida",
-    "short_description": "Encontre objetos registados, rastreie as suas caixas em movimento e imprime privados QR e os etiquetas.",
-    "description_1": "Pacote com um plano. Moveventory mantém um registro local de suas caixas de movimento e pertences, sem uma conta obrigatória.",
-    "description_2": "Busque nomes de itens, descrições, categorias, tags, salas e códigos de caixa. Encontre a caixa registrada e sua última localização salvo. Propriedades semelhantes em diferentes caixas permanecem separadas nos resultados da pesquisa.",
-    "description_3": "Imprimir rótulos leíveis com códigos de caixa, nomes, salas de destino e bandeiras de manutenção. PDF batalhas ou individual PNG O conteúdo é excluído por padrão. QR Os códigos contêm identificadores aleatórios, e outro dispositivo precisa de uma base de dados restaurada para resolvê-los.",
+    "title": "Moveventory - Inventário da mudança",
+    "short_description": "Encontre seus objetos registrados, organize as caixas da mudança e imprima etiquetas QR.",
+    "description_1": "Planeje sua mudança com o Moveventory. Mantenha um inventário das caixas e dos seus objetos no dispositivo, sem precisar criar uma conta.",
+    "description_2": "Pesquise por nome, descrição, categoria, tag, cômodo ou código da caixa. Encontre a caixa correspondente e o último local salvo. Objetos semelhantes em caixas diferentes aparecem separadamente.",
+    "description_3": "Imprima etiquetas com código, nome, cômodo de destino e instruções de manuseio. Exporte conjuntos em PDF ou etiquetas individuais em PNG. O conteúdo fica oculto por padrão. Os códigos QR contêm identificadores aleatórios; para reconhecê-los em outro dispositivo, é preciso restaurar o banco de dados.",
     "description_4": "Organize cômodos, tarefas, viagens, armazenamento e despesas. Registre o carregamento e a entrega de cada caixa, além dos pagamentos e reembolsos dos orçamentos de mudança.",
-    "description_5": "Exportar relatórios movimentos e inventários. Escolha quais detalhes privados para incluir. Relatórios exportados não são criptografados. Fotos e documentos são criptografados no dispositivo e incluídos em backups protegidos com senha.",
-    "description_6": "Moveventory registro o que você entra. não localizará fisicamente caixas ou fornecerá rastreamento ao vivo do veículo. busca de voz e readout falado dependem dos serviços e línguas de dispositivos compatíveis. impressão depende dos serviços Android compatíveis e da sua impressora.",
+    "description_5": "Exporte relatórios e inventários e escolha quais dados privados incluir. Os relatórios exportados não são criptografados. Fotos e documentos são criptografados no dispositivo e incluídos nos backups protegidos por senha.",
+    "description_6": "O Moveventory mostra os dados que você registra. Não localiza fisicamente as caixas nem rastreia veículos em tempo real. A pesquisa por voz e a leitura em voz alta dependem dos serviços e idiomas compatíveis do dispositivo. A impressão requer serviços Android e uma impressora compatíveis.",
     "headline_1": "Prepare a sua mudança",
     "headline_2": "Encontre seus objetos nas caixas",
     "headline_3": "Veja o que está dentro",
@@ -21,10 +21,10 @@
     "headline_7": "Confira as caixas na chegada",
     "headline_8": "Acompanhe os gastos da mudança",
     "headline_9": "Compare os orçamentos salvos",
-    "intent_1": "Inventário de Caixa Movida",
-    "intent_2": "Embalagem Tracker",
-    "intent_3": "Encontre conteúdo de caixa",
-    "intent_4": "Lista de checklist movimentos",
-    "intent_5": "Impressão QR Caixa de etiquetas"
+    "intent_1": "inventário da mudança",
+    "intent_2": "organizar caixas",
+    "intent_3": "encontrar conteúdo das caixas",
+    "intent_4": "lista de mudança",
+    "intent_5": "imprimir etiquetas QR"
   }
 }

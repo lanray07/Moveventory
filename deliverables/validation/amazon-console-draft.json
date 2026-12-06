@@ -1,0 +1,749 @@
+{
+  "date": "2026-12-06",
+  "status": "SAVED_DRAFT_NOT_SUBMITTED",
+  "evidence": "Manual live browser observations; reread after reload. No Amazon review/approval implied. FNV fingerprints are non-cryptographic equality checks over UTF-16 UI strings/asset identifiers, not security hashes. Local file SHA-256 values trace the files selected for upload; Amazon-served bytes were not independently downloaded or compared.",
+  "app_id": "amzn1.devportal.mobileapp.2fcde107cc044dae97232abbd572eabc",
+  "release_id": "amzn1.devportal.apprelease.34cbd469220d49cd919991cbcd7c07d7",
+  "category": "Productivity > Organizers & Assistants",
+  "support_email_entered": true,
+  "support_email_note": "Owner-supplied email entered; excluded from public repository. Browser observations mask the value. Re-entering the supplied value left no pending Save action.",
+  "support_url": "https://github.com/lanray07/Moveventory/issues",
+  "privacy_url": "https://github.com/lanray07/Moveventory/blob/codex/smart-finder-qr-labels/PRIVACY.md",
+  "descriptions": [
+    {
+      "locale": "en-US",
+      "fields": [
+        "display_title",
+        "short_description",
+        "long_description",
+        "feature_bullets"
+      ],
+      "ui_utf16_fnv1a": [
+        "14014e79",
+        "fc350022",
+        "306b62b3",
+        "6cbe86c0"
+      ],
+      "matches_source": true,
+      "matches_after_reload": true,
+      "paragraphs": 6,
+      "feature_bullets": 5,
+      "keywords_entered": true,
+      "keywords_normalized_by_console": true
+    },
+    {
+      "locale": "en-GB",
+      "fields": [
+        "display_title",
+        "short_description",
+        "long_description",
+        "feature_bullets"
+      ],
+      "ui_utf16_fnv1a": [
+        "14014e79",
+        "fc350022",
+        "306b62b3",
+        "6cbe86c0"
+      ],
+      "matches_source": true,
+      "matches_after_reload": true,
+      "paragraphs": 6,
+      "feature_bullets": 5,
+      "keywords_entered": true,
+      "keywords_normalized_by_console": true
+    },
+    {
+      "locale": "en-AU",
+      "fields": [
+        "display_title",
+        "short_description",
+        "long_description",
+        "feature_bullets"
+      ],
+      "ui_utf16_fnv1a": [
+        "14014e79",
+        "fc350022",
+        "306b62b3",
+        "6cbe86c0"
+      ],
+      "matches_source": true,
+      "matches_after_reload": true,
+      "paragraphs": 6,
+      "feature_bullets": 5,
+      "keywords_entered": true,
+      "keywords_normalized_by_console": true
+    },
+    {
+      "locale": "de-DE",
+      "fields": [
+        "display_title",
+        "short_description",
+        "long_description",
+        "feature_bullets"
+      ],
+      "ui_utf16_fnv1a": [
+        "ce6d6ae7",
+        "e2223b54",
+        "89f9d0e1",
+        "9bd25c75"
+      ],
+      "matches_source": true,
+      "matches_after_reload": true,
+      "paragraphs": 6,
+      "feature_bullets": 5,
+      "keywords_entered": true,
+      "keywords_normalized_by_console": true
+    },
+    {
+      "locale": "es-ES",
+      "fields": [
+        "display_title",
+        "short_description",
+        "long_description",
+        "feature_bullets"
+      ],
+      "ui_utf16_fnv1a": [
+        "8f0d61b4",
+        "4efcb71c",
+        "7633dfab",
+        "d29586d5"
+      ],
+      "matches_source": true,
+      "matches_after_reload": true,
+      "paragraphs": 6,
+      "feature_bullets": 5,
+      "keywords_entered": true,
+      "keywords_normalized_by_console": true
+    },
+    {
+      "locale": "fr-FR",
+      "fields": [
+        "display_title",
+        "short_description",
+        "long_description",
+        "feature_bullets"
+      ],
+      "ui_utf16_fnv1a": [
+        "311c8afc",
+        "843abac3",
+        "3dd2631c",
+        "dfd4b354"
+      ],
+      "matches_source": true,
+      "matches_after_reload": true,
+      "paragraphs": 6,
+      "feature_bullets": 5,
+      "keywords_entered": true,
+      "keywords_normalized_by_console": true
+    },
+    {
+      "locale": "it-IT",
+      "fields": [
+        "display_title",
+        "short_description",
+        "long_description",
+        "feature_bullets"
+      ],
+      "ui_utf16_fnv1a": [
+        "6729de35",
+        "fc24c55a",
+        "7ed5feae",
+        "a98914a0"
+      ],
+      "matches_source": true,
+      "matches_after_reload": true,
+      "paragraphs": 6,
+      "feature_bullets": 5,
+      "keywords_entered": true,
+      "keywords_normalized_by_console": true
+    },
+    {
+      "locale": "ja-JP",
+      "fields": [
+        "display_title",
+        "short_description",
+        "long_description",
+        "feature_bullets"
+      ],
+      "ui_utf16_fnv1a": [
+        "530cb0ef",
+        "38b41560",
+        "6ef5f401",
+        "ff3d46b1"
+      ],
+      "matches_source": true,
+      "matches_after_reload": true,
+      "paragraphs": 6,
+      "feature_bullets": 5,
+      "keywords_entered": true,
+      "keywords_normalized_by_console": true
+    },
+    {
+      "locale": "nl-NL",
+      "fields": [
+        "display_title",
+        "short_description",
+        "long_description",
+        "feature_bullets"
+      ],
+      "ui_utf16_fnv1a": [
+        "d06a68f9",
+        "ca1afae9",
+        "1b428631",
+        "e83d7ec9"
+      ],
+      "matches_source": true,
+      "matches_after_reload": true,
+      "paragraphs": 6,
+      "feature_bullets": 5,
+      "keywords_entered": true,
+      "keywords_normalized_by_console": true
+    },
+    {
+      "locale": "pl-PL",
+      "fields": [
+        "display_title",
+        "short_description",
+        "long_description",
+        "feature_bullets"
+      ],
+      "ui_utf16_fnv1a": [
+        "d5bfcde2",
+        "87a091f3",
+        "49307355",
+        "782df925"
+      ],
+      "matches_source": true,
+      "matches_after_reload": true,
+      "paragraphs": 6,
+      "feature_bullets": 5,
+      "keywords_entered": true,
+      "keywords_normalized_by_console": true
+    },
+    {
+      "locale": "pt-BR",
+      "fields": [
+        "display_title",
+        "short_description",
+        "long_description",
+        "feature_bullets"
+      ],
+      "ui_utf16_fnv1a": [
+        "3aa02ff1",
+        "c3122a30",
+        "78d118b1",
+        "b564e772"
+      ],
+      "matches_source": true,
+      "matches_after_reload": true,
+      "paragraphs": 6,
+      "feature_bullets": 5,
+      "keywords_entered": true,
+      "keywords_normalized_by_console": true
+    },
+    {
+      "locale": "pt-PT",
+      "fields": [
+        "display_title",
+        "short_description",
+        "long_description",
+        "feature_bullets"
+      ],
+      "ui_utf16_fnv1a": [
+        "3aa02ff1",
+        "9f626c3e",
+        "b54b5e18",
+        "230dc14a"
+      ],
+      "matches_source": true,
+      "matches_after_reload": true,
+      "paragraphs": 6,
+      "feature_bullets": 5,
+      "keywords_entered": true,
+      "keywords_normalized_by_console": true
+    },
+    {
+      "locale": "sv-SE",
+      "fields": [
+        "display_title",
+        "short_description",
+        "long_description",
+        "feature_bullets"
+      ],
+      "ui_utf16_fnv1a": [
+        "54af20ca",
+        "bad10c60",
+        "8443a5c7",
+        "706ddcaf"
+      ],
+      "matches_source": true,
+      "matches_after_reload": true,
+      "paragraphs": 6,
+      "feature_bullets": 5,
+      "keywords_entered": true,
+      "keywords_normalized_by_console": true
+    }
+  ],
+  "tablet_galleries": [
+    {
+      "locale": "en-US",
+      "screenshots": 9,
+      "icons": 2,
+      "console_status": "Complete",
+      "gallery_identifier_fnv1a": "6fa699a6",
+      "first_console_asset": "amzn1.dex.asset.efb032bb35a44cd5acdfa0c34d8419bc",
+      "matches_after_reload": true,
+      "uploaded_files": [
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/en-US-dashboard.png",
+          "sha256": "8e49a295d6bb84f8f06da741c84b787214eacf329ff4758080c7b030f73788e1"
+        },
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/en-US-finder.png",
+          "sha256": "81939589d85d09f5a00e6fe2f89336c4897f8268a941e21683216c84b3499eca"
+        },
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/en-US-label-preview.png",
+          "sha256": "a349d536370717fbd73ba139ffca65ad1883401dfba40d5e515876b10723add0"
+        },
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/en-US-contents.png",
+          "sha256": "1ea75dfe54762a519386399847df010cfe4ef52432d07580134ac4564e711df4"
+        },
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/en-US-rooms.png",
+          "sha256": "ca99bae598298a47625658dc29349a465832cd8e4b7e16a83ba9229a00be55b1"
+        },
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/en-US-tasks.png",
+          "sha256": "fb1360e6c6ce90a092f6475befa8c3d2a215d00146846072c43d0aba3df732b3"
+        },
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/en-US-trips.png",
+          "sha256": "71c657269fe4891e7e02e4f4977263927c73fae2f0e85522d5452aaa74f2c76b"
+        },
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/en-US-budget.png",
+          "sha256": "9815f5e6b1fcbeb041e28c40d82bfcd92dba6618211719088c37b600be140cef"
+        },
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/en-US-quotes.png",
+          "sha256": "4aeaa437d8e11ab0e9fd28d41046b9e163430046c9454cfa09c26c039c4100c4"
+        }
+      ]
+    },
+    {
+      "locale": "en-GB",
+      "screenshots": 9,
+      "icons": 2,
+      "console_status": "Complete",
+      "gallery_identifier_fnv1a": "baab6a5e",
+      "first_console_asset": "amzn1.dex.asset.31e96e1e1aaf4d758520429b22030fab",
+      "matches_after_reload": true,
+      "uploaded_files": [
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/en-GB-dashboard.png",
+          "sha256": "d87da2afb8a82a19ed3727d8741f744a3dc005726ac30cacb3f8f3ea58719548"
+        },
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/en-GB-finder.png",
+          "sha256": "3069495aa42f9f5538035c651ca8fe6b7fb29c15a114e55fd04274b93bdf971a"
+        },
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/en-GB-label-preview.png",
+          "sha256": "a349d536370717fbd73ba139ffca65ad1883401dfba40d5e515876b10723add0"
+        },
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/en-GB-contents.png",
+          "sha256": "1ea75dfe54762a519386399847df010cfe4ef52432d07580134ac4564e711df4"
+        },
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/en-GB-rooms.png",
+          "sha256": "ca99bae598298a47625658dc29349a465832cd8e4b7e16a83ba9229a00be55b1"
+        },
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/en-GB-tasks.png",
+          "sha256": "43fe1f8905af04622c82f5cdfae3a3845ac1474a2fca4d081650dc78d2319f72"
+        },
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/en-GB-trips.png",
+          "sha256": "71c657269fe4891e7e02e4f4977263927c73fae2f0e85522d5452aaa74f2c76b"
+        },
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/en-GB-budget.png",
+          "sha256": "9815f5e6b1fcbeb041e28c40d82bfcd92dba6618211719088c37b600be140cef"
+        },
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/en-GB-quotes.png",
+          "sha256": "4aeaa437d8e11ab0e9fd28d41046b9e163430046c9454cfa09c26c039c4100c4"
+        }
+      ]
+    },
+    {
+      "locale": "en-AU",
+      "screenshots": 9,
+      "icons": 2,
+      "console_status": "Complete",
+      "gallery_identifier_fnv1a": "c979412d",
+      "first_console_asset": "amzn1.dex.asset.dc60b17b7a52409e8d18e578a938d7db",
+      "matches_after_reload": true,
+      "uploaded_files": [
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/en-AU-dashboard.png",
+          "sha256": "8e49a295d6bb84f8f06da741c84b787214eacf329ff4758080c7b030f73788e1"
+        },
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/en-AU-finder.png",
+          "sha256": "3069495aa42f9f5538035c651ca8fe6b7fb29c15a114e55fd04274b93bdf971a"
+        },
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/en-AU-label-preview.png",
+          "sha256": "a349d536370717fbd73ba139ffca65ad1883401dfba40d5e515876b10723add0"
+        },
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/en-AU-contents.png",
+          "sha256": "1ea75dfe54762a519386399847df010cfe4ef52432d07580134ac4564e711df4"
+        },
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/en-AU-rooms.png",
+          "sha256": "ca99bae598298a47625658dc29349a465832cd8e4b7e16a83ba9229a00be55b1"
+        },
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/en-AU-tasks.png",
+          "sha256": "57bf6534b17326449098a74d0fba6984659c0e8dd6dbbef517d8cad512403a37"
+        },
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/en-AU-trips.png",
+          "sha256": "71c657269fe4891e7e02e4f4977263927c73fae2f0e85522d5452aaa74f2c76b"
+        },
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/en-AU-budget.png",
+          "sha256": "bdd0c799191d73904a2a327d26d953530873ba46f3dd513a474742c3d3c16f1e"
+        },
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/en-AU-quotes.png",
+          "sha256": "a51a08de8e548d5df777694166d5944bb07d0f4a5945de85e7fbb1d83cd311fa"
+        }
+      ]
+    },
+    {
+      "locale": "de-DE",
+      "screenshots": 9,
+      "icons": 2,
+      "console_status": "Complete",
+      "gallery_identifier_fnv1a": "c5c03ce1",
+      "first_console_asset": "amzn1.dex.asset.042b2efb31fc433ba0d18e8fc56c6cc6",
+      "matches_after_reload": true,
+      "uploaded_files": [
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/de-DE-dashboard.png",
+          "sha256": "ee0e7ba65d62d7212ff2d261ae6fe24dda761e61c2a7cc3b4a3791db3d6f4403"
+        },
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/de-DE-finder.png",
+          "sha256": "aa6c361a125aa14422390eceed8318d2c9bc912a2a5d3aca53601ce94e0997ba"
+        },
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/de-DE-label-preview.png",
+          "sha256": "fa1d54ee707f1157589c23217c90a58d2ff0b66dc22d4e164b0bea75829f87f1"
+        },
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/de-DE-contents.png",
+          "sha256": "d94cc4a7f680223bbd2401be5e6f4a847762c2c25b9e772b18714e8b1048fe0a"
+        },
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/de-DE-rooms.png",
+          "sha256": "eaf2a4cfd4012b408f8227e85d254c1ebb52cf60d66e0cf9cce5ac7c7dc3fcf8"
+        },
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/de-DE-tasks.png",
+          "sha256": "c84972e6cc090e68c4ca896ada91eb58271fa67ce9e4ae31b5f918e9d1cfabd2"
+        },
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/de-DE-trips.png",
+          "sha256": "777c0ce067b1e2052d581d6dc9d6bed61972cc7b602d834ecc679de65966eb91"
+        },
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/de-DE-budget.png",
+          "sha256": "437b0e2faeecb91e1db069f8ca1da7ad926e0b50c430db263d97a8aa89168211"
+        },
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/de-DE-quotes.png",
+          "sha256": "89e60a3bcc515b4f65f75919d7df3dfffece3331a093ce44b4b85a5465e94973"
+        }
+      ]
+    },
+    {
+      "locale": "es-ES",
+      "screenshots": 9,
+      "icons": 2,
+      "console_status": "Complete",
+      "gallery_identifier_fnv1a": "4641c578",
+      "first_console_asset": "amzn1.dex.asset.ff92190800d84a11be584b649f252959",
+      "matches_after_reload": true,
+      "uploaded_files": [
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/es-ES-dashboard.png",
+          "sha256": "686e3ce73493afe704f41a0d00cf5ca9741b564dba1bd186d1b159f48cd7d83f"
+        },
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/es-ES-finder.png",
+          "sha256": "67e7497762e65e1bd1d89c1cc2f8f435e8913997cd7c4d5153cb2f33481ed4c6"
+        },
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/es-ES-label-preview.png",
+          "sha256": "b985b064d92cb153de54973b6f502b0374a410f7e60ea70d8d83798e48be9fd5"
+        },
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/es-ES-contents.png",
+          "sha256": "bd204c29f8b2b6e93ba01a38acb3094289ed73ab02b90136182cb8428dc08e32"
+        },
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/es-ES-rooms.png",
+          "sha256": "e86a5419b3a1b4f4e2baec0b9ebcf672fdc399a1176ad4590cf5a276f2f61f37"
+        },
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/es-ES-tasks.png",
+          "sha256": "460c2d7d813e2fa83b23f4e123ad8aef66b7efbfb1297c6823eb3c4019190d61"
+        },
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/es-ES-trips.png",
+          "sha256": "d21c19b34b3d9b739313de844e55fe322a7dfc6165f29d5c712a79a098ec0565"
+        },
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/es-ES-budget.png",
+          "sha256": "b109ba61c71376715fa4791091e5899cba060bb3e458121ca7d9b0a4d8fde6a1"
+        },
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/es-ES-quotes.png",
+          "sha256": "1a246269434d79906cece5036f4641825bd563c010883815fefe29faf306a84d"
+        }
+      ]
+    },
+    {
+      "locale": "fr-FR",
+      "screenshots": 9,
+      "icons": 2,
+      "console_status": "Complete",
+      "gallery_identifier_fnv1a": "be9208b2",
+      "first_console_asset": "amzn1.dex.asset.9f990780ee1e4895aee070f73dfc4e1b",
+      "matches_after_reload": true,
+      "uploaded_files": [
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/fr-FR-dashboard.png",
+          "sha256": "31630806c8adc16220633327bfa16e13101249f38408c693402b5c35ed26eaf9"
+        },
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/fr-FR-finder.png",
+          "sha256": "7226724ae82a58063285cf853b41b63be82ea840f4c902dc9424f9345d8dafa8"
+        },
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/fr-FR-label-preview.png",
+          "sha256": "c1840944ca1d55712825f1903cc97986928f50a8fcf679f9d2c86b5d9e3b725c"
+        },
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/fr-FR-contents.png",
+          "sha256": "8c4125b11392abad60e05a47d7de075e4f13cf39b8f4617c766d8b78b98a9bcf"
+        },
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/fr-FR-rooms.png",
+          "sha256": "60ca2346a1a135bb6030d7b75b07b94ecd0e0c4b28cad88d49f86cb75c9f57af"
+        },
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/fr-FR-tasks.png",
+          "sha256": "599cbd946ef7e4625f963ff292c1ba7eca4f9d1bb7146506347689a4efc01a87"
+        },
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/fr-FR-trips.png",
+          "sha256": "23b33099ce1dddfb2b552a8268242339d17ae59d92196dcb317165ece3285626"
+        },
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/fr-FR-budget.png",
+          "sha256": "4be3835032d4991fbe8bfb76708473eb18b5c51b55a71340eb7445d54d47fdce"
+        },
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/fr-FR-quotes.png",
+          "sha256": "e7da40a99403ec8331620bade3b790c31bc134c39ae7e5039eee0e3ff3659267"
+        }
+      ]
+    },
+    {
+      "locale": "it-IT",
+      "screenshots": 9,
+      "icons": 2,
+      "console_status": "Complete",
+      "gallery_identifier_fnv1a": "0239aaf5",
+      "first_console_asset": "amzn1.dex.asset.2cd0622744a445d2b5b91146e5051721",
+      "matches_after_reload": true,
+      "uploaded_files": [
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/it-IT-dashboard.png",
+          "sha256": "dcc7312731b6a3e897a243e5539b5ea023e4c70c5e761c57f2dc1b0912652b36"
+        },
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/it-IT-finder.png",
+          "sha256": "c51b15791b8e14824ae9f692c660c5f45ae588e7ccc21555e021321dc2f04f84"
+        },
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/it-IT-label-preview.png",
+          "sha256": "8ba9b96eb428c7971b25850ffa0f386ac7b8d9186e0b9f2d380ae2af99693dd2"
+        },
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/it-IT-contents.png",
+          "sha256": "bc12cfdec145fa739773e639d766661577a238456d4f9a1063852adf6d21e515"
+        },
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/it-IT-rooms.png",
+          "sha256": "7a5e926ff11cbaf4b876e9b5f7beabdde35517336b1b92f87d831d1ec413903b"
+        },
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/it-IT-tasks.png",
+          "sha256": "6e01c035ff97f4d30faeba7973593a34a262d1eff471fc7417b9e8d26b5186cc"
+        },
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/it-IT-trips.png",
+          "sha256": "c73e6176909719bdf028054d04b35bdd1a1028a580db7d984eb859d05d44f53d"
+        },
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/it-IT-budget.png",
+          "sha256": "6e5d18d10bff4df8a4e50d8744740526a49707d922846e2c1de5f0142e226c7a"
+        },
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/it-IT-quotes.png",
+          "sha256": "9032535983c7598cd98d74e346c964c448e7cacb0790acaf1238ecbf3713c04c"
+        }
+      ]
+    },
+    {
+      "locale": "ja-JP",
+      "screenshots": 9,
+      "icons": 2,
+      "console_status": "Complete",
+      "gallery_identifier_fnv1a": "da80cccb",
+      "first_console_asset": "amzn1.dex.asset.8b91555606f342e5af599862e17b9788",
+      "matches_after_reload": true,
+      "uploaded_files": [
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/ja-JP-dashboard.png",
+          "sha256": "c6b59eb61c4f20c162f6920ea22ef91bf3e5d91401dc882afadb9c5e4de76291"
+        },
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/ja-JP-finder.png",
+          "sha256": "15750bb7119c7610fd2bac188c2614a2ac25c4c82335e57e0c92cfaa19a70440"
+        },
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/ja-JP-label-preview.png",
+          "sha256": "38871eb947d574d293cd8be08a8f193868755b5affa06965b10a57eee884ac21"
+        },
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/ja-JP-contents.png",
+          "sha256": "06c84e18cfec1ee2b139ce7139fe25006eb7f3870e0b20a2789e9bc36c82c509"
+        },
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/ja-JP-rooms.png",
+          "sha256": "9e831742145fad440620a4812b32e98a4f6e69531899f0f3f1438ab4f49e1b36"
+        },
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/ja-JP-tasks.png",
+          "sha256": "5bad1516660300a5ebca0e0d0297267749f3be5e81a379b80d5b02a1cb52a0d1"
+        },
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/ja-JP-trips.png",
+          "sha256": "973b0df85b52e8286a56ae4f8b09ea55178d806edfb9f69c893f8a648480f604"
+        },
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/ja-JP-budget.png",
+          "sha256": "b46305719da04e0c3232a41a89b4b8a47b82d0bed04ca22d629dee0c1cb09ad2"
+        },
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/ja-JP-quotes.png",
+          "sha256": "1dcf40976d4cc5001271ec57af8d0471e0521178cc11b60fbe9e373c068aea5b"
+        }
+      ]
+    },
+    {
+      "locale": "pt-BR",
+      "screenshots": 9,
+      "icons": 2,
+      "console_status": "Complete",
+      "gallery_identifier_fnv1a": "d98eb5d2",
+      "first_console_asset": "amzn1.dex.asset.c58a7b4402a14756bfd6f0585be7ba82",
+      "matches_after_reload": true,
+      "uploaded_files": [
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/pt-BR-dashboard.png",
+          "sha256": "68a03eb7988540279d65b0c504251e9d55ddaa942ee09e729dd5d2d354d8e0c3"
+        },
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/pt-BR-finder.png",
+          "sha256": "5b0fb2351d2194ffd4646b0785906afa6dd536971f61db5e54e4033de8644b22"
+        },
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/pt-BR-label-preview.png",
+          "sha256": "94b321a46233f30ab4a83e5cad036ca3e1d36776dd596e80cc37269c3591e818"
+        },
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/pt-BR-contents.png",
+          "sha256": "9b65a36a5eff41d9783d4d6bf8086f7fe694668e5470d979bf826836479e2a30"
+        },
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/pt-BR-rooms.png",
+          "sha256": "8e742955b516c08db42ffb80b23478b1339372fdf5a4b037148b82a402a7387d"
+        },
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/pt-BR-tasks.png",
+          "sha256": "24197faab76a38ce92917112e8e52070ae658c0a9c5e3cb6ecc7cfa2438b2bae"
+        },
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/pt-BR-trips.png",
+          "sha256": "c952e2f37b773e6847e32079f35a6dce2482309265bd41fe820ce1eb81fab9f8"
+        },
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/pt-BR-budget.png",
+          "sha256": "add1af779d9d3e94b015750a053de6cfae6fc98de56974d5ea17c9e88e92eff8"
+        },
+        {
+          "path": "deliverables/validation/fire/premium-screenshots/pt-BR-quotes.png",
+          "sha256": "c30a37cba2f34061b1cadbb62eb617f53d5010b09d7b816a17a1373fd8766b47"
+        }
+      ]
+    }
+  ],
+  "rating_answers_entered": 11,
+  "rating_fields_unanswered": [
+    "Account creation or other personal information collected?",
+    "User Generated Content or User to User Communication"
+  ],
+  "pending": [
+    "Target audience ages",
+    "User data privacy declaration",
+    "Owner approval of pricing and distribution defaults",
+    "Optional SKU decision",
+    "Owner-signed production binary",
+    "Purchase integration and sandbox validation",
+    "Native-language and broader release reviews"
+  ],
+  "defaults_not_commercially_approved": {
+    "price": "Free",
+    "distribution": "All countries and regions"
+  },
+  "production_binary_uploaded": false,
+  "release_created": false,
+  "submitted": false,
+  "published": false,
+  "human_language_review_approved": false,
+  "description_selector_unmapped": [
+    "en-IN",
+    "es-MX"
+  ],
+  "tablet_asset_selector_unmapped": [
+    "en-IN",
+    "es-MX"
+  ],
+  "description_only_locales_without_asset_selector": [
+    "nl-NL",
+    "pl-PL",
+    "pt-PT",
+    "sv-SE"
+  ]
+}

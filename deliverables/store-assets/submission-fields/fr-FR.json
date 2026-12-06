@@ -1,13 +1,13 @@
 {
   "locale": "fr-FR",
-  "status": "PREPARED_NOT_ENTERED_IN_CONSOLE",
+  "status": "PREPARED_OFFLINE",
   "human_reviewed": false,
   "submission_approved": false,
   "store_locale_available": null,
   "listing_fields": {
-    "display_title": "Moveventory - Inventaire de boîte en mouvement",
-    "short_description": "Trouver les éléments enregistrés, suivre vos boîtes en mouvement et imprimer privé QR Les étiquettes.",
-    "long_description": "Pack avec un plan. Moveventory Gardez un registre local de vos boîtes et de vos biens en mouvement, sans compte obligatoire.\n\nRechercher les noms d'objets, les descriptions, les catégories, les tags, les pièces et les codes de boîte. Trouvez la boîte enregistrée et son dernier emplacement sauvé. Propriétés similaires dans différentes boîtes demeurent séparées dans les résultats de recherche.\n\nImprimer des étiquettes lisibles avec des codes de boîte, des noms, des chambres de destination et des drapeaux de gestion. PDF Battes ou individuels PNG Le contenu est exclu par défaut. QR Les codes contiennent des identifiants aléatoires, et un autre appareil a besoin d'une base de données restaurée pour les résoudre.\n\nRegroupez pièces, tâches, trajets, stockage et dépenses. Enregistrez le chargement et la livraison de chaque carton, ainsi que les paiements et remboursements liés aux devis de déménagement.\n\nExporter des rapports et des inventaires. Choisissez les détails privés à inclure. Les rapports exportés ne sont pas cryptés. Les photos et les documents sont cryptés sur l'appareil et inclus dans les sauvegardes protégées par mot de passe.\n\nMoveventory enregistre ce que vous entrez. Il ne localisera pas physiquement les boîtes ou ne fournira pas de suivi en direct du véhicule. La recherche vocale et la réadaptation parlée dépendent des services et des langues d'appareil compatibles.",
+    "display_title": "Moveventory - Inventaire de déménagement",
+    "short_description": "Retrouvez vos objets enregistrés, organisez vos cartons et imprimez des étiquettes QR.",
+    "long_description": "Préparez votre déménagement avec Moveventory. Gardez un inventaire local de vos cartons et de vos objets, sans compte obligatoire.\n\nRecherchez par nom, description, catégorie, étiquette, pièce ou code de carton. Retrouvez le carton correspondant et son dernier emplacement enregistré. Les objets similaires rangés dans des cartons différents restent distincts.\n\nImprimez des étiquettes avec le code du carton, son nom, la pièce de destination et les consignes de manutention. Exportez des lots en PDF ou des étiquettes individuelles en PNG. Le contenu est masqué par défaut. Les codes QR contiennent des identifiants aléatoires ; pour les reconnaître sur un autre appareil, il faut restaurer la base de données.\n\nRegroupez pièces, tâches, trajets, stockage et dépenses. Enregistrez le chargement et la livraison de chaque carton, ainsi que les paiements et remboursements liés aux devis de déménagement.\n\nExportez des rapports et des inventaires en choisissant les informations privées à inclure. Les rapports exportés ne sont pas chiffrés. Les photos et documents sont chiffrés sur l'appareil et inclus dans les sauvegardes protégées par mot de passe.\n\nMoveventory affiche les informations que vous saisissez. L'application ne géolocalise pas les cartons et ne suit pas les véhicules en temps réel. La recherche vocale et la lecture à voix haute dépendent des services et langues compatibles de l'appareil. L'impression nécessite des services Android et une imprimante compatibles.",
     "product_feature_bullets": [
       "Retrouvez vos objets dans leurs cartons",
       "Sachez ce qu’il contient",
@@ -15,7 +15,7 @@
       "Regroupez vos tâches",
       "Suivez vos frais de déménagement"
     ],
-    "keywords": "Inventaire de boîte de mouvement, Package de tracker, Trouvez le contenu de boîte, Liste de vérifications en mouvement, Imprimable QR Les étiquettes boîtes"
+    "keywords": "inventaire de déménagement, organisation des cartons, retrouver le contenu des cartons, liste de déménagement, étiquettes QR à imprimer"
   },
   "icons": [
     {

@@ -1,6 +1,7 @@
 {
   "listing_candidates": 22,
-  "live_forms_filled": false,
+  "console_actions_performed_by_generator": false,
+  "manual_console_state": "See docs/SUBMISSION_WORKSHEET.md; not verified by this generator",
   "submitted": false,
   "source_apk_sha256": "0bd12b01a953e0610859fd0db45a180ee9b3835abd41fbf05e8291141751d52f",
   "locales": [
