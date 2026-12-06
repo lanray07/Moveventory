@@ -36,7 +36,15 @@
     "command_add": "Ajouter",
     "command_status": "État",
     "voice_command_help": "Commandes : « %1$s tasses », « %2$s 3 tasses » ou « %3$s KIT-001 » suivi d’un statut affiché. Utilisez des chiffres pour les quantités. Vérifiez et confirmez chaque proposition.",
-    "review_command": "Vérifier la commande"
+    "review_command": "Vérifier la commande",
+    "fragile": "Fragile",
+    "open_first": "À ouvrir en premier",
+    "outstanding": "En attente de livraison",
+    "sort_relevance": "Résultats les plus pertinents",
+    "finder_note": "Consultez votre inventaire enregistré, même hors connexion.",
+    "transcript": "Texte saisi",
+    "label_fragile": "FRAGILE",
+    "label_open_first": "À OUVRIR EN PREMIER"
   },
   "es": {
     "plan_reminder": "Recordatorios",
@@ -75,7 +83,15 @@
     "command_add": "Añadir",
     "command_status": "Estado",
     "voice_command_help": "Comandos: «%1$s tazas», «%2$s 3 tazas» o «%3$s KIT-001» seguido de un estado mostrado. Usa cifras para las cantidades. Revisa y confirma cada propuesta.",
-    "review_command": "Revisar comando"
+    "review_command": "Revisar comando",
+    "fragile": "Frágil",
+    "open_first": "Abrir primero",
+    "outstanding": "Pendiente de entrega",
+    "sort_relevance": "Resultados más relevantes primero",
+    "finder_note": "Busca en tu inventario registrado, incluso sin conexión.",
+    "transcript": "Texto introducido",
+    "label_fragile": "FRÁGIL",
+    "label_open_first": "ABRIR PRIMERO"
   },
   "de": {
     "plan_reminder": "Erinnerungen",
@@ -114,7 +130,15 @@
     "command_add": "Hinzufügen",
     "command_status": "Status",
     "voice_command_help": "Befehle: „%1$s Tassen“, „%2$s 3 Tassen“ oder „%3$s KIT-001“ gefolgt von einem angezeigten Status. Mengen als Ziffern eingeben. Jeden Vorschlag prüfen und bestätigen.",
-    "review_command": "Befehl prüfen"
+    "review_command": "Befehl prüfen",
+    "fragile": "Zerbrechlich",
+    "open_first": "Zuerst öffnen",
+    "outstanding": "Ausstehende Lieferung",
+    "sort_relevance": "Relevanteste Treffer zuerst",
+    "finder_note": "Durchsuche dein erfasstes Inventar, auch offline.",
+    "transcript": "Eingegebener Text",
+    "label_fragile": "ZERBRECHLICH",
+    "label_open_first": "ZUERST ÖFFNEN"
   },
   "it": {
     "plan_reminder": "Promemoria",
@@ -153,7 +177,15 @@
     "command_add": "Aggiungi",
     "command_status": "Stato",
     "voice_command_help": "Comandi: «%1$s tazze», «%2$s 3 tazze» o «%3$s KIT-001» seguito da uno stato visualizzato. Usa cifre per le quantità. Controlla e conferma ogni proposta.",
-    "review_command": "Controlla comando"
+    "review_command": "Controlla comando",
+    "fragile": "Fragile",
+    "open_first": "Aprire per primo",
+    "outstanding": "In attesa di consegna",
+    "sort_relevance": "Risultati più pertinenti per primi",
+    "finder_note": "Cerca nell’inventario registrato, anche offline.",
+    "transcript": "Testo inserito",
+    "label_fragile": "FRAGILE",
+    "label_open_first": "APRIRE PER PRIMO"
   },
   "pt": {
     "plan_reminder": "Lembretes",
@@ -192,7 +224,15 @@
     "command_add": "Adicionar",
     "command_status": "Estado",
     "voice_command_help": "Comandos: “%1$s chávenas”, “%2$s 3 chávenas” ou “%3$s KIT-001” seguido de um estado apresentado. Use algarismos nas quantidades. Reveja e confirme cada sugestão.",
-    "review_command": "Rever comando"
+    "review_command": "Rever comando",
+    "fragile": "Frágil",
+    "open_first": "Abrir primeiro",
+    "outstanding": "A aguardar entrega",
+    "sort_relevance": "Mais relevantes primeiro",
+    "finder_note": "Pesquise no inventário registado, mesmo sem ligação à internet.",
+    "transcript": "Texto introduzido",
+    "label_fragile": "FRÁGIL",
+    "label_open_first": "ABRIR PRIMEIRO"
   },
   "nl": {
     "plan_reminder": "Herinneringen",
@@ -231,7 +271,15 @@
     "command_add": "Toevoegen",
     "command_status": "Status",
     "voice_command_help": "Opdrachten: ‘%1$s mokken’, ‘%2$s 3 mokken’ of ‘%3$s KIT-001’ gevolgd door een getoonde status. Gebruik cijfers voor aantallen. Controleer en bevestig elk voorstel.",
-    "review_command": "Opdracht controleren"
+    "review_command": "Opdracht controleren",
+    "fragile": "Breekbaar",
+    "open_first": "Eerst openen",
+    "outstanding": "Wacht op levering",
+    "sort_relevance": "Relevantste resultaten eerst",
+    "finder_note": "Doorzoek je geregistreerde inventaris, ook offline.",
+    "transcript": "Ingevoerde tekst",
+    "label_fragile": "BREEKBAAR",
+    "label_open_first": "EERST OPENEN"
   },
   "pl": {
     "plan_reminder": "Przypomnienia",
@@ -270,7 +318,15 @@
     "command_add": "Dodaj",
     "command_status": "Status",
     "voice_command_help": "Polecenia: „%1$s kubki”, „%2$s 3 kubki” lub „%3$s KIT-001”, a następnie wyświetlany status. Ilości zapisuj cyframi. Sprawdź i potwierdź każdą propozycję.",
-    "review_command": "Sprawdź polecenie"
+    "review_command": "Sprawdź polecenie",
+    "fragile": "Delikatne",
+    "open_first": "Otwórz najpierw",
+    "outstanding": "Oczekuje na dostawę",
+    "sort_relevance": "Najtrafniejsze wyniki najpierw",
+    "finder_note": "Przeszukuj zapisany spis rzeczy, także offline.",
+    "transcript": "Wprowadzony tekst",
+    "label_fragile": "DELIKATNE",
+    "label_open_first": "OTWÓRZ NAJPIERW"
   },
   "sv": {
     "plan_reminder": "Påminnelser",
@@ -309,7 +365,15 @@
     "command_add": "Lägg till",
     "command_status": "Status",
     "voice_command_help": "Kommandon: ”%1$s muggar”, ”%2$s 3 muggar” eller ”%3$s KIT-001” följt av en visad status. Använd siffror för antal. Granska och bekräfta varje förslag.",
-    "review_command": "Granska kommando"
+    "review_command": "Granska kommando",
+    "fragile": "Ömtåligt",
+    "open_first": "Öppna först",
+    "outstanding": "Väntar på leverans",
+    "sort_relevance": "Mest relevanta resultat först",
+    "finder_note": "Sök i ditt registrerade inventarium, även offline.",
+    "transcript": "Inmatad text",
+    "label_fragile": "ÖMTÅLIGT",
+    "label_open_first": "ÖPPNA FÖRST"
   },
   "ja": {
     "plan_reminder": "リマインダー",
@@ -365,7 +429,15 @@
     "status_DAMAGED": "破損あり",
     "status_ARCHIVED": "アーカイブ済み",
     "status_filter": "状態で絞り込む",
-    "status_change": "記録した状態を更新"
+    "status_change": "記録した状態を更新",
+    "fragile": "取扱注意",
+    "open_first": "最初に開ける",
+    "outstanding": "到着待ち",
+    "sort_relevance": "関連度の高い順",
+    "finder_note": "記録した持ち物をオフラインでも検索できます。",
+    "transcript": "入力テキスト",
+    "label_fragile": "取扱注意",
+    "label_open_first": "最初に開ける"
   },
   "hi": {
     "plan_reminder": "अनुस्मारक",
@@ -416,7 +488,15 @@
     "status_UNPACKED": "सामान निकाल लिया गया",
     "status_UNACCOUNTED": "स्थान की पुष्टि बाकी है",
     "status_DAMAGED": "क्षतिग्रस्त",
-    "status_ARCHIVED": "संग्रहीत"
+    "status_ARCHIVED": "संग्रहीत",
+    "fragile": "नाज़ुक",
+    "open_first": "पहले खोलें",
+    "outstanding": "डिलीवरी की प्रतीक्षा",
+    "sort_relevance": "सबसे प्रासंगिक परिणाम पहले",
+    "finder_note": "ऑफ़लाइन भी अपनी दर्ज सूची में खोजें।",
+    "transcript": "दर्ज किया गया पाठ",
+    "label_fragile": "नाज़ुक",
+    "label_open_first": "पहले खोलें"
   },
   "ar": {
     "plan_reminder": "التذكيرات",
@@ -455,7 +535,15 @@
     "command_add": "أضف",
     "command_status": "حالة",
     "voice_command_help": "الأوامر: «%1$s أكواب» أو «%2$s 3 أكواب» أو «%3$s KIT-001» متبوعًا بإحدى الحالات المعروضة. استخدم الأرقام للكميات. راجع كل اقتراح وأكّده.",
-    "review_command": "مراجعة الأمر"
+    "review_command": "مراجعة الأمر",
+    "fragile": "قابل للكسر",
+    "open_first": "يُفتح أولًا",
+    "outstanding": "بانتظار التسليم",
+    "sort_relevance": "النتائج الأكثر صلة أولًا",
+    "finder_note": "ابحث في جردك المسجل، حتى بدون اتصال بالإنترنت.",
+    "transcript": "النص المُدخل",
+    "label_fragile": "قابل للكسر",
+    "label_open_first": "يُفتح أولًا"
   },
   "tr": {
     "plan_reminder": "Hatırlatıcılar",
@@ -494,7 +582,15 @@
     "command_add": "Ekle",
     "command_status": "Durum",
     "voice_command_help": "Komutlar: “%1$s kupalar”, “%2$s 3 kupa” veya “%3$s KIT-001” ardından gösterilen bir durum. Miktarlar için rakam kullanın. Her öneriyi inceleyip onaylayın.",
-    "review_command": "Komutu incele"
+    "review_command": "Komutu incele",
+    "fragile": "Kırılabilir",
+    "open_first": "Önce aç",
+    "outstanding": "Teslimat bekleniyor",
+    "sort_relevance": "En ilgili sonuçlar önce",
+    "finder_note": "Kayıtlı envanterinizde çevrimdışıyken bile arama yapın.",
+    "transcript": "Girilen metin",
+    "label_fragile": "KIRILABİLİR",
+    "label_open_first": "ÖNCE AÇ"
   },
   "id": {
     "plan_reminder": "Pengingat",
@@ -533,7 +629,15 @@
     "command_add": "Tambah",
     "command_status": "Status",
     "voice_command_help": "Perintah: “%1$s cangkir”, “%2$s 3 cangkir”, atau “%3$s KIT-001” diikuti status yang ditampilkan. Gunakan angka untuk jumlah. Tinjau dan konfirmasikan setiap saran.",
-    "review_command": "Tinjau perintah"
+    "review_command": "Tinjau perintah",
+    "fragile": "Mudah pecah",
+    "open_first": "Buka terlebih dahulu",
+    "outstanding": "Menunggu pengiriman",
+    "sort_relevance": "Hasil paling relevan dahulu",
+    "finder_note": "Cari di inventaris tercatat, bahkan saat luring.",
+    "transcript": "Teks masukan",
+    "label_fragile": "MUDAH PECAH",
+    "label_open_first": "BUKA TERLEBIH DAHULU"
   },
   "ko": {
     "plan_reminder": "알림",
@@ -589,7 +693,15 @@
     "status_DAMAGED": "파손됨",
     "status_ARCHIVED": "기록 보관됨",
     "status_filter": "상태 필터",
-    "status_change": "기록된 상태 변경"
+    "status_change": "기록된 상태 변경",
+    "fragile": "파손 주의",
+    "open_first": "먼저 열기",
+    "outstanding": "도착 대기",
+    "sort_relevance": "관련성 높은 결과 우선",
+    "finder_note": "기록한 물품을 오프라인에서도 검색할 수 있습니다.",
+    "transcript": "입력한 텍스트",
+    "label_fragile": "파손 주의",
+    "label_open_first": "먼저 열기"
   },
   "zh": {
     "plan_reminder": "提醒",
@@ -645,7 +757,15 @@
     "status_DAMAGED": "有损坏",
     "status_ARCHIVED": "已归档",
     "status_filter": "按状态筛选",
-    "status_change": "更新记录状态"
+    "status_change": "更新记录状态",
+    "fragile": "易碎",
+    "open_first": "优先打开",
+    "outstanding": "待送达",
+    "sort_relevance": "按相关度排序",
+    "finder_note": "离线也能搜索已记录的物品。",
+    "transcript": "输入文本",
+    "label_fragile": "易碎",
+    "label_open_first": "优先打开"
   },
   "pt-PT": {
     "settings": "Definições",
@@ -685,21 +805,33 @@
     "storage_places": "Lieux d’entreposage",
     "store_box": "Entreposer ce carton",
     "monthly_cost": "Coût mensuel enregistré",
-    "currency": "Devise"
+    "currency": "Devise",
+    "finder_note": "Recherchez dans votre inventaire enregistré, même hors ligne."
   },
   "en": {
     "command_search": "Search",
     "command_add": "Add",
     "command_status": "Mark",
     "voice_command_help": "Commands: “%1$s mugs”, “%2$s 3 mugs”, or “%3$s KIT-001” followed by a displayed status. Use digits for quantities. Review and confirm every suggestion.",
-    "review_command": "Review command"
+    "review_command": "Review command",
+    "fragile": "Fragile",
+    "open_first": "Open first",
+    "outstanding": "Awaiting delivery",
+    "sort_relevance": "Best matches first",
+    "finder_note": "Search your recorded inventory, even offline.",
+    "transcript": "Input text",
+    "label_fragile": "FRAGILE",
+    "label_open_first": "OPEN FIRST"
   },
   "pt-BR": {
     "command_search": "Buscar",
     "command_add": "Adicionar",
     "command_status": "Estado",
     "voice_command_help": "Comandos: “%1$s xícaras”, “%2$s 3 xícaras” ou “%3$s KIT-001” seguido de um status exibido. Use algarismos nas quantidades. Revise e confirme cada sugestão.",
-    "review_command": "Revisar comando"
+    "review_command": "Revisar comando",
+    "outstanding": "Aguardando entrega",
+    "finder_note": "Pesquise no inventário registrado, mesmo sem internet.",
+    "transcript": "Texto digitado"
   },
   "zh-Hant": {
     "command_search": "查找",
@@ -722,7 +854,15 @@
     "status_DAMAGED": "有損壞",
     "status_ARCHIVED": "已封存",
     "status_filter": "依狀態篩選",
-    "status_change": "更新記錄狀態"
+    "status_change": "更新記錄狀態",
+    "fragile": "易碎",
+    "open_first": "優先開啟",
+    "outstanding": "待送達",
+    "sort_relevance": "依相關度排序",
+    "finder_note": "離線也能搜尋已記錄的物品。",
+    "transcript": "輸入文字",
+    "label_fragile": "易碎",
+    "label_open_first": "優先開啟"
   },
   "es-419": {
     "command_add": "Agregar",

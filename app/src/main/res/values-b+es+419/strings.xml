@@ -9,7 +9,7 @@
   <string name="more">Más</string>
   <string name="finder">Buscador de cajas</string>
   <string name="finder_hint">Objeto, caja, habitación o etiqueta</string>
-  <string name="finder_note">Busca en tu inventario, incluso sin conexión.</string>
+  <string name="finder_note">Busca en tu inventario registrado, incluso sin conexión.</string>
   <string name="new_project">Crear mudanza</string>
   <string name="project_name">Nombre de la mudanza</string>
   <string name="moving_date">Fecha (AAAA-MM-DD, opcional) (YYYY-MM-DD)</string>
@@ -46,7 +46,7 @@
   <string name="no_matches">Sin coincidencias registradas</string>
   <string name="no_matches_body">Prueba una palabra más corta, un código u otra habitación. Revisa los filtros.</string>
   <string name="all_boxes">Todas las cajas</string>
-  <string name="outstanding">Pendientes de entrega</string>
+  <string name="outstanding">Pendiente de entrega</string>
   <string name="filters">Filtros</string>
   <string name="reset">Restablecer</string>
   <string name="save_filter">Guardar filtros</string>
@@ -107,7 +107,7 @@
   <string name="voice_unavailable">La voz no está disponible para este dispositivo o idioma, o se denegó el permiso. Escribe tu búsqueda.</string>
   <string name="listening">Escuchando…</string>
   <string name="stop">Detener</string>
-  <string name="transcript">Revisar búsqueda por voz</string>
+  <string name="transcript">Texto introducido</string>
   <string name="read_aloud">Leer esta caja en voz alta</string>
   <string name="speak_enabled">Activar lectura en voz alta</string>
   <string name="offline">Guardado en este dispositivo</string>
@@ -202,7 +202,7 @@
   <string name="recorded_location_unknown">Ubicación no registrada</string>
   <string name="room_unknown">Habitación sin asignar</string>
   <string name="duplicate_hint">Los nombres similares pueden estar en varias cajas. Cada resultado muestra su caja.</string>
-  <string name="sort_relevance">Mejores coincidencias primero</string>
+  <string name="sort_relevance">Resultados más relevantes primero</string>
   <string name="legal_note">Versión de desarrollo · Las compras y la impresión física siguen sin verificar.</string>
   <string name="copy_structure">Duplicar caja vacía</string>
   <string name="confirm_transfer">Confirmar traslado</string>

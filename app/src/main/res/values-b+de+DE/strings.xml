@@ -9,7 +9,7 @@
   <string name="more">Mehr</string>
   <string name="finder">Kartonsuche</string>
   <string name="finder_hint">Gegenstand, Karton, Raum oder Schlagwort</string>
-  <string name="finder_note">Auch offline im erfassten Inventar suchen.</string>
+  <string name="finder_note">Durchsuche dein erfasstes Inventar, auch offline.</string>
   <string name="new_project">Umzug anlegen</string>
   <string name="project_name">Name des Umzugs</string>
   <string name="moving_date">Datum (JJJJ-MM-TT, optional) (YYYY-MM-DD)</string>
@@ -46,7 +46,7 @@
   <string name="no_matches">Keine erfassten Treffer</string>
   <string name="no_matches_body">Kürzeres Wort, Kartoncode oder anderen Raum versuchen. Filter prüfen.</string>
   <string name="all_boxes">Alle Kartons</string>
-  <string name="outstanding">Zustellung ausstehend</string>
+  <string name="outstanding">Ausstehende Lieferung</string>
   <string name="filters">Filter</string>
   <string name="reset">Zurücksetzen</string>
   <string name="save_filter">Filter speichern</string>
@@ -107,7 +107,7 @@
   <string name="voice_unavailable">Sprachdienst für Gerät oder Sprache nicht verfügbar oder Zugriff verweigert. Suche bitte eintippen.</string>
   <string name="listening">Hört zu…</string>
   <string name="stop">Stoppen</string>
-  <string name="transcript">Sprachsuche prüfen</string>
+  <string name="transcript">Eingegebener Text</string>
   <string name="read_aloud">Karton vorlesen</string>
   <string name="speak_enabled">Sprachausgabe aktivieren</string>
   <string name="offline">Auf diesem Gerät gespeichert</string>
@@ -202,7 +202,7 @@
   <string name="recorded_location_unknown">Standort nicht erfasst</string>
   <string name="room_unknown">Kein Raum zugewiesen</string>
   <string name="duplicate_hint">Ähnliche Namen können in mehreren Kartons vorkommen. Jeder Treffer zeigt seinen Karton.</string>
-  <string name="sort_relevance">Beste Treffer zuerst</string>
+  <string name="sort_relevance">Relevanteste Treffer zuerst</string>
   <string name="legal_note">Entwicklungsbuild · Käufe und physisches Drucken sind noch nicht verifiziert.</string>
   <string name="copy_structure">Leeren Karton duplizieren</string>
   <string name="confirm_transfer">Verschieben bestätigen</string>

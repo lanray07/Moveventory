@@ -37,7 +37,7 @@
   <string name="more">더 보기</string>
   <string name="finder">상자 찾기</string>
   <string name="finder_hint">물품, 상자, 방 또는 태그 검색</string>
-  <string name="finder_note">기록된 기록을 검색하십시오, 심지어 오프라인으로도.</string>
+  <string name="finder_note">기록한 물품을 오프라인에서도 검색할 수 있습니다.</string>
   <string name="new_project">움직임 시작하기</string>
   <string name="project_name">움직이는 이름</string>
   <string name="moving_date">이동 날짜 (YYYY-MM-DD, 선택 사항)</string>
@@ -58,7 +58,7 @@
   <string name="source_room">패키지에 있는</string>
   <string name="destination">목적지 방</string>
   <string name="last_location">마지막 기록된 위치</string>
-  <string name="fragile">부드러운</string>
+  <string name="fragile">파손 주의</string>
   <string name="heavy">무거운</string>
   <string name="open_first">먼저 열기</string>
   <string name="notes">관리 노트</string>
@@ -74,7 +74,7 @@
   <string name="no_matches">기록된 경기 없음</string>
   <string name="no_matches_body">짧은 단어, 상자 코드 또는 다른 방을 시도하십시오.</string>
   <string name="all_boxes">모든 상자</string>
-  <string name="outstanding">배달을 기다리는</string>
+  <string name="outstanding">도착 대기</string>
   <string name="filters">필터</string>
   <string name="reset">재설정</string>
   <string name="save_filter">필터를 저장</string>
@@ -132,7 +132,7 @@
   <string name="voice_unavailable">연설은 이 장치 또는 언어에 사용할 수 없거나 허가가 거부되었습니다.</string>
   <string name="listening">듣기...</string>
   <string name="stop">멈추기</string>
-  <string name="transcript">목소리 검색 리뷰</string>
+  <string name="transcript">입력한 텍스트</string>
   <string name="read_aloud">이 상자를 읽어보세요.</string>
   <string name="speak_enabled">발음한 반응을 가능하게 합니다.</string>
   <string name="offline">이 장치에 저장된</string>
@@ -196,9 +196,9 @@
   <string name="welcome_body">당신의 움직임을 계획하고, 각 상자 안에 무엇이 있는지 기억하고, 필요할 때 찾으십시오.</string>
   <string name="label_private">개인 지역 기록 · Moveventory와 함께 스캔</string>
   <string name="label_destination">배달하기</string>
-  <string name="label_fragile">부드러운</string>
+  <string name="label_fragile">파손 주의</string>
   <string name="label_heavy">하늘</string>
-  <string name="label_open_first">오픈 첫째</string>
+  <string name="label_open_first">먼저 열기</string>
   <string name="box_details">상자 세부 사항</string>
   <string name="status_PLANNED">계획됨</string>
   <string name="status_PACKING">포장 중</string>
@@ -223,7 +223,7 @@
   <string name="recorded_location_unknown">등록되지 않은 위치</string>
   <string name="room_unknown">방이 부여되지 않음</string>
   <string name="duplicate_hint">비슷한 이름은 하나 이상의 상자에 나타날 수 있습니다. 각 결과는 자신의 기록 상자를 표시합니다.</string>
-  <string name="sort_relevance">최선의 경기 첫</string>
+  <string name="sort_relevance">관련성 높은 결과 우선</string>
   <string name="legal_note">개발 건설 · 구매 및 물리적 인쇄는 여전히 무효로 남아 있습니다.</string>
   <string name="copy_structure">빈 상자 복제</string>
   <string name="confirm_transfer">항목 전송 확인</string>

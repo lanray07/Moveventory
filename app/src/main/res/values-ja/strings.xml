@@ -37,7 +37,7 @@
   <string name="more">その他</string>
   <string name="finder">箱を探す</string>
   <string name="finder_hint">品物、箱、部屋、タグを検索</string>
-  <string name="finder_note">記録されたリストを検索する、オフラインでも。</string>
+  <string name="finder_note">記録した持ち物をオフラインでも検索できます。</string>
   <string name="new_project">動きを始める</string>
   <string name="project_name">移動名</string>
   <string name="moving_date">移動日(YYY-MM-DD、オプション) (YYYY-MM-DD)</string>
@@ -58,9 +58,9 @@
   <string name="source_room">パッケージ内</string>
   <string name="destination">目的地部屋</string>
   <string name="last_location">最後に記録された場所</string>
-  <string name="fragile">脆弱</string>
+  <string name="fragile">取扱注意</string>
   <string name="heavy">重い</string>
-  <string name="open_first">オープン先</string>
+  <string name="open_first">最初に開ける</string>
   <string name="notes">手続きノート</string>
   <string name="contents">コンテンツ</string>
   <string name="new_item">添加物件</string>
@@ -74,7 +74,7 @@
   <string name="no_matches">記録試合なし</string>
   <string name="no_matches_body">より短い単語、ボックスコード、または別の部屋を試してみてください。</string>
   <string name="all_boxes">すべてのボックス</string>
-  <string name="outstanding">配達を待つ</string>
+  <string name="outstanding">到着待ち</string>
   <string name="filters">フィルター</string>
   <string name="reset">リセット</string>
   <string name="save_filter">フィルター保存</string>
@@ -132,7 +132,7 @@
   <string name="voice_unavailable">スピーチはこのデバイスや言語では利用できません、または許可が拒否されました。</string>
   <string name="listening">聴く...</string>
   <string name="stop">止まる</string>
-  <string name="transcript">音声検索のレビュー</string>
+  <string name="transcript">入力テキスト</string>
   <string name="read_aloud">このボックスを読み上げる。</string>
   <string name="speak_enabled">話し合いのフィードバック</string>
   <string name="offline">このデバイスで保存</string>
@@ -197,9 +197,9 @@
   <string name="welcome_body">あなたの動きを計画し、それぞれのボックスの中に何があるかを覚えておいて、それを必要とするときにそれを見つける。</string>
   <string name="label_private">プライベート ローカル レコード · Moveventory でスキャン</string>
   <string name="label_destination">配達</string>
-  <string name="label_fragile">脆弱</string>
+  <string name="label_fragile">取扱注意</string>
   <string name="label_heavy">天国</string>
-  <string name="label_open_first">オープン初</string>
+  <string name="label_open_first">最初に開ける</string>
   <string name="box_details">ボックス 詳細</string>
   <string name="status_PLANNED">計画中</string>
   <string name="status_PACKING">梱包中</string>
@@ -224,7 +224,7 @@
   <string name="recorded_location_unknown">登録されていない場所</string>
   <string name="room_unknown">部屋は割り当てられていない</string>
   <string name="duplicate_hint">同様の名前が1つ以上のボックスに表示される可能性があります. 各結果はそれぞれの記録されたボックスを表示します。</string>
-  <string name="sort_relevance">最優秀試合先</string>
+  <string name="sort_relevance">関連度の高い順</string>
   <string name="legal_note">開発構築 · 買い物と物理印刷は無限に残ります。</string>
   <string name="copy_structure">空きボックスを複製</string>
   <string name="confirm_transfer">ポイント転送確認</string>

@@ -106,7 +106,7 @@
   "voice_unavailable": "Speech is unavailable for this device or language, or permission was denied. You can type your search instead.",
   "listening": "Listening…",
   "stop": "Stop",
-  "transcript": "Review voice search",
+  "transcript": "Input text",
   "read_aloud": "Read this box aloud",
   "speak_enabled": "Enable spoken feedback",
   "offline": "Stored on this device",

@@ -107,7 +107,7 @@
   <string name="voice_unavailable">Speech is unavailable for this device or language, or permission was denied. You can type your search instead.</string>
   <string name="listening">Listening…</string>
   <string name="stop">Stop</string>
-  <string name="transcript">Review voice search</string>
+  <string name="transcript">Input text</string>
   <string name="read_aloud">Read this box aloud</string>
   <string name="speak_enabled">Enable spoken feedback</string>
   <string name="offline">Stored on this device</string>

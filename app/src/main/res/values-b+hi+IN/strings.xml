@@ -38,7 +38,7 @@
   <string name="more">और</string>
   <string name="finder">डिब्बा खोजें</string>
   <string name="finder_hint">सामान, डिब्बे, कमरे या टैग खोजें</string>
-  <string name="finder_note">अपने रिकॉर्ड रिकॉर्ड की तलाश करें, यहां तक कि ऑफ़लाइन भी।</string>
+  <string name="finder_note">ऑफ़लाइन भी अपनी दर्ज सूची में खोजें।</string>
   <string name="new_project">एक कदम शुरू करें</string>
   <string name="project_name">नाम का आंदोलन</string>
   <string name="moving_date">चलने की तारीख (YYY-MM-DD, वैकल्पिक) (YYYY-MM-DD)</string>
@@ -59,9 +59,9 @@
   <string name="source_room">पैक में</string>
   <string name="destination">गंतव्य कमरे</string>
   <string name="last_location">अंतिम रिकॉर्ड स्थान</string>
-  <string name="fragile">क्रूरता</string>
+  <string name="fragile">नाज़ुक</string>
   <string name="heavy">भारी</string>
-  <string name="open_first">पहले खुलना</string>
+  <string name="open_first">पहले खोलें</string>
   <string name="notes">नोटों का प्रबंधन</string>
   <string name="contents">सामग्री</string>
   <string name="new_item">आइटम जोड़ें</string>
@@ -75,7 +75,7 @@
   <string name="no_matches">कोई रिकॉर्ड नहीं</string>
   <string name="no_matches_body">एक संक्षिप्त शब्द, बॉक्स कोड या किसी अन्य कमरे की कोशिश करें. अपने फ़िल्टर भी देखें.</string>
   <string name="all_boxes">सभी बॉक्स</string>
-  <string name="outstanding">वितरण का इंतजार</string>
+  <string name="outstanding">डिलीवरी की प्रतीक्षा</string>
   <string name="filters">फ़िल्टर</string>
   <string name="reset">पुनर्स्थापित</string>
   <string name="save_filter">फ़िल्टर बचाएं</string>
@@ -132,7 +132,7 @@
   <string name="voice_unavailable">भाषण इस डिवाइस या भाषा के लिए उपलब्ध नहीं है, या अनुमति अस्वीकार कर दी गई है. आप इसके बजाय अपनी खोज दर्ज कर सकते हैं.</string>
   <string name="listening">सुनने...</string>
   <string name="stop">रुकें</string>
-  <string name="transcript">आवाज की खोज</string>
+  <string name="transcript">दर्ज किया गया पाठ</string>
   <string name="read_aloud">इस बॉक्स को सुनकर पढ़ें</string>
   <string name="speak_enabled">फ़ीडफ़ीड की बात करें</string>
   <string name="offline">इस डिवाइस पर संग्रहीत</string>
@@ -197,9 +197,9 @@
   <string name="welcome_body">अपनी गति की योजना बनाएं, याद रखें कि प्रत्येक बॉक्स के अंदर क्या है, और जब आपको इसकी आवश्यकता होती है तो इसे ढूंढें।</string>
   <string name="label_private">निजी स्थानीय रिकॉर्ड · Moveventory के साथ स्कैन करें</string>
   <string name="label_destination">वितरित</string>
-  <string name="label_fragile">फ्रैगन</string>
+  <string name="label_fragile">नाज़ुक</string>
   <string name="label_heavy">स्वर्ग</string>
-  <string name="label_open_first">पहले खुले</string>
+  <string name="label_open_first">पहले खोलें</string>
   <string name="box_details">बॉक्स विवरण</string>
   <string name="status_PLANNED">योजनाबद्ध</string>
   <string name="status_PACKING">पैकिंग जारी है</string>
@@ -224,7 +224,7 @@
   <string name="recorded_location_unknown">रिकॉर्ड नहीं किया गया स्थान</string>
   <string name="room_unknown">कमरे नहीं दिए गए</string>
   <string name="duplicate_hint">समान नाम एक से अधिक बॉक्स में दिखाई दे सकते हैं. प्रत्येक परिणाम अपने स्वयं के रिकॉर्ड बॉक्स दिखाता है.</string>
-  <string name="sort_relevance">सर्वश्रेष्ठ मैच पहले</string>
+  <string name="sort_relevance">सबसे प्रासंगिक परिणाम पहले</string>
   <string name="legal_note">विकास निर्माण · खरीदारी और भौतिक प्रिंटिंग अनगिनत रहती है।</string>
   <string name="copy_structure">दोहरी खाली बॉक्स</string>
   <string name="confirm_transfer">आइटम स्थानांतरण की पुष्टि करें</string>

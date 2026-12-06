@@ -34,7 +34,8 @@ def validate_store_copy(root=ROOT,targets=TARGETS,check_interface=False):
             if pattern and any(re.search(pattern,values[key],re.I) for key in ['quotes','quote_note','enquiry_template']): raise ValueError('Interface quotation terminology regression: '+locale)
             if locale!='zh-Hant' and not locale.startswith('en'):
                 expected=interface[locale.split('-')[0]] | interface.get(locale,{})
-                for key in ['enquiry_template','assistant_local_note','storage_arrival_note','retrieval_note']:
+                for key in ['enquiry_template','assistant_local_note','storage_arrival_note','retrieval_note',
+                            'fragile','open_first','outstanding','sort_relevance','finder_note','transcript','label_fragile','label_open_first']:
                     if values[key]!=expected[key]: raise ValueError('Interface editorial mismatch: '+locale+':'+key)
         if draft.get('human_reviewed') is not False: raise ValueError('Unapproved human-review claim: '+locale)
         report.append({'locale':locale,'captions':9,'native_caption_sync':'PASS','known_terminology_regressions':'PASS','interface_editorial_sync':'PASS' if check_interface else 'NOT_CHECKED','human_reviewed':False})

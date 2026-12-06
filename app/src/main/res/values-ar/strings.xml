@@ -9,7 +9,7 @@
   <string name="more">المزيد</string>
   <string name="finder">البحث عن الصناديق</string>
   <string name="finder_hint">غرض أو صندوق أو غرفة أو وسم</string>
-  <string name="finder_note">ابحث في مخزونك المسجل، حتى دون اتصال.</string>
+  <string name="finder_note">ابحث في جردك المسجل، حتى بدون اتصال بالإنترنت.</string>
   <string name="new_project">إنشاء انتقال</string>
   <string name="project_name">اسم الانتقال</string>
   <string name="moving_date">التاريخ (YYYY-MM-DD، اختياري)</string>
@@ -107,7 +107,7 @@
   <string name="voice_unavailable">الكلام غير متاح لهذا الجهاز أو اللغة، أو تم رفض الإذن. يمكنك كتابة البحث.</string>
   <string name="listening">جارٍ الاستماع…</string>
   <string name="stop">إيقاف</string>
-  <string name="transcript">مراجعة البحث الصوتي</string>
+  <string name="transcript">النص المُدخل</string>
   <string name="read_aloud">قراءة هذا الصندوق بصوت عالٍ</string>
   <string name="speak_enabled">تفعيل القراءة الصوتية</string>
   <string name="offline">محفوظ على هذا الجهاز</string>
@@ -202,7 +202,7 @@
   <string name="recorded_location_unknown">الموقع غير مسجل</string>
   <string name="room_unknown">الغرفة غير محددة</string>
   <string name="duplicate_hint">قد تتكرر الأسماء في عدة صناديق. تعرض كل نتيجة صندوقها المسجل.</string>
-  <string name="sort_relevance">النتائج الأقرب أولًا</string>
+  <string name="sort_relevance">النتائج الأكثر صلة أولًا</string>
   <string name="legal_note">نسخة تطوير · لم يتم التحقق بعد من عمليات الشراء والطباعة الفعلية.</string>
   <string name="copy_structure">تكرار الصندوق فارغًا</string>
   <string name="confirm_transfer">تأكيد نقل الأغراض</string>

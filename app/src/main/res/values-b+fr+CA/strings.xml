@@ -9,7 +9,7 @@
   <string name="more">Plus</string>
   <string name="finder">Retrouver un carton</string>
   <string name="finder_hint">Objet, carton, pièce ou étiquette</string>
-  <string name="finder_note">Recherchez dans votre inventaire, même hors ligne.</string>
+  <string name="finder_note">Recherchez dans votre inventaire enregistré, même hors ligne.</string>
   <string name="new_project">Créer un déménagement</string>
   <string name="project_name">Nom du déménagement</string>
   <string name="moving_date">Date (AAAA-MM-JJ, facultative) (YYYY-MM-DD)</string>
@@ -32,7 +32,7 @@
   <string name="last_location">Dernier emplacement enregistré</string>
   <string name="fragile">Fragile</string>
   <string name="heavy">Lourd</string>
-  <string name="open_first">Ouvrir en premier</string>
+  <string name="open_first">À ouvrir en premier</string>
   <string name="notes">Consignes de manutention</string>
   <string name="contents">Contenu</string>
   <string name="new_item">Ajouter des objets</string>
@@ -46,7 +46,7 @@
   <string name="no_matches">Aucun résultat enregistré</string>
   <string name="no_matches_body">Essayez un mot plus court, un code ou une autre pièce. Vérifiez les filtres.</string>
   <string name="all_boxes">Tous les cartons</string>
-  <string name="outstanding">Livraison non enregistrée</string>
+  <string name="outstanding">En attente de livraison</string>
   <string name="filters">Filtres</string>
   <string name="reset">Réinitialiser</string>
   <string name="save_filter">Enregistrer les filtres</string>
@@ -107,7 +107,7 @@
   <string name="voice_unavailable">La voix est indisponible pour cet appareil ou cette langue, ou l’autorisation a été refusée. Saisissez votre recherche.</string>
   <string name="listening">Écoute…</string>
   <string name="stop">Arrêter</string>
-  <string name="transcript">Vérifier la recherche vocale</string>
+  <string name="transcript">Texte saisi</string>
   <string name="read_aloud">Lire ce carton à voix haute</string>
   <string name="speak_enabled">Activer la lecture vocale</string>
   <string name="offline">Stocké sur cet appareil</string>
@@ -177,7 +177,7 @@
   <string name="label_destination">LIVRER À</string>
   <string name="label_fragile">FRAGILE</string>
   <string name="label_heavy">LOURD</string>
-  <string name="label_open_first">OUVRIR EN PREMIER</string>
+  <string name="label_open_first">À OUVRIR EN PREMIER</string>
   <string name="box_details">Détails du carton</string>
   <string name="status_PLANNED">Prévu</string>
   <string name="status_PACKING">Emballage en cours</string>
@@ -202,7 +202,7 @@
   <string name="recorded_location_unknown">Emplacement non enregistré</string>
   <string name="room_unknown">Pièce non attribuée</string>
   <string name="duplicate_hint">Des objets similaires peuvent se trouver dans plusieurs cartons. Chaque résultat indique son carton.</string>
-  <string name="sort_relevance">Résultats les plus pertinents d’abord</string>
+  <string name="sort_relevance">Résultats les plus pertinents</string>
   <string name="legal_note">Version de développement · Les achats et l’impression physique restent à vérifier.</string>
   <string name="copy_structure">Dupliquer le carton vide</string>
   <string name="confirm_transfer">Confirmer le déplacement</string>

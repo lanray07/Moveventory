@@ -36,7 +36,7 @@
   <string name="more">Altro</string>
   <string name="finder">Trova scatole</string>
   <string name="finder_hint">Cerca oggetti, scatole, stanze o tag</string>
-  <string name="finder_note">Cerca il tuo inventario, anche offline.</string>
+  <string name="finder_note">Cerca nell’inventario registrato, anche offline.</string>
   <string name="new_project">Inizia un movimento</string>
   <string name="project_name">Move Nome</string>
   <string name="moving_date">Data di spostamento (YYY-MM-DD, opzionale) (YYYY-MM-DD)</string>
@@ -57,9 +57,9 @@
   <string name="source_room">Pacchetto in</string>
   <string name="destination">La sala di destinazione</string>
   <string name="last_location">Ultimo luogo registrato</string>
-  <string name="fragile">fragilità</string>
+  <string name="fragile">Fragile</string>
   <string name="heavy">pesante</string>
-  <string name="open_first">Aprire prima</string>
+  <string name="open_first">Aprire per primo</string>
   <string name="notes">Trattamento delle note</string>
   <string name="contents">contenuto</string>
   <string name="new_item">Aggiungi i componenti</string>
@@ -73,7 +73,7 @@
   <string name="no_matches">Nessun gioco registrato</string>
   <string name="no_matches_body">Prova una parola più breve, un codice di casella o un\'altra stanza.</string>
   <string name="all_boxes">Tutti i box</string>
-  <string name="outstanding">Attesa di consegna</string>
+  <string name="outstanding">In attesa di consegna</string>
   <string name="filters">Filtratori</string>
   <string name="reset">Ristrutturazione</string>
   <string name="save_filter">Salva i filtri</string>
@@ -131,7 +131,7 @@
   <string name="voice_unavailable">Il discorso non è disponibile per questo dispositivo o lingua, o il permesso è stato rifiutato.</string>
   <string name="listening">Ascoltare...</string>
   <string name="stop">Stop</string>
-  <string name="transcript">Recensione Voice Search</string>
+  <string name="transcript">Testo inserito</string>
   <string name="read_aloud">Leggi questa scatola alud</string>
   <string name="speak_enabled">Permettere feedback parlato</string>
   <string name="offline">Conservato su questo dispositivo</string>
@@ -196,9 +196,9 @@
   <string name="welcome_body">Pianificare il tuo movimento, ricordare ciò che è all\'interno di ogni casella, e trovarlo quando lo hai bisogno.</string>
   <string name="label_private">Recensione locale privata · Scansione con Moveventory</string>
   <string name="label_destination">Fornitura a</string>
-  <string name="label_fragile">frattura</string>
+  <string name="label_fragile">FRAGILE</string>
   <string name="label_heavy">Il cielo</string>
-  <string name="label_open_first">Primo aperto</string>
+  <string name="label_open_first">APRIRE PER PRIMO</string>
   <string name="box_details">Dettagli di Box</string>
   <string name="status_PLANNED">Pianificato</string>
   <string name="status_PACKING">Il pacchetto</string>
@@ -223,7 +223,7 @@
   <string name="recorded_location_unknown">Località non registrate</string>
   <string name="room_unknown">Camera non assegnata</string>
   <string name="duplicate_hint">I nomi simili possono apparire in più di una scatola. ciascun risultato mostra la propria scatola registrata.</string>
-  <string name="sort_relevance">I migliori partiti prima</string>
+  <string name="sort_relevance">Risultati più pertinenti per primi</string>
   <string name="legal_note">Sviluppo costruzione · Acquisti e stampa fisica rimangono invariati.</string>
   <string name="copy_structure">Duplicare la scatola vuota</string>
   <string name="confirm_transfer">Confirmare il trasferimento</string>

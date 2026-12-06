@@ -37,7 +37,7 @@
   <string name="more">更多</string>
   <string name="finder">查找箱子</string>
   <string name="finder_hint">搜索物品、箱子、房间或标签</string>
-  <string name="finder_note">查找您的记录记录,即使是离线。</string>
+  <string name="finder_note">离线也能搜索已记录的物品。</string>
   <string name="new_project">开始一个动作</string>
   <string name="project_name">移动名称</string>
   <string name="moving_date">移动日期(YYY-MM-DD,可选) (YYYY-MM-DD)</string>
@@ -58,9 +58,9 @@
   <string name="source_room">包装在</string>
   <string name="destination">目的地房间</string>
   <string name="last_location">最后记录的位置</string>
-  <string name="fragile">脆弱</string>
+  <string name="fragile">易碎</string>
   <string name="heavy">重</string>
-  <string name="open_first">首先开放</string>
+  <string name="open_first">优先打开</string>
   <string name="notes">处理笔记</string>
   <string name="contents">内容</string>
   <string name="new_item">添加属性</string>
@@ -74,7 +74,7 @@
   <string name="no_matches">没有记录的比赛</string>
   <string name="no_matches_body">尝试一个更短的单词,一个盒子代码或其他房间。</string>
   <string name="all_boxes">所有盒子</string>
-  <string name="outstanding">等待交付</string>
+  <string name="outstanding">待送达</string>
   <string name="filters">过滤器</string>
   <string name="reset">重新设置</string>
   <string name="save_filter">保存过滤器</string>
@@ -132,7 +132,7 @@
   <string name="voice_unavailable">语音不适用于此设备或语言,或者许可被拒绝,您可以输入您的搜索。</string>
   <string name="listening">听...</string>
   <string name="stop">停止</string>
-  <string name="transcript">评论语音搜索</string>
+  <string name="transcript">输入文本</string>
   <string name="read_aloud">阅读此字符串</string>
   <string name="speak_enabled">可发言的反馈</string>
   <string name="offline">在此设备上存储</string>
@@ -196,9 +196,9 @@
   <string name="welcome_body">计划你的动作,记住每个盒子里有什么,当你需要它时找到它。</string>
   <string name="label_private">个人本地记录 · 扫描与Moveventory</string>
   <string name="label_destination">交付到</string>
-  <string name="label_fragile">脆弱</string>
+  <string name="label_fragile">易碎</string>
   <string name="label_heavy">天空</string>
-  <string name="label_open_first">开头</string>
+  <string name="label_open_first">优先打开</string>
   <string name="box_details">盒子细节</string>
   <string name="status_PLANNED">规划中</string>
   <string name="status_PACKING">装箱中</string>
@@ -223,7 +223,7 @@
   <string name="recorded_location_unknown">位置未记录</string>
   <string name="room_unknown">房间未分配</string>
   <string name="duplicate_hint">类似的名称可以出现在多个框中,每个结果都显示自己的记录框。</string>
-  <string name="sort_relevance">最佳比赛第一</string>
+  <string name="sort_relevance">按相关度排序</string>
   <string name="legal_note">开发建设 · 采购和物理印刷仍然不受影响。</string>
   <string name="copy_structure">二重空白盒子</string>
   <string name="confirm_transfer">确认物品转换</string>

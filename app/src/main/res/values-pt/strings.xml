@@ -36,7 +36,7 @@
   <string name="more">Mais</string>
   <string name="finder">Encontrar caixas</string>
   <string name="finder_hint">Busque itens, caixas, cômodos ou etiquetas</string>
-  <string name="finder_note">Busque seu inventário registado, mesmo offline.</string>
+  <string name="finder_note">Pesquise no inventário registado, mesmo sem ligação à internet.</string>
   <string name="new_project">Comece um movimento</string>
   <string name="project_name">Move Nome</string>
   <string name="moving_date">Data de movimento (YYYY-MM-DD, opcional)</string>
@@ -59,7 +59,7 @@
   <string name="last_location">Última localização registrada</string>
   <string name="fragile">Frágil</string>
   <string name="heavy">pesado</string>
-  <string name="open_first">Abre primeiro</string>
+  <string name="open_first">Abrir primeiro</string>
   <string name="notes">Manutenção Notas</string>
   <string name="contents">Conteúdo</string>
   <string name="new_item">Adicionar pertences</string>
@@ -73,7 +73,7 @@
   <string name="no_matches">Nenhum jogo registrado</string>
   <string name="no_matches_body">Tente uma palavra mais curta, um código de caixa ou outra sala. Verifique seus filtros também.</string>
   <string name="all_boxes">Todas as caixas</string>
-  <string name="outstanding">Expectativa de entrega</string>
+  <string name="outstanding">A aguardar entrega</string>
   <string name="filters">Filtros</string>
   <string name="reset">Recuperação</string>
   <string name="save_filter">Salve os filtros</string>
@@ -131,7 +131,7 @@
   <string name="voice_unavailable">O discurso não está disponível para este dispositivo ou idioma, ou a permissão foi negada.</string>
   <string name="listening">Ouçando...</string>
   <string name="stop">Parar</string>
-  <string name="transcript">Revisão de busca de voz</string>
+  <string name="transcript">Texto introduzido</string>
   <string name="read_aloud">Leia esta caixa de áudio</string>
   <string name="speak_enabled">Permite feedback falado</string>
   <string name="offline">armazenado neste dispositivo</string>
@@ -196,9 +196,9 @@
   <string name="welcome_body">Planeje seu movimento, lembre-se do que está dentro de cada caixa, e encontre quando você precisa.</string>
   <string name="label_private">Registo local privado · escanear com Moveventory</string>
   <string name="label_destination">Entrega para</string>
-  <string name="label_fragile">Frágil</string>
+  <string name="label_fragile">FRÁGIL</string>
   <string name="label_heavy">Céu</string>
-  <string name="label_open_first">Primeiro aberto</string>
+  <string name="label_open_first">ABRIR PRIMEIRO</string>
   <string name="box_details">Detalhes da caixa</string>
   <string name="status_PLANNED">Planejado</string>
   <string name="status_PACKING">embalagem</string>
@@ -223,7 +223,7 @@
   <string name="recorded_location_unknown">Localização não registrada</string>
   <string name="room_unknown">Espaço não atribuído</string>
   <string name="duplicate_hint">Nomes semelhantes podem aparecer em mais de uma caixa. cada resultado mostra sua própria caixa registrada.</string>
-  <string name="sort_relevance">Melhor jogo primeiro</string>
+  <string name="sort_relevance">Mais relevantes primeiro</string>
   <string name="legal_note">Construção de desenvolvimento · Compras e impressão física permanecem inofensivas.</string>
   <string name="copy_structure">Duplicar caixa vazia</string>
   <string name="confirm_transfer">Confirmando transferência de item</string>

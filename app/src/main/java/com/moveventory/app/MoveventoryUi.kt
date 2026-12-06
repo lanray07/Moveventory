@@ -171,7 +171,7 @@ fun statusResource(status:String):Int = when(status) {
         var quantity by remember(value) { mutableStateOf(proposal?.quantity?.toString() ?: "1") }; var status by remember(value) { mutableStateOf(proposal?.status ?: "PACKING") }
         val box=boxes.find { it.id==target }
         val valid=edited.isNotBlank() && (action=="SEARCH" || (box!=null && (action!="ADD" || (edited.length<=160 && quantity.toIntOrNull() in 1..1000000)) && (action!="STATUS" || MovementPolicy.allowed(box.status,status,false))))
-        FormDialog(tr(R.string.transcript), { activity.transcript = null }, {
+        FormDialog(tr(R.string.review_command), { activity.transcript = null }, {
             when(action) {
                 "ADD"->vm.run { vm.repository.saveItem(Item(boxId=requireNotNull(box).id,name=edited.trim(),quantity=quantity.toInt())) }
                 "STATUS"->vm.run { vm.repository.saveBox(requireNotNull(box).copy(status=status)) }
@@ -179,12 +179,13 @@ fun statusResource(status:String):Int = when(status) {
             }; activity.transcript=null
         },tr(if(action=="SEARCH") R.string.search_button else R.string.save),valid=valid) {
             if(proposal!=null) Text(tr(R.string.transcript)+": "+value)
-            Text(tr(R.string.voice_command_help,searchCommand,addCommand,statusCommand))
-            Text(tr(R.string.voice_action_note)); Choice(tr(R.string.voice_action),action,listOf("SEARCH" to tr(R.string.search_button),"ADD" to tr(R.string.new_item),"STATUS" to tr(R.string.status_change))) { action=it }
+            Choice(tr(R.string.voice_action),action,listOf("SEARCH" to tr(R.string.search_button),"ADD" to tr(R.string.new_item),"STATUS" to tr(R.string.status_change))) { action=it }
             Field(tr(if(action=="ADD") R.string.item_name else R.string.transcript), edited, { edited = it })
             if(action!="SEARCH") Choice(tr(R.string.boxes),target,boxes.map { it.id to "${it.code} · ${it.name}" }) { target=it }
             if(action=="ADD") Field(tr(R.string.quantity),quantity,{ quantity=it },true)
             if(action=="STATUS") { Text(tr(R.string.confirm_status)); Choice(tr(R.string.status),status,BoxStatus.entries.map { it.name to statusText(it.name) }) { status=it } }
+            Text(tr(R.string.voice_action_note))
+            Text(tr(R.string.voice_command_help,searchCommand,addCommand,statusCommand))
         }
     }
     PhotoEditor(activity)

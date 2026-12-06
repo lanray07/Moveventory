@@ -36,7 +36,7 @@
   <string name="more">Więcej</string>
   <string name="finder">Znajdź pudło</string>
   <string name="finder_hint">Szukaj przedmiotów, pudeł, pokoi lub tagów</string>
-  <string name="finder_note">Znajdź zapisane zapisy, nawet offline.</string>
+  <string name="finder_note">Przeszukuj zapisany spis rzeczy, także offline.</string>
   <string name="new_project">Rozpocznij ruch</string>
   <string name="project_name">Nazwa Move</string>
   <string name="moving_date">Data przepływu (YYYY-MM-DD, opcjonalna)</string>
@@ -57,9 +57,9 @@
   <string name="source_room">Pakiet w</string>
   <string name="destination">Pokój docelowy</string>
   <string name="last_location">Ostatnie zarejestrowane lokalizacje</string>
-  <string name="fragile">Krzywda</string>
+  <string name="fragile">Delikatne</string>
   <string name="heavy">ciężkie</string>
-  <string name="open_first">Otwarte pierwsze</string>
+  <string name="open_first">Otwórz najpierw</string>
   <string name="notes">Notyzowanie notatek</string>
   <string name="contents">Zawartość</string>
   <string name="new_item">Dodaj składniki</string>
@@ -73,7 +73,7 @@
   <string name="no_matches">Brak nagrań meczów</string>
   <string name="no_matches_body">Spróbuj krótszego słowa, kodu pudełka lub innego pomieszczenia. sprawdź również filtry.</string>
   <string name="all_boxes">Wszystkie pudełka</string>
-  <string name="outstanding">W oczekiwaniu na dostawę</string>
+  <string name="outstanding">Oczekuje na dostawę</string>
   <string name="filters">Filtry</string>
   <string name="reset">Resetowanie</string>
   <string name="save_filter">Zachowaj filtry</string>
@@ -131,7 +131,7 @@
   <string name="voice_unavailable">Głos nie jest dostępny na tym urządzeniu lub języku, lub pozwolenie zostało odrzucone.</string>
   <string name="listening">Słuchanie...</string>
   <string name="stop">Zatrzymaj</string>
-  <string name="transcript">Przegląd wyszukiwania głosowego</string>
+  <string name="transcript">Wprowadzony tekst</string>
   <string name="read_aloud">Przeczytaj tę skrzynkę z głową</string>
   <string name="speak_enabled">umożliwia wypowiedziane feedback</string>
   <string name="offline">Przechowywane na tym urządzeniu</string>
@@ -196,9 +196,9 @@
   <string name="welcome_body">Zaplanuj swój ruch, pamiętaj co jest wewnątrz każdego pudełka i znajdź go, gdy go potrzebujesz.</string>
   <string name="label_private">Prywatny lokalny rekord · skanowanie z Moveventory</string>
   <string name="label_destination">dostawca do</string>
-  <string name="label_fragile">brzydki</string>
+  <string name="label_fragile">DELIKATNE</string>
   <string name="label_heavy">Niebo</string>
-  <string name="label_open_first">Otwarte pierwsze</string>
+  <string name="label_open_first">OTWÓRZ NAJPIERW</string>
   <string name="box_details">Szczegóły pudełka</string>
   <string name="status_PLANNED">zaplanowane</string>
   <string name="status_PACKING">pakowanie</string>
@@ -223,7 +223,7 @@
   <string name="recorded_location_unknown">Lokalizacja nie jest zapisywana</string>
   <string name="room_unknown">Pokój nie przypisany</string>
   <string name="duplicate_hint">Podobne nazwy mogą pojawić się w więcej niż jednym polu. Każdy wynik pokazuje swoje własne zapisane pole.</string>
-  <string name="sort_relevance">Najlepsze mecze w pierwszej kolejności</string>
+  <string name="sort_relevance">Najtrafniejsze wyniki najpierw</string>
   <string name="legal_note">Rozwój budowy · Zakupy i drukowanie fizyczne pozostają niezmienione.</string>
   <string name="copy_structure">Podwójne puste pudełko</string>
   <string name="confirm_transfer">Potwierdzenie przeniesienia elementów</string>

@@ -36,7 +36,7 @@
   <string name="more">Lainnya</string>
   <string name="finder">Cari kardus</string>
   <string name="finder_hint">Cari barang, kardus, ruangan, atau tag</string>
-  <string name="finder_note">Cari inventori yang tercatat, bahkan offline.</string>
+  <string name="finder_note">Cari di inventaris tercatat, bahkan saat luring.</string>
   <string name="new_project">Mulai Pergerakan</string>
   <string name="project_name">Nama bergerak</string>
   <string name="moving_date">Tarikh bergerak (YYYY-MM-DD, opsi)</string>
@@ -57,9 +57,9 @@
   <string name="source_room">Dibungkus dalam</string>
   <string name="destination">Ruang tujuan</string>
   <string name="last_location">Lokasi tercatat terakhir</string>
-  <string name="fragile">kerusakan</string>
+  <string name="fragile">Mudah pecah</string>
   <string name="heavy">berat</string>
-  <string name="open_first">Buka Pertama</string>
+  <string name="open_first">Buka terlebih dahulu</string>
   <string name="notes">Pengelolaan Notis</string>
   <string name="contents">Kandungan</string>
   <string name="new_item">Tambahkan kepribadian</string>
@@ -73,7 +73,7 @@
   <string name="no_matches">Tidak ada rekaman pertandingan</string>
   <string name="no_matches_body">Cobalah kata yang lebih pendek, kode kotak atau ruang lain. periksa filter Anda juga.</string>
   <string name="all_boxes">Semua kotak</string>
-  <string name="outstanding">Menunggu Pengiriman</string>
+  <string name="outstanding">Menunggu pengiriman</string>
   <string name="filters">Filter</string>
   <string name="reset">Reset kembali</string>
   <string name="save_filter">Menyelamatkan filter</string>
@@ -131,7 +131,7 @@
   <string name="voice_unavailable">Speech tidak tersedia untuk perangkat atau bahasa ini, atau izin telah ditolak. Anda dapat mengetik pencarian Anda.</string>
   <string name="listening">Mendengarkan...</string>
   <string name="stop">Berhenti</string>
-  <string name="transcript">Pertimbangkan Voice Search</string>
+  <string name="transcript">Teks masukan</string>
   <string name="read_aloud">Baca kotak ini dengan teliti</string>
   <string name="speak_enabled">Memungkinkan Feedback</string>
   <string name="offline">disimpan pada perangkat ini</string>
@@ -196,9 +196,9 @@
   <string name="welcome_body">Rencana pergerakan Anda, ingat apa yang ada di dalam setiap kotak, dan temukan ketika Anda memerlukannya.</string>
   <string name="label_private">Rekod lokal pribadi · pemindaian dengan Moveventory</string>
   <string name="label_destination">Pengiriman ke</string>
-  <string name="label_fragile">Kegembiraan</string>
+  <string name="label_fragile">MUDAH PECAH</string>
   <string name="label_heavy">Langit</string>
-  <string name="label_open_first">pertama terbuka</string>
+  <string name="label_open_first">BUKA TERLEBIH DAHULU</string>
   <string name="box_details">Kotak Detail</string>
   <string name="status_PLANNED">Rencana</string>
   <string name="status_PACKING">Pakai</string>
@@ -223,7 +223,7 @@
   <string name="recorded_location_unknown">Lokasi tidak tercatat</string>
   <string name="room_unknown">Ruang yang tidak diberikan</string>
   <string name="duplicate_hint">Nama yang sama dapat muncul dalam lebih dari satu kotak.Setiap hasil menunjukkan kotak yang tersendiri.</string>
-  <string name="sort_relevance">Pertandingan Terbaik Pertama</string>
+  <string name="sort_relevance">Hasil paling relevan dahulu</string>
   <string name="legal_note">Pembelian dan cetakan fisik tetap tidak terbatas.</string>
   <string name="copy_structure">Kertas kosong duplikat</string>
   <string name="confirm_transfer">Mengkonfirmasi transfer item</string>

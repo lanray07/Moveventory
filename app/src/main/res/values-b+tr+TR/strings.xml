@@ -36,7 +36,7 @@
   <string name="more">Diğer</string>
   <string name="finder">Kutu bul</string>
   <string name="finder_hint">Eşya, kutu, oda veya etiket ara</string>
-  <string name="finder_note">Kayıtlı kayıtlarınızı, hatta çevrimdışı olarak bile arayın.</string>
+  <string name="finder_note">Kayıtlı envanterinizde çevrimdışıyken bile arama yapın.</string>
   <string name="new_project">Bir hareket başlatın</string>
   <string name="project_name">Adı Hareket</string>
   <string name="moving_date">Taşınma tarihi (YYYY-MM-DD, seçmeli)</string>
@@ -57,9 +57,9 @@
   <string name="source_room">Paketli içinde</string>
   <string name="destination">Destinasyon Odası</string>
   <string name="last_location">Son kayıtlı yer</string>
-  <string name="fragile">Kırılgan</string>
+  <string name="fragile">Kırılabilir</string>
   <string name="heavy">ağırlık</string>
-  <string name="open_first">Öncelikle açılıyor</string>
+  <string name="open_first">Önce aç</string>
   <string name="notes">İşlem Notları</string>
   <string name="contents">İçerikler</string>
   <string name="new_item">katkı maddeleri</string>
@@ -73,7 +73,7 @@
   <string name="no_matches">kayıtlı maç yok</string>
   <string name="no_matches_body">Daha kısa bir kelime, kutu kodu veya başka bir oda deneyin. filtreyi de kontrol edin.</string>
   <string name="all_boxes">Tüm kutular</string>
-  <string name="outstanding">Teslimat bekleyen</string>
+  <string name="outstanding">Teslimat bekleniyor</string>
   <string name="filters">Filtreler</string>
   <string name="reset">Yeniden kurun</string>
   <string name="save_filter">Filtreler kurtarmak</string>
@@ -131,7 +131,7 @@
   <string name="voice_unavailable">Konuşma bu cihaz veya dil için kullanılamaz veya izin reddedildi. arama yerine yazabilirsiniz.</string>
   <string name="listening">Dinlemek...</string>
   <string name="stop">durdurma</string>
-  <string name="transcript">Ses Arama Görüntüleme</string>
+  <string name="transcript">Girilen metin</string>
   <string name="read_aloud">bu kutuyu okuma</string>
   <string name="speak_enabled">Konuşulan Feedback</string>
   <string name="offline">Bu cihazda kaydedildi</string>
@@ -196,9 +196,9 @@
   <string name="welcome_body">Hareketinizi planlayın, her kutunun içinde ne olduğunu hatırlayın ve ihtiyacınız olduğunda bulun.</string>
   <string name="label_private">Özel yerel kayıt · Moveventory ile tarama</string>
   <string name="label_destination">Teslimat için</string>
-  <string name="label_fragile">Korkunç</string>
+  <string name="label_fragile">KIRILABİLİR</string>
   <string name="label_heavy">Gökyüzü</string>
-  <string name="label_open_first">Açık İlk</string>
+  <string name="label_open_first">ÖNCE AÇ</string>
   <string name="box_details">kutu ayrıntıları</string>
   <string name="status_PLANNED">Planlanan</string>
   <string name="status_PACKING">paketleme</string>
@@ -223,7 +223,7 @@
   <string name="recorded_location_unknown">Yer kaydedilmemiş</string>
   <string name="room_unknown">Oda Gönderilmemiş</string>
   <string name="duplicate_hint">Benzer isimler birden fazla kutuda görünebilir. her sonuç kendi kaydedilen kutusunu gösterir.</string>
-  <string name="sort_relevance">En İyi Maçlar Önce</string>
+  <string name="sort_relevance">En ilgili sonuçlar önce</string>
   <string name="legal_note">Geliştirme yapımı · Alışverişler ve fiziksel baskı kayıtsız kalır.</string>
   <string name="copy_structure">Boş kutu çiftleştirme</string>
   <string name="confirm_transfer">Konu transferini onaylayın</string>

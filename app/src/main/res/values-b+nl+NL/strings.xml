@@ -36,7 +36,7 @@
   <string name="more">Meer</string>
   <string name="finder">Dozen zoeken</string>
   <string name="finder_hint">Zoek voorwerpen, dozen, kamers of tags</string>
-  <string name="finder_note">Zoek naar uw opgenomen inventaris, zelfs offline.</string>
+  <string name="finder_note">Doorzoek je geregistreerde inventaris, ook offline.</string>
   <string name="new_project">Start een beweging</string>
   <string name="project_name">Move naam</string>
   <string name="moving_date">Verplaatsingsdatum (YYYY-MM-DD, optioneel)</string>
@@ -57,9 +57,9 @@
   <string name="source_room">Verpakt in</string>
   <string name="destination">Destinatie kamer</string>
   <string name="last_location">Laatste geregistreerde locatie</string>
-  <string name="fragile">kwetsbaar</string>
+  <string name="fragile">Breekbaar</string>
   <string name="heavy">zwaar</string>
-  <string name="open_first">Open eerst</string>
+  <string name="open_first">Eerst openen</string>
   <string name="notes">Handeling noten</string>
   <string name="contents">Inhoud</string>
   <string name="new_item">Toegevoegde bijdragen</string>
@@ -131,7 +131,7 @@
   <string name="voice_unavailable">Spreek is niet beschikbaar voor dit apparaat of taal, of toestemming is geweigerd.</string>
   <string name="listening">luisteren...</string>
   <string name="stop">Stoppen</string>
-  <string name="transcript">Recensie Voice Search</string>
+  <string name="transcript">Ingevoerde tekst</string>
   <string name="read_aloud">Lees deze doos alud</string>
   <string name="speak_enabled">Gebruik van gesproken feedback</string>
   <string name="offline">Opgeslagen op dit apparaat</string>
@@ -196,9 +196,9 @@
   <string name="welcome_body">Plannen uw beweging, herinneren wat er in elke doos is, en vinden het wanneer u het nodig hebt.</string>
   <string name="label_private">Privé lokale opnamen · scannen met Moveventory</string>
   <string name="label_destination">Leveren naar</string>
-  <string name="label_fragile">Vreugde</string>
+  <string name="label_fragile">BREEKBAAR</string>
   <string name="label_heavy">De hemel</string>
-  <string name="label_open_first">Open eerst</string>
+  <string name="label_open_first">EERST OPENEN</string>
   <string name="box_details">Boek details</string>
   <string name="status_PLANNED">gepland</string>
   <string name="status_PACKING">verpakking</string>
@@ -223,7 +223,7 @@
   <string name="recorded_location_unknown">Locatie niet geregistreerd</string>
   <string name="room_unknown">Ruim niet toegewezen</string>
   <string name="duplicate_hint">Een vergelijkbare naam kan verschijnen in meer dan één doos. elk resultaat toont zijn eigen geregistreerde doos.</string>
-  <string name="sort_relevance">Beste wedstrijden eerst</string>
+  <string name="sort_relevance">Relevantste resultaten eerst</string>
   <string name="legal_note">Ontwikkeling bouw · Aankopen en fysieke afdrukken blijven onverwijld.</string>
   <string name="copy_structure">Duplicate lege doos</string>
   <string name="confirm_transfer">Bevestig item overdracht</string>

@@ -36,7 +36,7 @@
   <string name="more">Mer</string>
   <string name="finder">Hitta flyttlådor</string>
   <string name="finder_hint">Sök efter saker, lådor, rum eller taggar</string>
-  <string name="finder_note">Sök efter din inspelade inventering, även offline.</string>
+  <string name="finder_note">Sök i ditt registrerade inventarium, även offline.</string>
   <string name="new_project">Börja en rörelse</string>
   <string name="project_name">Flytta namn</string>
   <string name="moving_date">Flytta datum (YYYY-MM-DD, valfritt)</string>
@@ -57,7 +57,7 @@
   <string name="source_room">Förpackad i</string>
   <string name="destination">Destinationsrummet</string>
   <string name="last_location">Sista registrerade platser</string>
-  <string name="fragile">bräcklig</string>
+  <string name="fragile">Ömtåligt</string>
   <string name="heavy">tunga</string>
   <string name="open_first">Öppna först</string>
   <string name="notes">Handling noter</string>
@@ -131,7 +131,7 @@
   <string name="voice_unavailable">Tal är inte tillgängligt för den här enheten eller språket, eller tillståndet har avvisats.</string>
   <string name="listening">Lyssna...</string>
   <string name="stop">Stoppa</string>
-  <string name="transcript">Läs omdömen Voice Search</string>
+  <string name="transcript">Inmatad text</string>
   <string name="read_aloud">Läs den här lådan i höjd</string>
   <string name="speak_enabled">möjliggör talade feedback</string>
   <string name="offline">Förvaras på denna enhet</string>
@@ -196,9 +196,9 @@
   <string name="welcome_body">Planera din rörelse, kom ihåg vad som är inne i varje låda, och hitta det när du behöver det.</string>
   <string name="label_private">Privat lokal rekord · skanna med Moveventory</string>
   <string name="label_destination">Levererar till</string>
-  <string name="label_fragile">Bråttom</string>
+  <string name="label_fragile">ÖMTÅLIGT</string>
   <string name="label_heavy">himlen</string>
-  <string name="label_open_first">Öppet först</string>
+  <string name="label_open_first">ÖPPNA FÖRST</string>
   <string name="box_details">Box detalj</string>
   <string name="status_PLANNED">Planerade</string>
   <string name="status_PACKING">Förpackning</string>
@@ -223,7 +223,7 @@
   <string name="recorded_location_unknown">Plats inte registrerad</string>
   <string name="room_unknown">Rum inte tilldelas</string>
   <string name="duplicate_hint">Liknande namn kan visas i mer än en box. Varje resultat visar sin egen registrerade box.</string>
-  <string name="sort_relevance">Bästa matcher först</string>
+  <string name="sort_relevance">Mest relevanta resultat först</string>
   <string name="legal_note">Utvecklingsbyggnad · Inköp och fysisk utskrift förblir oförändrade.</string>
   <string name="copy_structure">Duplicerad tom box</string>
   <string name="confirm_transfer">Bekräfta föremål överföring</string>
