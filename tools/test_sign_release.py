@@ -52,6 +52,19 @@ class SigningGuardsTest(unittest.TestCase):
             signing.sign_apk(self.apk, output, self.key, 'qa', 'ab' * 32, 'qa', 'qa', {})
         self.assertEqual(b'preserve this output', output.read_bytes())
 
+    def test_verifies_numbered_and_sdk_range_signer_output(self):
+        for prefix in ['Signer #1', 'Signer (minSdkVersion=33, maxSdkVersion=2147483647)']:
+            output = f'Number of signers: 1\n{prefix} certificate SHA-256 digest: {"ab" * 32}\nVerified using v2 scheme (APK Signature Scheme v2): true\n'
+            with self.subTest(prefix=prefix), patch.object(signing, 'apk_info', return_value={}), patch.object(signing, 'run', side_effect=[output, '']):
+                self.assertEqual('ab' * 32, signing.verify_apk(self.apk, 'ab' * 32, {'java':'java','apksigner':'jar','zipalign':'zipalign'})['certificate_sha256'])
+
+    def test_rejects_additional_or_different_range_signers(self):
+        for count, other in [(2, 'ab' * 32), (1, 'cd' * 32)]:
+            output = f'Number of signers: {count}\nSigner (minSdkVersion=28, maxSdkVersion=32) certificate SHA-256 digest: {"ab" * 32}\nSigner (minSdkVersion=33, maxSdkVersion=2147483647) certificate SHA-256 digest: {other}\n'
+            with self.subTest(count=count), patch.object(signing, 'apk_info', return_value={}), patch.object(signing, 'run', return_value=output):
+                with self.assertRaises(signing.SigningError):
+                    signing.verify_apk(self.apk, 'ab' * 32, {'java':'java','apksigner':'jar'})
+
     def test_wrong_key_does_not_produce_a_signed_artifact(self):
         output = self.root / 'must-not-exist.apk'
         with patch.object(signing, 'apk_info'), \
