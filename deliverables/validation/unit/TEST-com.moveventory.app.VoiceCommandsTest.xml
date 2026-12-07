@@ -1,10 +1,10 @@
 <?xml version='1.0' encoding='utf-8'?>
-<testsuite name="com.moveventory.app.VoiceCommandsTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-12-06T17:07:48.021Z" hostname="local-build-host" time="0.021">
+<testsuite name="com.moveventory.app.VoiceCommandsTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-12-07T09:16:05.368Z" hostname="local-build-host" time="0.022">
   <properties />
-  <testcase name="ambiguousCodesAndTranslatedStatusesAreRejected" classname="com.moveventory.app.VoiceCommandsTest" time="0.007" />
+  <testcase name="ambiguousCodesAndTranslatedStatusesAreRejected" classname="com.moveventory.app.VoiceCommandsTest" time="0.008" />
   <testcase name="addUnderstandsUnicodeDecimalDigitsWithoutChangingTheName" classname="com.moveventory.app.VoiceCommandsTest" time="0.008" />
   <testcase name="searchPreservesOriginalBelongingText" classname="com.moveventory.app.VoiceCommandsTest" time="0.001" />
-  <testcase name="ordinaryWordsAndUnknownCommandsStayUninterpreted" classname="com.moveventory.app.VoiceCommandsTest" time="0.0" />
+  <testcase name="ordinaryWordsAndUnknownCommandsStayUninterpreted" classname="com.moveventory.app.VoiceCommandsTest" time="0.001" />
   <testcase name="nonLatinPrefixesAcceptNaturalSpacingAndFullWidthColon" classname="com.moveventory.app.VoiceCommandsTest" time="0.001" />
   <testcase name="statusRequiresAnExactActiveBoxAndLocalizedStatus" classname="com.moveventory.app.VoiceCommandsTest" time="0.001" />
   <testcase name="overlappingCommandLabelsDoNotGuessAnAction" classname="com.moveventory.app.VoiceCommandsTest" time="0.001" />

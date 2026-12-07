@@ -1,14 +1,17 @@
 
+com.moveventory.app.AmazonSandboxInstrumentedTest:
+com.moveventory.app.AmazonSandboxInstrumentedTest:
 com.moveventory.app.AttachmentCipherInstrumentedTest:.
 com.moveventory.app.CapabilityTest:..
 com.moveventory.app.HouseholdWorkflowTest:.......
 com.moveventory.app.InventoryInstrumentedTest:...........
 com.moveventory.app.OperationsInstrumentedTest:.......
 com.moveventory.app.PlanningInstrumentedTest:...........
+com.moveventory.app.PremiumAccessInstrumentedTest:..
 com.moveventory.app.ReportInstrumentedTest:.
 com.moveventory.app.UiJourneyTest:.......................
 com.moveventory.app.VoiceCommandInstrumentedTest:.
 
-Time: 475.809
+Time: 504.577
 
-OK (65 tests)
+OK (68 tests)

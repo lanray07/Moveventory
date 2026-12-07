@@ -7,7 +7,7 @@
   "listing_fields": {
     "display_title": "Moveventory - मुद्रा बॉक्स आविष्कार",
     "short_description": "रिकॉर्ड किए गए वस्तुओं को ढूंढें, अपने चलने वाले बॉक्स का ट्रैक करें, और निजी प्रिंट करें QR लेबल",
-    "long_description": "एक योजना के साथ पैक करें। Moveventory अपने चलने वाले बॉक्स और संपत्ति के एक स्थानीय रिकॉर्ड को बिना किसी अनिवार्य खाते के रखता है।\n\nखोज आइटम नाम, विवरण, श्रेणियाँ, टैग, कमरे और बॉक्स कोड. रिकॉर्ड किए गए बॉक्स और इसके अंतिम बचाए गए स्थान खोजें. विभिन्न बॉक्स में समान आइटम खोज परिणामों में अलग रहते हैं.\n\nबॉक्स कोड, नाम, गंतव्य कमरे और प्रबंधन झंडे के साथ पढ़ने योग्य लेबल प्रिंट करें। PDF बैटरी या व्यक्तिगत PNG सामग्री डिफ़ॉल्ट रूप से अस्वीकार कर दी जाती है। QR कोड में यादृच्छिक पहचानकर्ता होते हैं, और एक और डिवाइस को उन्हें हल करने के लिए एक पुनर्स्थापित डेटाबेस की आवश्यकता होती है।\n\nकमरे, घर बदलने के काम, यात्राएँ, भंडारण और खर्च एक जगह व्यवस्थित रखें। हर डिब्बे को चढ़ाने और पहुँचाने की पुष्टि तथा खर्च के अनुमानों से जुड़े भुगतान और वापसी दर्ज करें।\n\nनिर्यात चलने वाली रिपोर्टों और आंकड़ों का चयन करें. कौन सा निजी विवरण शामिल करना है. निर्यात की रिपोर्टों को एन्क्रिप्ट नहीं किया जाता है. तस्वीरें और दस्तावेज डिवाइस पर एन्क्रिप्ट किए जाते हैं और पासवर्ड-सुरक्षित बैकअप में शामिल होते हैं.\n\nMoveventory यह शारीरिक रूप से बॉक्स नहीं ढूंढता है या लाइव वाहन ट्रैकिंग प्रदान नहीं करता है. वॉयस खोज और भाषण रीडाउट संगत डिवाइस सेवाओं और भाषाओं पर निर्भर करता है. प्रिंटिंग संगत एंड्रॉइड सेवाओं और आपके प्रिंटर पर निर्भर करता है.",
+    "long_description": "एक योजना के साथ पैक करें। Moveventory अपने चलने वाले बॉक्स और संपत्ति के एक स्थानीय रिकॉर्ड को बिना किसी अनिवार्य खाते के रखता है।\n\nखोज आइटम नाम, विवरण, श्रेणियाँ, टैग, कमरे और बॉक्स कोड. रिकॉर्ड किए गए बॉक्स और इसके अंतिम बचाए गए स्थान खोजें. विभिन्न बॉक्स में समान आइटम खोज परिणामों में अलग रहते हैं.\n\nबॉक्स कोड, नाम, गंतव्य कमरे और प्रबंधन झंडे के साथ पढ़ने योग्य लेबल प्रिंट करें। PDF बैटरी या व्यक्तिगत PNG सामग्री डिफ़ॉल्ट रूप से अस्वीकार कर दी जाती है। QR कोड में यादृच्छिक पहचानकर्ता होते हैं, और एक और डिवाइस को उन्हें हल करने के लिए एक पुनर्स्थापित डेटाबेस की आवश्यकता होती है।\n\nकमरे, घर बदलने के काम, यात्राएँ, भंडारण और खर्च एक जगह व्यवस्थित रखें। हर डिब्बे को चढ़ाने और पहुँचाने की पुष्टि तथा खर्च के अनुमानों से जुड़े भुगतान और वापसी दर्ज करें।\n\nनिर्यात चलने वाली रिपोर्टों और आंकड़ों का चयन करें. कौन सा निजी विवरण शामिल करना है. निर्यात की रिपोर्टों को एन्क्रिप्ट नहीं किया जाता है. तस्वीरें और दस्तावेज डिवाइस पर एन्क्रिप्ट किए जाते हैं और पासवर्ड-सुरक्षित बैकअप में शामिल होते हैं.\n\nMoveventory यह शारीरिक रूप से बॉक्स नहीं ढूंढता है या लाइव वाहन ट्रैकिंग प्रदान नहीं करता है. वॉयस खोज और भाषण रीडाउट संगत डिवाइस सेवाओं और भाषाओं पर निर्भर करता है. प्रिंटिंग संगत एंड्रॉइड सेवाओं और आपके प्रिंटर पर निर्भर करता है.\n\nएक बार भुगतान करें। अगली बार घर बदलने पर भी Premium इस्तेमाल करें। कोई सदस्यता नहीं।\n\nमुफ़्त: एक सक्रिय प्रोजेक्ट, अधिकतम 20 डिब्बे, बुनियादी खोज और एक-एक लेबल का पूर्वावलोकन।\n\nअसीमित प्रोजेक्ट और डिब्बे · उन्नत खोज · QR लेबल प्रिंटिंग · विश्लेषण और रिपोर्ट\n\nPremium के बिना भी मौजूदा रिकॉर्ड, बुनियादी निर्यात और एन्क्रिप्टेड बैकअप उपलब्ध रहते हैं।\n\nAmazon और हमारी सेवा खरीदारी का ऑनलाइन सत्यापन करती हैं। सामान के रिकॉर्ड इसी डिवाइस पर रहते हैं। Premium सत्यापन नवीनीकृत करने के लिए कम से कम हर 30 दिन में इंटरनेट से जुड़ें।",
     "product_feature_bullets": [
       "सामान से उसका डिब्बा खोजें",
       "डिब्बे में रखा सामान देखें",
@@ -41,85 +41,85 @@
       "scene": "dashboard",
       "headline": "घर बदलने के दिन की तैयारी करें",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/hi-IN-dashboard.png",
-      "premium_sha256": "da9a92051f892f2a5d120706acd300d1ff14e6fd1af13c8c30128455e39df2e4",
+      "premium_sha256": "41f30915621cf35e9b9cf68b325677b52b62105df0ec5ed34d6825e99b9bad4b",
       "native_alternative": "deliverables/validation/fire/screenshots/hi-IN-worldwide-dashboard.png",
-      "native_sha256": "2f773c289e428b9d0db9ebc0afa39ce9e54ad39355c6b75083630037f93b4295"
+      "native_sha256": "f2a604723107f60107aac0656595e37f96c955f7bd739f8007975afbed778b83"
     },
     {
       "order": 2,
       "scene": "finder",
       "headline": "सामान से उसका डिब्बा खोजें",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/hi-IN-finder.png",
-      "premium_sha256": "9259d05a7423b8fabfe93ad6cb52cff6445d75a8c5006a7b3a795347886a8795",
+      "premium_sha256": "21bdc79768a1ec327e38101c3cea1e55ed4678e8438dd18cc2d6fe154404165d",
       "native_alternative": "deliverables/validation/fire/screenshots/hi-IN-worldwide-finder.png",
-      "native_sha256": "2d6835df51d68cccf17ec0c43de9796cdb7fe958268ff99adbda6fb833add348"
+      "native_sha256": "8fbaecec6f29343f9421ba6d4d2e8c879e2e85461b5288702d1621ea1ca77900"
     },
     {
       "order": 3,
       "scene": "label-preview",
       "headline": "अपने डिब्बों के लिए QR लेबल प्रिंट करें",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/hi-IN-label-preview.png",
-      "premium_sha256": "bf4f6db88d8b56831743762e895fa3bbdcc64b4a9233e20541204f9d1e2dba8d",
+      "premium_sha256": "631656a1da128f44504ad92c60ce57b456820fa14af451ebd682e907abd6438a",
       "native_alternative": "deliverables/validation/fire/screenshots/hi-IN-worldwide-label-preview.png",
-      "native_sha256": "4c642c3e7ba4b0518e165c528733c6a004a324dcbe578f8a9a8030d03ab21d16"
+      "native_sha256": "49689ca8a14b1bab3340ea893d4f9035c50485678504fbb82bb51c099ef0a479"
     },
     {
       "order": 4,
       "scene": "contents",
       "headline": "डिब्बे में रखा सामान देखें",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/hi-IN-contents.png",
-      "premium_sha256": "afe14d55f397ddada9a50600622856b65f97eba848ef3c6337ecae6b0d024037",
+      "premium_sha256": "386326fea82a223bd65f0e82a09ae56cb2617098b9b0e856430119ba8293ddcb",
       "native_alternative": "deliverables/validation/fire/screenshots/hi-IN-worldwide-contents.png",
-      "native_sha256": "caf2b3d69b6a386bf75b3665d9884a5db3030f58242ff946af70869585296b24"
+      "native_sha256": "7ac500da166b60dece0bce69ac4860e45b5b3bb06b73c89bdde2b3b9dde9db96"
     },
     {
       "order": 5,
       "scene": "rooms",
       "headline": "एक-एक कमरे का सामान पैक करें",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/hi-IN-rooms.png",
-      "premium_sha256": "fbbcc2c854bf1e26bc4fe4fca8babc57f9d88f685096ab8bfbda7639bec93530",
+      "premium_sha256": "70b43748e8daf4881e3e320e50c83f260b4afd596d19c386a127cf3c66a3f3b9",
       "native_alternative": "deliverables/validation/fire/screenshots/hi-IN-worldwide-rooms.png",
-      "native_sha256": "75c4df2ba162c94f5eaeae9f1582dfc1a6ca0a5a874c23e34d28e7172eceabc4"
+      "native_sha256": "7034cbc68e96771a85850192dbd5a56e9205dc9803df83629745f26b03f5defd"
     },
     {
       "order": 6,
       "scene": "tasks",
       "headline": "घर बदलने के काम एक जगह रखें",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/hi-IN-tasks.png",
-      "premium_sha256": "9ba7631d29a653839230685c5234c42f1bd29177b2dcac65f382f0b09135cb72",
+      "premium_sha256": "a29d95d86a877be9998facf124308d726d9519d3a6793b30fc8c9f8edd61777f",
       "native_alternative": "deliverables/validation/fire/screenshots/hi-IN-worldwide-tasks.png",
-      "native_sha256": "8c05731bb8d788e6a55c0aefe1acb1e6845951e5d7d327570ac4694fa0a2fa24"
+      "native_sha256": "3fce5625fb163f1ed018048d520833f72e30894aef27d8bbaa3769fb4363a2a8"
     },
     {
       "order": 7,
       "scene": "trips",
       "headline": "पहुँचने पर हर डिब्बे की जाँच करें",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/hi-IN-trips.png",
-      "premium_sha256": "540d0bc254ee77b718c0b65bd8542178c6dce0546964b9fb85a8d127c87977be",
+      "premium_sha256": "74484697834a7b220891096efaaeef909f1bbdaa37d358dbd3f5c24bf47d4988",
       "native_alternative": "deliverables/validation/fire/screenshots/hi-IN-worldwide-trips.png",
-      "native_sha256": "18f1b4b945c07bf7577e6b63b5c5acdf6bdaac332fe92db3eb52ae0c73513b6e"
+      "native_sha256": "850db6491917bf1047522d6118950db07c0538f1aa158318bee1b90455032e6b"
     },
     {
       "order": 8,
       "scene": "budget",
       "headline": "घर बदलने के खर्च दर्ज करें",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/hi-IN-budget.png",
-      "premium_sha256": "6b7b3f55db2e8c013a821f8ad9b84cb52bb5f18bae5b505b828cd4aaaf8b3f12",
+      "premium_sha256": "877eb1bd8fdc620ae8045965bd26c3815e6bebf1288d542e24030c317c2de290",
       "native_alternative": "deliverables/validation/fire/screenshots/hi-IN-worldwide-budget.png",
-      "native_sha256": "fd7f913819197d361672d95b3807df01f997aca60ae8a86593e8803e7b813a57"
+      "native_sha256": "440f122b2ab9a4413b5f5d38120ddf44a166995391895820943c88c4430110e2"
     },
     {
       "order": 9,
       "scene": "quotes",
       "headline": "खर्च के सहेजे गए अनुमानों की तुलना करें",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/hi-IN-quotes.png",
-      "premium_sha256": "93ec29b875d318e0cbf952fe2c431b8fa5fc46e8dd1d619d29588b8f753243aa",
+      "premium_sha256": "d4175a99ad3a23f0ba7c986e81c5ca8f0541b1e2f29a9169992bb46f86d83075",
       "native_alternative": "deliverables/validation/fire/screenshots/hi-IN-worldwide-quotes.png",
-      "native_sha256": "034b2317401ef5d34d709ad417d136fba61dae145d3efe5a31eba88ed3140eeb"
+      "native_sha256": "c7e990157464706b91f04e74ce8f0a3a823881ce52c8525a87d461cbe942bc37"
     }
   ],
-  "source_apk_sha256": "0bd12b01a953e0610859fd0db45a180ee9b3835abd41fbf05e8291141751d52f",
-  "source_test_apk_sha256": "d75f30548e95adb0a6836fad48ccd0b06d9459f68b563feecd0436678a72cb6f",
+  "source_apk_sha256": "7a2dc1179e7d9c71a89f3bac8ce00b0bd61c01eecc0738866ef0f235bdb261cf",
+  "source_test_apk_sha256": "b214361a8c0d9fb54d159909f91477a14f193f9442cd65421b0a72e943ed5f64",
   "limits_source": "https://developer.amazon.com/docs/app-submission/add-store-listing-information",
   "recommended_category": "Productivity; confirm the actual console category",
   "github_urls": {
@@ -135,5 +135,5 @@
     "user_data_privacy_questionnaire": null,
     "owner_signed_release": null
   },
-  "asset_note": "Premium compositions are the preferred candidates for review. Use native alternatives when the actual field requires app-only images. Console acceptance and native-language review remain unverified."
+  "asset_note": "Premium compositions are the preferred candidates for review. Captures use an explicit androidTest-only Premium fixture; they do not verify purchases. Use native alternatives when the actual field requires app-only images. Console acceptance and native-language review remain unverified."
 }

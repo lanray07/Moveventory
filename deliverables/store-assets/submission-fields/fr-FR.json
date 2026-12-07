@@ -7,7 +7,7 @@
   "listing_fields": {
     "display_title": "Moveventory - Inventaire de déménagement",
     "short_description": "Retrouvez vos objets enregistrés, organisez vos cartons et imprimez des étiquettes QR.",
-    "long_description": "Préparez votre déménagement avec Moveventory. Gardez un inventaire local de vos cartons et de vos objets, sans compte obligatoire.\n\nRecherchez par nom, description, catégorie, étiquette, pièce ou code de carton. Retrouvez le carton correspondant et son dernier emplacement enregistré. Les objets similaires rangés dans des cartons différents restent distincts.\n\nImprimez des étiquettes avec le code du carton, son nom, la pièce de destination et les consignes de manutention. Exportez des lots en PDF ou des étiquettes individuelles en PNG. Le contenu est masqué par défaut. Les codes QR contiennent des identifiants aléatoires ; pour les reconnaître sur un autre appareil, il faut restaurer la base de données.\n\nRegroupez pièces, tâches, trajets, stockage et dépenses. Enregistrez le chargement et la livraison de chaque carton, ainsi que les paiements et remboursements liés aux devis de déménagement.\n\nExportez des rapports et des inventaires en choisissant les informations privées à inclure. Les rapports exportés ne sont pas chiffrés. Les photos et documents sont chiffrés sur l'appareil et inclus dans les sauvegardes protégées par mot de passe.\n\nMoveventory affiche les informations que vous saisissez. L'application ne géolocalise pas les cartons et ne suit pas les véhicules en temps réel. La recherche vocale et la lecture à voix haute dépendent des services et langues compatibles de l'appareil. L'impression nécessite des services Android et une imprimante compatibles.",
+    "long_description": "Préparez votre déménagement avec Moveventory. Gardez un inventaire local de vos cartons et de vos objets, sans compte obligatoire.\n\nRecherchez par nom, description, catégorie, étiquette, pièce ou code de carton. Retrouvez le carton correspondant et son dernier emplacement enregistré. Les objets similaires rangés dans des cartons différents restent distincts.\n\nImprimez des étiquettes avec le code du carton, son nom, la pièce de destination et les consignes de manutention. Exportez des lots en PDF ou des étiquettes individuelles en PNG. Le contenu est masqué par défaut. Les codes QR contiennent des identifiants aléatoires ; pour les reconnaître sur un autre appareil, il faut restaurer la base de données.\n\nRegroupez pièces, tâches, trajets, stockage et dépenses. Enregistrez le chargement et la livraison de chaque carton, ainsi que les paiements et remboursements liés aux devis de déménagement.\n\nExportez des rapports et des inventaires en choisissant les informations privées à inclure. Les rapports exportés ne sont pas chiffrés. Les photos et documents sont chiffrés sur l'appareil et inclus dans les sauvegardes protégées par mot de passe.\n\nMoveventory affiche les informations que vous saisissez. L'application ne géolocalise pas les cartons et ne suit pas les véhicules en temps réel. La recherche vocale et la lecture à voix haute dépendent des services et langues compatibles de l'appareil. L'impression nécessite des services Android et une imprimante compatibles.\n\nUn seul paiement. Premium pour vos prochains déménagements. Sans abonnement.\n\nGratuit : un projet actif, jusqu’à 20 cartons, recherche de base et aperçu individuel des étiquettes.\n\nProjets et cartons illimités · recherche avancée · étiquettes QR imprimables · analyses et rapports\n\nVos données existantes, les exports de base et la sauvegarde chiffrée restent accessibles sans Premium.\n\nAmazon et notre service vérifient les achats en ligne. Votre inventaire reste sur cet appareil. Reconnectez-vous au moins tous les 30 jours pour renouveler la vérification de Premium.",
     "product_feature_bullets": [
       "Retrouvez vos objets dans leurs cartons",
       "Sachez ce qu’il contient",
@@ -41,85 +41,85 @@
       "scene": "dashboard",
       "headline": "Préparez votre déménagement",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/fr-FR-dashboard.png",
-      "premium_sha256": "31630806c8adc16220633327bfa16e13101249f38408c693402b5c35ed26eaf9",
+      "premium_sha256": "b6ed72e7abe1a243bbb0f0cf0b7a0a587166e95912d5606051910130378912f8",
       "native_alternative": "deliverables/validation/fire/screenshots/fr-FR-worldwide-dashboard.png",
-      "native_sha256": "c6130ca6f26098b7a0dd9d318873f41a5046713670f3338c38911b3db6066072"
+      "native_sha256": "ae9644a7983665292f2af614c890d75c2f17989f46bd9c5b62f6c85f40ea31c1"
     },
     {
       "order": 2,
       "scene": "finder",
       "headline": "Retrouvez vos objets dans leurs cartons",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/fr-FR-finder.png",
-      "premium_sha256": "7226724ae82a58063285cf853b41b63be82ea840f4c902dc9424f9345d8dafa8",
+      "premium_sha256": "c17fc3114200a3d537b81b81227feb16eaf4710af4f791bc99e66fd0dc839d79",
       "native_alternative": "deliverables/validation/fire/screenshots/fr-FR-worldwide-finder.png",
-      "native_sha256": "a7fbd290183d9ce92f5a67274819619174892e15d8c27765ba4281fd8050075d"
+      "native_sha256": "8abb94ddbf87f86a4718d0e476dac81686f7c24666f061f363de7cd3cb971efb"
     },
     {
       "order": 3,
       "scene": "label-preview",
       "headline": "Imprimez des étiquettes QR pour vos cartons",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/fr-FR-label-preview.png",
-      "premium_sha256": "c1840944ca1d55712825f1903cc97986928f50a8fcf679f9d2c86b5d9e3b725c",
+      "premium_sha256": "3ebeeb3007854eb86ac6c37f62634a7636d14d230b77c07b5d81e081756dd7ad",
       "native_alternative": "deliverables/validation/fire/screenshots/fr-FR-worldwide-label-preview.png",
-      "native_sha256": "9211e2896d811f72b2056b32a929e570fa769e8387a9c2bc8a7a9ae6a4bed4b1"
+      "native_sha256": "538745a55feac91a1efb7d332d2852508eee7269b90876e84d64fccd84c18190"
     },
     {
       "order": 4,
       "scene": "contents",
       "headline": "Sachez ce qu’il contient",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/fr-FR-contents.png",
-      "premium_sha256": "8c4125b11392abad60e05a47d7de075e4f13cf39b8f4617c766d8b78b98a9bcf",
+      "premium_sha256": "b313223952398521c6ffa2a6890b5f1189ed7737558207eb831948d8e0aad365",
       "native_alternative": "deliverables/validation/fire/screenshots/fr-FR-worldwide-contents.png",
-      "native_sha256": "d736cc04b7567e98f7374ac00389472cb7aa5e486e78f2a2548635ebc09ba8d0"
+      "native_sha256": "e0aaed768b7dedea304dd0caf421042efee748065365225272bf56a143ef06f0"
     },
     {
       "order": 5,
       "scene": "rooms",
       "headline": "Préparez une pièce à la fois",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/fr-FR-rooms.png",
-      "premium_sha256": "60ca2346a1a135bb6030d7b75b07b94ecd0e0c4b28cad88d49f86cb75c9f57af",
+      "premium_sha256": "3698d41c123dfc6364a67f1d5fc11a0af0085c9c217a93d4964efdb15ad7a47e",
       "native_alternative": "deliverables/validation/fire/screenshots/fr-FR-worldwide-rooms.png",
-      "native_sha256": "3f4ee74355744b0c32e6fc714fbda2d9b863dd6c919deb61fae6c3f791d4e85f"
+      "native_sha256": "db428eb8e2475ee5f3c95bad7985964a42657f09e32a75f8ae1144d4e00e798f"
     },
     {
       "order": 6,
       "scene": "tasks",
       "headline": "Regroupez vos tâches",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/fr-FR-tasks.png",
-      "premium_sha256": "599cbd946ef7e4625f963ff292c1ba7eca4f9d1bb7146506347689a4efc01a87",
+      "premium_sha256": "29adcaf8dedeb374cb2d8bfbc5fd518670c33d20867e706fd73a8a40fcf1b1e1",
       "native_alternative": "deliverables/validation/fire/screenshots/fr-FR-worldwide-tasks.png",
-      "native_sha256": "9dc6641fe0e7c968148e2dc0fb18e7b83a4fc853b7f7e135e9253579cf27b5c0"
+      "native_sha256": "27db6bb3b700537b3134f8803b31b4750a22594498579973962c234074ac8401"
     },
     {
       "order": 7,
       "scene": "trips",
       "headline": "Vérifiez les cartons à l’arrivée",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/fr-FR-trips.png",
-      "premium_sha256": "23b33099ce1dddfb2b552a8268242339d17ae59d92196dcb317165ece3285626",
+      "premium_sha256": "268c67d18e0f2bf4a42497b45d19b728ea75128e29f58a16538a0dffbc6bfa05",
       "native_alternative": "deliverables/validation/fire/screenshots/fr-FR-worldwide-trips.png",
-      "native_sha256": "2908405a2c58329483b9ff1b0e430978bd8c97d46349be78598136e070694829"
+      "native_sha256": "388fedbd5ee24c1af18a3efe3f9f7217c2ebe74ecf6550d1b33e2f5ec9b76973"
     },
     {
       "order": 8,
       "scene": "budget",
       "headline": "Suivez vos frais de déménagement",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/fr-FR-budget.png",
-      "premium_sha256": "4be3835032d4991fbe8bfb76708473eb18b5c51b55a71340eb7445d54d47fdce",
+      "premium_sha256": "48129b555953d689d45485b89b99f43e06d48be71070dfecfaee754cfc184550",
       "native_alternative": "deliverables/validation/fire/screenshots/fr-FR-worldwide-budget.png",
-      "native_sha256": "b634500f3363f263cfd7252b711ae40190b941aa8c581b2345c3c72b5f7d359e"
+      "native_sha256": "c28badf0c82e324573bf3d384379ad7c2cae08eeebbf39857f0075bb20158a7e"
     },
     {
       "order": 9,
       "scene": "quotes",
       "headline": "Comparez vos devis enregistrés",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/fr-FR-quotes.png",
-      "premium_sha256": "e7da40a99403ec8331620bade3b790c31bc134c39ae7e5039eee0e3ff3659267",
+      "premium_sha256": "f3f0223818fd09d8364fa052ff67541662312d317d8cd0cef16a774d3dbf31d9",
       "native_alternative": "deliverables/validation/fire/screenshots/fr-FR-worldwide-quotes.png",
-      "native_sha256": "98971521c368f8d5ed22f989d6f9ba2cf26219851080d7b24fc97e255760a0cc"
+      "native_sha256": "5c8e2c58968e690c798ecd11ed5f02d6e7d2c4fba9fc852c4490ea5298e5ead4"
     }
   ],
-  "source_apk_sha256": "0bd12b01a953e0610859fd0db45a180ee9b3835abd41fbf05e8291141751d52f",
-  "source_test_apk_sha256": "d75f30548e95adb0a6836fad48ccd0b06d9459f68b563feecd0436678a72cb6f",
+  "source_apk_sha256": "7a2dc1179e7d9c71a89f3bac8ce00b0bd61c01eecc0738866ef0f235bdb261cf",
+  "source_test_apk_sha256": "b214361a8c0d9fb54d159909f91477a14f193f9442cd65421b0a72e943ed5f64",
   "limits_source": "https://developer.amazon.com/docs/app-submission/add-store-listing-information",
   "recommended_category": "Productivity; confirm the actual console category",
   "github_urls": {
@@ -135,5 +135,5 @@
     "user_data_privacy_questionnaire": null,
     "owner_signed_release": null
   },
-  "asset_note": "Premium compositions are the preferred candidates for review. Use native alternatives when the actual field requires app-only images. Console acceptance and native-language review remain unverified."
+  "asset_note": "Premium compositions are the preferred candidates for review. Captures use an explicit androidTest-only Premium fixture; they do not verify purchases. Use native alternatives when the actual field requires app-only images. Console acceptance and native-language review remain unverified."
 }

@@ -7,7 +7,7 @@
   "listing_fields": {
     "display_title": "Moveventory - Hareketli kutu inventörü",
     "short_description": "Kayıtlı eşyaları bulun, hareketli kutularınızı izleyin ve özel yazdırın QR etiketleri için",
-    "long_description": "Bir planla paketleme yapın. Moveventory Taşınan kutularınızın ve mülklerinizin yerel bir kaydını, zorunlu bir hesap olmadan tutar.\n\nArama öğeleri isimleri, açıklamaları, kategorileri, etiketleri, odaları ve kutu kodları. kaydedilen kutuyu ve son kaydedilen konumu bulun. farklı kutulardaki benzer özellikler arama sonuçlarında ayrı kalır.\n\nOkunabilir etiketleri kutu kodları, isimleri, hedef odaları ve işleme bayrakları ile yazdırın. PDF Battles veya bireysel PNG Etiketler. içerikler varsayılan olarak hariç tutulur. QR Kodlar rastgele tanımlayıcılar içerir ve bunları çözmek için başka bir cihazın kurtarılmış bir veritabanına ihtiyacı vardır.\n\nOdaları, taşınma görevlerini, seferleri, depolamayı ve giderleri bir arada düzenleyin. Her kutunun yüklenmesini ve teslimatını, taşınma tekliflerine ilişkin ödemeleri ve iadeleri kaydedin.\n\nİhracat hareketli raporlar ve kayıtlar. hangi özel ayrıntıları içereceğini seçin. İhracat raporları şifrelenmiyor. Fotoğraflar ve belgeler cihazda şifrelenir ve şifre korumalı yedekleme içerir.\n\nMoveventory girdiğiniz şeyi kaydeder. fiziksel olarak kutuları bulamaz veya canlı araç izlemeyi sağlar. ses arama ve konuşulan readout uyumlu cihaz hizmetlerine ve dillere bağlıdır. baskı uyumlu Android hizmetlerine ve yazıcıya bağlıdır.",
+    "long_description": "Bir planla paketleme yapın. Moveventory Taşınan kutularınızın ve mülklerinizin yerel bir kaydını, zorunlu bir hesap olmadan tutar.\n\nArama öğeleri isimleri, açıklamaları, kategorileri, etiketleri, odaları ve kutu kodları. kaydedilen kutuyu ve son kaydedilen konumu bulun. farklı kutulardaki benzer özellikler arama sonuçlarında ayrı kalır.\n\nOkunabilir etiketleri kutu kodları, isimleri, hedef odaları ve işleme bayrakları ile yazdırın. PDF Battles veya bireysel PNG Etiketler. içerikler varsayılan olarak hariç tutulur. QR Kodlar rastgele tanımlayıcılar içerir ve bunları çözmek için başka bir cihazın kurtarılmış bir veritabanına ihtiyacı vardır.\n\nOdaları, taşınma görevlerini, seferleri, depolamayı ve giderleri bir arada düzenleyin. Her kutunun yüklenmesini ve teslimatını, taşınma tekliflerine ilişkin ödemeleri ve iadeleri kaydedin.\n\nİhracat hareketli raporlar ve kayıtlar. hangi özel ayrıntıları içereceğini seçin. İhracat raporları şifrelenmiyor. Fotoğraflar ve belgeler cihazda şifrelenir ve şifre korumalı yedekleme içerir.\n\nMoveventory girdiğiniz şeyi kaydeder. fiziksel olarak kutuları bulamaz veya canlı araç izlemeyi sağlar. ses arama ve konuşulan readout uyumlu cihaz hizmetlerine ve dillere bağlıdır. baskı uyumlu Android hizmetlerine ve yazıcıya bağlıdır.\n\nBir kez ödeyin. Sonraki taşınmalarınızda da Premium kullanın. Abonelik yok.\n\nÜcretsiz: bir etkin proje, en fazla 20 koli, temel arama ve tek etiket önizlemesi.\n\nSınırsız proje ve koli · gelişmiş arama · QR etiket yazdırma · analizler ve raporlar\n\nMevcut kayıtlarınız, temel dışa aktarma ve şifreli yedekleme Premium olmadan da kullanılabilir.\n\nAmazon ve hizmetimiz satın alımları çevrimiçi doğrular. Eşya kayıtlarınız bu cihazda kalır. Premium doğrulamasını yenilemek için en az 30 günde bir bağlanın.",
     "product_feature_bullets": [
       "Eşyalarınızın hangi kutuda olduğunu bulun",
       "Kutunun içindekileri görün",
@@ -41,85 +41,85 @@
       "scene": "dashboard",
       "headline": "Taşınma gününe hazırlanın",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/tr-TR-dashboard.png",
-      "premium_sha256": "1033a87e5c40c52defe47e6837d6b5c83b7bebd4e461dbc602ffcd73b246c4ac",
+      "premium_sha256": "846e925503907bc38ce1d134b41091d4cd2b5ecff153ab2462679af033d2568c",
       "native_alternative": "deliverables/validation/fire/screenshots/tr-TR-worldwide-dashboard.png",
-      "native_sha256": "33bfe4e52cea4081c30356484a36b781019416614691efcc51b4de7a9a21888c"
+      "native_sha256": "67e79137a539cf97120f62a1777c75201b4174fc214fd066f7f8f0503ff47a88"
     },
     {
       "order": 2,
       "scene": "finder",
       "headline": "Eşyalarınızın hangi kutuda olduğunu bulun",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/tr-TR-finder.png",
-      "premium_sha256": "c8d3e6d6cb8be012a0969c98a0318135949981c474b1a279e689ddca85aec993",
+      "premium_sha256": "ddbca4b59f284c506ef1ee548d918bec1627da68174785d49c98cb4d04e0207b",
       "native_alternative": "deliverables/validation/fire/screenshots/tr-TR-worldwide-finder.png",
-      "native_sha256": "bc2a90e4579324d9ae8008924988c9ef6218e80349dfacb49b255a8636cf6b85"
+      "native_sha256": "d304eb82c6fbe283ac6b5158329417d7f915d35cbc0a3715bba8ae79524a102c"
     },
     {
       "order": 3,
       "scene": "label-preview",
       "headline": "Kutularınız için QR etiketleri yazdırın",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/tr-TR-label-preview.png",
-      "premium_sha256": "624c7beb50b44eb076a39fde5a68395753daa0f291fa18df76053f25e1957478",
+      "premium_sha256": "47eb09482a41c9f92c2e84ca83c4969e93b34b2d86ab501ddadab3ef9e6c2f3f",
       "native_alternative": "deliverables/validation/fire/screenshots/tr-TR-worldwide-label-preview.png",
-      "native_sha256": "054e95b592f865dbee80159fb998f12e2b3f31459d3df237597ed59fbaa28b44"
+      "native_sha256": "eaa3df5e8279a3e422f08400d241156bfc0c9b7a89cacdaa80513375177d17ac"
     },
     {
       "order": 4,
       "scene": "contents",
       "headline": "Kutunun içindekileri görün",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/tr-TR-contents.png",
-      "premium_sha256": "86477599051115d282e8d2e31db9d9156d11e18e71823562145839f8fa448fc6",
+      "premium_sha256": "8be791e1727042c73eed8dfcd589255b897d7cb81f64272006864ca2335a7dc6",
       "native_alternative": "deliverables/validation/fire/screenshots/tr-TR-worldwide-contents.png",
-      "native_sha256": "8855c0f674c07f238dcce2e56cdc6c7f9bf5c388ba3141ef09f8f27b844d32fc"
+      "native_sha256": "c8fb74548f77bed36998a21ca8b22d5b410b44dbd53a33b288386fcfa43f1205"
     },
     {
       "order": 5,
       "scene": "rooms",
       "headline": "Odaları tek tek paketleyin",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/tr-TR-rooms.png",
-      "premium_sha256": "91b1e30efb1b612c48a596d17a655028c3403aea343647afcae643081534b5f3",
+      "premium_sha256": "782c4fc4bf1de6d9f6789e838c09ff0cf2b090a3ea256c04e8b3082933f01ba6",
       "native_alternative": "deliverables/validation/fire/screenshots/tr-TR-worldwide-rooms.png",
-      "native_sha256": "10b945595e9296467d0f49d7b316cf5e5b738ac093b099d69435ff6d1f95fa2f"
+      "native_sha256": "0d4f5e5a67badc2437fcfd8df831a63882b68e2b2bb6023311bd3ccfe352b1a4"
     },
     {
       "order": 6,
       "scene": "tasks",
       "headline": "Taşınma görevlerini bir arada tutun",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/tr-TR-tasks.png",
-      "premium_sha256": "db6c19feaa9a88a8a8c0de690d86b5d507264e6adc91ba31db947aa7169aba52",
+      "premium_sha256": "42c98f6c4b19a6b61135dfb2d91f0d94f273a4d9a659165daa47c8bac4801382",
       "native_alternative": "deliverables/validation/fire/screenshots/tr-TR-worldwide-tasks.png",
-      "native_sha256": "80cd97a93fbfaab5da1c0cebfdccdebee35f95ed34bc44890a6123f8392811ab"
+      "native_sha256": "0b3231d24501a017705f97e1ec1fdb2717e2290b01402fd366cdb9fe88b1a9a7"
     },
     {
       "order": 7,
       "scene": "trips",
       "headline": "Kutuları varışta kontrol edin",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/tr-TR-trips.png",
-      "premium_sha256": "ccbbf29fcd5838b3895ecc64cb3647e1687442c6d5b8a6015e443fa243fb03de",
+      "premium_sha256": "d3d5fb3b1387a4273be4b3617aaff37aacb084ff43ef480ad75a1ec268f7a72b",
       "native_alternative": "deliverables/validation/fire/screenshots/tr-TR-worldwide-trips.png",
-      "native_sha256": "bfb1f1b6b497bd15a878cac7ae707c2463ce547966e86d54342317f9164f46e7"
+      "native_sha256": "a4489fffdcbaf5c3abad3e70e4d1a2fd07d268fd823302ea5379e4d42bf6c756"
     },
     {
       "order": 8,
       "scene": "budget",
       "headline": "Taşınma giderlerini takip edin",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/tr-TR-budget.png",
-      "premium_sha256": "dcd9312e549e103110daea12135c5712564475792394b97a05fd8d9c167733b5",
+      "premium_sha256": "42fbb5efe8c53d81dc2b7a25129083c9015178095c562f9a3d9a00a18ff48dd5",
       "native_alternative": "deliverables/validation/fire/screenshots/tr-TR-worldwide-budget.png",
-      "native_sha256": "3969a852fdd732e9966a404488620b1caf26d3d78f8553b8de6e798e1be7e5e4"
+      "native_sha256": "515bc06a14e22444fee3d8484a2d92569398759cf368872e29c5d1ffdc948869"
     },
     {
       "order": 9,
       "scene": "quotes",
       "headline": "Kaydedilen taşınma tekliflerini karşılaştırın",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/tr-TR-quotes.png",
-      "premium_sha256": "56d0e1aa91e9f3235d756b288307f5896cabf9f9d42be5e8f1627a89f0e2777f",
+      "premium_sha256": "5ea7a41d1a80c2f3a9414ba466c2625dc7790b5f9ce42ec83ed24bcb772b635f",
       "native_alternative": "deliverables/validation/fire/screenshots/tr-TR-worldwide-quotes.png",
-      "native_sha256": "7ae13623c9a4a8f61a2b3dfd92cdb7fff046edba6badb98d70bde63acdae062e"
+      "native_sha256": "85453126383e4d3b23ec84896412a5eb21b7cdc1da4cc0ef42ea72afb2c8a8ff"
     }
   ],
-  "source_apk_sha256": "0bd12b01a953e0610859fd0db45a180ee9b3835abd41fbf05e8291141751d52f",
-  "source_test_apk_sha256": "d75f30548e95adb0a6836fad48ccd0b06d9459f68b563feecd0436678a72cb6f",
+  "source_apk_sha256": "7a2dc1179e7d9c71a89f3bac8ce00b0bd61c01eecc0738866ef0f235bdb261cf",
+  "source_test_apk_sha256": "b214361a8c0d9fb54d159909f91477a14f193f9442cd65421b0a72e943ed5f64",
   "limits_source": "https://developer.amazon.com/docs/app-submission/add-store-listing-information",
   "recommended_category": "Productivity; confirm the actual console category",
   "github_urls": {
@@ -135,5 +135,5 @@
     "user_data_privacy_questionnaire": null,
     "owner_signed_release": null
   },
-  "asset_note": "Premium compositions are the preferred candidates for review. Use native alternatives when the actual field requires app-only images. Console acceptance and native-language review remain unverified."
+  "asset_note": "Premium compositions are the preferred candidates for review. Captures use an explicit androidTest-only Premium fixture; they do not verify purchases. Use native alternatives when the actual field requires app-only images. Console acceptance and native-language review remain unverified."
 }

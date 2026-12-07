@@ -1,4 +1,4 @@
-D:\App Projects\Moveventory\app\src\main\java\com\moveventory\app\AppViewModel.kt:102: Warning: Consider using apply() instead; commit writes its data to persistent storage immediately, whereas apply will handle it in the background [ApplySharedPref]
+D:\App Projects\Moveventory\app\src\main\java\com\moveventory\app\AppViewModel.kt:110: Warning: Consider using apply() instead; commit writes its data to persistent storage immediately, whereas apply will handle it in the background [ApplySharedPref]
         context.getSharedPreferences("reminder-deliveries",android.content.Context.MODE_PRIVATE).edit().clear().commit()
                                                                                                                 ~~~~~~~~
 
@@ -16,7 +16,7 @@ D:\App Projects\Moveventory\app\src\main\java\com\moveventory\app\PhotoTools.kt:
    in older versions of Android. There is a new implementation available of
    this library in the support library, which is preferable.
 
-D:\App Projects\Moveventory\app\build.gradle.kts:15: Warning: Not targeting the latest versions of Android; compatibility modes apply. Consider testing and updating this version. Consult the android.os.Build.VERSION_CODES javadoc for details. [OldTargetApi]
+D:\App Projects\Moveventory\app\build.gradle.kts:22: Warning: Not targeting the latest versions of Android; compatibility modes apply. Consider testing and updating this version. Consult the android.os.Build.VERSION_CODES javadoc for details. [OldTargetApi]
         targetSdk = 35
         ~~~~~~~~~~~~~~
 
@@ -39,40 +39,40 @@ D:\App Projects\Moveventory\app\build.gradle.kts:15: Warning: Not targeting the 
 
    https://developer.android.com/distribute/best-practices/develop/target-sdk.html
 
-D:\App Projects\Moveventory\app\build.gradle.kts:37: Warning: A newer version of androidx.compose:compose-bom than 2025.06.01 is available: 2026.12.00 [GradleDependency]
+D:\App Projects\Moveventory\app\build.gradle.kts:59: Warning: A newer version of androidx.compose:compose-bom than 2025.06.01 is available: 2026.12.00 [GradleDependency]
     implementation(platform("androidx.compose:compose-bom:2025.06.01"))
                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-D:\App Projects\Moveventory\app\build.gradle.kts:38: Warning: A newer version of androidx.compose:compose-bom than 2025.06.01 is available: 2026.12.00 [GradleDependency]
+D:\App Projects\Moveventory\app\build.gradle.kts:60: Warning: A newer version of androidx.compose:compose-bom than 2025.06.01 is available: 2026.12.00 [GradleDependency]
     androidTestImplementation(platform("androidx.compose:compose-bom:2025.06.01"))
                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-D:\App Projects\Moveventory\app\build.gradle.kts:39: Warning: A newer version of androidx.activity:activity-compose than 1.10.1 is available: 1.13.0 [GradleDependency]
+D:\App Projects\Moveventory\app\build.gradle.kts:61: Warning: A newer version of androidx.activity:activity-compose than 1.10.1 is available: 1.13.0 [GradleDependency]
     implementation("androidx.activity:activity-compose:1.10.1")
                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-D:\App Projects\Moveventory\app\build.gradle.kts:44: Warning: A newer version of androidx.lifecycle:lifecycle-viewmodel-compose than 2.8.7 is available: 2.11.1 [GradleDependency]
+D:\App Projects\Moveventory\app\build.gradle.kts:66: Warning: A newer version of androidx.lifecycle:lifecycle-viewmodel-compose than 2.8.7 is available: 2.11.1 [GradleDependency]
     implementation("androidx.lifecycle:lifecycle-viewmodel-compose:2.8.7")
                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-D:\App Projects\Moveventory\app\build.gradle.kts:45: Warning: A newer version of androidx.lifecycle:lifecycle-runtime-compose than 2.8.7 is available: 2.11.1 [GradleDependency]
+D:\App Projects\Moveventory\app\build.gradle.kts:67: Warning: A newer version of androidx.lifecycle:lifecycle-runtime-compose than 2.8.7 is available: 2.11.1 [GradleDependency]
     implementation("androidx.lifecycle:lifecycle-runtime-compose:2.8.7")
                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-D:\App Projects\Moveventory\app\build.gradle.kts:46: Warning: A newer version of androidx.room:room-runtime than 2.6.1 is available: 2.8.5 [GradleDependency]
+D:\App Projects\Moveventory\app\build.gradle.kts:68: Warning: A newer version of androidx.room:room-runtime than 2.6.1 is available: 2.8.5 [GradleDependency]
     implementation("androidx.room:room-runtime:2.6.1")
                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-D:\App Projects\Moveventory\app\build.gradle.kts:47: Warning: A newer version of androidx.room:room-ktx than 2.6.1 is available: 2.8.5 [GradleDependency]
+D:\App Projects\Moveventory\app\build.gradle.kts:69: Warning: A newer version of androidx.room:room-ktx than 2.6.1 is available: 2.8.5 [GradleDependency]
     implementation("androidx.room:room-ktx:2.6.1")
                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-D:\App Projects\Moveventory\app\build.gradle.kts:48: Warning: A newer version of androidx.room:room-compiler than 2.6.1 is available: 2.8.5 [GradleDependency]
+D:\App Projects\Moveventory\app\build.gradle.kts:70: Warning: A newer version of androidx.room:room-compiler than 2.6.1 is available: 2.8.5 [GradleDependency]
     ksp("androidx.room:room-compiler:2.6.1")
         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-D:\App Projects\Moveventory\app\build.gradle.kts:49: Warning: A newer version of androidx.datastore:datastore-preferences than 1.1.1 is available: 1.3.0 [GradleDependency]
+D:\App Projects\Moveventory\app\build.gradle.kts:71: Warning: A newer version of androidx.datastore:datastore-preferences than 1.1.1 is available: 1.3.0 [GradleDependency]
     implementation("androidx.datastore:datastore-preferences:1.1.1")
                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-D:\App Projects\Moveventory\app\build.gradle.kts:50: Warning: A newer version of androidx.work:work-runtime-ktx than 2.9.1 is available: 2.12.0 [GradleDependency]
+D:\App Projects\Moveventory\app\build.gradle.kts:72: Warning: A newer version of androidx.work:work-runtime-ktx than 2.9.1 is available: 2.12.0 [GradleDependency]
     implementation("androidx.work:work-runtime-ktx:2.9.1")
                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-D:\App Projects\Moveventory\app\build.gradle.kts:55: Warning: A newer version of androidx.test:runner than 1.6.2 is available: 1.7.0 [GradleDependency]
+D:\App Projects\Moveventory\app\build.gradle.kts:77: Warning: A newer version of androidx.test:runner than 1.6.2 is available: 1.7.0 [GradleDependency]
     androidTestImplementation("androidx.test:runner:1.6.2")
                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-D:\App Projects\Moveventory\app\build.gradle.kts:56: Warning: A newer version of androidx.test.ext:junit than 1.2.1 is available: 1.3.0 [GradleDependency]
+D:\App Projects\Moveventory\app\build.gradle.kts:78: Warning: A newer version of androidx.test.ext:junit than 1.2.1 is available: 1.3.0 [GradleDependency]
     androidTestImplementation("androidx.test.ext:junit:1.2.1")
                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -83,7 +83,7 @@ D:\App Projects\Moveventory\app\build.gradle.kts:56: Warning: A newer version of
    However, you may simply not be aware that a more recent version is
    available, and that is what this lint check helps find.
 
-D:\App Projects\Moveventory\app\src\main\AndroidManifest.xml:14: Warning: Should not restrict activity to fixed orientation. This may not be suitable for different form factors, causing the app to be letterboxed. [DiscouragedApi]
+D:\App Projects\Moveventory\app\src\main\AndroidManifest.xml:20: Warning: Should not restrict activity to fixed orientation. This may not be suitable for different form factors, causing the app to be letterboxed. [DiscouragedApi]
         <activity android:name=".LocalizedCaptureActivity" android:exported="false" android:screenOrientation="fullSensor" android:theme="@style/zxing_CaptureTheme" />
                                                                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -315,6 +315,9 @@ D:\App Projects\Moveventory\app\src\main\res\values\strings.xml:131: Warning: Th
 D:\App Projects\Moveventory\app\src\main\res\values\strings.xml:135: Warning: The resource R.string.room_progress appears to be unused [UnusedResources]
   <string name="room_progress">%1$d packed · %2$d recorded boxes</string>
           ~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values\strings.xml:166: Warning: The resource R.string.premium_note appears to be unused [UnusedResources]
+  <string name="premium_note">Premium purchasing is not available in this development build. No payment is taken. Pricing and feature limits are under evaluation. Finder and label tools are available for testing.</string>
+          ~~~~~~~~~~~~~~~~~~~
 D:\App Projects\Moveventory\app\src\main\res\values\strings.xml:173: Warning: The resource R.string.working appears to be unused [UnusedResources]
   <string name="working">Working…</string>
           ~~~~~~~~~~~~~~
@@ -543,6 +546,303 @@ D:\App Projects\Moveventory\app\src\main\res\values-hi\strings.xml:195: Warning:
 D:\App Projects\Moveventory\app\src\main\res\values-ja\strings.xml:195: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
   <string name="working">働く...</string>
                          ~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-ar\strings.xml:564: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_checking">التحقق من شراء...</string>
+                                  ~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+de+DE\strings.xml:564: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_checking">Überprüfung der Einkaufs...</string>
+                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+es+419\strings.xml:564: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_checking">Cheque de compras...</string>
+                                  ~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+es+ES\strings.xml:564: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_checking">Cheque de compras...</string>
+                                  ~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+fr+CA\strings.xml:564: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_checking">Vérification des achats...</string>
+                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+fr+FR\strings.xml:564: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_checking">Vérification des achats...</string>
+                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+hi+IN\strings.xml:564: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_checking">खरीदारी की जांच...</string>
+                                  ~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+it+IT\strings.xml:564: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_checking">Controllare gli acquisti...</string>
+                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+ja+JP\strings.xml:564: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_checking">買い物チェック...</string>
+                                  ~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+ko+KR\strings.xml:564: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_checking">구매 확인...</string>
+                                  ~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+nl+NL\strings.xml:564: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_checking">Check aankopen...</string>
+                                  ~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+pl+PL\strings.xml:564: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_checking">Sprawdzanie zakupów...</string>
+                                  ~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+pt+BR\strings.xml:564: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_checking">Verificação de compras...</string>
+                                  ~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+pt+PT\strings.xml:564: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_checking">Verificação de compras...</string>
+                                  ~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+sv+SE\strings.xml:564: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_checking">Kontrollera inköp...</string>
+                                  ~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+tr+TR\strings.xml:564: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_checking">Satın alma kontrolü...</string>
+                                  ~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+zh+Hans\strings.xml:564: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_checking">查看購買...</string>
+                                  ~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+zh+Hant\strings.xml:564: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_checking">查看購買...</string>
+                                  ~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-de\strings.xml:564: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_checking">Überprüfung der Einkaufs...</string>
+                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-es\strings.xml:564: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_checking">Cheque de compras...</string>
+                                  ~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-fr\strings.xml:564: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_checking">Vérification des achats...</string>
+                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-hi\strings.xml:564: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_checking">खरीदारी की जांच...</string>
+                                  ~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-in-rID\strings.xml:564: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_checking">Pemeriksaan pembelian...</string>
+                                  ~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-in\strings.xml:564: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_checking">Pemeriksaan pembelian...</string>
+                                  ~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-it\strings.xml:564: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_checking">Controllare gli acquisti...</string>
+                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-ja\strings.xml:564: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_checking">買い物チェック...</string>
+                                  ~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-ko\strings.xml:564: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_checking">구매 확인...</string>
+                                  ~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-nl\strings.xml:564: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_checking">Check aankopen...</string>
+                                  ~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-pl\strings.xml:564: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_checking">Sprawdzanie zakupów...</string>
+                                  ~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-pt\strings.xml:564: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_checking">Verificação de compras...</string>
+                                  ~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-sv\strings.xml:564: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_checking">Kontrollera inköp...</string>
+                                  ~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-tr\strings.xml:564: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_checking">Satın alma kontrolü...</string>
+                                  ~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-zh\strings.xml:564: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_checking">查看購買...</string>
+                                  ~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-ar\strings.xml:578: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_restoring">استعادة المشتريات ...</string>
+                                   ~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+de+DE\strings.xml:578: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_restoring">Wiederherstellung von Einkauf...</string>
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+es+419\strings.xml:578: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_restoring">Restaurar las compras...</string>
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+es+ES\strings.xml:578: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_restoring">Restaurar las compras...</string>
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+fr+CA\strings.xml:578: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_restoring">Restauration des achats...</string>
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+fr+FR\strings.xml:578: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_restoring">Restauration des achats...</string>
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+hi+IN\strings.xml:578: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_restoring">खरीदें पुनर्स्थापित...</string>
+                                   ~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+it+IT\strings.xml:578: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_restoring">Ristrutturazione degli acquisti...</string>
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+ja+JP\strings.xml:578: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_restoring">購入回復...</string>
+                                   ~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+ko+KR\strings.xml:578: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_restoring">구매를 복원하는 ...</string>
+                                   ~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+nl+NL\strings.xml:578: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_restoring">Restauratie aankopen...</string>
+                                   ~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+pl+PL\strings.xml:578: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_restoring">Restauracja zakupów...</string>
+                                   ~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+pt+BR\strings.xml:578: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_restoring">Restauração de compras...</string>
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+pt+PT\strings.xml:578: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_restoring">Restauração de compras...</string>
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+sv+SE\strings.xml:578: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_restoring">Återställer inköp...</string>
+                                   ~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+tr+TR\strings.xml:578: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_restoring">Restorasyon Satın Alma...</string>
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+zh+Hans\strings.xml:578: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_restoring">恢复购买...</string>
+                                   ~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+zh+Hant\strings.xml:578: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_restoring">恢復購買...</string>
+                                   ~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-de\strings.xml:578: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_restoring">Wiederherstellung von Einkauf...</string>
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-es\strings.xml:578: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_restoring">Restaurar las compras...</string>
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-fr\strings.xml:578: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_restoring">Restauration des achats...</string>
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-hi\strings.xml:578: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_restoring">खरीदें पुनर्स्थापित...</string>
+                                   ~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-in-rID\strings.xml:578: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_restoring">Restorasi pembelian...</string>
+                                   ~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-in\strings.xml:578: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_restoring">Restorasi pembelian...</string>
+                                   ~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-it\strings.xml:578: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_restoring">Ristrutturazione degli acquisti...</string>
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-ja\strings.xml:578: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_restoring">購入回復...</string>
+                                   ~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-ko\strings.xml:578: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_restoring">구매를 복원하는 ...</string>
+                                   ~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-nl\strings.xml:578: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_restoring">Restauratie aankopen...</string>
+                                   ~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-pl\strings.xml:578: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_restoring">Restauracja zakupów...</string>
+                                   ~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-pt\strings.xml:578: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_restoring">Restauração de compras...</string>
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-sv\strings.xml:578: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_restoring">Återställer inköp...</string>
+                                   ~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-tr\strings.xml:578: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_restoring">Restorasyon Satın Alma...</string>
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-zh\strings.xml:578: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_restoring">恢复购买...</string>
+                                   ~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-ar\strings.xml:581: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_verifying">تحقق من شراء...</string>
+                                   ~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+de+DE\strings.xml:581: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_verifying">Überprüfen Sie Ihren Kauf...</string>
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+es+419\strings.xml:581: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_verifying">Verificar su compra...</string>
+                                   ~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+es+ES\strings.xml:581: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_verifying">Verificar su compra...</string>
+                                   ~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+fr+CA\strings.xml:581: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_verifying">Vérifier votre achat...</string>
+                                   ~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+fr+FR\strings.xml:581: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_verifying">Vérifier votre achat...</string>
+                                   ~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+hi+IN\strings.xml:581: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_verifying">अपनी खरीद की जांच करें...</string>
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+it+IT\strings.xml:581: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_verifying">Verificare il tuo acquisto...</string>
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+ja+JP\strings.xml:581: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_verifying">購入を確認する...</string>
+                                   ~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+ko+KR\strings.xml:581: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_verifying">당신의 구매를 확인하려면 ...</string>
+                                   ~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+nl+NL\strings.xml:581: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_verifying">Controleer uw aankoop...</string>
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+pl+PL\strings.xml:581: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_verifying">Sprawdź swój zakup...</string>
+                                   ~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+pt+BR\strings.xml:581: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_verifying">Verificar a sua compra...</string>
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+pt+PT\strings.xml:581: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_verifying">Verificar a sua compra...</string>
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+sv+SE\strings.xml:581: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_verifying">Kontrollera din inköp...</string>
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+tr+TR\strings.xml:581: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_verifying">Alışverişinizi kontrol edin...</string>
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+zh+Hans\strings.xml:581: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_verifying">查看您的購買...</string>
+                                   ~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-b+zh+Hant\strings.xml:581: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_verifying">查看您的購買...</string>
+                                   ~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-de\strings.xml:581: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_verifying">Überprüfen Sie Ihren Kauf...</string>
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-es\strings.xml:581: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_verifying">Verificar su compra...</string>
+                                   ~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-fr\strings.xml:581: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_verifying">Vérifier votre achat...</string>
+                                   ~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-hi\strings.xml:581: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_verifying">अपनी खरीद की जांच करें...</string>
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-in-rID\strings.xml:581: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_verifying">Periksa pembelian Anda...</string>
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-in\strings.xml:581: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_verifying">Periksa pembelian Anda...</string>
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-it\strings.xml:581: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_verifying">Verificare il tuo acquisto...</string>
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-ja\strings.xml:581: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_verifying">購入を確認する...</string>
+                                   ~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-ko\strings.xml:581: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_verifying">당신의 구매를 확인하려면 ...</string>
+                                   ~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-nl\strings.xml:581: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_verifying">Controleer uw aankoop...</string>
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-pl\strings.xml:581: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_verifying">Sprawdź swój zakup...</string>
+                                   ~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-pt\strings.xml:581: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_verifying">Verificar a sua compra...</string>
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-sv\strings.xml:581: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_verifying">Kontrollera din inköp...</string>
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-tr\strings.xml:581: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_verifying">Alışverişinizi kontrol edin...</string>
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Moveventory\app\src\main\res\values-zh\strings.xml:581: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+  <string name="billing_verifying">查看您的購買...</string>
+                                   ~~~~~~~~~
 
    Explanation for issues of type "TypographyEllipsis":
    You can replace the string "..." with a dedicated ellipsis character,
@@ -551,23 +851,7 @@ D:\App Projects\Moveventory\app\src\main\res\values-ja\strings.xml:195: Warning:
 
    https://en.wikipedia.org/wiki/Ellipsis
 
-D:\App Projects\Moveventory\app\src\main\res\mipmap-anydpi-v26\ic_launcher.xml:1: Warning: The application adaptive icon is missing a monochrome tag [MonochromeLauncherIcon]
-<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android"><background android:drawable="@color/icon_background"/><foreground android:drawable="@drawable/ic_launcher"/></adaptive-icon>
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-   Explanation for issues of type "MonochromeLauncherIcon":
-   If android:roundIcon and android:icon are both in your manifest, you must
-   either remove the reference to android:roundIcon if it is not needed; or,
-   supply the monochrome icon in the drawable defined by the android:roundIcon
-   and android:icon attribute.
-
-   For example, if android:roundIcon and android:icon are both in the
-   manifest, a launcher might choose to use android:roundIcon over
-   android:icon to display the adaptive app icon. Therefore, your themed
-   application iconwill not show if your monochrome attribute is not also
-   specified in android:roundIcon.
-
-D:\App Projects\Moveventory\app\src\main\java\com\moveventory\app\AppViewModel.kt:102: Warning: Use the KTX extension function SharedPreferences.edit instead? [UseKtx]
+D:\App Projects\Moveventory\app\src\main\java\com\moveventory\app\AppViewModel.kt:110: Warning: Use the KTX extension function SharedPreferences.edit instead? [UseKtx]
         context.getSharedPreferences("reminder-deliveries",android.content.Context.MODE_PRIVATE).edit().clear().commit()
         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 D:\App Projects\Moveventory\app\src\main\java\com\moveventory\app\labels\LabelRenderer.kt:29: Warning: Use the KTX function createBitmap instead? [UseKtx]
@@ -642,4 +926,4 @@ D:\App Projects\Moveventory\app\src\main\java\com\moveventory\app\TaskReminders.
    </lint>
    ```
 
-0 errors, 155 warnings
+0 errors, 254 warnings

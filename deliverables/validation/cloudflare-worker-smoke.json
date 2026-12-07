@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "runtime": "Cloudflare workerd via pinned Miniflare",
+  "mocked_outbound_rvs": true,
+  "production_credentials_used": false,
+  "checks": [
+    "edge rate-limit binding",
+    "bounded HTTP handler",
+    "RSA-3072 key import/signing",
+    "Node verifies Worker signature",
+    "isolated sandbox environment",
+    "30-day lease maximum"
+  ]
+}

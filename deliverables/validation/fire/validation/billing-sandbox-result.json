@@ -1,0 +1,1 @@
+{"status":"PASS","source":"Amazon App Tester and live RVS Cloud Sandbox","real_payment":false,"production_billing_tested":false,"scenarios":["store product and price","no grant from product data","purchase verified by RVS","restore","valid cached access during outage","no unverified access during outage","recovery after outage"]}

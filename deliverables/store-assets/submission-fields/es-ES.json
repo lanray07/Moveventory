@@ -7,7 +7,7 @@
   "listing_fields": {
     "display_title": "Moveventory - Inventario de mudanza",
     "short_description": "Encuentra tus objetos registrados, organiza las cajas de la mudanza e imprime etiquetas QR.",
-    "long_description": "Organiza tu mudanza con Moveventory. Guarda un registro local de tus cajas y pertenencias, sin necesidad de crear una cuenta.\n\nBusca por nombre, descripción, categoría, etiqueta, habitación o código de caja. Encuentra la caja correspondiente y su última ubicación guardada. Los objetos similares guardados en cajas distintas aparecen por separado.\n\nImprime etiquetas con código, nombre, habitación de destino e indicaciones de manipulación. Exporta lotes en PDF o etiquetas individuales en PNG. El contenido se oculta de forma predeterminada. Los códigos QR contienen identificadores aleatorios; para reconocerlos en otro dispositivo, debes restaurar la base de datos.\n\nOrganiza habitaciones, tareas, viajes, almacenamiento y gastos. Registra la carga y la entrega de cada caja, además de los pagos y reembolsos de los presupuestos de mudanza.\n\nExporta informes e inventarios y elige qué datos privados incluir. Los informes exportados no están cifrados. Las fotos y los documentos se cifran en el dispositivo y se incluyen en copias de seguridad protegidas con contraseña.\n\nMoveventory muestra los datos que introduces. No localiza físicamente las cajas ni ofrece seguimiento de vehículos en tiempo real. La búsqueda por voz y la lectura en voz alta dependen de los servicios y los idiomas compatibles del dispositivo. La impresión requiere servicios Android y una impresora compatibles.",
+    "long_description": "Organiza tu mudanza con Moveventory. Guarda un registro local de tus cajas y pertenencias, sin necesidad de crear una cuenta.\n\nBusca por nombre, descripción, categoría, etiqueta, habitación o código de caja. Encuentra la caja correspondiente y su última ubicación guardada. Los objetos similares guardados en cajas distintas aparecen por separado.\n\nImprime etiquetas con código, nombre, habitación de destino e indicaciones de manipulación. Exporta lotes en PDF o etiquetas individuales en PNG. El contenido se oculta de forma predeterminada. Los códigos QR contienen identificadores aleatorios; para reconocerlos en otro dispositivo, debes restaurar la base de datos.\n\nOrganiza habitaciones, tareas, viajes, almacenamiento y gastos. Registra la carga y la entrega de cada caja, además de los pagos y reembolsos de los presupuestos de mudanza.\n\nExporta informes e inventarios y elige qué datos privados incluir. Los informes exportados no están cifrados. Las fotos y los documentos se cifran en el dispositivo y se incluyen en copias de seguridad protegidas con contraseña.\n\nMoveventory muestra los datos que introduces. No localiza físicamente las cajas ni ofrece seguimiento de vehículos en tiempo real. La búsqueda por voz y la lectura en voz alta dependen de los servicios y los idiomas compatibles del dispositivo. La impresión requiere servicios Android y una impresora compatibles.\n\nUn solo pago. Premium para tus próximas mudanzas. Sin suscripción.\n\nGratis: un proyecto activo, hasta 20 cajas, búsqueda básica y vista previa de etiquetas individuales.\n\nProyectos y cajas ilimitados · búsqueda avanzada · etiquetas QR imprimibles · análisis e informes\n\nTus datos existentes, las exportaciones básicas y las copias cifradas siguen disponibles sin Premium.\n\nAmazon y nuestro servicio verifican las compras en línea. Tu inventario permanece en este dispositivo. Conéctate al menos cada 30 días para renovar la verificación de Premium.",
     "product_feature_bullets": [
       "Encuentra objetos en tus cajas",
       "Consulta qué hay dentro",
@@ -41,85 +41,85 @@
       "scene": "dashboard",
       "headline": "Prepara tu mudanza",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/es-ES-dashboard.png",
-      "premium_sha256": "686e3ce73493afe704f41a0d00cf5ca9741b564dba1bd186d1b159f48cd7d83f",
+      "premium_sha256": "b2bf976478afb16d55ab77c480fa058fc63fec6a30c73ae99b04db2155dd9f71",
       "native_alternative": "deliverables/validation/fire/screenshots/es-ES-worldwide-dashboard.png",
-      "native_sha256": "89d4bedc4c1ceb722c3124ab1c6db1251489833516c4576d568d758ae3695608"
+      "native_sha256": "59b3227d3c22a52e8f6e5d9989883a3509b58436333162432cb2471c9ad9a90e"
     },
     {
       "order": 2,
       "scene": "finder",
       "headline": "Encuentra objetos en tus cajas",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/es-ES-finder.png",
-      "premium_sha256": "67e7497762e65e1bd1d89c1cc2f8f435e8913997cd7c4d5153cb2f33481ed4c6",
+      "premium_sha256": "dec5dc5d88ba6928ac461b82ad6f3c40c00696a5d3af88e6fedd7ccba83b760d",
       "native_alternative": "deliverables/validation/fire/screenshots/es-ES-worldwide-finder.png",
-      "native_sha256": "21f4bb2a56d0b3881d4cdcffb08e8ccaf7a3914128e5f992041a69256b330e75"
+      "native_sha256": "99e6e7fe4dccc66871c9801cc3d87ffaeb4e97d8b3cb8119c070e936d05760cd"
     },
     {
       "order": 3,
       "scene": "label-preview",
       "headline": "Imprime etiquetas QR para tus cajas",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/es-ES-label-preview.png",
-      "premium_sha256": "b985b064d92cb153de54973b6f502b0374a410f7e60ea70d8d83798e48be9fd5",
+      "premium_sha256": "99e2174d08e2b929dfda42f4a934d4a4981e08b969c77b1f081c6d3089c8ed23",
       "native_alternative": "deliverables/validation/fire/screenshots/es-ES-worldwide-label-preview.png",
-      "native_sha256": "20fa8734dbcada805405d247fed64f1013d94d7386dc4fcf77c8708ce54cd4c6"
+      "native_sha256": "bde4c0a618f445222ad411d066bc661ad0313a2793cf8bb85f196ff6c005e220"
     },
     {
       "order": 4,
       "scene": "contents",
       "headline": "Consulta qué hay dentro",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/es-ES-contents.png",
-      "premium_sha256": "bd204c29f8b2b6e93ba01a38acb3094289ed73ab02b90136182cb8428dc08e32",
+      "premium_sha256": "b1617771dc5927f7b05235c2aa502e4648b2e3c314bbbc724f74d2dbce2e70f5",
       "native_alternative": "deliverables/validation/fire/screenshots/es-ES-worldwide-contents.png",
-      "native_sha256": "4d74c76a227f3fbed53be5d4ba87e736769708c4274384326b3cdf5dbe86730b"
+      "native_sha256": "f7dd543ef4ea16c0ce56b968db7fc3082fdccd470ffe6bf71f932d5c01d827d9"
     },
     {
       "order": 5,
       "scene": "rooms",
       "headline": "Embala habitación por habitación",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/es-ES-rooms.png",
-      "premium_sha256": "e86a5419b3a1b4f4e2baec0b9ebcf672fdc399a1176ad4590cf5a276f2f61f37",
+      "premium_sha256": "a9a17ae4444985db49f82cf7d62d3f9b2adcec971048e7318ea3b98ee317f565",
       "native_alternative": "deliverables/validation/fire/screenshots/es-ES-worldwide-rooms.png",
-      "native_sha256": "39fc218dcee5fa0ed375251ac09f4027f24bd5f17906b088091fa2c4b4cf9558"
+      "native_sha256": "d358279369bc8668c8867b156186c91458e1c787a120b879ba843f16dd7ec178"
     },
     {
       "order": 6,
       "scene": "tasks",
       "headline": "Organiza las tareas de la mudanza",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/es-ES-tasks.png",
-      "premium_sha256": "460c2d7d813e2fa83b23f4e123ad8aef66b7efbfb1297c6823eb3c4019190d61",
+      "premium_sha256": "eb87e46c6da0e07dc4cf8f92194007eb5b6253ad47ccfa1ddf420ed0048e9f89",
       "native_alternative": "deliverables/validation/fire/screenshots/es-ES-worldwide-tasks.png",
-      "native_sha256": "d348a3ba9a6448394f675a2f2a2250b9258cb5f1b1cde9bac1f08009290cdd14"
+      "native_sha256": "a759ba76160cb975ef0f19831b162557daac0af311c9416be3ae20e1dfa2c190"
     },
     {
       "order": 7,
       "scene": "trips",
       "headline": "Revisa cada caja al llegar",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/es-ES-trips.png",
-      "premium_sha256": "d21c19b34b3d9b739313de844e55fe322a7dfc6165f29d5c712a79a098ec0565",
+      "premium_sha256": "e181d7e7753316466becfb12b388f67dcd97b60337ff1b525218d67096058aaa",
       "native_alternative": "deliverables/validation/fire/screenshots/es-ES-worldwide-trips.png",
-      "native_sha256": "a3613d2e3b7e983c85962eb1ca3b7ed1c561bce3ec8791d2af45fb150cbe1e9a"
+      "native_sha256": "74af6dc546febc3075cc7d02e83f20a318d978e0751e4d95cd4b5358da486ec0"
     },
     {
       "order": 8,
       "scene": "budget",
       "headline": "Lleva el control de los gastos",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/es-ES-budget.png",
-      "premium_sha256": "b109ba61c71376715fa4791091e5899cba060bb3e458121ca7d9b0a4d8fde6a1",
+      "premium_sha256": "c5fe63abc479451835c3d10eeda69862d64c847f97635c76570e446a58af8314",
       "native_alternative": "deliverables/validation/fire/screenshots/es-ES-worldwide-budget.png",
-      "native_sha256": "915da6da1bba99456bc4f612d6cec2dcede16e4c156b34830b63ca9b50af6641"
+      "native_sha256": "1126e8c16ab64f4de2c55e637a14f46e3b97ce0d04687424395616e67ddd366b"
     },
     {
       "order": 9,
       "scene": "quotes",
       "headline": "Compara presupuestos guardados",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/es-ES-quotes.png",
-      "premium_sha256": "1a246269434d79906cece5036f4641825bd563c010883815fefe29faf306a84d",
+      "premium_sha256": "88485e3d076b4be4998ccf8a34ca3bf9b1e343a3aed0f5abaf8791ccd374b210",
       "native_alternative": "deliverables/validation/fire/screenshots/es-ES-worldwide-quotes.png",
-      "native_sha256": "d49f2e2b77311675caa88250abf98f0dce305b805e3907a73b87053b9b230944"
+      "native_sha256": "847c42d233cff03cb884552c3e533377212e4355b1c0adfc6de188492a5985d9"
     }
   ],
-  "source_apk_sha256": "0bd12b01a953e0610859fd0db45a180ee9b3835abd41fbf05e8291141751d52f",
-  "source_test_apk_sha256": "d75f30548e95adb0a6836fad48ccd0b06d9459f68b563feecd0436678a72cb6f",
+  "source_apk_sha256": "7a2dc1179e7d9c71a89f3bac8ce00b0bd61c01eecc0738866ef0f235bdb261cf",
+  "source_test_apk_sha256": "b214361a8c0d9fb54d159909f91477a14f193f9442cd65421b0a72e943ed5f64",
   "limits_source": "https://developer.amazon.com/docs/app-submission/add-store-listing-information",
   "recommended_category": "Productivity; confirm the actual console category",
   "github_urls": {
@@ -135,5 +135,5 @@
     "user_data_privacy_questionnaire": null,
     "owner_signed_release": null
   },
-  "asset_note": "Premium compositions are the preferred candidates for review. Use native alternatives when the actual field requires app-only images. Console acceptance and native-language review remain unverified."
+  "asset_note": "Premium compositions are the preferred candidates for review. Captures use an explicit androidTest-only Premium fixture; they do not verify purchases. Use native alternatives when the actual field requires app-only images. Console acceptance and native-language review remain unverified."
 }

@@ -1,0 +1,47 @@
+{
+  "version": "0.6.0",
+  "status": "LOCAL_AND_CLOUD_SANDBOX_PASS_PRODUCTION_BLOCKED",
+  "source_commit": "8783a259ac957d2f3a92096a092d83a173f2279d",
+  "ci": {
+    "conclusion": "success",
+    "headSha": "8783a259ac957d2f3a92096a092d83a173f2279d",
+    "status": "completed",
+    "url": "https://github.com/lanray07/Moveventory/actions/runs/47791451103"
+  },
+  "tests": {
+    "jvm_passed": 63,
+    "python_passed": 23,
+    "server_passed": 10,
+    "worker_runtime_smoke": "PASS",
+    "fire_declared": 68,
+    "fire_seconds": 504.577,
+    "fire_failures": 0,
+    "fire_conditionally_skipped": [
+      "App Tester scenario requires a separate sandbox-configured build/argument; passed separately",
+      "System credential confirmation requires the owned emulator and explicit QA PIN"
+    ],
+    "signing_smoke_scenarios_passed": 4
+  },
+  "sandbox_result": "deliverables/validation/billing-sandbox-result.json",
+  "sandbox_seconds": 5.61,
+  "charged_purchase_tested": false,
+  "production_deployment_tested": false,
+  "device_restoration": {
+    "original_fixture_sha256": "4a4101e60d85bc825715a951cf1dbab03abf41347fc8363a9d09983635f06d68",
+    "fixture_hash_verified": true,
+    "original_user_restored": true,
+    "original_empty_sandbox_property_restored": true,
+    "qa_reverse_tunnel_removed": true,
+    "ephemeral_local_verifier_stopped": true,
+    "other_apps_transactions_reset": false
+  },
+  "owner_signed_0_5_0_preserved_sha256": "9ca19681f850e8c0261bf4090c67f43fdf506781e639dbd5f0ce3a50b903b43c",
+  "remaining": [
+    "Confirm Cloudflare Workers Free plan through owner sign-in (billing read denied by OAuth token)",
+    "Protected RVS secret and independent server signing key",
+    "Live edge-rate-limit and hosting retention review",
+    "Deployed verifier/LAT/refund/account-switch checks",
+    "Owner-signed production-configured 0.6.0 and refreshed live forms",
+    "Native-language, physical print/scan, speech/provider and broader release reviews"
+  ]
+}

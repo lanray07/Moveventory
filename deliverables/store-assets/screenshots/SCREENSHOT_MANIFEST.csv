@@ -12,6 +12,7 @@ fire,en-GB,validation/fire/screenshots/18-local-command-review.png,raw validatio
 fire,en-GB,validation/fire/screenshots/19-local-status-review.png,raw validation capture; not submission-approved
 fire,ar,validation/fire/screenshots/ar-finder.png,raw validation capture; not submission-approved
 fire,ar,validation/fire/screenshots/ar-label-preview.png,raw validation capture; not submission-approved
+fire,ar,validation/fire/screenshots/ar-premium-offer.png,raw validation capture; not submission-approved
 fire,ar,validation/fire/screenshots/ar-worldwide-budget.png,raw validation capture; not submission-approved
 fire,ar,validation/fire/screenshots/ar-worldwide-contents.png,raw validation capture; not submission-approved
 fire,ar,validation/fire/screenshots/ar-worldwide-dashboard.png,raw validation capture; not submission-approved
@@ -23,6 +24,7 @@ fire,ar,validation/fire/screenshots/ar-worldwide-tasks.png,raw validation captur
 fire,ar,validation/fire/screenshots/ar-worldwide-trips.png,raw validation capture; not submission-approved
 fire,de-DE,validation/fire/screenshots/de-DE-finder.png,raw validation capture; not submission-approved
 fire,de-DE,validation/fire/screenshots/de-DE-label-preview.png,raw validation capture; not submission-approved
+fire,de-DE,validation/fire/screenshots/de-DE-premium-offer.png,raw validation capture; not submission-approved
 fire,de-DE,validation/fire/screenshots/de-DE-worldwide-budget.png,raw validation capture; not submission-approved
 fire,de-DE,validation/fire/screenshots/de-DE-worldwide-contents.png,raw validation capture; not submission-approved
 fire,de-DE,validation/fire/screenshots/de-DE-worldwide-dashboard.png,raw validation capture; not submission-approved
@@ -32,6 +34,7 @@ fire,de-DE,validation/fire/screenshots/de-DE-worldwide-quotes.png,raw validation
 fire,de-DE,validation/fire/screenshots/de-DE-worldwide-rooms.png,raw validation capture; not submission-approved
 fire,de-DE,validation/fire/screenshots/de-DE-worldwide-tasks.png,raw validation capture; not submission-approved
 fire,de-DE,validation/fire/screenshots/de-DE-worldwide-trips.png,raw validation capture; not submission-approved
+fire,en-AU,validation/fire/screenshots/en-AU-premium-offer.png,raw validation capture; not submission-approved
 fire,en-AU,validation/fire/screenshots/en-AU-worldwide-budget.png,raw validation capture; not submission-approved
 fire,en-AU,validation/fire/screenshots/en-AU-worldwide-contents.png,raw validation capture; not submission-approved
 fire,en-AU,validation/fire/screenshots/en-AU-worldwide-dashboard.png,raw validation capture; not submission-approved
@@ -41,6 +44,7 @@ fire,en-AU,validation/fire/screenshots/en-AU-worldwide-quotes.png,raw validation
 fire,en-AU,validation/fire/screenshots/en-AU-worldwide-rooms.png,raw validation capture; not submission-approved
 fire,en-AU,validation/fire/screenshots/en-AU-worldwide-tasks.png,raw validation capture; not submission-approved
 fire,en-AU,validation/fire/screenshots/en-AU-worldwide-trips.png,raw validation capture; not submission-approved
+fire,en-GB,validation/fire/screenshots/en-GB-premium-offer.png,raw validation capture; not submission-approved
 fire,en-GB,validation/fire/screenshots/en-GB-worldwide-budget.png,raw validation capture; not submission-approved
 fire,en-GB,validation/fire/screenshots/en-GB-worldwide-contents.png,raw validation capture; not submission-approved
 fire,en-GB,validation/fire/screenshots/en-GB-worldwide-dashboard.png,raw validation capture; not submission-approved
@@ -50,6 +54,7 @@ fire,en-GB,validation/fire/screenshots/en-GB-worldwide-quotes.png,raw validation
 fire,en-GB,validation/fire/screenshots/en-GB-worldwide-rooms.png,raw validation capture; not submission-approved
 fire,en-GB,validation/fire/screenshots/en-GB-worldwide-tasks.png,raw validation capture; not submission-approved
 fire,en-GB,validation/fire/screenshots/en-GB-worldwide-trips.png,raw validation capture; not submission-approved
+fire,en-US,validation/fire/screenshots/en-US-premium-offer.png,raw validation capture; not submission-approved
 fire,en-US,validation/fire/screenshots/en-US-worldwide-budget.png,raw validation capture; not submission-approved
 fire,en-US,validation/fire/screenshots/en-US-worldwide-contents.png,raw validation capture; not submission-approved
 fire,en-US,validation/fire/screenshots/en-US-worldwide-dashboard.png,raw validation capture; not submission-approved
@@ -59,6 +64,7 @@ fire,en-US,validation/fire/screenshots/en-US-worldwide-quotes.png,raw validation
 fire,en-US,validation/fire/screenshots/en-US-worldwide-rooms.png,raw validation capture; not submission-approved
 fire,en-US,validation/fire/screenshots/en-US-worldwide-tasks.png,raw validation capture; not submission-approved
 fire,en-US,validation/fire/screenshots/en-US-worldwide-trips.png,raw validation capture; not submission-approved
+fire,es-419,validation/fire/screenshots/es-419-premium-offer.png,raw validation capture; not submission-approved
 fire,es-419,validation/fire/screenshots/es-419-worldwide-budget.png,raw validation capture; not submission-approved
 fire,es-419,validation/fire/screenshots/es-419-worldwide-contents.png,raw validation capture; not submission-approved
 fire,es-419,validation/fire/screenshots/es-419-worldwide-dashboard.png,raw validation capture; not submission-approved
@@ -70,6 +76,7 @@ fire,es-419,validation/fire/screenshots/es-419-worldwide-tasks.png,raw validatio
 fire,es-419,validation/fire/screenshots/es-419-worldwide-trips.png,raw validation capture; not submission-approved
 fire,es-ES,validation/fire/screenshots/es-ES-finder.png,raw validation capture; not submission-approved
 fire,es-ES,validation/fire/screenshots/es-ES-label-preview.png,raw validation capture; not submission-approved
+fire,es-ES,validation/fire/screenshots/es-ES-premium-offer.png,raw validation capture; not submission-approved
 fire,es-ES,validation/fire/screenshots/es-ES-worldwide-budget.png,raw validation capture; not submission-approved
 fire,es-ES,validation/fire/screenshots/es-ES-worldwide-contents.png,raw validation capture; not submission-approved
 fire,es-ES,validation/fire/screenshots/es-ES-worldwide-dashboard.png,raw validation capture; not submission-approved
@@ -79,6 +86,7 @@ fire,es-ES,validation/fire/screenshots/es-ES-worldwide-quotes.png,raw validation
 fire,es-ES,validation/fire/screenshots/es-ES-worldwide-rooms.png,raw validation capture; not submission-approved
 fire,es-ES,validation/fire/screenshots/es-ES-worldwide-tasks.png,raw validation capture; not submission-approved
 fire,es-ES,validation/fire/screenshots/es-ES-worldwide-trips.png,raw validation capture; not submission-approved
+fire,fr-CA,validation/fire/screenshots/fr-CA-premium-offer.png,raw validation capture; not submission-approved
 fire,fr-CA,validation/fire/screenshots/fr-CA-worldwide-budget.png,raw validation capture; not submission-approved
 fire,fr-CA,validation/fire/screenshots/fr-CA-worldwide-contents.png,raw validation capture; not submission-approved
 fire,fr-CA,validation/fire/screenshots/fr-CA-worldwide-dashboard.png,raw validation capture; not submission-approved
@@ -90,6 +98,7 @@ fire,fr-CA,validation/fire/screenshots/fr-CA-worldwide-tasks.png,raw validation 
 fire,fr-CA,validation/fire/screenshots/fr-CA-worldwide-trips.png,raw validation capture; not submission-approved
 fire,fr-FR,validation/fire/screenshots/fr-FR-finder.png,raw validation capture; not submission-approved
 fire,fr-FR,validation/fire/screenshots/fr-FR-label-preview.png,raw validation capture; not submission-approved
+fire,fr-FR,validation/fire/screenshots/fr-FR-premium-offer.png,raw validation capture; not submission-approved
 fire,fr-FR,validation/fire/screenshots/fr-FR-worldwide-budget.png,raw validation capture; not submission-approved
 fire,fr-FR,validation/fire/screenshots/fr-FR-worldwide-contents.png,raw validation capture; not submission-approved
 fire,fr-FR,validation/fire/screenshots/fr-FR-worldwide-dashboard.png,raw validation capture; not submission-approved
@@ -99,6 +108,7 @@ fire,fr-FR,validation/fire/screenshots/fr-FR-worldwide-quotes.png,raw validation
 fire,fr-FR,validation/fire/screenshots/fr-FR-worldwide-rooms.png,raw validation capture; not submission-approved
 fire,fr-FR,validation/fire/screenshots/fr-FR-worldwide-tasks.png,raw validation capture; not submission-approved
 fire,fr-FR,validation/fire/screenshots/fr-FR-worldwide-trips.png,raw validation capture; not submission-approved
+fire,hi-IN,validation/fire/screenshots/hi-IN-premium-offer.png,raw validation capture; not submission-approved
 fire,hi-IN,validation/fire/screenshots/hi-IN-worldwide-budget.png,raw validation capture; not submission-approved
 fire,hi-IN,validation/fire/screenshots/hi-IN-worldwide-contents.png,raw validation capture; not submission-approved
 fire,hi-IN,validation/fire/screenshots/hi-IN-worldwide-dashboard.png,raw validation capture; not submission-approved
@@ -108,6 +118,7 @@ fire,hi-IN,validation/fire/screenshots/hi-IN-worldwide-quotes.png,raw validation
 fire,hi-IN,validation/fire/screenshots/hi-IN-worldwide-rooms.png,raw validation capture; not submission-approved
 fire,hi-IN,validation/fire/screenshots/hi-IN-worldwide-tasks.png,raw validation capture; not submission-approved
 fire,hi-IN,validation/fire/screenshots/hi-IN-worldwide-trips.png,raw validation capture; not submission-approved
+fire,id-ID,validation/fire/screenshots/id-ID-premium-offer.png,raw validation capture; not submission-approved
 fire,id-ID,validation/fire/screenshots/id-ID-worldwide-budget.png,raw validation capture; not submission-approved
 fire,id-ID,validation/fire/screenshots/id-ID-worldwide-contents.png,raw validation capture; not submission-approved
 fire,id-ID,validation/fire/screenshots/id-ID-worldwide-dashboard.png,raw validation capture; not submission-approved
@@ -117,6 +128,7 @@ fire,id-ID,validation/fire/screenshots/id-ID-worldwide-quotes.png,raw validation
 fire,id-ID,validation/fire/screenshots/id-ID-worldwide-rooms.png,raw validation capture; not submission-approved
 fire,id-ID,validation/fire/screenshots/id-ID-worldwide-tasks.png,raw validation capture; not submission-approved
 fire,id-ID,validation/fire/screenshots/id-ID-worldwide-trips.png,raw validation capture; not submission-approved
+fire,it-IT,validation/fire/screenshots/it-IT-premium-offer.png,raw validation capture; not submission-approved
 fire,it-IT,validation/fire/screenshots/it-IT-worldwide-budget.png,raw validation capture; not submission-approved
 fire,it-IT,validation/fire/screenshots/it-IT-worldwide-contents.png,raw validation capture; not submission-approved
 fire,it-IT,validation/fire/screenshots/it-IT-worldwide-dashboard.png,raw validation capture; not submission-approved
@@ -126,6 +138,7 @@ fire,it-IT,validation/fire/screenshots/it-IT-worldwide-quotes.png,raw validation
 fire,it-IT,validation/fire/screenshots/it-IT-worldwide-rooms.png,raw validation capture; not submission-approved
 fire,it-IT,validation/fire/screenshots/it-IT-worldwide-tasks.png,raw validation capture; not submission-approved
 fire,it-IT,validation/fire/screenshots/it-IT-worldwide-trips.png,raw validation capture; not submission-approved
+fire,ja-JP,validation/fire/screenshots/ja-JP-premium-offer.png,raw validation capture; not submission-approved
 fire,ja-JP,validation/fire/screenshots/ja-JP-worldwide-budget.png,raw validation capture; not submission-approved
 fire,ja-JP,validation/fire/screenshots/ja-JP-worldwide-contents.png,raw validation capture; not submission-approved
 fire,ja-JP,validation/fire/screenshots/ja-JP-worldwide-dashboard.png,raw validation capture; not submission-approved
@@ -135,6 +148,7 @@ fire,ja-JP,validation/fire/screenshots/ja-JP-worldwide-quotes.png,raw validation
 fire,ja-JP,validation/fire/screenshots/ja-JP-worldwide-rooms.png,raw validation capture; not submission-approved
 fire,ja-JP,validation/fire/screenshots/ja-JP-worldwide-tasks.png,raw validation capture; not submission-approved
 fire,ja-JP,validation/fire/screenshots/ja-JP-worldwide-trips.png,raw validation capture; not submission-approved
+fire,ko-KR,validation/fire/screenshots/ko-KR-premium-offer.png,raw validation capture; not submission-approved
 fire,ko-KR,validation/fire/screenshots/ko-KR-worldwide-budget.png,raw validation capture; not submission-approved
 fire,ko-KR,validation/fire/screenshots/ko-KR-worldwide-contents.png,raw validation capture; not submission-approved
 fire,ko-KR,validation/fire/screenshots/ko-KR-worldwide-dashboard.png,raw validation capture; not submission-approved
@@ -144,6 +158,7 @@ fire,ko-KR,validation/fire/screenshots/ko-KR-worldwide-quotes.png,raw validation
 fire,ko-KR,validation/fire/screenshots/ko-KR-worldwide-rooms.png,raw validation capture; not submission-approved
 fire,ko-KR,validation/fire/screenshots/ko-KR-worldwide-tasks.png,raw validation capture; not submission-approved
 fire,ko-KR,validation/fire/screenshots/ko-KR-worldwide-trips.png,raw validation capture; not submission-approved
+fire,nl-NL,validation/fire/screenshots/nl-NL-premium-offer.png,raw validation capture; not submission-approved
 fire,nl-NL,validation/fire/screenshots/nl-NL-worldwide-budget.png,raw validation capture; not submission-approved
 fire,nl-NL,validation/fire/screenshots/nl-NL-worldwide-contents.png,raw validation capture; not submission-approved
 fire,nl-NL,validation/fire/screenshots/nl-NL-worldwide-dashboard.png,raw validation capture; not submission-approved
@@ -153,6 +168,7 @@ fire,nl-NL,validation/fire/screenshots/nl-NL-worldwide-quotes.png,raw validation
 fire,nl-NL,validation/fire/screenshots/nl-NL-worldwide-rooms.png,raw validation capture; not submission-approved
 fire,nl-NL,validation/fire/screenshots/nl-NL-worldwide-tasks.png,raw validation capture; not submission-approved
 fire,nl-NL,validation/fire/screenshots/nl-NL-worldwide-trips.png,raw validation capture; not submission-approved
+fire,pl-PL,validation/fire/screenshots/pl-PL-premium-offer.png,raw validation capture; not submission-approved
 fire,pl-PL,validation/fire/screenshots/pl-PL-worldwide-budget.png,raw validation capture; not submission-approved
 fire,pl-PL,validation/fire/screenshots/pl-PL-worldwide-contents.png,raw validation capture; not submission-approved
 fire,pl-PL,validation/fire/screenshots/pl-PL-worldwide-dashboard.png,raw validation capture; not submission-approved
@@ -162,6 +178,7 @@ fire,pl-PL,validation/fire/screenshots/pl-PL-worldwide-quotes.png,raw validation
 fire,pl-PL,validation/fire/screenshots/pl-PL-worldwide-rooms.png,raw validation capture; not submission-approved
 fire,pl-PL,validation/fire/screenshots/pl-PL-worldwide-tasks.png,raw validation capture; not submission-approved
 fire,pl-PL,validation/fire/screenshots/pl-PL-worldwide-trips.png,raw validation capture; not submission-approved
+fire,pt-BR,validation/fire/screenshots/pt-BR-premium-offer.png,raw validation capture; not submission-approved
 fire,pt-BR,validation/fire/screenshots/pt-BR-worldwide-budget.png,raw validation capture; not submission-approved
 fire,pt-BR,validation/fire/screenshots/pt-BR-worldwide-contents.png,raw validation capture; not submission-approved
 fire,pt-BR,validation/fire/screenshots/pt-BR-worldwide-dashboard.png,raw validation capture; not submission-approved
@@ -171,6 +188,7 @@ fire,pt-BR,validation/fire/screenshots/pt-BR-worldwide-quotes.png,raw validation
 fire,pt-BR,validation/fire/screenshots/pt-BR-worldwide-rooms.png,raw validation capture; not submission-approved
 fire,pt-BR,validation/fire/screenshots/pt-BR-worldwide-tasks.png,raw validation capture; not submission-approved
 fire,pt-BR,validation/fire/screenshots/pt-BR-worldwide-trips.png,raw validation capture; not submission-approved
+fire,pt-PT,validation/fire/screenshots/pt-PT-premium-offer.png,raw validation capture; not submission-approved
 fire,pt-PT,validation/fire/screenshots/pt-PT-worldwide-budget.png,raw validation capture; not submission-approved
 fire,pt-PT,validation/fire/screenshots/pt-PT-worldwide-contents.png,raw validation capture; not submission-approved
 fire,pt-PT,validation/fire/screenshots/pt-PT-worldwide-dashboard.png,raw validation capture; not submission-approved
@@ -180,6 +198,7 @@ fire,pt-PT,validation/fire/screenshots/pt-PT-worldwide-quotes.png,raw validation
 fire,pt-PT,validation/fire/screenshots/pt-PT-worldwide-rooms.png,raw validation capture; not submission-approved
 fire,pt-PT,validation/fire/screenshots/pt-PT-worldwide-tasks.png,raw validation capture; not submission-approved
 fire,pt-PT,validation/fire/screenshots/pt-PT-worldwide-trips.png,raw validation capture; not submission-approved
+fire,sv-SE,validation/fire/screenshots/sv-SE-premium-offer.png,raw validation capture; not submission-approved
 fire,sv-SE,validation/fire/screenshots/sv-SE-worldwide-budget.png,raw validation capture; not submission-approved
 fire,sv-SE,validation/fire/screenshots/sv-SE-worldwide-contents.png,raw validation capture; not submission-approved
 fire,sv-SE,validation/fire/screenshots/sv-SE-worldwide-dashboard.png,raw validation capture; not submission-approved
@@ -189,6 +208,7 @@ fire,sv-SE,validation/fire/screenshots/sv-SE-worldwide-quotes.png,raw validation
 fire,sv-SE,validation/fire/screenshots/sv-SE-worldwide-rooms.png,raw validation capture; not submission-approved
 fire,sv-SE,validation/fire/screenshots/sv-SE-worldwide-tasks.png,raw validation capture; not submission-approved
 fire,sv-SE,validation/fire/screenshots/sv-SE-worldwide-trips.png,raw validation capture; not submission-approved
+fire,tr-TR,validation/fire/screenshots/tr-TR-premium-offer.png,raw validation capture; not submission-approved
 fire,tr-TR,validation/fire/screenshots/tr-TR-worldwide-budget.png,raw validation capture; not submission-approved
 fire,tr-TR,validation/fire/screenshots/tr-TR-worldwide-contents.png,raw validation capture; not submission-approved
 fire,tr-TR,validation/fire/screenshots/tr-TR-worldwide-dashboard.png,raw validation capture; not submission-approved
@@ -198,6 +218,7 @@ fire,tr-TR,validation/fire/screenshots/tr-TR-worldwide-quotes.png,raw validation
 fire,tr-TR,validation/fire/screenshots/tr-TR-worldwide-rooms.png,raw validation capture; not submission-approved
 fire,tr-TR,validation/fire/screenshots/tr-TR-worldwide-tasks.png,raw validation capture; not submission-approved
 fire,tr-TR,validation/fire/screenshots/tr-TR-worldwide-trips.png,raw validation capture; not submission-approved
+fire,zh-Hans,validation/fire/screenshots/zh-Hans-premium-offer.png,raw validation capture; not submission-approved
 fire,zh-Hans,validation/fire/screenshots/zh-Hans-worldwide-budget.png,raw validation capture; not submission-approved
 fire,zh-Hans,validation/fire/screenshots/zh-Hans-worldwide-contents.png,raw validation capture; not submission-approved
 fire,zh-Hans,validation/fire/screenshots/zh-Hans-worldwide-dashboard.png,raw validation capture; not submission-approved
@@ -207,6 +228,7 @@ fire,zh-Hans,validation/fire/screenshots/zh-Hans-worldwide-quotes.png,raw valida
 fire,zh-Hans,validation/fire/screenshots/zh-Hans-worldwide-rooms.png,raw validation capture; not submission-approved
 fire,zh-Hans,validation/fire/screenshots/zh-Hans-worldwide-tasks.png,raw validation capture; not submission-approved
 fire,zh-Hans,validation/fire/screenshots/zh-Hans-worldwide-trips.png,raw validation capture; not submission-approved
+fire,zh-Hant,validation/fire/screenshots/zh-Hant-premium-offer.png,raw validation capture; not submission-approved
 fire,zh-Hant,validation/fire/screenshots/zh-Hant-worldwide-budget.png,raw validation capture; not submission-approved
 fire,zh-Hant,validation/fire/screenshots/zh-Hant-worldwide-contents.png,raw validation capture; not submission-approved
 fire,zh-Hant,validation/fire/screenshots/zh-Hant-worldwide-dashboard.png,raw validation capture; not submission-approved

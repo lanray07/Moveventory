@@ -1,1 +1,1 @@
-{"boxes":1000,"belongings":10000,"rebuild_ms":73691,"query_ms":[23.436,22.789,18.897154,25.133462,24.385923,26.947616,19.987692,13.783846,16.586538,16.650693],"device":"KFTRWI","api":28,"correctness":"PASS","universal_performance_claim":false}
+{"boxes":1000,"belongings":10000,"rebuild_ms":73405,"query_ms":[28.649231,23.368769,19.904,12.778385,12.925,14.435,16.787923,14.98,16.8,17.02877],"device":"KFTRWI","api":28,"correctness":"PASS","universal_performance_claim":false}

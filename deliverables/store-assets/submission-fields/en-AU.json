@@ -7,7 +7,7 @@
   "listing_fields": {
     "display_title": "Moveventory - Moving Box Inventory",
     "short_description": "Find recorded belongings, track your moving boxes, and print private QR labels.",
-    "long_description": "Pack with a plan. Moveventory keeps a local record of your moving boxes and belongings, without a mandatory account.\n\nSearch item names, descriptions, categories, tags, rooms and box codes. Find the recorded box and its last saved location. Similar belongings in different boxes stay separate in search results.\n\nPrint readable labels with box codes, names, destination rooms and handling flags. Export PDF batches or individual PNG labels. Contents are excluded by default. QR codes contain random identifiers, and another device needs a restored database to resolve them.\n\nKeep rooms, moving tasks, trips, storage and expenses together. Record loading and delivery for each box, plus moving-quote payments and refunds.\n\nExport moving reports and inventories. Choose which private details to include. Exported reports are not encrypted. Photos and documents are encrypted on the device and included in password-protected backups.\n\nMoveventory records what you enter. It does not physically locate boxes or provide live vehicle tracking. Voice search and spoken readout depend on compatible device services and languages. Printing depends on compatible Android services and your printer.",
+    "long_description": "Pack with a plan. Moveventory keeps a local record of your moving boxes and belongings, without a mandatory account.\n\nSearch item names, descriptions, categories, tags, rooms and box codes. Find the recorded box and its last saved location. Similar belongings in different boxes stay separate in search results.\n\nPrint readable labels with box codes, names, destination rooms and handling flags. Export PDF batches or individual PNG labels. Contents are excluded by default. QR codes contain random identifiers, and another device needs a restored database to resolve them.\n\nKeep rooms, moving tasks, trips, storage and expenses together. Record loading and delivery for each box, plus moving-quote payments and refunds.\n\nExport moving reports and inventories. Choose which private details to include. Exported reports are not encrypted. Photos and documents are encrypted on the device and included in password-protected backups.\n\nMoveventory records what you enter. It does not physically locate boxes or provide live vehicle tracking. Voice search and spoken readout depend on compatible device services and languages. Printing depends on compatible Android services and your printer.\n\nPay once. Use Premium for future moves. No subscription.\n\nFree: one active project, up to 20 boxes, basic Finder and single-label previews.\n\nUnlimited projects and boxes · advanced Finder · printable QR labels · planning insights and professional reports\n\nYour existing records, basic exports and encrypted backup stay accessible without Premium.\n\nPurchasing and restoring use Amazon and our receipt-verification service. Your inventory stays on this device. Verified Premium works offline for up to 30 days before reconnecting.",
     "product_feature_bullets": [
       "Search boxes by what is inside",
       "See what is inside",
@@ -41,85 +41,85 @@
       "scene": "dashboard",
       "headline": "Prepare for moving day",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/en-AU-dashboard.png",
-      "premium_sha256": "8e49a295d6bb84f8f06da741c84b787214eacf329ff4758080c7b030f73788e1",
+      "premium_sha256": "c16ebeb39bc54bc29449b301187f249e5a1279278e1ad15289c93854e06effab",
       "native_alternative": "deliverables/validation/fire/screenshots/en-AU-worldwide-dashboard.png",
-      "native_sha256": "11738eb1846aca143fc87092ce491ed2aac81139bcc223c5bc44665668035e79"
+      "native_sha256": "4d4406819baa8242ccf63c124579e65560889f11bc9d0f20a54eab5d4c47108d"
     },
     {
       "order": 2,
       "scene": "finder",
       "headline": "Search boxes by what is inside",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/en-AU-finder.png",
-      "premium_sha256": "3069495aa42f9f5538035c651ca8fe6b7fb29c15a114e55fd04274b93bdf971a",
+      "premium_sha256": "0ebea94897740baa9b26fba2260db403a35ea6713bad13b11b68c7b0c4d7c439",
       "native_alternative": "deliverables/validation/fire/screenshots/en-AU-worldwide-finder.png",
-      "native_sha256": "30466f59adce0302161bb0e2dcf895ee042d59d3c91efc102a0f77cece07a63b"
+      "native_sha256": "5c4fddcd5fd4a951bdceebb0d7ff1ed96fd26bb15aab62951a575226572d4d48"
     },
     {
       "order": 3,
       "scene": "label-preview",
       "headline": "Print QR labels for your boxes",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/en-AU-label-preview.png",
-      "premium_sha256": "a349d536370717fbd73ba139ffca65ad1883401dfba40d5e515876b10723add0",
+      "premium_sha256": "9431a90f5d6c42f5463bf58e79e1b77136f573de9eeccef6814e329fc680f5dc",
       "native_alternative": "deliverables/validation/fire/screenshots/en-AU-worldwide-label-preview.png",
-      "native_sha256": "44bfc71d2d843ba2dc61d9bf6ed01bd3ddfd92a7daa7b70b5f12e62e11bed39c"
+      "native_sha256": "36e6eda4f32056017d72cdc07c833ef518cb464d511b873bb59080d960dc5cee"
     },
     {
       "order": 4,
       "scene": "contents",
       "headline": "See what is inside",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/en-AU-contents.png",
-      "premium_sha256": "1ea75dfe54762a519386399847df010cfe4ef52432d07580134ac4564e711df4",
+      "premium_sha256": "f6c967c29393e734a894d80c2a357821c21585fc31227266f322f27fb7c901ba",
       "native_alternative": "deliverables/validation/fire/screenshots/en-AU-worldwide-contents.png",
-      "native_sha256": "b7f29d0647f0276471604cc3b1303a6776ea3f11ec6a19e69958db2d5063587b"
+      "native_sha256": "8c6f1716d119f5923797352ce6b87c3bb5ee716103b1b09cf1c0706485bd2c79"
     },
     {
       "order": 5,
       "scene": "rooms",
       "headline": "Pack one room at a time",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/en-AU-rooms.png",
-      "premium_sha256": "ca99bae598298a47625658dc29349a465832cd8e4b7e16a83ba9229a00be55b1",
+      "premium_sha256": "7abfa429b904da5fc80d95439ea34680aebb8cefca28800b221962e46b3f0bff",
       "native_alternative": "deliverables/validation/fire/screenshots/en-AU-worldwide-rooms.png",
-      "native_sha256": "184c010816248a852328157210d3f36f405ebd1d7715e984d325a5883f44b660"
+      "native_sha256": "06cd2eff6fb607e5850415cd211dfbbb0b3f8f9c8eeda3c44a535125790e2453"
     },
     {
       "order": 6,
       "scene": "tasks",
       "headline": "Keep moving tasks together",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/en-AU-tasks.png",
-      "premium_sha256": "57bf6534b17326449098a74d0fba6984659c0e8dd6dbbef517d8cad512403a37",
+      "premium_sha256": "6c731ee5f0ba047246425dd68351ff3e3ff2056222083c277d9be0c3f0bf8a0a",
       "native_alternative": "deliverables/validation/fire/screenshots/en-AU-worldwide-tasks.png",
-      "native_sha256": "10100a60e30dcfc62670e0b3d2ebed024610e4f7e785287f62241775958be90e"
+      "native_sha256": "3dc7d5bf3b08b3be8ea046b2897091d8b8ccb74db03bd8fcc843f65c348034a7"
     },
     {
       "order": 7,
       "scene": "trips",
       "headline": "Check boxes as they arrive",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/en-AU-trips.png",
-      "premium_sha256": "71c657269fe4891e7e02e4f4977263927c73fae2f0e85522d5452aaa74f2c76b",
+      "premium_sha256": "4c33bde818da056837a6ebb7d6f0b313ace2ed5b5e16675a20c1ad6aa6550cbb",
       "native_alternative": "deliverables/validation/fire/screenshots/en-AU-worldwide-trips.png",
-      "native_sha256": "162d348f2e14a92f21955b4c89858d9a8387df5e0b03c8ad4abfee2afdf926b1"
+      "native_sha256": "e5fc0c3022561d8a032af9a716bd16b8fcfe21b0dc72000188307e615f68f60d"
     },
     {
       "order": 8,
       "scene": "budget",
       "headline": "Keep track of moving costs",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/en-AU-budget.png",
-      "premium_sha256": "bdd0c799191d73904a2a327d26d953530873ba46f3dd513a474742c3d3c16f1e",
+      "premium_sha256": "64eb4d55a5a0a70ae52a50ba1dd2b983e530fd62747f970b5c512c25d558e1af",
       "native_alternative": "deliverables/validation/fire/screenshots/en-AU-worldwide-budget.png",
-      "native_sha256": "1df69c1bae5e1c6e16c00c5b14702a2b431fce663e95e50839f1f506ccace95d"
+      "native_sha256": "880e9c65f66106cd45fc85016a9254107635505568b37b97da31837718aa5c90"
     },
     {
       "order": 9,
       "scene": "quotes",
       "headline": "Compare saved moving quotes",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/en-AU-quotes.png",
-      "premium_sha256": "a51a08de8e548d5df777694166d5944bb07d0f4a5945de85e7fbb1d83cd311fa",
+      "premium_sha256": "3e1dda58a38c5506845c56a97328a559eb6d81cd97fb844f1dad5bb52d76d643",
       "native_alternative": "deliverables/validation/fire/screenshots/en-AU-worldwide-quotes.png",
-      "native_sha256": "90648eeed38065aa140b16f4e9aabff7ead7a5c418cb08cefa145dc548c2c2f9"
+      "native_sha256": "388fd3914fd016e6a1b0d2bbba2a301bbb63b3e047ae900851651ea8488d4f4d"
     }
   ],
-  "source_apk_sha256": "0bd12b01a953e0610859fd0db45a180ee9b3835abd41fbf05e8291141751d52f",
-  "source_test_apk_sha256": "d75f30548e95adb0a6836fad48ccd0b06d9459f68b563feecd0436678a72cb6f",
+  "source_apk_sha256": "7a2dc1179e7d9c71a89f3bac8ce00b0bd61c01eecc0738866ef0f235bdb261cf",
+  "source_test_apk_sha256": "b214361a8c0d9fb54d159909f91477a14f193f9442cd65421b0a72e943ed5f64",
   "limits_source": "https://developer.amazon.com/docs/app-submission/add-store-listing-information",
   "recommended_category": "Productivity; confirm the actual console category",
   "github_urls": {
@@ -135,5 +135,5 @@
     "user_data_privacy_questionnaire": null,
     "owner_signed_release": null
   },
-  "asset_note": "Premium compositions are the preferred candidates for review. Use native alternatives when the actual field requires app-only images. Console acceptance and native-language review remain unverified."
+  "asset_note": "Premium compositions are the preferred candidates for review. Captures use an explicit androidTest-only Premium fixture; they do not verify purchases. Use native alternatives when the actual field requires app-only images. Console acceptance and native-language review remain unverified."
 }

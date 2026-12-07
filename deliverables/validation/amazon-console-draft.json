@@ -712,10 +712,11 @@
   "rating_answers_entered": 13,
   "rating_fields_unanswered": [],
   "pending": [
-    "Production receipt hosting approval and protected server configuration",
-    "Deployed verifier/LAT/refund/account-switch validation and signed 0.6.0",
-    "Replace old 0.5.0 binary, notes, app descriptions and galleries",
-    "Native-language and broader device/privacy/accessibility release reviews"
+    "Cloudflare sign-in to confirm Workers Free; existing OAuth billing read returns 403",
+    "Protected RVS secret/server signing key and live deployment verification",
+    "LAT/refund/account-switch checks and signed configured 0.6.0",
+    "Replace old 0.5.0 binary, reviewer notes, descriptions and galleries",
+    "Native-language and broader release reviews"
   ],
   "defaults_not_commercially_approved": {
     "distribution": "All countries and regions"
@@ -1139,5 +1140,19 @@
       "BRL": "59.15"
     },
     "submitted": false
+  },
+  "development_candidate": {
+    "version_name": "0.6.0",
+    "version_code": 6,
+    "owner_signed": false,
+    "uploaded_to_amazon": false,
+    "fire_declared_cases": 68,
+    "fire_failures": 0,
+    "fire_seconds": 504.577,
+    "worldwide_scenes": 198,
+    "premium_dialog_captures": 22,
+    "screenshot_packets_refreshed": true,
+    "live_console_screenshots_refreshed": false,
+    "production_receipt_configuration": "pending Cloudflare plan confirmation and protected setup"
   }
 }

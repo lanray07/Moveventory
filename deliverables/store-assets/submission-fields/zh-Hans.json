@@ -7,7 +7,7 @@
   "listing_fields": {
     "display_title": "Moveventory 移动盒子探测器",
     "short_description": "查找记录的属性,跟踪移动盒子,并印刷私人 QR 标签",
-    "long_description": "包装一个计划。 Moveventory 保留您的移动盒子和属品的本地记录,没有强制性账户。\n\n搜索项目名称、描述、类别、标签、房间和框代码 查找记录的框及其最后保存位置 不同框中的类似属性在搜索结果中分开。\n\n打印可读的标签与盒子代码,名称,目的地房间和处理旗帜。 PDF 单人或单人 PNG 标签: 内容默认排除。 QR 代码包含随机识别器,另一个设备需要恢复的数据库来解决它们。\n\n集中管理房间、搬家任务、运输、仓储和支出。逐箱记录装车与交付确认，并记录搬家报价相关的付款和退款。\n\n出口移动报告和存档. 选择哪些私人详细信息要包含. 出口报告不加密. 照片和文件在设备上加密并包含在密码保护的备份中。\n\nMoveventory 记录您输入的内容. 它不会物理地找到盒子或提供现场车辆跟踪. 语音搜索和语音重复取决于兼容的设备服务和语言. 打印取决于兼容的Android服务和您的打印机。",
+    "long_description": "包装一个计划。 Moveventory 保留您的移动盒子和属品的本地记录,没有强制性账户。\n\n搜索项目名称、描述、类别、标签、房间和框代码 查找记录的框及其最后保存位置 不同框中的类似属性在搜索结果中分开。\n\n打印可读的标签与盒子代码,名称,目的地房间和处理旗帜。 PDF 单人或单人 PNG 标签: 内容默认排除。 QR 代码包含随机识别器,另一个设备需要恢复的数据库来解决它们。\n\n集中管理房间、搬家任务、运输、仓储和支出。逐箱记录装车与交付确认，并记录搬家报价相关的付款和退款。\n\n出口移动报告和存档. 选择哪些私人详细信息要包含. 出口报告不加密. 照片和文件在设备上加密并包含在密码保护的备份中。\n\nMoveventory 记录您输入的内容. 它不会物理地找到盒子或提供现场车辆跟踪. 语音搜索和语音重复取决于兼容的设备服务和语言. 打印取决于兼容的Android服务和您的打印机。\n\n一次购买，今后搬家也能使用Premium。无需订阅。\n\n免费版：1个进行中的项目、最多20个箱子、基本搜索和单张标签预览。\n\n不限项目和箱子数量 · 高级搜索 · QR标签打印 · 分析与报告\n\n即使没有Premium，现有记录、基本导出和加密备份仍可使用。\n\nAmazon和我们的服务会在线验证购买。物品记录保存在此设备上。请至少每30天联网一次，以更新Premium验证。",
     "product_feature_bullets": [
       "根据物品查找收纳箱",
       "查看箱内物品",
@@ -41,85 +41,85 @@
       "scene": "dashboard",
       "headline": "为搬家当天做好准备",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/zh-Hans-dashboard.png",
-      "premium_sha256": "fca020159648944b11822d972a41f74ba44394a23b3ca3dae9e9c37516e5436c",
+      "premium_sha256": "4a35997572104e33c3d05ff97ecf19032d340d5953a806a788d22b41160fb456",
       "native_alternative": "deliverables/validation/fire/screenshots/zh-Hans-worldwide-dashboard.png",
-      "native_sha256": "601eee7ab5f97a574f2a47f26efc017ef4e82ab4de2de8a3ebe9895ee8dac8e9"
+      "native_sha256": "070bcd8ed530b549bf09bd9d71b415ece175d9638429e328412bf60e49e1c872"
     },
     {
       "order": 2,
       "scene": "finder",
       "headline": "根据物品查找收纳箱",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/zh-Hans-finder.png",
-      "premium_sha256": "fc926d6f2d8f67474c93efca074756671abba73846555c6d066791928e8ac35b",
+      "premium_sha256": "ddfdc815ccc3eaace31fb8ef826da6e29d4bb5955ffc572c20b4d3790c3cad50",
       "native_alternative": "deliverables/validation/fire/screenshots/zh-Hans-worldwide-finder.png",
-      "native_sha256": "3ee25786c3414136e72afead88887535a7374953c21d3b1d4f6a26616713e52d"
+      "native_sha256": "bb9fe70c80e2118f187c698ded60e0302da43523a5530d195f7e845201462055"
     },
     {
       "order": 3,
       "scene": "label-preview",
       "headline": "为你的箱子打印QR标签",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/zh-Hans-label-preview.png",
-      "premium_sha256": "99d2d198cbf41d05c606b151f7378a29122b93574d0bd60281866debb22ef333",
+      "premium_sha256": "439be56995035fbc34ee9a7a326b26e6492faecf8e242cf2b3e762e130913ec4",
       "native_alternative": "deliverables/validation/fire/screenshots/zh-Hans-worldwide-label-preview.png",
-      "native_sha256": "e0710966eee5c113d945a42ed24f4a3d168a0a64ab82f24c728f34e9a6708678"
+      "native_sha256": "e39f3cb98d624f6c7d9d371b5fc8a6ee39b98e922248efdefb71c11371b6d422"
     },
     {
       "order": 4,
       "scene": "contents",
       "headline": "查看箱内物品",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/zh-Hans-contents.png",
-      "premium_sha256": "3ffcb3fee75173236616fc6a7b32501097cbb6038d0149171187bed4ce8ae8c8",
+      "premium_sha256": "ab29427b467aab9338cae43f58ea5e776ffc768e9a422cc7a9d46a3523ce2b8a",
       "native_alternative": "deliverables/validation/fire/screenshots/zh-Hans-worldwide-contents.png",
-      "native_sha256": "28a5c637b99d1eb54049c9fab39bcd0085949326f5584b6ce7974a09e75fbbd0"
+      "native_sha256": "952b37635c9ee33cd9316f47b9adf1fe618a7aca82d0c727b6d2d84624564344"
     },
     {
       "order": 5,
       "scene": "rooms",
       "headline": "逐个房间打包",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/zh-Hans-rooms.png",
-      "premium_sha256": "c85bae40aeca5aa094bd0a733702142bcc07f410328d212a49cdfef97a71309c",
+      "premium_sha256": "6c5b1dfca0bfeefe4f98d48fe1f996364ae60252029497741bdceee0998f21f9",
       "native_alternative": "deliverables/validation/fire/screenshots/zh-Hans-worldwide-rooms.png",
-      "native_sha256": "e86ff273e650508e841ad48c9f25a667b73cf716b9d020a09cd7de750428d9dc"
+      "native_sha256": "69812ee357d43c0e606cc605952132093834afa46a97abfedcf5723cc66756e2"
     },
     {
       "order": 6,
       "scene": "tasks",
       "headline": "集中管理搬家待办事项",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/zh-Hans-tasks.png",
-      "premium_sha256": "c73156de1947f785fb7b76e0e8516c0879599dd87e8b887a26d05d75d1cc8471",
+      "premium_sha256": "6df60de5217c216d58ab6cf9093af05638c48e95f1c79e3f2a8c73bca11ab563",
       "native_alternative": "deliverables/validation/fire/screenshots/zh-Hans-worldwide-tasks.png",
-      "native_sha256": "50013659443a2b496415d8adb9a047c52c08e8015a7610e5a4c95582e4a02041"
+      "native_sha256": "f9aee841150b552b6ee333d6af7a362fa8ffc52faa413df8b154e9d25491f747"
     },
     {
       "order": 7,
       "scene": "trips",
       "headline": "到达后逐箱核对",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/zh-Hans-trips.png",
-      "premium_sha256": "d64c557409d8f764a85b11aa22b34bb56a073bc55b7ab841c92956528d20b327",
+      "premium_sha256": "5478de9ac96fdf4cead82808f228b1ff1230ab310886afee181d39986ae50e68",
       "native_alternative": "deliverables/validation/fire/screenshots/zh-Hans-worldwide-trips.png",
-      "native_sha256": "ed3949b4390642792da4c177d23b5729a0b6db896f50bb20d24925805f4a5ed0"
+      "native_sha256": "17063274b81535d68d0cd656fee996f4a4f51325379d2f1605bf1627a9004345"
     },
     {
       "order": 8,
       "scene": "budget",
       "headline": "记录搬家费用",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/zh-Hans-budget.png",
-      "premium_sha256": "7209ee6a2352f0f3940bc469f3f68bc031dd9f4deec19c7ad6568a7907c1cf0a",
+      "premium_sha256": "4ecfbd9ee87c33d369d8f123a24931ee68c5a65fe5250bf0e1bb111e96422366",
       "native_alternative": "deliverables/validation/fire/screenshots/zh-Hans-worldwide-budget.png",
-      "native_sha256": "f4aba3535875e255318327d39dc6806661e52147dfc28fa922da6714b13cb396"
+      "native_sha256": "d75d5e37c4ba241fad689c120ecf99279fb9a24f2ae212147e84e809b9e996aa"
     },
     {
       "order": 9,
       "scene": "quotes",
       "headline": "比较已保存的搬家报价",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/zh-Hans-quotes.png",
-      "premium_sha256": "38d109e098ba6b514d49b70dc8327288fb7e0cefdcb269ad6439f69e38923e14",
+      "premium_sha256": "322adb41c348a1b2ec449e4e78d5a4bc571e2146df2a5c4694868ea6b09ed452",
       "native_alternative": "deliverables/validation/fire/screenshots/zh-Hans-worldwide-quotes.png",
-      "native_sha256": "032a84b1266c1f456d32e823b61a0c79185ce20089c923bca48eaf3a8b0a6411"
+      "native_sha256": "b83a657512bbaf8f0956e597e5649984399a6002deec9a7f6d0267f1fb9ca859"
     }
   ],
-  "source_apk_sha256": "0bd12b01a953e0610859fd0db45a180ee9b3835abd41fbf05e8291141751d52f",
-  "source_test_apk_sha256": "d75f30548e95adb0a6836fad48ccd0b06d9459f68b563feecd0436678a72cb6f",
+  "source_apk_sha256": "7a2dc1179e7d9c71a89f3bac8ce00b0bd61c01eecc0738866ef0f235bdb261cf",
+  "source_test_apk_sha256": "b214361a8c0d9fb54d159909f91477a14f193f9442cd65421b0a72e943ed5f64",
   "limits_source": "https://developer.amazon.com/docs/app-submission/add-store-listing-information",
   "recommended_category": "Productivity; confirm the actual console category",
   "github_urls": {
@@ -135,5 +135,5 @@
     "user_data_privacy_questionnaire": null,
     "owner_signed_release": null
   },
-  "asset_note": "Premium compositions are the preferred candidates for review. Use native alternatives when the actual field requires app-only images. Console acceptance and native-language review remain unverified."
+  "asset_note": "Premium compositions are the preferred candidates for review. Captures use an explicit androidTest-only Premium fixture; they do not verify purchases. Use native alternatives when the actual field requires app-only images. Console acceptance and native-language review remain unverified."
 }

@@ -7,7 +7,7 @@
   "listing_fields": {
     "display_title": "Moveventory 移動盒子探測器",
     "short_description": "查找記錄的屬性,跟蹤移動盒子,並印刷私人 QR 標籤",
-    "long_description": "包裝一個計劃。 Moveventory 保留您的移動盒子和屬品的本地記錄,沒有強制性賬戶。\n\n搜索項目名稱、描述、類別、標籤、房間和框代碼 查找記錄的框及其最後保存位置 不同框中的類似屬性在搜索結果中分開。\n\n打印可讀的標籤與盒子代碼,名稱,目的地房間和處理旗幟。 PDF 單人或單人 PNG 標籤: 內容默認排除。 QR 代碼包含隨機識別器,另一個設備需要恢復的數據庫來解決它們。\n\n集中管理房間、搬家任務、運輸、倉儲和支出。逐箱記錄裝車與交付確認，並記錄搬家報價相關的付款和退款。\n\n出口移動報告和存檔. 選擇哪些私人詳細信息要包含. 出口報告不加密. 照片和文件在設備上加密幷包含在密碼保護的備份中。\n\nMoveventory 記錄您輸入的內容. 它不會物理地找到盒子或提供現場車輛跟蹤. 語音搜索和語音重複取決於兼容的設備服務和語言. 打印取決於兼容的Android服務和您的打印機。",
+    "long_description": "包裝一個計劃。 Moveventory 保留您的移動盒子和屬品的本地記錄,沒有強制性賬戶。\n\n搜索項目名稱、描述、類別、標籤、房間和框代碼 查找記錄的框及其最後保存位置 不同框中的類似屬性在搜索結果中分開。\n\n打印可讀的標籤與盒子代碼,名稱,目的地房間和處理旗幟。 PDF 單人或單人 PNG 標籤: 內容默認排除。 QR 代碼包含隨機識別器,另一個設備需要恢復的數據庫來解決它們。\n\n集中管理房間、搬家任務、運輸、倉儲和支出。逐箱記錄裝車與交付確認，並記錄搬家報價相關的付款和退款。\n\n出口移動報告和存檔. 選擇哪些私人詳細信息要包含. 出口報告不加密. 照片和文件在設備上加密幷包含在密碼保護的備份中。\n\nMoveventory 記錄您輸入的內容. 它不會物理地找到盒子或提供現場車輛跟蹤. 語音搜索和語音重複取決於兼容的設備服務和語言. 打印取決於兼容的Android服務和您的打印機。\n\n一次購買，今後搬家也能使用Premium。無需訂閱。\n\n免費版：1個進行中的專案、最多20個箱子、基本搜尋和單張標籤預覽。\n\n不限專案和箱子數量 · 進階搜尋 · QR標籤列印 · 分析與報告\n\n即使沒有Premium，現有記錄、基本導出和加密備份仍可使用。\n\nAmazon和我們的服務會在線驗證購買。物品記錄保存在此設備上。請至少每30天聯網一次，以更新Premium驗證。",
     "product_feature_bullets": [
       "依物品查找收納箱",
       "查看箱內物品",
@@ -41,85 +41,85 @@
       "scene": "dashboard",
       "headline": "為搬家當天做好準備",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/zh-Hant-dashboard.png",
-      "premium_sha256": "1461c2f9d8b2092dda4ac7463d101561ad7a6574557e1864bd956557f8645a3a",
+      "premium_sha256": "ef2fa49566c0b22f89b44118847921f72cf440f9c8819e4716f193283f177611",
       "native_alternative": "deliverables/validation/fire/screenshots/zh-Hant-worldwide-dashboard.png",
-      "native_sha256": "256c5b673d9a194eb34bafa9b4222f726fe3d9726eb28247105da761febcc7f5"
+      "native_sha256": "95abc0869551bbb4494e0e04e2ad92b832f3bc1a37e00b8a6a852c4e242c7818"
     },
     {
       "order": 2,
       "scene": "finder",
       "headline": "依物品查找收納箱",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/zh-Hant-finder.png",
-      "premium_sha256": "87429539357e3904f6c1cb959a84a9c75e5f7d19e06d0f57bb23da239308174b",
+      "premium_sha256": "593964d45d65423facea41a9fd10a0b00bfcd538174828b1f2331ae796240527",
       "native_alternative": "deliverables/validation/fire/screenshots/zh-Hant-worldwide-finder.png",
-      "native_sha256": "5dc252306ec6a8511b6b6e4334baea0665204504ad22abc025ee2932e0d5f649"
+      "native_sha256": "7ef031b06709825db08b6e8c21e6ebb6c8bdcc2b81f9cf5025503cedb149fad4"
     },
     {
       "order": 3,
       "scene": "label-preview",
       "headline": "為你的箱子列印QR標籤",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/zh-Hant-label-preview.png",
-      "premium_sha256": "93b8a15a4d3d1e1909f08140d348a4db321bf3d28762c55155f9b112bcc763d5",
+      "premium_sha256": "cc0ed0242563b91f198fd720d34ff29c04e2117d921fed80535523601daab2d3",
       "native_alternative": "deliverables/validation/fire/screenshots/zh-Hant-worldwide-label-preview.png",
-      "native_sha256": "4c6b86a1d31b15db6e4b492cfa033ebec0d53a9cbf7af70fad210e02f14023ba"
+      "native_sha256": "793a38ad1aa0a755f7d5a4ced063297964604a8839fe31ea4417e3e564e032df"
     },
     {
       "order": 4,
       "scene": "contents",
       "headline": "查看箱內物品",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/zh-Hant-contents.png",
-      "premium_sha256": "1ff0e250212a0d12de9237d9a4d737d612f267f692bf3d3cbbb8ba363ec9cca8",
+      "premium_sha256": "9a6c8c2d5192d078937a31ee9d77d9c8a67515307ae3de12e0f26dda1e3c30a6",
       "native_alternative": "deliverables/validation/fire/screenshots/zh-Hant-worldwide-contents.png",
-      "native_sha256": "3067aa3a4f51dcc069216b45c448fbebf9cbcd5eb80becf8632a4129cbaa40d1"
+      "native_sha256": "de2f4e7e4282f60b9b96eef8d924772068f023403aba3de983b534b6b6c28290"
     },
     {
       "order": 5,
       "scene": "rooms",
       "headline": "逐個房間打包",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/zh-Hant-rooms.png",
-      "premium_sha256": "4ce345a21413e36e4f8c2bfc8c5151d81bc81a4a0bb028256d524478a4b1fdbe",
+      "premium_sha256": "7caa740254364fa7b6a65e6b54d44b511d85313449d35330187dc07ae4958677",
       "native_alternative": "deliverables/validation/fire/screenshots/zh-Hant-worldwide-rooms.png",
-      "native_sha256": "16790352fb6b12a34237decfaa47a2e19ea44458588c140f4c5e551a277b9b18"
+      "native_sha256": "94542fe97740776a8e0c49772cc6f799363e85297f74b0d85b68766fa81097c3"
     },
     {
       "order": 6,
       "scene": "tasks",
       "headline": "集中管理搬家待辦事項",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/zh-Hant-tasks.png",
-      "premium_sha256": "359edf6612e0a2575acc881f1f8c1900dcc3f884efcb50bb5b9743469b9a1436",
+      "premium_sha256": "1e7be995ca0ad6e260484843f74bd49df6f9443f29d30357e375f59d9017f707",
       "native_alternative": "deliverables/validation/fire/screenshots/zh-Hant-worldwide-tasks.png",
-      "native_sha256": "0aeacc65c16b6d565d834752df55122ddfdf624f1458f96cdc3a0c1a8f7f39a1"
+      "native_sha256": "5aa5e6397b5c2fb7f95985ab3f2d540310bc3c99820162251e9980253dc96a6c"
     },
     {
       "order": 7,
       "scene": "trips",
       "headline": "抵達後逐箱核對",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/zh-Hant-trips.png",
-      "premium_sha256": "eafdf003b1a79666f0f010ed00026ce8ef3d98f8162601b3e6a3684a6deb4f64",
+      "premium_sha256": "a2a6d95f6a9563f052bbc816bc06e7ce70d423013370eae07a6c6a70024940b4",
       "native_alternative": "deliverables/validation/fire/screenshots/zh-Hant-worldwide-trips.png",
-      "native_sha256": "6144942c3db62ae0e9dcfa8fac00d4c7fa5a0339aacea7aecc30f2841942e940"
+      "native_sha256": "6f8ed6591dce658f3ad1fc6ceb476263f7a5a703cfdb577fd346da7460a86dbd"
     },
     {
       "order": 8,
       "scene": "budget",
       "headline": "記錄搬家費用",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/zh-Hant-budget.png",
-      "premium_sha256": "48fa0d9b746337c6d51ca5aae64f231be2d4bc01cb7e9eebed92b0743bbed96c",
+      "premium_sha256": "be5ab4c3930358093551141b71eda6b577904260294a50e537eead5e18b90284",
       "native_alternative": "deliverables/validation/fire/screenshots/zh-Hant-worldwide-budget.png",
-      "native_sha256": "22b0ab3a0313e76f27486ee21ebf1ad0f6f7db9582986ba5729dded5e8a45286"
+      "native_sha256": "5db2d1699aa78f1ae512153c6f60865a25cf5e0bcf9b2ae3ae306410dc1f0888"
     },
     {
       "order": 9,
       "scene": "quotes",
       "headline": "比較已儲存的搬家報價",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/zh-Hant-quotes.png",
-      "premium_sha256": "a4776e3094d4258a526c93f7eb3aea2951594923c58bd4962de3bb599d2759f5",
+      "premium_sha256": "ace3221f96e33f0d8bb9b6db66571110650ba817fc43470e2a5658e833cbd5ae",
       "native_alternative": "deliverables/validation/fire/screenshots/zh-Hant-worldwide-quotes.png",
-      "native_sha256": "ca2674946ebc859cfcb503b614a6a4ee9ab211892026d7de51a06a44855b4ecb"
+      "native_sha256": "f973806b2e0bf1554decfa4b36926913941317d24b78eb3f6c1be49fa19b2f5e"
     }
   ],
-  "source_apk_sha256": "0bd12b01a953e0610859fd0db45a180ee9b3835abd41fbf05e8291141751d52f",
-  "source_test_apk_sha256": "d75f30548e95adb0a6836fad48ccd0b06d9459f68b563feecd0436678a72cb6f",
+  "source_apk_sha256": "7a2dc1179e7d9c71a89f3bac8ce00b0bd61c01eecc0738866ef0f235bdb261cf",
+  "source_test_apk_sha256": "b214361a8c0d9fb54d159909f91477a14f193f9442cd65421b0a72e943ed5f64",
   "limits_source": "https://developer.amazon.com/docs/app-submission/add-store-listing-information",
   "recommended_category": "Productivity; confirm the actual console category",
   "github_urls": {
@@ -135,5 +135,5 @@
     "user_data_privacy_questionnaire": null,
     "owner_signed_release": null
   },
-  "asset_note": "Premium compositions are the preferred candidates for review. Use native alternatives when the actual field requires app-only images. Console acceptance and native-language review remain unverified."
+  "asset_note": "Premium compositions are the preferred candidates for review. Captures use an explicit androidTest-only Premium fixture; they do not verify purchases. Use native alternatives when the actual field requires app-only images. Console acceptance and native-language review remain unverified."
 }

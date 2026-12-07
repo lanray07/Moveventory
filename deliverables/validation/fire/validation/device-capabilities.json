@@ -7,5 +7,6 @@
   "printingFrameworkAvailable": true,
   "microphonePermissionGranted": false,
   "cameraPermissionGranted": false,
+  "internetPermissionForBilling": true,
   "cameraScanPhysicalPrintAndSpokenLanguageTests": "NOT TESTED"
 }

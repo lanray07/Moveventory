@@ -7,7 +7,7 @@
   "listing_fields": {
     "display_title": "Moveventory - Inventaris voor je verhuizing",
     "short_description": "Vind je geregistreerde spullen, organiseer verhuisdozen en print QR-etiketten.",
-    "long_description": "Bereid je verhuizing voor met Moveventory. Bewaar een lokale inventaris van je dozen en spullen op je apparaat, zonder verplicht account.\n\nZoek op naam, beschrijving, categorie, tag, kamer of dooscode. Vind de bijbehorende doos en de laatst opgeslagen locatie. Vergelijkbare spullen in verschillende dozen blijven afzonderlijk zichtbaar.\n\nPrint etiketten met dooscode, naam, bestemmingskamer en instructies voor het hanteren. Exporteer meerdere etiketten als PDF of losse etiketten als PNG. De inhoud wordt standaard verborgen. QR-codes bevatten willekeurige identificatiecodes; op een ander apparaat moet je de database herstellen om ze te herkennen.\n\nOrganiseer kamers, verhuistaken, ritten, opslag en uitgaven. Registreer het laden en afleveren van elke doos, plus betalingen en terugbetalingen bij verhuisoffertes.\n\nExporteer rapporten en inventarissen en kies welke privégegevens je opneemt. Geëxporteerde rapporten zijn niet versleuteld. Foto's en documenten worden op het apparaat versleuteld en opgenomen in back-ups met wachtwoordbeveiliging.\n\nMoveventory toont de gegevens die je invoert. De app spoort dozen niet fysiek op en volgt geen voertuigen in realtime. Spraakzoeken en voorlezen zijn afhankelijk van geschikte apparaatdiensten en talen. Printen vereist geschikte Android-diensten en een compatibele printer.",
+    "long_description": "Bereid je verhuizing voor met Moveventory. Bewaar een lokale inventaris van je dozen en spullen op je apparaat, zonder verplicht account.\n\nZoek op naam, beschrijving, categorie, tag, kamer of dooscode. Vind de bijbehorende doos en de laatst opgeslagen locatie. Vergelijkbare spullen in verschillende dozen blijven afzonderlijk zichtbaar.\n\nPrint etiketten met dooscode, naam, bestemmingskamer en instructies voor het hanteren. Exporteer meerdere etiketten als PDF of losse etiketten als PNG. De inhoud wordt standaard verborgen. QR-codes bevatten willekeurige identificatiecodes; op een ander apparaat moet je de database herstellen om ze te herkennen.\n\nOrganiseer kamers, verhuistaken, ritten, opslag en uitgaven. Registreer het laden en afleveren van elke doos, plus betalingen en terugbetalingen bij verhuisoffertes.\n\nExporteer rapporten en inventarissen en kies welke privégegevens je opneemt. Geëxporteerde rapporten zijn niet versleuteld. Foto's en documenten worden op het apparaat versleuteld en opgenomen in back-ups met wachtwoordbeveiliging.\n\nMoveventory toont de gegevens die je invoert. De app spoort dozen niet fysiek op en volgt geen voertuigen in realtime. Spraakzoeken en voorlezen zijn afhankelijk van geschikte apparaatdiensten en talen. Printen vereist geschikte Android-diensten en een compatibele printer.\n\nEenmalig betalen. Premium voor toekomstige verhuizingen. Geen abonnement.\n\nGratis: één actief project, maximaal 20 dozen, eenvoudig zoeken en losse labelvoorbeelden.\n\nOnbeperkt projecten en dozen · geavanceerd zoeken · afdrukbare QR-labels · analyses en rapporten\n\nBestaande gegevens, basisexports en versleutelde back-ups blijven zonder Premium toegankelijk.\n\nAmazon en onze dienst controleren aankopen online. Je inventaris blijft op dit apparaat. Maak minstens elke 30 dagen verbinding om Premium opnieuw te verifiëren.",
     "product_feature_bullets": [
       "Vind je spullen in de juiste doos",
       "Bekijk wat erin zit",
@@ -41,85 +41,85 @@
       "scene": "dashboard",
       "headline": "Bereid je verhuizing voor",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/nl-NL-dashboard.png",
-      "premium_sha256": "355f721dd3041cb7b11bec3242e180e4583f00816963bb043805c14510c465ce",
+      "premium_sha256": "460170b2d8b215cd1b636929ea16026d00271204faefc83800c374a144aa8c70",
       "native_alternative": "deliverables/validation/fire/screenshots/nl-NL-worldwide-dashboard.png",
-      "native_sha256": "81092effac9134a02cde289fd9cf5790b58668dec4faf67de2e72c7803307495"
+      "native_sha256": "5c2d4a92557fabff027ca7f35bf04893131ccff65d730c626a4362bcaed9020b"
     },
     {
       "order": 2,
       "scene": "finder",
       "headline": "Vind je spullen in de juiste doos",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/nl-NL-finder.png",
-      "premium_sha256": "80f361fd277c7c4aa2431e64c8d936aad026ee51a69d481d4a8c0d9e8f3834c1",
+      "premium_sha256": "fa57adc48b4daaaa3d19b7e3fe736620752aa22995399a144f1c74b9f4b59b8d",
       "native_alternative": "deliverables/validation/fire/screenshots/nl-NL-worldwide-finder.png",
-      "native_sha256": "3c3ee591fcec24324ce298379e085a4845349f069624deb67d1256d6e738548c"
+      "native_sha256": "e319b105e3eab9cf82eaeff531428c7f14ea13ce30baa9effe3d25ab2c856dd0"
     },
     {
       "order": 3,
       "scene": "label-preview",
       "headline": "Print QR-etiketten voor je dozen",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/nl-NL-label-preview.png",
-      "premium_sha256": "3f261f032ff07c40f642e0bf7ead516befbd468f299899b53be8aae33fed558d",
+      "premium_sha256": "e9cf094f37a71c9e711ef41224c2b892160d60e29b466d3c4997731537a4e8c6",
       "native_alternative": "deliverables/validation/fire/screenshots/nl-NL-worldwide-label-preview.png",
-      "native_sha256": "b70a0f99bebfd141d0accd06cbcc83633a3db9c2d800d033637d2bd64ffc7272"
+      "native_sha256": "2e7592a31092d62978c2c9900e652558c068fd320d409a907ce903557777027a"
     },
     {
       "order": 4,
       "scene": "contents",
       "headline": "Bekijk wat erin zit",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/nl-NL-contents.png",
-      "premium_sha256": "da548628dc3fad97b5a211b1d57de63b318f23f07de15a7d2863f90d2040f107",
+      "premium_sha256": "6028c57d77e1a56702c06f63fbc7afb2312f10af2fe474c7b5643d2ce27bc9d9",
       "native_alternative": "deliverables/validation/fire/screenshots/nl-NL-worldwide-contents.png",
-      "native_sha256": "f8bcc7d36618dd64224178f7c23fbef72e8bc82741cbaccb766d4b48d954dfc3"
+      "native_sha256": "735ddf5f4470b8eb6aa8f00bd7f08177eb3c3a9f3405ca1ce0f957eb8efbfd30"
     },
     {
       "order": 5,
       "scene": "rooms",
       "headline": "Pak kamer voor kamer in",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/nl-NL-rooms.png",
-      "premium_sha256": "0370e456b07c166b1c491714923ea824cbfa1731ec8bdd0811ada49fc4dc678b",
+      "premium_sha256": "b3d8ce3dc124289e94b5722db7e5c32216035057575782158536250885a21ce8",
       "native_alternative": "deliverables/validation/fire/screenshots/nl-NL-worldwide-rooms.png",
-      "native_sha256": "44e951cbabf8ff30987e38d0925634b4be2128f9776ef6e35331b5de44ca5e67"
+      "native_sha256": "6e1342b6bbf61f6acbcb0a715d240bf9e3eda2c3acdc774b09e17b671313254b"
     },
     {
       "order": 6,
       "scene": "tasks",
       "headline": "Houd verhuistaken bij elkaar",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/nl-NL-tasks.png",
-      "premium_sha256": "9b7349112221b42ffad6c7b94418a00520d0f3f95253938f316f083f50e32c1e",
+      "premium_sha256": "e68b1ce3ba3b65d74d3c4c8f8353e86f4b9194a33f970f620f419bc555315880",
       "native_alternative": "deliverables/validation/fire/screenshots/nl-NL-worldwide-tasks.png",
-      "native_sha256": "316dd7e4b693a55856c4bced5e2fc2f729b581e7b77e48162d1c968e0378dbcd"
+      "native_sha256": "e1b8d7710e60d08cea87997dada6649677c9c050c1429735d97a223bf21f8b06"
     },
     {
       "order": 7,
       "scene": "trips",
       "headline": "Controleer dozen bij aankomst",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/nl-NL-trips.png",
-      "premium_sha256": "c122ff123fccf3bd80c940393d5940d84250c2a0f889f0ed3878ebad26f4f30d",
+      "premium_sha256": "28ca34f92a3d8844f62a045921d58917c813e419ebd77ef42e8b259f58973b8e",
       "native_alternative": "deliverables/validation/fire/screenshots/nl-NL-worldwide-trips.png",
-      "native_sha256": "efc341280f52e27180f2b5c8a3670afe77d14ee07e872067ab4096d8657dddf9"
+      "native_sha256": "ca26da0777cf7c01c9b8004a310a631dffca6986712b0152d91e1ef1f7cc397e"
     },
     {
       "order": 8,
       "scene": "budget",
       "headline": "Houd je verhuiskosten bij",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/nl-NL-budget.png",
-      "premium_sha256": "96c7e9221dc4e8edb5bc370c188ce063a1c455fdf5ab1b3ce9987bc2ebe0784f",
+      "premium_sha256": "7be6f7d6583befa9a885ada956cbe637044710399d395360caab3f3f37a8632f",
       "native_alternative": "deliverables/validation/fire/screenshots/nl-NL-worldwide-budget.png",
-      "native_sha256": "5cc6d8bce40ad0f997af2d41e52e83e730318d7ca120991c7214a11bc1d96998"
+      "native_sha256": "384bb3572a49a98de498c99b0b8c269aae00166ca3eeecd3744a217aebaf9120"
     },
     {
       "order": 9,
       "scene": "quotes",
       "headline": "Vergelijk opgeslagen verhuisoffertes",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/nl-NL-quotes.png",
-      "premium_sha256": "04be96d086a360228c41390593b1a3f963e1805eedab24694ce9217bbe1c7770",
+      "premium_sha256": "b75f2d1346d89bb47e4721db907348dd1613ad44305beb8193a0773d18eda1d6",
       "native_alternative": "deliverables/validation/fire/screenshots/nl-NL-worldwide-quotes.png",
-      "native_sha256": "36a131c880546f1cbf2c198ae7ea1ad5c2fc431257ccc4188e12681710bb568e"
+      "native_sha256": "62b519dfc4303ed58262b773dabab1dab21eb091035575519767ba48257d4f9c"
     }
   ],
-  "source_apk_sha256": "0bd12b01a953e0610859fd0db45a180ee9b3835abd41fbf05e8291141751d52f",
-  "source_test_apk_sha256": "d75f30548e95adb0a6836fad48ccd0b06d9459f68b563feecd0436678a72cb6f",
+  "source_apk_sha256": "7a2dc1179e7d9c71a89f3bac8ce00b0bd61c01eecc0738866ef0f235bdb261cf",
+  "source_test_apk_sha256": "b214361a8c0d9fb54d159909f91477a14f193f9442cd65421b0a72e943ed5f64",
   "limits_source": "https://developer.amazon.com/docs/app-submission/add-store-listing-information",
   "recommended_category": "Productivity; confirm the actual console category",
   "github_urls": {
@@ -135,5 +135,5 @@
     "user_data_privacy_questionnaire": null,
     "owner_signed_release": null
   },
-  "asset_note": "Premium compositions are the preferred candidates for review. Use native alternatives when the actual field requires app-only images. Console acceptance and native-language review remain unverified."
+  "asset_note": "Premium compositions are the preferred candidates for review. Captures use an explicit androidTest-only Premium fixture; they do not verify purchases. Use native alternatives when the actual field requires app-only images. Console acceptance and native-language review remain unverified."
 }

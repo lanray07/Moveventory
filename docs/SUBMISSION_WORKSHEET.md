@@ -8,6 +8,8 @@ User IDs and Device or other ID were changed to collected for App functionality 
 
 The older signed 0.5.0 binary and its screenshots/reviewer notes remain in the console. They must be replaced after production configuration and signing of a verified 0.6.0. Offline listing drafts now disclose monetization; these revised descriptions have not yet been copied into the app listing. Historical saved-form evidence follows; it is not current-build submission approval.
 
+The refreshed 0.6.0 Fire suite passes 68 declared cases with zero failures. All 198 native/premium feature candidates and 22 offline field packets were regenerated with current app/test-APK hashes, plus 22 Premium-dialog validation captures. The selected-language dialog defect found during testing is fixed. Cloudflare hosting preparation and real-runtime tests pass; plan confirmation and protected production configuration remain open. No refreshed asset or binary has yet replaced the old live-console draft.
+
 Status: **saved in the live Amazon console; not submitted or published**. Browser access recovered. The owner supplied the public support email, which was entered without adding it to this public repository. Draft identifiers and the manual verification audit are in `deliverables/validation/amazon-console-draft.json`.
 
 ## Saved and checked after reload

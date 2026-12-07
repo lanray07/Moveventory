@@ -4,7 +4,7 @@
     "scene": "dashboard",
     "archive_path": "en-GB/01-dashboard.png",
     "source": "deliverables/validation/fire/screenshots/en-GB-worldwide-dashboard.png",
-    "sha256": "829d333cba36f4ae55501ac45fccc44c3742042c484dad3cebb966a60babe2b9",
+    "sha256": "cd22125f620b9e7d7d10544a18e2a7f5336148c8162aaf2443e06131bfd3835d",
     "recommended_headline": "Prepare for moving day",
     "human_reviewed": false
   },
@@ -13,7 +13,7 @@
     "scene": "finder",
     "archive_path": "en-GB/02-finder.png",
     "source": "deliverables/validation/fire/screenshots/en-GB-worldwide-finder.png",
-    "sha256": "30466f59adce0302161bb0e2dcf895ee042d59d3c91efc102a0f77cece07a63b",
+    "sha256": "5c4fddcd5fd4a951bdceebb0d7ff1ed96fd26bb15aab62951a575226572d4d48",
     "recommended_headline": "Search boxes by what is inside",
     "human_reviewed": false
   },
@@ -22,7 +22,7 @@
     "scene": "contents",
     "archive_path": "en-GB/03-contents.png",
     "source": "deliverables/validation/fire/screenshots/en-GB-worldwide-contents.png",
-    "sha256": "b7f29d0647f0276471604cc3b1303a6776ea3f11ec6a19e69958db2d5063587b",
+    "sha256": "8c6f1716d119f5923797352ce6b87c3bb5ee716103b1b09cf1c0706485bd2c79",
     "recommended_headline": "See what is inside",
     "human_reviewed": false
   },
@@ -31,7 +31,7 @@
     "scene": "label-preview",
     "archive_path": "en-GB/04-label-preview.png",
     "source": "deliverables/validation/fire/screenshots/en-GB-worldwide-label-preview.png",
-    "sha256": "44bfc71d2d843ba2dc61d9bf6ed01bd3ddfd92a7daa7b70b5f12e62e11bed39c",
+    "sha256": "36e6eda4f32056017d72cdc07c833ef518cb464d511b873bb59080d960dc5cee",
     "recommended_headline": "Print QR labels for your boxes",
     "human_reviewed": false
   },
@@ -40,7 +40,7 @@
     "scene": "rooms",
     "archive_path": "en-GB/05-rooms.png",
     "source": "deliverables/validation/fire/screenshots/en-GB-worldwide-rooms.png",
-    "sha256": "184c010816248a852328157210d3f36f405ebd1d7715e984d325a5883f44b660",
+    "sha256": "06cd2eff6fb607e5850415cd211dfbbb0b3f8f9c8eeda3c44a535125790e2453",
     "recommended_headline": "Pack one room at a time",
     "human_reviewed": false
   },
@@ -49,7 +49,7 @@
     "scene": "tasks",
     "archive_path": "en-GB/06-tasks.png",
     "source": "deliverables/validation/fire/screenshots/en-GB-worldwide-tasks.png",
-    "sha256": "7ff70c64f265dbf642406bc446b3bdc2376165d360cd72b399ff69ad1ddc5cf7",
+    "sha256": "3dc7d5bf3b08b3be8ea046b2897091d8b8ccb74db03bd8fcc843f65c348034a7",
     "recommended_headline": "Keep moving tasks together",
     "human_reviewed": false
   },
@@ -58,7 +58,7 @@
     "scene": "trips",
     "archive_path": "en-GB/07-trips.png",
     "source": "deliverables/validation/fire/screenshots/en-GB-worldwide-trips.png",
-    "sha256": "162d348f2e14a92f21955b4c89858d9a8387df5e0b03c8ad4abfee2afdf926b1",
+    "sha256": "e5fc0c3022561d8a032af9a716bd16b8fcfe21b0dc72000188307e615f68f60d",
     "recommended_headline": "Check boxes as they arrive",
     "human_reviewed": false
   },
@@ -67,7 +67,7 @@
     "scene": "budget",
     "archive_path": "en-GB/08-budget.png",
     "source": "deliverables/validation/fire/screenshots/en-GB-worldwide-budget.png",
-    "sha256": "f738a47682b0bfa8d4a9f94339999c00521fbf5af9c2918d5be4b41abfea7f73",
+    "sha256": "fee72fea4dead47a928da6e65e3e01bf9782e703c9984d78aaa6f0ae8de780d0",
     "recommended_headline": "Keep track of moving costs",
     "human_reviewed": false
   },
@@ -76,7 +76,7 @@
     "scene": "quotes",
     "archive_path": "en-GB/09-quotes.png",
     "source": "deliverables/validation/fire/screenshots/en-GB-worldwide-quotes.png",
-    "sha256": "54cda094a0f501112af252d68c1c347a764c8c4c4bd2c032225d9a6fc6ae4954",
+    "sha256": "af742bae8f0e9d57a785e7fd92961156909ff54d2f3b3d550fbe2c39da466559",
     "recommended_headline": "Compare saved moving quotes",
     "human_reviewed": false
   },
@@ -85,7 +85,7 @@
     "scene": "dashboard",
     "archive_path": "en-US/01-dashboard.png",
     "source": "deliverables/validation/fire/screenshots/en-US-worldwide-dashboard.png",
-    "sha256": "11738eb1846aca143fc87092ce491ed2aac81139bcc223c5bc44665668035e79",
+    "sha256": "4d4406819baa8242ccf63c124579e65560889f11bc9d0f20a54eab5d4c47108d",
     "recommended_headline": "Prepare for moving day",
     "human_reviewed": false
   },
@@ -94,7 +94,7 @@
     "scene": "finder",
     "archive_path": "en-US/02-finder.png",
     "source": "deliverables/validation/fire/screenshots/en-US-worldwide-finder.png",
-    "sha256": "2115da8b3ab7259b96c116ef4fbed25e551298da477187a1d1b15bfa0d91cee1",
+    "sha256": "5c4fddcd5fd4a951bdceebb0d7ff1ed96fd26bb15aab62951a575226572d4d48",
     "recommended_headline": "Search boxes by what is inside",
     "human_reviewed": false
   },
@@ -103,7 +103,7 @@
     "scene": "contents",
     "archive_path": "en-US/03-contents.png",
     "source": "deliverables/validation/fire/screenshots/en-US-worldwide-contents.png",
-    "sha256": "b7f29d0647f0276471604cc3b1303a6776ea3f11ec6a19e69958db2d5063587b",
+    "sha256": "8c6f1716d119f5923797352ce6b87c3bb5ee716103b1b09cf1c0706485bd2c79",
     "recommended_headline": "See what is inside",
     "human_reviewed": false
   },
@@ -112,7 +112,7 @@
     "scene": "label-preview",
     "archive_path": "en-US/04-label-preview.png",
     "source": "deliverables/validation/fire/screenshots/en-US-worldwide-label-preview.png",
-    "sha256": "44bfc71d2d843ba2dc61d9bf6ed01bd3ddfd92a7daa7b70b5f12e62e11bed39c",
+    "sha256": "36e6eda4f32056017d72cdc07c833ef518cb464d511b873bb59080d960dc5cee",
     "recommended_headline": "Print QR labels for your boxes",
     "human_reviewed": false
   },
@@ -121,7 +121,7 @@
     "scene": "rooms",
     "archive_path": "en-US/05-rooms.png",
     "source": "deliverables/validation/fire/screenshots/en-US-worldwide-rooms.png",
-    "sha256": "184c010816248a852328157210d3f36f405ebd1d7715e984d325a5883f44b660",
+    "sha256": "f454321cd895e1d92043c68d2660674e683b26ebd5b4122abb449c160ba48927",
     "recommended_headline": "Pack one room at a time",
     "human_reviewed": false
   },
@@ -130,7 +130,7 @@
     "scene": "tasks",
     "archive_path": "en-US/06-tasks.png",
     "source": "deliverables/validation/fire/screenshots/en-US-worldwide-tasks.png",
-    "sha256": "7d203f9ddcd9b94babe93ab37e748a037e5e089e66e7318108ab1b1c2982aedd",
+    "sha256": "2e66f1c2ce2227e3596e87162ab4d3f6239c4672e61ddc7e458d3e299be5b287",
     "recommended_headline": "Keep moving tasks together",
     "human_reviewed": false
   },
@@ -139,7 +139,7 @@
     "scene": "trips",
     "archive_path": "en-US/07-trips.png",
     "source": "deliverables/validation/fire/screenshots/en-US-worldwide-trips.png",
-    "sha256": "162d348f2e14a92f21955b4c89858d9a8387df5e0b03c8ad4abfee2afdf926b1",
+    "sha256": "e5fc0c3022561d8a032af9a716bd16b8fcfe21b0dc72000188307e615f68f60d",
     "recommended_headline": "Check boxes as they arrive",
     "human_reviewed": false
   },
@@ -148,7 +148,7 @@
     "scene": "budget",
     "archive_path": "en-US/08-budget.png",
     "source": "deliverables/validation/fire/screenshots/en-US-worldwide-budget.png",
-    "sha256": "f738a47682b0bfa8d4a9f94339999c00521fbf5af9c2918d5be4b41abfea7f73",
+    "sha256": "fee72fea4dead47a928da6e65e3e01bf9782e703c9984d78aaa6f0ae8de780d0",
     "recommended_headline": "Keep track of moving costs",
     "human_reviewed": false
   },
@@ -157,7 +157,7 @@
     "scene": "quotes",
     "archive_path": "en-US/09-quotes.png",
     "source": "deliverables/validation/fire/screenshots/en-US-worldwide-quotes.png",
-    "sha256": "54cda094a0f501112af252d68c1c347a764c8c4c4bd2c032225d9a6fc6ae4954",
+    "sha256": "af742bae8f0e9d57a785e7fd92961156909ff54d2f3b3d550fbe2c39da466559",
     "recommended_headline": "Compare saved moving quotes",
     "human_reviewed": false
   },
@@ -166,7 +166,7 @@
     "scene": "dashboard",
     "archive_path": "en-AU/01-dashboard.png",
     "source": "deliverables/validation/fire/screenshots/en-AU-worldwide-dashboard.png",
-    "sha256": "11738eb1846aca143fc87092ce491ed2aac81139bcc223c5bc44665668035e79",
+    "sha256": "4d4406819baa8242ccf63c124579e65560889f11bc9d0f20a54eab5d4c47108d",
     "recommended_headline": "Prepare for moving day",
     "human_reviewed": false
   },
@@ -175,7 +175,7 @@
     "scene": "finder",
     "archive_path": "en-AU/02-finder.png",
     "source": "deliverables/validation/fire/screenshots/en-AU-worldwide-finder.png",
-    "sha256": "30466f59adce0302161bb0e2dcf895ee042d59d3c91efc102a0f77cece07a63b",
+    "sha256": "5c4fddcd5fd4a951bdceebb0d7ff1ed96fd26bb15aab62951a575226572d4d48",
     "recommended_headline": "Search boxes by what is inside",
     "human_reviewed": false
   },
@@ -184,7 +184,7 @@
     "scene": "contents",
     "archive_path": "en-AU/03-contents.png",
     "source": "deliverables/validation/fire/screenshots/en-AU-worldwide-contents.png",
-    "sha256": "b7f29d0647f0276471604cc3b1303a6776ea3f11ec6a19e69958db2d5063587b",
+    "sha256": "8c6f1716d119f5923797352ce6b87c3bb5ee716103b1b09cf1c0706485bd2c79",
     "recommended_headline": "See what is inside",
     "human_reviewed": false
   },
@@ -193,7 +193,7 @@
     "scene": "label-preview",
     "archive_path": "en-AU/04-label-preview.png",
     "source": "deliverables/validation/fire/screenshots/en-AU-worldwide-label-preview.png",
-    "sha256": "44bfc71d2d843ba2dc61d9bf6ed01bd3ddfd92a7daa7b70b5f12e62e11bed39c",
+    "sha256": "36e6eda4f32056017d72cdc07c833ef518cb464d511b873bb59080d960dc5cee",
     "recommended_headline": "Print QR labels for your boxes",
     "human_reviewed": false
   },
@@ -202,7 +202,7 @@
     "scene": "rooms",
     "archive_path": "en-AU/05-rooms.png",
     "source": "deliverables/validation/fire/screenshots/en-AU-worldwide-rooms.png",
-    "sha256": "184c010816248a852328157210d3f36f405ebd1d7715e984d325a5883f44b660",
+    "sha256": "06cd2eff6fb607e5850415cd211dfbbb0b3f8f9c8eeda3c44a535125790e2453",
     "recommended_headline": "Pack one room at a time",
     "human_reviewed": false
   },
@@ -211,7 +211,7 @@
     "scene": "tasks",
     "archive_path": "en-AU/06-tasks.png",
     "source": "deliverables/validation/fire/screenshots/en-AU-worldwide-tasks.png",
-    "sha256": "10100a60e30dcfc62670e0b3d2ebed024610e4f7e785287f62241775958be90e",
+    "sha256": "3dc7d5bf3b08b3be8ea046b2897091d8b8ccb74db03bd8fcc843f65c348034a7",
     "recommended_headline": "Keep moving tasks together",
     "human_reviewed": false
   },
@@ -220,7 +220,7 @@
     "scene": "trips",
     "archive_path": "en-AU/07-trips.png",
     "source": "deliverables/validation/fire/screenshots/en-AU-worldwide-trips.png",
-    "sha256": "162d348f2e14a92f21955b4c89858d9a8387df5e0b03c8ad4abfee2afdf926b1",
+    "sha256": "e5fc0c3022561d8a032af9a716bd16b8fcfe21b0dc72000188307e615f68f60d",
     "recommended_headline": "Check boxes as they arrive",
     "human_reviewed": false
   },
@@ -229,7 +229,7 @@
     "scene": "budget",
     "archive_path": "en-AU/08-budget.png",
     "source": "deliverables/validation/fire/screenshots/en-AU-worldwide-budget.png",
-    "sha256": "1df69c1bae5e1c6e16c00c5b14702a2b431fce663e95e50839f1f506ccace95d",
+    "sha256": "880e9c65f66106cd45fc85016a9254107635505568b37b97da31837718aa5c90",
     "recommended_headline": "Keep track of moving costs",
     "human_reviewed": false
   },
@@ -238,7 +238,7 @@
     "scene": "quotes",
     "archive_path": "en-AU/09-quotes.png",
     "source": "deliverables/validation/fire/screenshots/en-AU-worldwide-quotes.png",
-    "sha256": "90648eeed38065aa140b16f4e9aabff7ead7a5c418cb08cefa145dc548c2c2f9",
+    "sha256": "388fd3914fd016e6a1b0d2bbba2a301bbb63b3e047ae900851651ea8488d4f4d",
     "recommended_headline": "Compare saved moving quotes",
     "human_reviewed": false
   },
@@ -247,7 +247,7 @@
     "scene": "dashboard",
     "archive_path": "es-ES/01-dashboard.png",
     "source": "deliverables/validation/fire/screenshots/es-ES-worldwide-dashboard.png",
-    "sha256": "89d4bedc4c1ceb722c3124ab1c6db1251489833516c4576d568d758ae3695608",
+    "sha256": "59b3227d3c22a52e8f6e5d9989883a3509b58436333162432cb2471c9ad9a90e",
     "recommended_headline": "Prepara tu mudanza",
     "human_reviewed": false
   },
@@ -256,7 +256,7 @@
     "scene": "finder",
     "archive_path": "es-ES/02-finder.png",
     "source": "deliverables/validation/fire/screenshots/es-ES-worldwide-finder.png",
-    "sha256": "21f4bb2a56d0b3881d4cdcffb08e8ccaf7a3914128e5f992041a69256b330e75",
+    "sha256": "99e6e7fe4dccc66871c9801cc3d87ffaeb4e97d8b3cb8119c070e936d05760cd",
     "recommended_headline": "Encuentra objetos en tus cajas",
     "human_reviewed": false
   },
@@ -265,7 +265,7 @@
     "scene": "contents",
     "archive_path": "es-ES/03-contents.png",
     "source": "deliverables/validation/fire/screenshots/es-ES-worldwide-contents.png",
-    "sha256": "4d74c76a227f3fbed53be5d4ba87e736769708c4274384326b3cdf5dbe86730b",
+    "sha256": "f7dd543ef4ea16c0ce56b968db7fc3082fdccd470ffe6bf71f932d5c01d827d9",
     "recommended_headline": "Consulta qué hay dentro",
     "human_reviewed": false
   },
@@ -274,7 +274,7 @@
     "scene": "label-preview",
     "archive_path": "es-ES/04-label-preview.png",
     "source": "deliverables/validation/fire/screenshots/es-ES-worldwide-label-preview.png",
-    "sha256": "20fa8734dbcada805405d247fed64f1013d94d7386dc4fcf77c8708ce54cd4c6",
+    "sha256": "bde4c0a618f445222ad411d066bc661ad0313a2793cf8bb85f196ff6c005e220",
     "recommended_headline": "Imprime etiquetas QR para tus cajas",
     "human_reviewed": false
   },
@@ -283,7 +283,7 @@
     "scene": "rooms",
     "archive_path": "es-ES/05-rooms.png",
     "source": "deliverables/validation/fire/screenshots/es-ES-worldwide-rooms.png",
-    "sha256": "39fc218dcee5fa0ed375251ac09f4027f24bd5f17906b088091fa2c4b4cf9558",
+    "sha256": "d358279369bc8668c8867b156186c91458e1c787a120b879ba843f16dd7ec178",
     "recommended_headline": "Embala habitación por habitación",
     "human_reviewed": false
   },
@@ -292,7 +292,7 @@
     "scene": "tasks",
     "archive_path": "es-ES/06-tasks.png",
     "source": "deliverables/validation/fire/screenshots/es-ES-worldwide-tasks.png",
-    "sha256": "d348a3ba9a6448394f675a2f2a2250b9258cb5f1b1cde9bac1f08009290cdd14",
+    "sha256": "a759ba76160cb975ef0f19831b162557daac0af311c9416be3ae20e1dfa2c190",
     "recommended_headline": "Organiza las tareas de la mudanza",
     "human_reviewed": false
   },
@@ -301,7 +301,7 @@
     "scene": "trips",
     "archive_path": "es-ES/07-trips.png",
     "source": "deliverables/validation/fire/screenshots/es-ES-worldwide-trips.png",
-    "sha256": "a3613d2e3b7e983c85962eb1ca3b7ed1c561bce3ec8791d2af45fb150cbe1e9a",
+    "sha256": "74af6dc546febc3075cc7d02e83f20a318d978e0751e4d95cd4b5358da486ec0",
     "recommended_headline": "Revisa cada caja al llegar",
     "human_reviewed": false
   },
@@ -310,7 +310,7 @@
     "scene": "budget",
     "archive_path": "es-ES/08-budget.png",
     "source": "deliverables/validation/fire/screenshots/es-ES-worldwide-budget.png",
-    "sha256": "915da6da1bba99456bc4f612d6cec2dcede16e4c156b34830b63ca9b50af6641",
+    "sha256": "1126e8c16ab64f4de2c55e637a14f46e3b97ce0d04687424395616e67ddd366b",
     "recommended_headline": "Lleva el control de los gastos",
     "human_reviewed": false
   },
@@ -319,7 +319,7 @@
     "scene": "quotes",
     "archive_path": "es-ES/09-quotes.png",
     "source": "deliverables/validation/fire/screenshots/es-ES-worldwide-quotes.png",
-    "sha256": "d49f2e2b77311675caa88250abf98f0dce305b805e3907a73b87053b9b230944",
+    "sha256": "847c42d233cff03cb884552c3e533377212e4355b1c0adfc6de188492a5985d9",
     "recommended_headline": "Compara presupuestos guardados",
     "human_reviewed": false
   },
@@ -328,7 +328,7 @@
     "scene": "dashboard",
     "archive_path": "es-419/01-dashboard.png",
     "source": "deliverables/validation/fire/screenshots/es-419-worldwide-dashboard.png",
-    "sha256": "89d4bedc4c1ceb722c3124ab1c6db1251489833516c4576d568d758ae3695608",
+    "sha256": "59b3227d3c22a52e8f6e5d9989883a3509b58436333162432cb2471c9ad9a90e",
     "recommended_headline": "Prepara tu mudanza",
     "human_reviewed": false
   },
@@ -337,7 +337,7 @@
     "scene": "finder",
     "archive_path": "es-419/02-finder.png",
     "source": "deliverables/validation/fire/screenshots/es-419-worldwide-finder.png",
-    "sha256": "21f4bb2a56d0b3881d4cdcffb08e8ccaf7a3914128e5f992041a69256b330e75",
+    "sha256": "eb95f0817eea79ede90b72cbb39893460ad8611ea2a11b7c4e92da88721cdb76",
     "recommended_headline": "Encuentra tus cosas en las cajas",
     "human_reviewed": false
   },
@@ -346,7 +346,7 @@
     "scene": "contents",
     "archive_path": "es-419/03-contents.png",
     "source": "deliverables/validation/fire/screenshots/es-419-worldwide-contents.png",
-    "sha256": "4d74c76a227f3fbed53be5d4ba87e736769708c4274384326b3cdf5dbe86730b",
+    "sha256": "f7dd543ef4ea16c0ce56b968db7fc3082fdccd470ffe6bf71f932d5c01d827d9",
     "recommended_headline": "Consulta qué hay dentro",
     "human_reviewed": false
   },
@@ -355,7 +355,7 @@
     "scene": "label-preview",
     "archive_path": "es-419/04-label-preview.png",
     "source": "deliverables/validation/fire/screenshots/es-419-worldwide-label-preview.png",
-    "sha256": "20fa8734dbcada805405d247fed64f1013d94d7386dc4fcf77c8708ce54cd4c6",
+    "sha256": "bde4c0a618f445222ad411d066bc661ad0313a2793cf8bb85f196ff6c005e220",
     "recommended_headline": "Imprime etiquetas QR para tus cajas",
     "human_reviewed": false
   },
@@ -364,7 +364,7 @@
     "scene": "rooms",
     "archive_path": "es-419/05-rooms.png",
     "source": "deliverables/validation/fire/screenshots/es-419-worldwide-rooms.png",
-    "sha256": "39fc218dcee5fa0ed375251ac09f4027f24bd5f17906b088091fa2c4b4cf9558",
+    "sha256": "7bef61314f0ae2922465cc056c260f8abbdf981c6621771611675205dcac4ad3",
     "recommended_headline": "Empaca habitación por habitación",
     "human_reviewed": false
   },
@@ -373,7 +373,7 @@
     "scene": "tasks",
     "archive_path": "es-419/06-tasks.png",
     "source": "deliverables/validation/fire/screenshots/es-419-worldwide-tasks.png",
-    "sha256": "d348a3ba9a6448394f675a2f2a2250b9258cb5f1b1cde9bac1f08009290cdd14",
+    "sha256": "ca6e2a0232bbea213355511d6449b791116e9f47caada4672b99d2ba2542bc46",
     "recommended_headline": "Organiza las tareas de la mudanza",
     "human_reviewed": false
   },
@@ -382,7 +382,7 @@
     "scene": "trips",
     "archive_path": "es-419/07-trips.png",
     "source": "deliverables/validation/fire/screenshots/es-419-worldwide-trips.png",
-    "sha256": "a3613d2e3b7e983c85962eb1ca3b7ed1c561bce3ec8791d2af45fb150cbe1e9a",
+    "sha256": "f71bbf2e21bdc75fe8f12577f2336fc53da5f57189246cfa436c747f4ba00a71",
     "recommended_headline": "Revisa cada caja al llegar",
     "human_reviewed": false
   },
@@ -391,7 +391,7 @@
     "scene": "budget",
     "archive_path": "es-419/08-budget.png",
     "source": "deliverables/validation/fire/screenshots/es-419-worldwide-budget.png",
-    "sha256": "33d436f5483743cc1321d7489dde162a675bd3fed3f85fe3c9d09bf6586ae3c3",
+    "sha256": "9ff41493f2600155342a12fab30823c90dbc0ca78fcb0ed91c2c83115d2f8af3",
     "recommended_headline": "Lleva el control de los gastos",
     "human_reviewed": false
   },
@@ -400,7 +400,7 @@
     "scene": "quotes",
     "archive_path": "es-419/09-quotes.png",
     "source": "deliverables/validation/fire/screenshots/es-419-worldwide-quotes.png",
-    "sha256": "e6d70bfd9a41a81faa6c7cb5a942da80c78bc60713e73227cfc09dcf898886d7",
+    "sha256": "b791ceade40240119a0a001a0c1cf4f8f3fa24fd8c53a0ef5a015b1ccc339979",
     "recommended_headline": "Compara presupuestos guardados",
     "human_reviewed": false
   },
@@ -409,7 +409,7 @@
     "scene": "dashboard",
     "archive_path": "fr-FR/01-dashboard.png",
     "source": "deliverables/validation/fire/screenshots/fr-FR-worldwide-dashboard.png",
-    "sha256": "c6130ca6f26098b7a0dd9d318873f41a5046713670f3338c38911b3db6066072",
+    "sha256": "ae9644a7983665292f2af614c890d75c2f17989f46bd9c5b62f6c85f40ea31c1",
     "recommended_headline": "Préparez votre déménagement",
     "human_reviewed": false
   },
@@ -418,7 +418,7 @@
     "scene": "finder",
     "archive_path": "fr-FR/02-finder.png",
     "source": "deliverables/validation/fire/screenshots/fr-FR-worldwide-finder.png",
-    "sha256": "a7fbd290183d9ce92f5a67274819619174892e15d8c27765ba4281fd8050075d",
+    "sha256": "8abb94ddbf87f86a4718d0e476dac81686f7c24666f061f363de7cd3cb971efb",
     "recommended_headline": "Retrouvez vos objets dans leurs cartons",
     "human_reviewed": false
   },
@@ -427,7 +427,7 @@
     "scene": "contents",
     "archive_path": "fr-FR/03-contents.png",
     "source": "deliverables/validation/fire/screenshots/fr-FR-worldwide-contents.png",
-    "sha256": "d736cc04b7567e98f7374ac00389472cb7aa5e486e78f2a2548635ebc09ba8d0",
+    "sha256": "e0aaed768b7dedea304dd0caf421042efee748065365225272bf56a143ef06f0",
     "recommended_headline": "Sachez ce qu’il contient",
     "human_reviewed": false
   },
@@ -436,7 +436,7 @@
     "scene": "label-preview",
     "archive_path": "fr-FR/04-label-preview.png",
     "source": "deliverables/validation/fire/screenshots/fr-FR-worldwide-label-preview.png",
-    "sha256": "9211e2896d811f72b2056b32a929e570fa769e8387a9c2bc8a7a9ae6a4bed4b1",
+    "sha256": "538745a55feac91a1efb7d332d2852508eee7269b90876e84d64fccd84c18190",
     "recommended_headline": "Imprimez des étiquettes QR pour vos cartons",
     "human_reviewed": false
   },
@@ -445,7 +445,7 @@
     "scene": "rooms",
     "archive_path": "fr-FR/05-rooms.png",
     "source": "deliverables/validation/fire/screenshots/fr-FR-worldwide-rooms.png",
-    "sha256": "3f4ee74355744b0c32e6fc714fbda2d9b863dd6c919deb61fae6c3f791d4e85f",
+    "sha256": "db428eb8e2475ee5f3c95bad7985964a42657f09e32a75f8ae1144d4e00e798f",
     "recommended_headline": "Préparez une pièce à la fois",
     "human_reviewed": false
   },
@@ -454,7 +454,7 @@
     "scene": "tasks",
     "archive_path": "fr-FR/06-tasks.png",
     "source": "deliverables/validation/fire/screenshots/fr-FR-worldwide-tasks.png",
-    "sha256": "9dc6641fe0e7c968148e2dc0fb18e7b83a4fc853b7f7e135e9253579cf27b5c0",
+    "sha256": "27db6bb3b700537b3134f8803b31b4750a22594498579973962c234074ac8401",
     "recommended_headline": "Regroupez vos tâches",
     "human_reviewed": false
   },
@@ -463,7 +463,7 @@
     "scene": "trips",
     "archive_path": "fr-FR/07-trips.png",
     "source": "deliverables/validation/fire/screenshots/fr-FR-worldwide-trips.png",
-    "sha256": "2908405a2c58329483b9ff1b0e430978bd8c97d46349be78598136e070694829",
+    "sha256": "388fedbd5ee24c1af18a3efe3f9f7217c2ebe74ecf6550d1b33e2f5ec9b76973",
     "recommended_headline": "Vérifiez les cartons à l’arrivée",
     "human_reviewed": false
   },
@@ -472,7 +472,7 @@
     "scene": "budget",
     "archive_path": "fr-FR/08-budget.png",
     "source": "deliverables/validation/fire/screenshots/fr-FR-worldwide-budget.png",
-    "sha256": "b634500f3363f263cfd7252b711ae40190b941aa8c581b2345c3c72b5f7d359e",
+    "sha256": "c28badf0c82e324573bf3d384379ad7c2cae08eeebbf39857f0075bb20158a7e",
     "recommended_headline": "Suivez vos frais de déménagement",
     "human_reviewed": false
   },
@@ -481,7 +481,7 @@
     "scene": "quotes",
     "archive_path": "fr-FR/09-quotes.png",
     "source": "deliverables/validation/fire/screenshots/fr-FR-worldwide-quotes.png",
-    "sha256": "98971521c368f8d5ed22f989d6f9ba2cf26219851080d7b24fc97e255760a0cc",
+    "sha256": "5c8e2c58968e690c798ecd11ed5f02d6e7d2c4fba9fc852c4490ea5298e5ead4",
     "recommended_headline": "Comparez vos devis enregistrés",
     "human_reviewed": false
   },
@@ -490,7 +490,7 @@
     "scene": "dashboard",
     "archive_path": "fr-CA/01-dashboard.png",
     "source": "deliverables/validation/fire/screenshots/fr-CA-worldwide-dashboard.png",
-    "sha256": "c6130ca6f26098b7a0dd9d318873f41a5046713670f3338c38911b3db6066072",
+    "sha256": "ae9644a7983665292f2af614c890d75c2f17989f46bd9c5b62f6c85f40ea31c1",
     "recommended_headline": "Préparez votre déménagement",
     "human_reviewed": false
   },
@@ -499,7 +499,7 @@
     "scene": "finder",
     "archive_path": "fr-CA/02-finder.png",
     "source": "deliverables/validation/fire/screenshots/fr-CA-worldwide-finder.png",
-    "sha256": "e705e8702be511925bd6e950424489f05ed9fd206dae47ae5588d702de6d7d44",
+    "sha256": "7f147ec7b291f377303f8b2bf75d87ab699ead2dac7edfd67b2382eec283ce4a",
     "recommended_headline": "Retrouvez vos objets dans leurs boîtes",
     "human_reviewed": false
   },
@@ -508,7 +508,7 @@
     "scene": "contents",
     "archive_path": "fr-CA/03-contents.png",
     "source": "deliverables/validation/fire/screenshots/fr-CA-worldwide-contents.png",
-    "sha256": "cf4b4228f4c9c1956ca20eb5012e428b5716035e34fd1a9a6660167ef17524ab",
+    "sha256": "67f9c6709c9f4010a641aa3966aeabcb2d55bd8b0f7d148236a1785af7b080f5",
     "recommended_headline": "Sachez ce qu’il contient",
     "human_reviewed": false
   },
@@ -517,7 +517,7 @@
     "scene": "label-preview",
     "archive_path": "fr-CA/04-label-preview.png",
     "source": "deliverables/validation/fire/screenshots/fr-CA-worldwide-label-preview.png",
-    "sha256": "9211e2896d811f72b2056b32a929e570fa769e8387a9c2bc8a7a9ae6a4bed4b1",
+    "sha256": "538745a55feac91a1efb7d332d2852508eee7269b90876e84d64fccd84c18190",
     "recommended_headline": "Imprimez des étiquettes QR pour vos boîtes",
     "human_reviewed": false
   },
@@ -526,7 +526,7 @@
     "scene": "rooms",
     "archive_path": "fr-CA/05-rooms.png",
     "source": "deliverables/validation/fire/screenshots/fr-CA-worldwide-rooms.png",
-    "sha256": "3f4ee74355744b0c32e6fc714fbda2d9b863dd6c919deb61fae6c3f791d4e85f",
+    "sha256": "a94307fb093496b73cd75cd5809642ca6ef18798291060a1d76a401c3ce5606a",
     "recommended_headline": "Préparez une pièce à la fois",
     "human_reviewed": false
   },
@@ -535,7 +535,7 @@
     "scene": "tasks",
     "archive_path": "fr-CA/06-tasks.png",
     "source": "deliverables/validation/fire/screenshots/fr-CA-worldwide-tasks.png",
-    "sha256": "9dc6641fe0e7c968148e2dc0fb18e7b83a4fc853b7f7e135e9253579cf27b5c0",
+    "sha256": "27db6bb3b700537b3134f8803b31b4750a22594498579973962c234074ac8401",
     "recommended_headline": "Regroupez vos tâches",
     "human_reviewed": false
   },
@@ -544,7 +544,7 @@
     "scene": "trips",
     "archive_path": "fr-CA/07-trips.png",
     "source": "deliverables/validation/fire/screenshots/fr-CA-worldwide-trips.png",
-    "sha256": "2908405a2c58329483b9ff1b0e430978bd8c97d46349be78598136e070694829",
+    "sha256": "388fedbd5ee24c1af18a3efe3f9f7217c2ebe74ecf6550d1b33e2f5ec9b76973",
     "recommended_headline": "Vérifiez les boîtes à l’arrivée",
     "human_reviewed": false
   },
@@ -553,7 +553,7 @@
     "scene": "budget",
     "archive_path": "fr-CA/08-budget.png",
     "source": "deliverables/validation/fire/screenshots/fr-CA-worldwide-budget.png",
-    "sha256": "fc5f7a5bcc17925fff3f4659d00e2606031d679e62d4cb2c7753b67c248b0bb8",
+    "sha256": "5db4c67d7de019de484c761d74196d6010249b8e6c62260544d32fdb24becd58",
     "recommended_headline": "Suivez vos frais de déménagement",
     "human_reviewed": false
   },
@@ -562,7 +562,7 @@
     "scene": "quotes",
     "archive_path": "fr-CA/09-quotes.png",
     "source": "deliverables/validation/fire/screenshots/fr-CA-worldwide-quotes.png",
-    "sha256": "b2bece58787f1621b06dee8f33aadea160c394c1b186ad5b433acf533a8cf807",
+    "sha256": "7bfd7f0cc4770f6382bd6cea0027978fb7ded05955a7ae05c9f75420d1ca2289",
     "recommended_headline": "Comparez vos devis enregistrés",
     "human_reviewed": false
   },
@@ -571,7 +571,7 @@
     "scene": "dashboard",
     "archive_path": "de-DE/01-dashboard.png",
     "source": "deliverables/validation/fire/screenshots/de-DE-worldwide-dashboard.png",
-    "sha256": "9fb16715d0e98ad2f3148b63cf0c25610a95186ae366c259369ee74400f2b328",
+    "sha256": "60ea9ab6f8e69ea311ed3d7fd1fda9dcd141e9210835bee349f1b5cf6810bfaf",
     "recommended_headline": "Bereit für den Umzug",
     "human_reviewed": false
   },
@@ -580,7 +580,7 @@
     "scene": "finder",
     "archive_path": "de-DE/02-finder.png",
     "source": "deliverables/validation/fire/screenshots/de-DE-worldwide-finder.png",
-    "sha256": "fbd255c37ffaf279fa451307689a76567977dbe4b8d714284a1668361982cce0",
+    "sha256": "0575d27bf76320b19358f220fc92d9bbf16b668308647be7445d6ac28855d9f3",
     "recommended_headline": "Finde Gegenstände in deinen Kartons",
     "human_reviewed": false
   },
@@ -589,7 +589,7 @@
     "scene": "contents",
     "archive_path": "de-DE/03-contents.png",
     "source": "deliverables/validation/fire/screenshots/de-DE-worldwide-contents.png",
-    "sha256": "fe157b55225c1fb5d8a544288b4dcdef251b22f4ea3771292563b5eb98fad0f9",
+    "sha256": "e971caba3ebbff429ce182dcbd6ebda7e4c173f24bc3089fd4f62e97c522f5b5",
     "recommended_headline": "Wissen, was drin ist",
     "human_reviewed": false
   },
@@ -598,7 +598,7 @@
     "scene": "label-preview",
     "archive_path": "de-DE/04-label-preview.png",
     "source": "deliverables/validation/fire/screenshots/de-DE-worldwide-label-preview.png",
-    "sha256": "c1dc88c6bcd756f4cb7029907c2e0a6ae454addbd1229225b705831e081dcc34",
+    "sha256": "987041e8b2df59557a763aeb94c007bf0e8dd6d5ef37e4e052712fdb36c34f84",
     "recommended_headline": "Drucke QR-Etiketten für deine Kartons",
     "human_reviewed": false
   },
@@ -607,7 +607,7 @@
     "scene": "rooms",
     "archive_path": "de-DE/05-rooms.png",
     "source": "deliverables/validation/fire/screenshots/de-DE-worldwide-rooms.png",
-    "sha256": "51249057697511b1addba492fd820f8ff5fcdb640f3961aff53224becd3bb77a",
+    "sha256": "433005bce135d1269bcf971fe985c405d8da10dcb38387b9204bb2eee8b55507",
     "recommended_headline": "Zimmer für Zimmer packen",
     "human_reviewed": false
   },
@@ -616,7 +616,7 @@
     "scene": "tasks",
     "archive_path": "de-DE/06-tasks.png",
     "source": "deliverables/validation/fire/screenshots/de-DE-worldwide-tasks.png",
-    "sha256": "b318d62ece69fa9deeb3cc336c13248dfa17eb46f24eef0f5597b8281064e894",
+    "sha256": "33c547c421056e49734a73c4f6bc6974eed3a708360f0a4e129e877c974d0d5a",
     "recommended_headline": "Umzugsaufgaben im Blick behalten",
     "human_reviewed": false
   },
@@ -625,7 +625,7 @@
     "scene": "trips",
     "archive_path": "de-DE/07-trips.png",
     "source": "deliverables/validation/fire/screenshots/de-DE-worldwide-trips.png",
-    "sha256": "2cd2e0a8f1c0f804fbf9c079b205ed17005131329ba526ae9fd247e6e43c911a",
+    "sha256": "5ec7fadcee1a972485d4288aeac5fa14ebdc5af9c066c0a50ac4be3588ac6051",
     "recommended_headline": "Kisten bei der Ankunft prüfen",
     "human_reviewed": false
   },
@@ -634,7 +634,7 @@
     "scene": "budget",
     "archive_path": "de-DE/08-budget.png",
     "source": "deliverables/validation/fire/screenshots/de-DE-worldwide-budget.png",
-    "sha256": "63bea6a4791cd55f891a1d7cc8da53a7c44d65b508f95dcfcf0bb0ab2c015040",
+    "sha256": "7b5a5e75f58e8e3846cf8e9ef6526e14eb0dcea76d02119e3f8baf4a36e8dbf3",
     "recommended_headline": "Umzugskosten im Blick behalten",
     "human_reviewed": false
   },
@@ -643,7 +643,7 @@
     "scene": "quotes",
     "archive_path": "de-DE/09-quotes.png",
     "source": "deliverables/validation/fire/screenshots/de-DE-worldwide-quotes.png",
-    "sha256": "7ad67bcbeaa197fd4e56669a63a2bcccf90a87b8ec2cd13c65f766016f89074d",
+    "sha256": "9d94cd4be247dd3948d39b8358990f0b892badb5c06323b3191af1edf4ef1c57",
     "recommended_headline": "Gespeicherte Umzugsangebote vergleichen",
     "human_reviewed": false
   },
@@ -652,7 +652,7 @@
     "scene": "dashboard",
     "archive_path": "it-IT/01-dashboard.png",
     "source": "deliverables/validation/fire/screenshots/it-IT-worldwide-dashboard.png",
-    "sha256": "a0bf3b4c60d4b382462af589ad9a65d0d26042cc5a88f7832baf659cd0af1b89",
+    "sha256": "272416b92a9b5447bb7047715eafe71e48855d7e05ad574685244b04d3265da7",
     "recommended_headline": "Preparati al trasloco",
     "human_reviewed": false
   },
@@ -661,7 +661,7 @@
     "scene": "finder",
     "archive_path": "it-IT/02-finder.png",
     "source": "deliverables/validation/fire/screenshots/it-IT-worldwide-finder.png",
-    "sha256": "039f0917be5ba6c1094a31e513c393ceccdedd7ee30c7df3de21528024be86eb",
+    "sha256": "ca9bda128ba631883ced1cc301522d50a3238482c4b66503d2acf948aaa08d5f",
     "recommended_headline": "Trova gli oggetti nelle tue scatole",
     "human_reviewed": false
   },
@@ -670,7 +670,7 @@
     "scene": "contents",
     "archive_path": "it-IT/03-contents.png",
     "source": "deliverables/validation/fire/screenshots/it-IT-worldwide-contents.png",
-    "sha256": "66c86236f2bb2307c396af7e987e34c9f7db3b1956842455ca0238abaf2481db",
+    "sha256": "52237abdf6b7ae67ed154c318f265d8b2803fe8abea5b76e9e3e50e00b2a222d",
     "recommended_headline": "Scopri cosa contiene",
     "human_reviewed": false
   },
@@ -679,7 +679,7 @@
     "scene": "label-preview",
     "archive_path": "it-IT/04-label-preview.png",
     "source": "deliverables/validation/fire/screenshots/it-IT-worldwide-label-preview.png",
-    "sha256": "ed9dedfb3e08624e24a19001a8c33d7b070df23c0ad1d53f6d75e0ac256237e9",
+    "sha256": "75d45ce906e61d0797ec524293c8fa3383ed686dc0d88372713a061fcca164bb",
     "recommended_headline": "Stampa etichette QR per le tue scatole",
     "human_reviewed": false
   },
@@ -688,7 +688,7 @@
     "scene": "rooms",
     "archive_path": "it-IT/05-rooms.png",
     "source": "deliverables/validation/fire/screenshots/it-IT-worldwide-rooms.png",
-    "sha256": "5ba4defb8b20777d46d5bb492a621a2f08dafa0cc03083d17c7636a2e1cb84fd",
+    "sha256": "caec0ba8e3f5e3dbe18ae054ddc655fd9346e72a606a756400224dd1ef7e1f74",
     "recommended_headline": "Imballa una stanza alla volta",
     "human_reviewed": false
   },
@@ -697,7 +697,7 @@
     "scene": "tasks",
     "archive_path": "it-IT/06-tasks.png",
     "source": "deliverables/validation/fire/screenshots/it-IT-worldwide-tasks.png",
-    "sha256": "688d9a4639b13fe6720a859c61377b1399d1a11f5a5bc6e06075f32dfa45eb71",
+    "sha256": "a44c49471d8eeef42a969619d8643ae57345501ef905533c0498053b45e6f0c7",
     "recommended_headline": "Organizza le attività del trasloco",
     "human_reviewed": false
   },
@@ -706,7 +706,7 @@
     "scene": "trips",
     "archive_path": "it-IT/07-trips.png",
     "source": "deliverables/validation/fire/screenshots/it-IT-worldwide-trips.png",
-    "sha256": "dc2222685e929eb284fee3311c9d85d2bc5b61a387175ea6eb5f5f358875bc13",
+    "sha256": "0afae3c9e0ad1a1ed9768df2d405552a2d2c5f9ac7bdefd4eee42f9c9dddce62",
     "recommended_headline": "Controlla le scatole all’arrivo",
     "human_reviewed": false
   },
@@ -715,7 +715,7 @@
     "scene": "budget",
     "archive_path": "it-IT/08-budget.png",
     "source": "deliverables/validation/fire/screenshots/it-IT-worldwide-budget.png",
-    "sha256": "19f31697dcaa66c088e30e3cce7017a4c01e614176a66fee5c7d637e48a8e64e",
+    "sha256": "200891dbf94bc9fa1512fe6300310d20f775158d8cea38556486ba25a00c6bfd",
     "recommended_headline": "Tieni traccia delle spese",
     "human_reviewed": false
   },
@@ -724,7 +724,7 @@
     "scene": "quotes",
     "archive_path": "it-IT/09-quotes.png",
     "source": "deliverables/validation/fire/screenshots/it-IT-worldwide-quotes.png",
-    "sha256": "af424f4dfcb25cdeec558fbf4d48c41baf008e9b2003731f7febcedd48002c6c",
+    "sha256": "d97e0d3a302fe040b0b3b0963d380a07e40ad3d3d87e46946b100cbd2f9f71f0",
     "recommended_headline": "Confronta i preventivi salvati",
     "human_reviewed": false
   },
@@ -733,7 +733,7 @@
     "scene": "dashboard",
     "archive_path": "pt-BR/01-dashboard.png",
     "source": "deliverables/validation/fire/screenshots/pt-BR-worldwide-dashboard.png",
-    "sha256": "0eb1ac81a5caa982562ff92ae9481701774cc9b035f7b15cd6bf54359177a631",
+    "sha256": "1bf73eaa09ca8f08ad9b326c587ee3ca159628c9bb62ff35ed19c46260e61b8c",
     "recommended_headline": "Prepare a sua mudança",
     "human_reviewed": false
   },
@@ -742,7 +742,7 @@
     "scene": "finder",
     "archive_path": "pt-BR/02-finder.png",
     "source": "deliverables/validation/fire/screenshots/pt-BR-worldwide-finder.png",
-    "sha256": "b52446cd481f7d8761cad20d406ef47bbd2b8151a65ee9f8a130f89268d9a2d2",
+    "sha256": "8209dbf4d365fbd6c9e308f88a20d3198e4b7ae84583afc51dc0318de4e4412f",
     "recommended_headline": "Encontre seus objetos nas caixas",
     "human_reviewed": false
   },
@@ -751,7 +751,7 @@
     "scene": "contents",
     "archive_path": "pt-BR/03-contents.png",
     "source": "deliverables/validation/fire/screenshots/pt-BR-worldwide-contents.png",
-    "sha256": "a1c6cacd3dcafdbe17b2b834ce3f3f9546868e8cdccc8a9206acdff6f30e1370",
+    "sha256": "9c7de27dd4f9ad6baaa27a73df9c6854a649626b29fa2f99c9e175f7fd95b1d5",
     "recommended_headline": "Veja o que está dentro",
     "human_reviewed": false
   },
@@ -760,7 +760,7 @@
     "scene": "label-preview",
     "archive_path": "pt-BR/04-label-preview.png",
     "source": "deliverables/validation/fire/screenshots/pt-BR-worldwide-label-preview.png",
-    "sha256": "4fe2f8090a358089e5d19e89db178d923f94928190e95a5bb1b31450abb484d5",
+    "sha256": "67442f77e48319969128a211e7d154014ee80608a3693a887157722691176f85",
     "recommended_headline": "Imprima etiquetas QR para suas caixas",
     "human_reviewed": false
   },
@@ -769,7 +769,7 @@
     "scene": "rooms",
     "archive_path": "pt-BR/05-rooms.png",
     "source": "deliverables/validation/fire/screenshots/pt-BR-worldwide-rooms.png",
-    "sha256": "d8039b11d588493afff467c2998640c84d1b3e4c4a607003291f319da4c23ceb",
+    "sha256": "c4df63906a3c9e10607eb6216f3e4d7fd2d509c0b385b41654f3e65bd257451a",
     "recommended_headline": "Organize um cômodo por vez",
     "human_reviewed": false
   },
@@ -778,7 +778,7 @@
     "scene": "tasks",
     "archive_path": "pt-BR/06-tasks.png",
     "source": "deliverables/validation/fire/screenshots/pt-BR-worldwide-tasks.png",
-    "sha256": "7cbb27dd4c73038eecd2104c46ff0ac2e63e978de5554a2f1cae62e2ff3b95c5",
+    "sha256": "289390cc10cade7c3c9c2aae51409da8d44c1d4245901a50d47467cd85c4a974",
     "recommended_headline": "Reúna as tarefas da mudança",
     "human_reviewed": false
   },
@@ -787,7 +787,7 @@
     "scene": "trips",
     "archive_path": "pt-BR/07-trips.png",
     "source": "deliverables/validation/fire/screenshots/pt-BR-worldwide-trips.png",
-    "sha256": "a00ad2a7fa56fddc672d5a5b5e2dd55dbbf7b763872cbec076616a921f6a4af1",
+    "sha256": "ec63a3b25a76f6db2aad65e77d73d421d159184736e3f7497a91af213c3e7fb6",
     "recommended_headline": "Confira as caixas na chegada",
     "human_reviewed": false
   },
@@ -796,7 +796,7 @@
     "scene": "budget",
     "archive_path": "pt-BR/08-budget.png",
     "source": "deliverables/validation/fire/screenshots/pt-BR-worldwide-budget.png",
-    "sha256": "1d29741d8b231e05ac203f59dcb15420a1313f20704f5d78e4916e2c1a8ba248",
+    "sha256": "5b209cf67f5910718a60113aba6db3f6ca827b5b3250ac9f92275e04266cf2dc",
     "recommended_headline": "Acompanhe os gastos da mudança",
     "human_reviewed": false
   },
@@ -805,7 +805,7 @@
     "scene": "quotes",
     "archive_path": "pt-BR/09-quotes.png",
     "source": "deliverables/validation/fire/screenshots/pt-BR-worldwide-quotes.png",
-    "sha256": "48c77ab38c6a2022493303e3a16284957afb3cf6334d8223cf97dfa9ef05764f",
+    "sha256": "4796f9baaf771aa99d1f7250fc62130b42242ed2ca446fe3f455002e6512e825",
     "recommended_headline": "Compare os orçamentos salvos",
     "human_reviewed": false
   },
@@ -814,7 +814,7 @@
     "scene": "dashboard",
     "archive_path": "pt-PT/01-dashboard.png",
     "source": "deliverables/validation/fire/screenshots/pt-PT-worldwide-dashboard.png",
-    "sha256": "c1bd1b2bad3f52b1348b21ae6ff4534997abb7b6d002d648ae7498a955edc4f0",
+    "sha256": "2f135cf62b82969ac334f1787d6fce1db9424c9f02a5efb581f64501d411d831",
     "recommended_headline": "Prepare a sua mudança",
     "human_reviewed": false
   },
@@ -823,7 +823,7 @@
     "scene": "finder",
     "archive_path": "pt-PT/02-finder.png",
     "source": "deliverables/validation/fire/screenshots/pt-PT-worldwide-finder.png",
-    "sha256": "1cebfa0d65bdcbf75edc85469493088b9a7fb445126eb9d90b7dd7b0bc68455b",
+    "sha256": "9f0dfc5095f7985e9cf22b8ba979f1ee114d33d3c2f8926cdc6b741481b00a5a",
     "recommended_headline": "Encontre objetos nas suas caixas",
     "human_reviewed": false
   },
@@ -832,7 +832,7 @@
     "scene": "contents",
     "archive_path": "pt-PT/03-contents.png",
     "source": "deliverables/validation/fire/screenshots/pt-PT-worldwide-contents.png",
-    "sha256": "5bb3d7c279c4adfd70538a7688023b06ad34d5defc36c1ad5e29a965ec122e26",
+    "sha256": "031a517f33d47f6de27278504ff32fc25193022eb432f0916fbbccb1de5b38e3",
     "recommended_headline": "Veja o que está dentro",
     "human_reviewed": false
   },
@@ -841,7 +841,7 @@
     "scene": "label-preview",
     "archive_path": "pt-PT/04-label-preview.png",
     "source": "deliverables/validation/fire/screenshots/pt-PT-worldwide-label-preview.png",
-    "sha256": "2cfc6ef8f67a9eaf5d85540f94a1b336f4f78472a00abf4fc21b84bbc8232fc6",
+    "sha256": "15c9dfe9da96734faa8ab22a5d67f5dd25dbb592193cc601520fdf40f56f2eb9",
     "recommended_headline": "Imprima etiquetas QR para as suas caixas",
     "human_reviewed": false
   },
@@ -850,7 +850,7 @@
     "scene": "rooms",
     "archive_path": "pt-PT/05-rooms.png",
     "source": "deliverables/validation/fire/screenshots/pt-PT-worldwide-rooms.png",
-    "sha256": "79205565a8e4d01f965719a93514971692bca84a8444afd4ba0fe5442683a4c5",
+    "sha256": "398ccdae5fdb995b8e81e5af184645febb9c8cd347e4ee4b354b4aa12f91d89a",
     "recommended_headline": "Organize uma divisão de cada vez",
     "human_reviewed": false
   },
@@ -859,7 +859,7 @@
     "scene": "tasks",
     "archive_path": "pt-PT/06-tasks.png",
     "source": "deliverables/validation/fire/screenshots/pt-PT-worldwide-tasks.png",
-    "sha256": "355262b8351912e9877ab42665a571430c102f17c3ab7634ba595206e7f96ba8",
+    "sha256": "0e891f8217ee0ba9f03e1833e712fd6ff688890b8300173999e32e058cddc8a4",
     "recommended_headline": "Reúna as tarefas da mudança",
     "human_reviewed": false
   },
@@ -868,7 +868,7 @@
     "scene": "trips",
     "archive_path": "pt-PT/07-trips.png",
     "source": "deliverables/validation/fire/screenshots/pt-PT-worldwide-trips.png",
-    "sha256": "c4e1b5a12131aeb6e41280a68fd0fe16109d306130809b1e2c8ae0b1749177a8",
+    "sha256": "5f47488dd992cf63b4fdc31fc7dcb0ccc78c7949acf88194009a34f2700934f3",
     "recommended_headline": "Confira as caixas à chegada",
     "human_reviewed": false
   },
@@ -877,7 +877,7 @@
     "scene": "budget",
     "archive_path": "pt-PT/08-budget.png",
     "source": "deliverables/validation/fire/screenshots/pt-PT-worldwide-budget.png",
-    "sha256": "e692f560a0f35afb365331f211ec54f09e46555484a57891b51068b426a4f5d1",
+    "sha256": "643f76c08d606df1cea539a257464bb0fae3c15390d61fcc5d1778c117ccef54",
     "recommended_headline": "Acompanhe os gastos da mudança",
     "human_reviewed": false
   },
@@ -886,7 +886,7 @@
     "scene": "quotes",
     "archive_path": "pt-PT/09-quotes.png",
     "source": "deliverables/validation/fire/screenshots/pt-PT-worldwide-quotes.png",
-    "sha256": "87f16b51d7c7abddd4fbdf52faf3e0b5e95bd330396abea955660a05ea5a287f",
+    "sha256": "c90f7ee40bea335062e22c1232a490173b290a59265ee5bd735dd0e0017f0c8c",
     "recommended_headline": "Compare os orçamentos guardados",
     "human_reviewed": false
   },
@@ -895,7 +895,7 @@
     "scene": "dashboard",
     "archive_path": "nl-NL/01-dashboard.png",
     "source": "deliverables/validation/fire/screenshots/nl-NL-worldwide-dashboard.png",
-    "sha256": "81092effac9134a02cde289fd9cf5790b58668dec4faf67de2e72c7803307495",
+    "sha256": "5c2d4a92557fabff027ca7f35bf04893131ccff65d730c626a4362bcaed9020b",
     "recommended_headline": "Bereid je verhuizing voor",
     "human_reviewed": false
   },
@@ -904,7 +904,7 @@
     "scene": "finder",
     "archive_path": "nl-NL/02-finder.png",
     "source": "deliverables/validation/fire/screenshots/nl-NL-worldwide-finder.png",
-    "sha256": "3c3ee591fcec24324ce298379e085a4845349f069624deb67d1256d6e738548c",
+    "sha256": "e319b105e3eab9cf82eaeff531428c7f14ea13ce30baa9effe3d25ab2c856dd0",
     "recommended_headline": "Vind je spullen in de juiste doos",
     "human_reviewed": false
   },
@@ -913,7 +913,7 @@
     "scene": "contents",
     "archive_path": "nl-NL/03-contents.png",
     "source": "deliverables/validation/fire/screenshots/nl-NL-worldwide-contents.png",
-    "sha256": "f8bcc7d36618dd64224178f7c23fbef72e8bc82741cbaccb766d4b48d954dfc3",
+    "sha256": "735ddf5f4470b8eb6aa8f00bd7f08177eb3c3a9f3405ca1ce0f957eb8efbfd30",
     "recommended_headline": "Bekijk wat erin zit",
     "human_reviewed": false
   },
@@ -922,7 +922,7 @@
     "scene": "label-preview",
     "archive_path": "nl-NL/04-label-preview.png",
     "source": "deliverables/validation/fire/screenshots/nl-NL-worldwide-label-preview.png",
-    "sha256": "b70a0f99bebfd141d0accd06cbcc83633a3db9c2d800d033637d2bd64ffc7272",
+    "sha256": "2e7592a31092d62978c2c9900e652558c068fd320d409a907ce903557777027a",
     "recommended_headline": "Print QR-etiketten voor je dozen",
     "human_reviewed": false
   },
@@ -931,7 +931,7 @@
     "scene": "rooms",
     "archive_path": "nl-NL/05-rooms.png",
     "source": "deliverables/validation/fire/screenshots/nl-NL-worldwide-rooms.png",
-    "sha256": "44e951cbabf8ff30987e38d0925634b4be2128f9776ef6e35331b5de44ca5e67",
+    "sha256": "6e1342b6bbf61f6acbcb0a715d240bf9e3eda2c3acdc774b09e17b671313254b",
     "recommended_headline": "Pak kamer voor kamer in",
     "human_reviewed": false
   },
@@ -940,7 +940,7 @@
     "scene": "tasks",
     "archive_path": "nl-NL/06-tasks.png",
     "source": "deliverables/validation/fire/screenshots/nl-NL-worldwide-tasks.png",
-    "sha256": "316dd7e4b693a55856c4bced5e2fc2f729b581e7b77e48162d1c968e0378dbcd",
+    "sha256": "e1b8d7710e60d08cea87997dada6649677c9c050c1429735d97a223bf21f8b06",
     "recommended_headline": "Houd verhuistaken bij elkaar",
     "human_reviewed": false
   },
@@ -949,7 +949,7 @@
     "scene": "trips",
     "archive_path": "nl-NL/07-trips.png",
     "source": "deliverables/validation/fire/screenshots/nl-NL-worldwide-trips.png",
-    "sha256": "efc341280f52e27180f2b5c8a3670afe77d14ee07e872067ab4096d8657dddf9",
+    "sha256": "ca26da0777cf7c01c9b8004a310a631dffca6986712b0152d91e1ef1f7cc397e",
     "recommended_headline": "Controleer dozen bij aankomst",
     "human_reviewed": false
   },
@@ -958,7 +958,7 @@
     "scene": "budget",
     "archive_path": "nl-NL/08-budget.png",
     "source": "deliverables/validation/fire/screenshots/nl-NL-worldwide-budget.png",
-    "sha256": "5cc6d8bce40ad0f997af2d41e52e83e730318d7ca120991c7214a11bc1d96998",
+    "sha256": "384bb3572a49a98de498c99b0b8c269aae00166ca3eeecd3744a217aebaf9120",
     "recommended_headline": "Houd je verhuiskosten bij",
     "human_reviewed": false
   },
@@ -967,7 +967,7 @@
     "scene": "quotes",
     "archive_path": "nl-NL/09-quotes.png",
     "source": "deliverables/validation/fire/screenshots/nl-NL-worldwide-quotes.png",
-    "sha256": "36a131c880546f1cbf2c198ae7ea1ad5c2fc431257ccc4188e12681710bb568e",
+    "sha256": "62b519dfc4303ed58262b773dabab1dab21eb091035575519767ba48257d4f9c",
     "recommended_headline": "Vergelijk opgeslagen verhuisoffertes",
     "human_reviewed": false
   },
@@ -976,7 +976,7 @@
     "scene": "dashboard",
     "archive_path": "pl-PL/01-dashboard.png",
     "source": "deliverables/validation/fire/screenshots/pl-PL-worldwide-dashboard.png",
-    "sha256": "6ae5176b3b75fc54872ce5ed7e5faecbc6c33d6447750157061351ac37afc773",
+    "sha256": "194fc7f471b1a909b40eee023bda45841b9cf95b435723d06b2e396d5deab044",
     "recommended_headline": "Przygotuj się do przeprowadzki",
     "human_reviewed": false
   },
@@ -985,7 +985,7 @@
     "scene": "finder",
     "archive_path": "pl-PL/02-finder.png",
     "source": "deliverables/validation/fire/screenshots/pl-PL-worldwide-finder.png",
-    "sha256": "973bb51e2d1fae2f0ebf39ba6d93f89b6eebfbd0361132eb50f050612a70fa38",
+    "sha256": "83496e95b9542c5704a4aebd86a2b614c4e7909cf2c95c34f4c02720a6c8a901",
     "recommended_headline": "Znajdź rzeczy w swoich kartonach",
     "human_reviewed": false
   },
@@ -994,7 +994,7 @@
     "scene": "contents",
     "archive_path": "pl-PL/03-contents.png",
     "source": "deliverables/validation/fire/screenshots/pl-PL-worldwide-contents.png",
-    "sha256": "f29af121f61fd44daeb8fd495a688d3406a273d0deaa8bc2aecf3011a108623a",
+    "sha256": "66716ebf28d959dda9335b3516a6da719b4c0a47e7e2256ebe07e627ed3046cc",
     "recommended_headline": "Sprawdź, co jest w środku",
     "human_reviewed": false
   },
@@ -1003,7 +1003,7 @@
     "scene": "label-preview",
     "archive_path": "pl-PL/04-label-preview.png",
     "source": "deliverables/validation/fire/screenshots/pl-PL-worldwide-label-preview.png",
-    "sha256": "26b935f8f2f24830262f95e42c8a11c848fb705c4291ca95f7a19e3b1f353620",
+    "sha256": "cc8aa362612043e8de9ec8979bdb2b3f050c1142fe080bab994f2c655fcdd0f7",
     "recommended_headline": "Drukuj etykiety QR do swoich kartonów",
     "human_reviewed": false
   },
@@ -1012,7 +1012,7 @@
     "scene": "rooms",
     "archive_path": "pl-PL/05-rooms.png",
     "source": "deliverables/validation/fire/screenshots/pl-PL-worldwide-rooms.png",
-    "sha256": "cdd7dc418d371bb51bf2965603524829cbd0c1c75d7cca36273ca9be45dbc496",
+    "sha256": "ac3f417e4139d3d223c20c3722383ad1e8a7bffe58f39c17f0c7e786f1bc65f1",
     "recommended_headline": "Pakuj pokój po pokoju",
     "human_reviewed": false
   },
@@ -1021,7 +1021,7 @@
     "scene": "tasks",
     "archive_path": "pl-PL/06-tasks.png",
     "source": "deliverables/validation/fire/screenshots/pl-PL-worldwide-tasks.png",
-    "sha256": "1d203b0ea1e69566d3c6e6ba27d0d8de4066d8cd1c83fa007d59c95dc28776ab",
+    "sha256": "b2caec7e43f21fbd00a4cfd6c9395d0484237b31a71250be42ff71aad1d55223",
     "recommended_headline": "Zbierz zadania w jednym miejscu",
     "human_reviewed": false
   },
@@ -1030,7 +1030,7 @@
     "scene": "trips",
     "archive_path": "pl-PL/07-trips.png",
     "source": "deliverables/validation/fire/screenshots/pl-PL-worldwide-trips.png",
-    "sha256": "89fff3b6b507a4b649a20cf89c85edcbc8b5000acc093f52aa32ac007f88f456",
+    "sha256": "796a437b27db099c8e827ab55b3f9c907232858833e338c448a4265ac67a8de7",
     "recommended_headline": "Sprawdzaj pudła przy odbiorze",
     "human_reviewed": false
   },
@@ -1039,7 +1039,7 @@
     "scene": "budget",
     "archive_path": "pl-PL/08-budget.png",
     "source": "deliverables/validation/fire/screenshots/pl-PL-worldwide-budget.png",
-    "sha256": "61604c10c74d20e83697c975cddbed21d6269e19e2c4c848c4326e5ff1901827",
+    "sha256": "8b787e9bdf8741bdc6858c65119b21ea369225edb24d3fe310d640a207403573",
     "recommended_headline": "Kontroluj koszty przeprowadzki",
     "human_reviewed": false
   },
@@ -1048,7 +1048,7 @@
     "scene": "quotes",
     "archive_path": "pl-PL/09-quotes.png",
     "source": "deliverables/validation/fire/screenshots/pl-PL-worldwide-quotes.png",
-    "sha256": "bd54cda1ca6e42aaaf1383819fa04ec3b5fd66388740feec7bb5daed686e4ce6",
+    "sha256": "93bfb8776a19b2b2143973214e383388a538fae9d10bdf0ac0d551680d564988",
     "recommended_headline": "Porównuj zapisane oferty",
     "human_reviewed": false
   },
@@ -1057,7 +1057,7 @@
     "scene": "dashboard",
     "archive_path": "sv-SE/01-dashboard.png",
     "source": "deliverables/validation/fire/screenshots/sv-SE-worldwide-dashboard.png",
-    "sha256": "c16e56768ac5563cfaa0b57e4f62cb5597614964f517320ef3fbd1d706a42cfc",
+    "sha256": "c189d3a0f5f46971ab32adf9d5312c3ebb463372bfe5960606ef3ab3f353744c",
     "recommended_headline": "Förbered flyttdagen",
     "human_reviewed": false
   },
@@ -1066,7 +1066,7 @@
     "scene": "finder",
     "archive_path": "sv-SE/02-finder.png",
     "source": "deliverables/validation/fire/screenshots/sv-SE-worldwide-finder.png",
-    "sha256": "f9146315b118019d2cf29fb0f7487c114ddfad734852e4c1bfeee1f360d200ff",
+    "sha256": "edc07ba4815482be0fa0d626ebd3b7840598a84c3341a9eec0ae4c28fb1cdfc3",
     "recommended_headline": "Hitta dina saker i rätt låda",
     "human_reviewed": false
   },
@@ -1075,7 +1075,7 @@
     "scene": "contents",
     "archive_path": "sv-SE/03-contents.png",
     "source": "deliverables/validation/fire/screenshots/sv-SE-worldwide-contents.png",
-    "sha256": "d6e253fbdbb8c220b326cf0cd6b0540cac9383c79dd5f46d2d92c0443a06f0c7",
+    "sha256": "43a5624fd5b9d6e9f6a0550df2a4b5b4743141838f7a8daef3330bd47794337e",
     "recommended_headline": "Se vad som finns i lådan",
     "human_reviewed": false
   },
@@ -1084,7 +1084,7 @@
     "scene": "label-preview",
     "archive_path": "sv-SE/04-label-preview.png",
     "source": "deliverables/validation/fire/screenshots/sv-SE-worldwide-label-preview.png",
-    "sha256": "fc86c7b0c233093cd430e658c4ec664c4e71eb00c726ef7a2a2b791981e8ecd6",
+    "sha256": "595f89e8057378d837a62d062d706f16f5900122cf19a1327ecda36a77edc92f",
     "recommended_headline": "Skriv ut QR-etiketter till dina lådor",
     "human_reviewed": false
   },
@@ -1093,7 +1093,7 @@
     "scene": "rooms",
     "archive_path": "sv-SE/05-rooms.png",
     "source": "deliverables/validation/fire/screenshots/sv-SE-worldwide-rooms.png",
-    "sha256": "0b6cb9f5b69252f543817b484067dd49edbd83b60f9329022e58ae143b5a9a86",
+    "sha256": "b1ac28ee982bf31d5a04b1416e011035b415afd6de8ebb0ab7395a96a50e9558",
     "recommended_headline": "Packa ett rum i taget",
     "human_reviewed": false
   },
@@ -1102,7 +1102,7 @@
     "scene": "tasks",
     "archive_path": "sv-SE/06-tasks.png",
     "source": "deliverables/validation/fire/screenshots/sv-SE-worldwide-tasks.png",
-    "sha256": "1c0c38b1f7a84a547edfb885096ac10271737daf7880a3b9082c37c9f9bfec3c",
+    "sha256": "fafe9028a050440357536b2c51f781bb390cc86a014f972ffdb57eb46f6f2401",
     "recommended_headline": "Samla flyttens alla uppgifter",
     "human_reviewed": false
   },
@@ -1111,7 +1111,7 @@
     "scene": "trips",
     "archive_path": "sv-SE/07-trips.png",
     "source": "deliverables/validation/fire/screenshots/sv-SE-worldwide-trips.png",
-    "sha256": "9132795507ec40409ad52749a15f2d06020e947e283e236ea72c3d58e90b3df0",
+    "sha256": "dc928b90a2a9f52b1f45ac9cbb38ab514a2832edf3da4fa713eefdc1bb0e8186",
     "recommended_headline": "Kontrollera lådorna vid ankomst",
     "human_reviewed": false
   },
@@ -1120,7 +1120,7 @@
     "scene": "budget",
     "archive_path": "sv-SE/08-budget.png",
     "source": "deliverables/validation/fire/screenshots/sv-SE-worldwide-budget.png",
-    "sha256": "4122b11c9a92137209c3039d30c8f15efdbb74760f7d837054ff44457de80b5d",
+    "sha256": "71376174534b93ba4677f54db379c2b7a644dca4318b4ba0c860a7bde1381318",
     "recommended_headline": "Håll koll på flyttkostnaderna",
     "human_reviewed": false
   },
@@ -1129,7 +1129,7 @@
     "scene": "quotes",
     "archive_path": "sv-SE/09-quotes.png",
     "source": "deliverables/validation/fire/screenshots/sv-SE-worldwide-quotes.png",
-    "sha256": "e266fda0c8a9cfc1da62ea36c7873e2f421f430687feed003a003dcab3763d51",
+    "sha256": "f66c782a7f106c731f43c4d83e7f55146bc22d8fa350d9c235f921b7b60dcead",
     "recommended_headline": "Jämför sparade flyttofferter",
     "human_reviewed": false
   },
@@ -1138,7 +1138,7 @@
     "scene": "dashboard",
     "archive_path": "ja-JP/01-dashboard.png",
     "source": "deliverables/validation/fire/screenshots/ja-JP-worldwide-dashboard.png",
-    "sha256": "6469b7edbd38312036ea2140a82044b09f061736719446e1fd3d9724327c7c08",
+    "sha256": "01e17d72e02fc5caa62956c0b9759fbc6e3c2027e678d63542272d64b954ee49",
     "recommended_headline": "引越し当日に備える",
     "human_reviewed": false
   },
@@ -1147,7 +1147,7 @@
     "scene": "finder",
     "archive_path": "ja-JP/02-finder.png",
     "source": "deliverables/validation/fire/screenshots/ja-JP-worldwide-finder.png",
-    "sha256": "8081de63f828c21c80dbd56af17233eacc296df1e55e33c55a0eee2abb15b995",
+    "sha256": "d1f758d1b0e3186d513e4883e304eeee2aca216a53f759f56066737e7ef63069",
     "recommended_headline": "中身から箱を探す",
     "human_reviewed": false
   },
@@ -1156,7 +1156,7 @@
     "scene": "contents",
     "archive_path": "ja-JP/03-contents.png",
     "source": "deliverables/validation/fire/screenshots/ja-JP-worldwide-contents.png",
-    "sha256": "45cbc041c42c9cf279865289f26cf6414d3d2d2a76164f00135de58ccad4ebf1",
+    "sha256": "aa870b22c709c77147734541287b8908730853756acb0a33216543bac7048e52",
     "recommended_headline": "箱の中身を確認する",
     "human_reviewed": false
   },
@@ -1165,7 +1165,7 @@
     "scene": "label-preview",
     "archive_path": "ja-JP/04-label-preview.png",
     "source": "deliverables/validation/fire/screenshots/ja-JP-worldwide-label-preview.png",
-    "sha256": "ec51ce6bd55493111eae528f599972c9273d7328403f82453cb85717b42edb11",
+    "sha256": "28ae575aad862037b270d09b13dc3c7135166b13b6a5729dc59520b44694960b",
     "recommended_headline": "箱に貼るQRラベルを印刷",
     "human_reviewed": false
   },
@@ -1174,7 +1174,7 @@
     "scene": "rooms",
     "archive_path": "ja-JP/05-rooms.png",
     "source": "deliverables/validation/fire/screenshots/ja-JP-worldwide-rooms.png",
-    "sha256": "f27de9b119ca7565854209e9e14ea0c546fdf1d9554c7e483888319667efbd31",
+    "sha256": "53111ab01793cd1e7d6fb04f40e64ecc7eec6d9ea39176b105b9f9d52d1af323",
     "recommended_headline": "部屋ごとに荷造りする",
     "human_reviewed": false
   },
@@ -1183,7 +1183,7 @@
     "scene": "tasks",
     "archive_path": "ja-JP/06-tasks.png",
     "source": "deliverables/validation/fire/screenshots/ja-JP-worldwide-tasks.png",
-    "sha256": "bb6f4c1a57aaeaead0e6e0dc8b1ec8622a15c90435fdde601b2aaeb966db84e1",
+    "sha256": "42fd9960e649e71a10fcdf07d5789d8278f27f355b1d753c758c05877ac3b113",
     "recommended_headline": "引越しのタスクをまとめる",
     "human_reviewed": false
   },
@@ -1192,7 +1192,7 @@
     "scene": "trips",
     "archive_path": "ja-JP/07-trips.png",
     "source": "deliverables/validation/fire/screenshots/ja-JP-worldwide-trips.png",
-    "sha256": "821cd8d6388922a7863c5e8a5bf8bf1bacb721b85ab54caaba5f25ef12cd2e21",
+    "sha256": "e15b2cedc6b9c3d748e4f66f4e851cf3daa493f9a57f5f1d2d935d8a4fe0d163",
     "recommended_headline": "到着した箱を確認する",
     "human_reviewed": false
   },
@@ -1201,7 +1201,7 @@
     "scene": "budget",
     "archive_path": "ja-JP/08-budget.png",
     "source": "deliverables/validation/fire/screenshots/ja-JP-worldwide-budget.png",
-    "sha256": "b0262a9b4f55b50c71c6c9f73a0ee6ec8f3a02efd9d679be0e8663c622f0e25e",
+    "sha256": "8e4f2aad8021f1d92873bfc978846f0a06687a5cde69a4c2f34916a3b1882625",
     "recommended_headline": "引越し費用を記録する",
     "human_reviewed": false
   },
@@ -1210,7 +1210,7 @@
     "scene": "quotes",
     "archive_path": "ja-JP/09-quotes.png",
     "source": "deliverables/validation/fire/screenshots/ja-JP-worldwide-quotes.png",
-    "sha256": "bf1e262a791f863dbeb28365a65cda8645deda3267a408e4d865bd6c4225fb2b",
+    "sha256": "e08c3846fc2ba68007bfc5f7ae8222cdebaa802c8b8cecf1c6eb616bfbfd4d71",
     "recommended_headline": "保存した引越し見積もりを比較する",
     "human_reviewed": false
   },
@@ -1219,7 +1219,7 @@
     "scene": "dashboard",
     "archive_path": "hi-IN/01-dashboard.png",
     "source": "deliverables/validation/fire/screenshots/hi-IN-worldwide-dashboard.png",
-    "sha256": "2f773c289e428b9d0db9ebc0afa39ce9e54ad39355c6b75083630037f93b4295",
+    "sha256": "f2a604723107f60107aac0656595e37f96c955f7bd739f8007975afbed778b83",
     "recommended_headline": "घर बदलने के दिन की तैयारी करें",
     "human_reviewed": false
   },
@@ -1228,7 +1228,7 @@
     "scene": "finder",
     "archive_path": "hi-IN/02-finder.png",
     "source": "deliverables/validation/fire/screenshots/hi-IN-worldwide-finder.png",
-    "sha256": "2d6835df51d68cccf17ec0c43de9796cdb7fe958268ff99adbda6fb833add348",
+    "sha256": "8fbaecec6f29343f9421ba6d4d2e8c879e2e85461b5288702d1621ea1ca77900",
     "recommended_headline": "सामान से उसका डिब्बा खोजें",
     "human_reviewed": false
   },
@@ -1237,7 +1237,7 @@
     "scene": "contents",
     "archive_path": "hi-IN/03-contents.png",
     "source": "deliverables/validation/fire/screenshots/hi-IN-worldwide-contents.png",
-    "sha256": "caf2b3d69b6a386bf75b3665d9884a5db3030f58242ff946af70869585296b24",
+    "sha256": "7ac500da166b60dece0bce69ac4860e45b5b3bb06b73c89bdde2b3b9dde9db96",
     "recommended_headline": "डिब्बे में रखा सामान देखें",
     "human_reviewed": false
   },
@@ -1246,7 +1246,7 @@
     "scene": "label-preview",
     "archive_path": "hi-IN/04-label-preview.png",
     "source": "deliverables/validation/fire/screenshots/hi-IN-worldwide-label-preview.png",
-    "sha256": "4c642c3e7ba4b0518e165c528733c6a004a324dcbe578f8a9a8030d03ab21d16",
+    "sha256": "49689ca8a14b1bab3340ea893d4f9035c50485678504fbb82bb51c099ef0a479",
     "recommended_headline": "अपने डिब्बों के लिए QR लेबल प्रिंट करें",
     "human_reviewed": false
   },
@@ -1255,7 +1255,7 @@
     "scene": "rooms",
     "archive_path": "hi-IN/05-rooms.png",
     "source": "deliverables/validation/fire/screenshots/hi-IN-worldwide-rooms.png",
-    "sha256": "75c4df2ba162c94f5eaeae9f1582dfc1a6ca0a5a874c23e34d28e7172eceabc4",
+    "sha256": "7034cbc68e96771a85850192dbd5a56e9205dc9803df83629745f26b03f5defd",
     "recommended_headline": "एक-एक कमरे का सामान पैक करें",
     "human_reviewed": false
   },
@@ -1264,7 +1264,7 @@
     "scene": "tasks",
     "archive_path": "hi-IN/06-tasks.png",
     "source": "deliverables/validation/fire/screenshots/hi-IN-worldwide-tasks.png",
-    "sha256": "8c05731bb8d788e6a55c0aefe1acb1e6845951e5d7d327570ac4694fa0a2fa24",
+    "sha256": "3fce5625fb163f1ed018048d520833f72e30894aef27d8bbaa3769fb4363a2a8",
     "recommended_headline": "घर बदलने के काम एक जगह रखें",
     "human_reviewed": false
   },
@@ -1273,7 +1273,7 @@
     "scene": "trips",
     "archive_path": "hi-IN/07-trips.png",
     "source": "deliverables/validation/fire/screenshots/hi-IN-worldwide-trips.png",
-    "sha256": "18f1b4b945c07bf7577e6b63b5c5acdf6bdaac332fe92db3eb52ae0c73513b6e",
+    "sha256": "850db6491917bf1047522d6118950db07c0538f1aa158318bee1b90455032e6b",
     "recommended_headline": "पहुँचने पर हर डिब्बे की जाँच करें",
     "human_reviewed": false
   },
@@ -1282,7 +1282,7 @@
     "scene": "budget",
     "archive_path": "hi-IN/08-budget.png",
     "source": "deliverables/validation/fire/screenshots/hi-IN-worldwide-budget.png",
-    "sha256": "fd7f913819197d361672d95b3807df01f997aca60ae8a86593e8803e7b813a57",
+    "sha256": "440f122b2ab9a4413b5f5d38120ddf44a166995391895820943c88c4430110e2",
     "recommended_headline": "घर बदलने के खर्च दर्ज करें",
     "human_reviewed": false
   },
@@ -1291,7 +1291,7 @@
     "scene": "quotes",
     "archive_path": "hi-IN/09-quotes.png",
     "source": "deliverables/validation/fire/screenshots/hi-IN-worldwide-quotes.png",
-    "sha256": "034b2317401ef5d34d709ad417d136fba61dae145d3efe5a31eba88ed3140eeb",
+    "sha256": "c7e990157464706b91f04e74ce8f0a3a823881ce52c8525a87d461cbe942bc37",
     "recommended_headline": "खर्च के सहेजे गए अनुमानों की तुलना करें",
     "human_reviewed": false
   },
@@ -1300,7 +1300,7 @@
     "scene": "dashboard",
     "archive_path": "ar/01-dashboard.png",
     "source": "deliverables/validation/fire/screenshots/ar-worldwide-dashboard.png",
-    "sha256": "7ceb48f0b62990dadf0e77ac280ad0520d470d597ca50ccca1be90e865aa2e79",
+    "sha256": "d57a7590e40d99757b193b25e7fd77807361803ea5c9078aeb3acaa229626c7a",
     "recommended_headline": "استعد ليوم الانتقال",
     "human_reviewed": false
   },
@@ -1309,7 +1309,7 @@
     "scene": "finder",
     "archive_path": "ar/02-finder.png",
     "source": "deliverables/validation/fire/screenshots/ar-worldwide-finder.png",
-    "sha256": "3ec0ac055e6a468ca670627317dcb24ef900feccc27d59bf22f448eb8120f8b5",
+    "sha256": "6356774e64fab33e6c58537758bf0540883b7bb8e20f7ba416c67fc8869bbb41",
     "recommended_headline": "اعثر على أغراضك داخل الصناديق",
     "human_reviewed": false
   },
@@ -1318,7 +1318,7 @@
     "scene": "contents",
     "archive_path": "ar/03-contents.png",
     "source": "deliverables/validation/fire/screenshots/ar-worldwide-contents.png",
-    "sha256": "d8b8bd92f14944bfde26551974a969719b78ecb98086adf288b7d30832b892db",
+    "sha256": "3f957b7ed1e30440e3a52f75ab24f209652cda224dd727ede1eaf1d552297fe0",
     "recommended_headline": "تعرّف على محتويات الصندوق",
     "human_reviewed": false
   },
@@ -1327,7 +1327,7 @@
     "scene": "label-preview",
     "archive_path": "ar/04-label-preview.png",
     "source": "deliverables/validation/fire/screenshots/ar-worldwide-label-preview.png",
-    "sha256": "6244d16f0adb9db67ffc12a2e6f94d3a65f7b541851f14595157f03c64aa39f5",
+    "sha256": "63daa313bad47420fea7a088ef94a024e1edab8f9d2e72cf1136729db57b93d8",
     "recommended_headline": "اطبع ملصقات QR لصناديقك",
     "human_reviewed": false
   },
@@ -1336,7 +1336,7 @@
     "scene": "rooms",
     "archive_path": "ar/05-rooms.png",
     "source": "deliverables/validation/fire/screenshots/ar-worldwide-rooms.png",
-    "sha256": "b09a8123d8a4f90576080587df20d67dd3e62d890943fdf7d6ac334558ce290c",
+    "sha256": "79b64a961f9e9cbc9e945c497ead2bb2937de575a5b00b52bf6c10e1837e4df2",
     "recommended_headline": "جهّز غرفة واحدة في كل مرة",
     "human_reviewed": false
   },
@@ -1345,7 +1345,7 @@
     "scene": "tasks",
     "archive_path": "ar/06-tasks.png",
     "source": "deliverables/validation/fire/screenshots/ar-worldwide-tasks.png",
-    "sha256": "e787908b21ac41e5070499c8c7afa549729daf54b96c375c42133a102e7ea194",
+    "sha256": "8a4f7bdd2c98a4f72af6c724ab7d274ad377f75d0cea3ad815b9b6021a635146",
     "recommended_headline": "اجمع مهام الانتقال في مكان واحد",
     "human_reviewed": false
   },
@@ -1354,7 +1354,7 @@
     "scene": "trips",
     "archive_path": "ar/07-trips.png",
     "source": "deliverables/validation/fire/screenshots/ar-worldwide-trips.png",
-    "sha256": "c80db563c6ec0a1e0cb08d36de00b28d677cfa13b068ffb609e6137ea31f2d44",
+    "sha256": "e3ec06a23245177db1efb4f3bf71a19b69db640a858f01afbc8ba1d743474879",
     "recommended_headline": "تحقّق من الصناديق عند وصولها",
     "human_reviewed": false
   },
@@ -1363,7 +1363,7 @@
     "scene": "budget",
     "archive_path": "ar/08-budget.png",
     "source": "deliverables/validation/fire/screenshots/ar-worldwide-budget.png",
-    "sha256": "7da0c3bc812d46c5c08d57df7821515e487bc9c39a112ab0a3dcfa7ffa71fe4e",
+    "sha256": "5fa03dff392ec09e73af5a7bd03033dece44bc9bd79640b85b5a0ce126c04c39",
     "recommended_headline": "تابع تكاليف الانتقال",
     "human_reviewed": false
   },
@@ -1372,7 +1372,7 @@
     "scene": "quotes",
     "archive_path": "ar/09-quotes.png",
     "source": "deliverables/validation/fire/screenshots/ar-worldwide-quotes.png",
-    "sha256": "6f64d07b5d9347c3a6483a98dc6561512fd3d9173954fbccbd288366c5e220b6",
+    "sha256": "7f9c8c22b26505725ac7cb5e60b97b688eb1a69dfb540488ffbdc648e82fd202",
     "recommended_headline": "قارن عروض أسعار النقل المحفوظة",
     "human_reviewed": false
   },
@@ -1381,7 +1381,7 @@
     "scene": "dashboard",
     "archive_path": "tr-TR/01-dashboard.png",
     "source": "deliverables/validation/fire/screenshots/tr-TR-worldwide-dashboard.png",
-    "sha256": "33bfe4e52cea4081c30356484a36b781019416614691efcc51b4de7a9a21888c",
+    "sha256": "67e79137a539cf97120f62a1777c75201b4174fc214fd066f7f8f0503ff47a88",
     "recommended_headline": "Taşınma gününe hazırlanın",
     "human_reviewed": false
   },
@@ -1390,7 +1390,7 @@
     "scene": "finder",
     "archive_path": "tr-TR/02-finder.png",
     "source": "deliverables/validation/fire/screenshots/tr-TR-worldwide-finder.png",
-    "sha256": "bc2a90e4579324d9ae8008924988c9ef6218e80349dfacb49b255a8636cf6b85",
+    "sha256": "d304eb82c6fbe283ac6b5158329417d7f915d35cbc0a3715bba8ae79524a102c",
     "recommended_headline": "Eşyalarınızın hangi kutuda olduğunu bulun",
     "human_reviewed": false
   },
@@ -1399,7 +1399,7 @@
     "scene": "contents",
     "archive_path": "tr-TR/03-contents.png",
     "source": "deliverables/validation/fire/screenshots/tr-TR-worldwide-contents.png",
-    "sha256": "8855c0f674c07f238dcce2e56cdc6c7f9bf5c388ba3141ef09f8f27b844d32fc",
+    "sha256": "c8fb74548f77bed36998a21ca8b22d5b410b44dbd53a33b288386fcfa43f1205",
     "recommended_headline": "Kutunun içindekileri görün",
     "human_reviewed": false
   },
@@ -1408,7 +1408,7 @@
     "scene": "label-preview",
     "archive_path": "tr-TR/04-label-preview.png",
     "source": "deliverables/validation/fire/screenshots/tr-TR-worldwide-label-preview.png",
-    "sha256": "054e95b592f865dbee80159fb998f12e2b3f31459d3df237597ed59fbaa28b44",
+    "sha256": "eaa3df5e8279a3e422f08400d241156bfc0c9b7a89cacdaa80513375177d17ac",
     "recommended_headline": "Kutularınız için QR etiketleri yazdırın",
     "human_reviewed": false
   },
@@ -1417,7 +1417,7 @@
     "scene": "rooms",
     "archive_path": "tr-TR/05-rooms.png",
     "source": "deliverables/validation/fire/screenshots/tr-TR-worldwide-rooms.png",
-    "sha256": "10b945595e9296467d0f49d7b316cf5e5b738ac093b099d69435ff6d1f95fa2f",
+    "sha256": "0d4f5e5a67badc2437fcfd8df831a63882b68e2b2bb6023311bd3ccfe352b1a4",
     "recommended_headline": "Odaları tek tek paketleyin",
     "human_reviewed": false
   },
@@ -1426,7 +1426,7 @@
     "scene": "tasks",
     "archive_path": "tr-TR/06-tasks.png",
     "source": "deliverables/validation/fire/screenshots/tr-TR-worldwide-tasks.png",
-    "sha256": "80cd97a93fbfaab5da1c0cebfdccdebee35f95ed34bc44890a6123f8392811ab",
+    "sha256": "0b3231d24501a017705f97e1ec1fdb2717e2290b01402fd366cdb9fe88b1a9a7",
     "recommended_headline": "Taşınma görevlerini bir arada tutun",
     "human_reviewed": false
   },
@@ -1435,7 +1435,7 @@
     "scene": "trips",
     "archive_path": "tr-TR/07-trips.png",
     "source": "deliverables/validation/fire/screenshots/tr-TR-worldwide-trips.png",
-    "sha256": "bfb1f1b6b497bd15a878cac7ae707c2463ce547966e86d54342317f9164f46e7",
+    "sha256": "a4489fffdcbaf5c3abad3e70e4d1a2fd07d268fd823302ea5379e4d42bf6c756",
     "recommended_headline": "Kutuları varışta kontrol edin",
     "human_reviewed": false
   },
@@ -1444,7 +1444,7 @@
     "scene": "budget",
     "archive_path": "tr-TR/08-budget.png",
     "source": "deliverables/validation/fire/screenshots/tr-TR-worldwide-budget.png",
-    "sha256": "3969a852fdd732e9966a404488620b1caf26d3d78f8553b8de6e798e1be7e5e4",
+    "sha256": "515bc06a14e22444fee3d8484a2d92569398759cf368872e29c5d1ffdc948869",
     "recommended_headline": "Taşınma giderlerini takip edin",
     "human_reviewed": false
   },
@@ -1453,7 +1453,7 @@
     "scene": "quotes",
     "archive_path": "tr-TR/09-quotes.png",
     "source": "deliverables/validation/fire/screenshots/tr-TR-worldwide-quotes.png",
-    "sha256": "7ae13623c9a4a8f61a2b3dfd92cdb7fff046edba6badb98d70bde63acdae062e",
+    "sha256": "85453126383e4d3b23ec84896412a5eb21b7cdc1da4cc0ef42ea72afb2c8a8ff",
     "recommended_headline": "Kaydedilen taşınma tekliflerini karşılaştırın",
     "human_reviewed": false
   },
@@ -1462,7 +1462,7 @@
     "scene": "dashboard",
     "archive_path": "id-ID/01-dashboard.png",
     "source": "deliverables/validation/fire/screenshots/id-ID-worldwide-dashboard.png",
-    "sha256": "225ec82c8e77b167c6505aee5d4f5de5ad534bbe090911b90f78ff3f509c110c",
+    "sha256": "37d56ea01083f38fa230c2010a32e84f6b1aac38e214b12f640cd0ca56671c40",
     "recommended_headline": "Bersiap untuk hari pindahan",
     "human_reviewed": false
   },
@@ -1471,7 +1471,7 @@
     "scene": "finder",
     "archive_path": "id-ID/02-finder.png",
     "source": "deliverables/validation/fire/screenshots/id-ID-worldwide-finder.png",
-    "sha256": "c0cce2eabd124c95618630c1e79faf1d868b0e2a09ccef9a79e00b035f690926",
+    "sha256": "b2bf8b2e5c6a9fcc55a149ad1a972ac15aa4cd6a50cdba47fa203ab8cd5bd619",
     "recommended_headline": "Temukan barang di dalam kotakmu",
     "human_reviewed": false
   },
@@ -1480,7 +1480,7 @@
     "scene": "contents",
     "archive_path": "id-ID/03-contents.png",
     "source": "deliverables/validation/fire/screenshots/id-ID-worldwide-contents.png",
-    "sha256": "3426e976339195a94f1d0b45db9d1f3bfe3f77869ed93c0fee82e16c5d289f87",
+    "sha256": "4c8e00d79722a1123eeb4473a3697c2fdb6075c530ad55bbc6601c091b8c4e5f",
     "recommended_headline": "Lihat isi setiap kotak",
     "human_reviewed": false
   },
@@ -1489,7 +1489,7 @@
     "scene": "label-preview",
     "archive_path": "id-ID/04-label-preview.png",
     "source": "deliverables/validation/fire/screenshots/id-ID-worldwide-label-preview.png",
-    "sha256": "e7a4f682df028042075dbae8cf792e7c495841317cbacf67ca64e56b53e9386a",
+    "sha256": "200010b02eb155571018c6cb57fbb8d25d39ff16e46669aba80d6d1120aa0855",
     "recommended_headline": "Cetak label QR untuk kotakmu",
     "human_reviewed": false
   },
@@ -1498,7 +1498,7 @@
     "scene": "rooms",
     "archive_path": "id-ID/05-rooms.png",
     "source": "deliverables/validation/fire/screenshots/id-ID-worldwide-rooms.png",
-    "sha256": "65318f49c56455c78701e743d54689d92deddb9fb8c293a078cf3ca98f3e740d",
+    "sha256": "6f8678e1a1ea54b2d947e3d95d7deb8e807bafc491d1e0a125ff06ae5b93237a",
     "recommended_headline": "Kemas satu ruangan setiap kali",
     "human_reviewed": false
   },
@@ -1507,7 +1507,7 @@
     "scene": "tasks",
     "archive_path": "id-ID/06-tasks.png",
     "source": "deliverables/validation/fire/screenshots/id-ID-worldwide-tasks.png",
-    "sha256": "6a8b208add9ac87ff6b34ef0afd51c64b2591dcc8ad9ef95e581fa0bd3b6277b",
+    "sha256": "292a399ac151a41a7c9142809b679a5f95cceec7db712d8a043194b0a4692eae",
     "recommended_headline": "Satukan tugas pindahan",
     "human_reviewed": false
   },
@@ -1516,7 +1516,7 @@
     "scene": "trips",
     "archive_path": "id-ID/07-trips.png",
     "source": "deliverables/validation/fire/screenshots/id-ID-worldwide-trips.png",
-    "sha256": "1d4b9770b5df4034f38097b4b1eb482c27b8098fbbb0862b98d6585b61d4ba0d",
+    "sha256": "ce2f0b9e29805d74f515fbd7eec7c7f6477429b21f5077e8c6572c5f422277e4",
     "recommended_headline": "Periksa kotak saat tiba",
     "human_reviewed": false
   },
@@ -1525,7 +1525,7 @@
     "scene": "budget",
     "archive_path": "id-ID/08-budget.png",
     "source": "deliverables/validation/fire/screenshots/id-ID-worldwide-budget.png",
-    "sha256": "4af27e572876ddfd0c13b8382317d71a24acd86bd601c7e3a7e30b6591baa3af",
+    "sha256": "d52949ffc6b4112e518aaad0e95c396defd3725cc0af2c9e61c8d9026034bd31",
     "recommended_headline": "Catat biaya pindahan",
     "human_reviewed": false
   },
@@ -1534,7 +1534,7 @@
     "scene": "quotes",
     "archive_path": "id-ID/09-quotes.png",
     "source": "deliverables/validation/fire/screenshots/id-ID-worldwide-quotes.png",
-    "sha256": "b44dcc5e87c0c6d91dc27893ea6d9da36333da2519166b9b92201cb814b2b7f8",
+    "sha256": "568041dece86b022adba6a2f444830d660c0dcef4b0e01b43411bf11a4ae6c27",
     "recommended_headline": "Bandingkan penawaran biaya tersimpan",
     "human_reviewed": false
   },
@@ -1543,7 +1543,7 @@
     "scene": "dashboard",
     "archive_path": "ko-KR/01-dashboard.png",
     "source": "deliverables/validation/fire/screenshots/ko-KR-worldwide-dashboard.png",
-    "sha256": "f7f383fc0ab57bf5cc1ecc27970bf83e4916a9cb6e47115a03e4b0337deaf905",
+    "sha256": "638b9b1381ffe464032e894f15b6f232e89dff71c887db5a58b297aa18b37d19",
     "recommended_headline": "이사하는 날을 준비하세요",
     "human_reviewed": false
   },
@@ -1552,7 +1552,7 @@
     "scene": "finder",
     "archive_path": "ko-KR/02-finder.png",
     "source": "deliverables/validation/fire/screenshots/ko-KR-worldwide-finder.png",
-    "sha256": "9dc59b8d0b3e7515d569cb66b50d439fa13ddb05652201e3d062b7a350e012ce",
+    "sha256": "861d5d20c44ff1e5730509a99e786f2e79690c3704ce7c6a45f5675b394bd8dd",
     "recommended_headline": "내용물로 상자를 찾으세요",
     "human_reviewed": false
   },
@@ -1561,7 +1561,7 @@
     "scene": "contents",
     "archive_path": "ko-KR/03-contents.png",
     "source": "deliverables/validation/fire/screenshots/ko-KR-worldwide-contents.png",
-    "sha256": "6f68b8f60cb9e14da064bd8a856cbbf63adffce07712aa8c712a6c277347abc2",
+    "sha256": "d23a69eb3321598ff1f9f850d57ea76c890bc0ff836ddd923dcbff691c61375a",
     "recommended_headline": "상자 속 물품을 확인하세요",
     "human_reviewed": false
   },
@@ -1570,7 +1570,7 @@
     "scene": "label-preview",
     "archive_path": "ko-KR/04-label-preview.png",
     "source": "deliverables/validation/fire/screenshots/ko-KR-worldwide-label-preview.png",
-    "sha256": "5c8f5f39f4a777937c89bddae91c4404377c01fbf47bd3e1a78874a80a676849",
+    "sha256": "3f69d05c077627f10949181a6b821eb2ed96175c3ecec049a5516403a9587ad9",
     "recommended_headline": "상자에 붙일 QR 라벨을 인쇄하세요",
     "human_reviewed": false
   },
@@ -1579,7 +1579,7 @@
     "scene": "rooms",
     "archive_path": "ko-KR/05-rooms.png",
     "source": "deliverables/validation/fire/screenshots/ko-KR-worldwide-rooms.png",
-    "sha256": "a4df39a2e165023deddbdbf45a8133dd1ce09f37b4b831269f0994e49c53350a",
+    "sha256": "ad0f37eb485f8b7bdafdff44eee6963bc05b9a48508d7752fbdbe9d2dfe38d53",
     "recommended_headline": "방별로 차근차근 포장하세요",
     "human_reviewed": false
   },
@@ -1588,7 +1588,7 @@
     "scene": "tasks",
     "archive_path": "ko-KR/06-tasks.png",
     "source": "deliverables/validation/fire/screenshots/ko-KR-worldwide-tasks.png",
-    "sha256": "2a5ad01a99cfd0fc8fc041153acc54933e4483a13a1aa13960f8c69f9a6d105e",
+    "sha256": "ff13358622aafdb9d371fb858a85600369549728e23ba615c2bdcbfaf8c492b5",
     "recommended_headline": "이사 할 일을 한곳에 모으세요",
     "human_reviewed": false
   },
@@ -1597,7 +1597,7 @@
     "scene": "trips",
     "archive_path": "ko-KR/07-trips.png",
     "source": "deliverables/validation/fire/screenshots/ko-KR-worldwide-trips.png",
-    "sha256": "ae3cf3f811ededbd9099c0ad7c9a67ba6e78e2e3ea1251b1217be3462ed60f90",
+    "sha256": "dc6bf8fccb98f732f07b732af84d74dedd101bf69c199bb3eb11bee3689760a3",
     "recommended_headline": "도착한 상자를 확인하세요",
     "human_reviewed": false
   },
@@ -1606,7 +1606,7 @@
     "scene": "budget",
     "archive_path": "ko-KR/08-budget.png",
     "source": "deliverables/validation/fire/screenshots/ko-KR-worldwide-budget.png",
-    "sha256": "d661e50c21ac472cc561ab6f5c2fd3e93bc47243103c4131dd513db4fccfb124",
+    "sha256": "5fbc29a850f9331bb53c79dfed5d731a6f0054f7e02cd17bac3b318574a26846",
     "recommended_headline": "이사 비용을 기록하세요",
     "human_reviewed": false
   },
@@ -1615,7 +1615,7 @@
     "scene": "quotes",
     "archive_path": "ko-KR/09-quotes.png",
     "source": "deliverables/validation/fire/screenshots/ko-KR-worldwide-quotes.png",
-    "sha256": "6a832add4424076b1d56bda78e234c38223ab24883a993df8f47fde17ecde2ef",
+    "sha256": "ef8fc5940193ffe8a95a37a20eb9418f60a4e85a6ceea0e70c271b1c621cff1c",
     "recommended_headline": "저장한 이사 견적을 비교하세요",
     "human_reviewed": false
   },
@@ -1624,7 +1624,7 @@
     "scene": "dashboard",
     "archive_path": "zh-Hans/01-dashboard.png",
     "source": "deliverables/validation/fire/screenshots/zh-Hans-worldwide-dashboard.png",
-    "sha256": "601eee7ab5f97a574f2a47f26efc017ef4e82ab4de2de8a3ebe9895ee8dac8e9",
+    "sha256": "070bcd8ed530b549bf09bd9d71b415ece175d9638429e328412bf60e49e1c872",
     "recommended_headline": "为搬家当天做好准备",
     "human_reviewed": false
   },
@@ -1633,7 +1633,7 @@
     "scene": "finder",
     "archive_path": "zh-Hans/02-finder.png",
     "source": "deliverables/validation/fire/screenshots/zh-Hans-worldwide-finder.png",
-    "sha256": "3ee25786c3414136e72afead88887535a7374953c21d3b1d4f6a26616713e52d",
+    "sha256": "bb9fe70c80e2118f187c698ded60e0302da43523a5530d195f7e845201462055",
     "recommended_headline": "根据物品查找收纳箱",
     "human_reviewed": false
   },
@@ -1642,7 +1642,7 @@
     "scene": "contents",
     "archive_path": "zh-Hans/03-contents.png",
     "source": "deliverables/validation/fire/screenshots/zh-Hans-worldwide-contents.png",
-    "sha256": "28a5c637b99d1eb54049c9fab39bcd0085949326f5584b6ce7974a09e75fbbd0",
+    "sha256": "952b37635c9ee33cd9316f47b9adf1fe618a7aca82d0c727b6d2d84624564344",
     "recommended_headline": "查看箱内物品",
     "human_reviewed": false
   },
@@ -1651,7 +1651,7 @@
     "scene": "label-preview",
     "archive_path": "zh-Hans/04-label-preview.png",
     "source": "deliverables/validation/fire/screenshots/zh-Hans-worldwide-label-preview.png",
-    "sha256": "e0710966eee5c113d945a42ed24f4a3d168a0a64ab82f24c728f34e9a6708678",
+    "sha256": "e39f3cb98d624f6c7d9d371b5fc8a6ee39b98e922248efdefb71c11371b6d422",
     "recommended_headline": "为你的箱子打印QR标签",
     "human_reviewed": false
   },
@@ -1660,7 +1660,7 @@
     "scene": "rooms",
     "archive_path": "zh-Hans/05-rooms.png",
     "source": "deliverables/validation/fire/screenshots/zh-Hans-worldwide-rooms.png",
-    "sha256": "e86ff273e650508e841ad48c9f25a667b73cf716b9d020a09cd7de750428d9dc",
+    "sha256": "69812ee357d43c0e606cc605952132093834afa46a97abfedcf5723cc66756e2",
     "recommended_headline": "逐个房间打包",
     "human_reviewed": false
   },
@@ -1669,7 +1669,7 @@
     "scene": "tasks",
     "archive_path": "zh-Hans/06-tasks.png",
     "source": "deliverables/validation/fire/screenshots/zh-Hans-worldwide-tasks.png",
-    "sha256": "50013659443a2b496415d8adb9a047c52c08e8015a7610e5a4c95582e4a02041",
+    "sha256": "f9aee841150b552b6ee333d6af7a362fa8ffc52faa413df8b154e9d25491f747",
     "recommended_headline": "集中管理搬家待办事项",
     "human_reviewed": false
   },
@@ -1678,7 +1678,7 @@
     "scene": "trips",
     "archive_path": "zh-Hans/07-trips.png",
     "source": "deliverables/validation/fire/screenshots/zh-Hans-worldwide-trips.png",
-    "sha256": "ed3949b4390642792da4c177d23b5729a0b6db896f50bb20d24925805f4a5ed0",
+    "sha256": "17063274b81535d68d0cd656fee996f4a4f51325379d2f1605bf1627a9004345",
     "recommended_headline": "到达后逐箱核对",
     "human_reviewed": false
   },
@@ -1687,7 +1687,7 @@
     "scene": "budget",
     "archive_path": "zh-Hans/08-budget.png",
     "source": "deliverables/validation/fire/screenshots/zh-Hans-worldwide-budget.png",
-    "sha256": "f4aba3535875e255318327d39dc6806661e52147dfc28fa922da6714b13cb396",
+    "sha256": "d75d5e37c4ba241fad689c120ecf99279fb9a24f2ae212147e84e809b9e996aa",
     "recommended_headline": "记录搬家费用",
     "human_reviewed": false
   },
@@ -1696,7 +1696,7 @@
     "scene": "quotes",
     "archive_path": "zh-Hans/09-quotes.png",
     "source": "deliverables/validation/fire/screenshots/zh-Hans-worldwide-quotes.png",
-    "sha256": "032a84b1266c1f456d32e823b61a0c79185ce20089c923bca48eaf3a8b0a6411",
+    "sha256": "b83a657512bbaf8f0956e597e5649984399a6002deec9a7f6d0267f1fb9ca859",
     "recommended_headline": "比较已保存的搬家报价",
     "human_reviewed": false
   },
@@ -1705,7 +1705,7 @@
     "scene": "dashboard",
     "archive_path": "zh-Hant/01-dashboard.png",
     "source": "deliverables/validation/fire/screenshots/zh-Hant-worldwide-dashboard.png",
-    "sha256": "256c5b673d9a194eb34bafa9b4222f726fe3d9726eb28247105da761febcc7f5",
+    "sha256": "95abc0869551bbb4494e0e04e2ad92b832f3bc1a37e00b8a6a852c4e242c7818",
     "recommended_headline": "為搬家當天做好準備",
     "human_reviewed": false
   },
@@ -1714,7 +1714,7 @@
     "scene": "finder",
     "archive_path": "zh-Hant/02-finder.png",
     "source": "deliverables/validation/fire/screenshots/zh-Hant-worldwide-finder.png",
-    "sha256": "5dc252306ec6a8511b6b6e4334baea0665204504ad22abc025ee2932e0d5f649",
+    "sha256": "7ef031b06709825db08b6e8c21e6ebb6c8bdcc2b81f9cf5025503cedb149fad4",
     "recommended_headline": "依物品查找收納箱",
     "human_reviewed": false
   },
@@ -1723,7 +1723,7 @@
     "scene": "contents",
     "archive_path": "zh-Hant/03-contents.png",
     "source": "deliverables/validation/fire/screenshots/zh-Hant-worldwide-contents.png",
-    "sha256": "3067aa3a4f51dcc069216b45c448fbebf9cbcd5eb80becf8632a4129cbaa40d1",
+    "sha256": "de2f4e7e4282f60b9b96eef8d924772068f023403aba3de983b534b6b6c28290",
     "recommended_headline": "查看箱內物品",
     "human_reviewed": false
   },
@@ -1732,7 +1732,7 @@
     "scene": "label-preview",
     "archive_path": "zh-Hant/04-label-preview.png",
     "source": "deliverables/validation/fire/screenshots/zh-Hant-worldwide-label-preview.png",
-    "sha256": "4c6b86a1d31b15db6e4b492cfa033ebec0d53a9cbf7af70fad210e02f14023ba",
+    "sha256": "793a38ad1aa0a755f7d5a4ced063297964604a8839fe31ea4417e3e564e032df",
     "recommended_headline": "為你的箱子列印QR標籤",
     "human_reviewed": false
   },
@@ -1741,7 +1741,7 @@
     "scene": "rooms",
     "archive_path": "zh-Hant/05-rooms.png",
     "source": "deliverables/validation/fire/screenshots/zh-Hant-worldwide-rooms.png",
-    "sha256": "16790352fb6b12a34237decfaa47a2e19ea44458588c140f4c5e551a277b9b18",
+    "sha256": "94542fe97740776a8e0c49772cc6f799363e85297f74b0d85b68766fa81097c3",
     "recommended_headline": "逐個房間打包",
     "human_reviewed": false
   },
@@ -1750,7 +1750,7 @@
     "scene": "tasks",
     "archive_path": "zh-Hant/06-tasks.png",
     "source": "deliverables/validation/fire/screenshots/zh-Hant-worldwide-tasks.png",
-    "sha256": "0aeacc65c16b6d565d834752df55122ddfdf624f1458f96cdc3a0c1a8f7f39a1",
+    "sha256": "5aa5e6397b5c2fb7f95985ab3f2d540310bc3c99820162251e9980253dc96a6c",
     "recommended_headline": "集中管理搬家待辦事項",
     "human_reviewed": false
   },
@@ -1759,7 +1759,7 @@
     "scene": "trips",
     "archive_path": "zh-Hant/07-trips.png",
     "source": "deliverables/validation/fire/screenshots/zh-Hant-worldwide-trips.png",
-    "sha256": "6144942c3db62ae0e9dcfa8fac00d4c7fa5a0339aacea7aecc30f2841942e940",
+    "sha256": "6f8ed6591dce658f3ad1fc6ceb476263f7a5a703cfdb577fd346da7460a86dbd",
     "recommended_headline": "抵達後逐箱核對",
     "human_reviewed": false
   },
@@ -1768,7 +1768,7 @@
     "scene": "budget",
     "archive_path": "zh-Hant/08-budget.png",
     "source": "deliverables/validation/fire/screenshots/zh-Hant-worldwide-budget.png",
-    "sha256": "22b0ab3a0313e76f27486ee21ebf1ad0f6f7db9582986ba5729dded5e8a45286",
+    "sha256": "5db2d1699aa78f1ae512153c6f60865a25cf5e0bcf9b2ae3ae306410dc1f0888",
     "recommended_headline": "記錄搬家費用",
     "human_reviewed": false
   },
@@ -1777,7 +1777,7 @@
     "scene": "quotes",
     "archive_path": "zh-Hant/09-quotes.png",
     "source": "deliverables/validation/fire/screenshots/zh-Hant-worldwide-quotes.png",
-    "sha256": "ca2674946ebc859cfcb503b614a6a4ee9ab211892026d7de51a06a44855b4ecb",
+    "sha256": "f973806b2e0bf1554decfa4b36926913941317d24b78eb3f6c1be49fa19b2f5e",
     "recommended_headline": "比較已儲存的搬家報價",
     "human_reviewed": false
   }

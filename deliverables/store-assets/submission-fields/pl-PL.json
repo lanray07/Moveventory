@@ -7,7 +7,7 @@
   "listing_fields": {
     "display_title": "Moveventory - Inwentarz przeprowadzki",
     "short_description": "Znajdź zapisane przedmioty, uporządkuj kartony do przeprowadzki i drukuj etykiety QR.",
-    "long_description": "Zaplanuj przeprowadzkę z Moveventory. Zapisuj informacje o kartonach i przedmiotach lokalnie na urządzeniu, bez obowiązkowego konta.\n\nSzukaj według nazwy, opisu, kategorii, tagu, pokoju lub kodu kartonu. Znajdź właściwy karton i jego ostatnią zapisaną lokalizację. Podobne przedmioty w różnych kartonach pozostają rozdzielone w wynikach.\n\nDrukuj etykiety z kodem kartonu, nazwą, pokojem docelowym i wskazówkami dotyczącymi przenoszenia. Eksportuj zestawy etykiet do PDF lub pojedyncze etykiety do PNG. Zawartość jest domyślnie ukryta. Kody QR zawierają losowe identyfikatory; aby rozpoznać je na innym urządzeniu, trzeba przywrócić bazę danych.\n\nOrganizuj pokoje, zadania, kursy, przechowywanie i wydatki. Zapisuj załadunek i dostarczenie każdego pudła oraz płatności i zwroty związane z ofertami przeprowadzki.\n\nEksportuj raporty i spisy przedmiotów, wybierając dane prywatne, które mają zawierać. Wyeksportowane raporty nie są szyfrowane. Zdjęcia i dokumenty są szyfrowane na urządzeniu i uwzględniane w kopiach zapasowych chronionych hasłem.\n\nMoveventory pokazuje wprowadzone dane. Nie ustala fizycznej lokalizacji kartonów ani nie śledzi pojazdów na żywo. Wyszukiwanie głosowe i odczyt na głos zależą od usług oraz języków obsługiwanych przez urządzenie. Drukowanie wymaga zgodnych usług Androida i drukarki.",
+    "long_description": "Zaplanuj przeprowadzkę z Moveventory. Zapisuj informacje o kartonach i przedmiotach lokalnie na urządzeniu, bez obowiązkowego konta.\n\nSzukaj według nazwy, opisu, kategorii, tagu, pokoju lub kodu kartonu. Znajdź właściwy karton i jego ostatnią zapisaną lokalizację. Podobne przedmioty w różnych kartonach pozostają rozdzielone w wynikach.\n\nDrukuj etykiety z kodem kartonu, nazwą, pokojem docelowym i wskazówkami dotyczącymi przenoszenia. Eksportuj zestawy etykiet do PDF lub pojedyncze etykiety do PNG. Zawartość jest domyślnie ukryta. Kody QR zawierają losowe identyfikatory; aby rozpoznać je na innym urządzeniu, trzeba przywrócić bazę danych.\n\nOrganizuj pokoje, zadania, kursy, przechowywanie i wydatki. Zapisuj załadunek i dostarczenie każdego pudła oraz płatności i zwroty związane z ofertami przeprowadzki.\n\nEksportuj raporty i spisy przedmiotów, wybierając dane prywatne, które mają zawierać. Wyeksportowane raporty nie są szyfrowane. Zdjęcia i dokumenty są szyfrowane na urządzeniu i uwzględniane w kopiach zapasowych chronionych hasłem.\n\nMoveventory pokazuje wprowadzone dane. Nie ustala fizycznej lokalizacji kartonów ani nie śledzi pojazdów na żywo. Wyszukiwanie głosowe i odczyt na głos zależą od usług oraz języków obsługiwanych przez urządzenie. Drukowanie wymaga zgodnych usług Androida i drukarki.\n\nJedna płatność. Premium na kolejne przeprowadzki. Bez subskrypcji.\n\nBezpłatnie: jeden aktywny projekt, do 20 pudeł, podstawowe wyszukiwanie i podgląd pojedynczych etykiet.\n\nNielimitowane projekty i pudła · wyszukiwanie zaawansowane · drukowane etykiety QR · analizy i raporty\n\nIstniejące dane, podstawowy eksport i szyfrowane kopie zapasowe pozostają dostępne bez Premium.\n\nAmazon i nasza usługa weryfikują zakupy online. Inwentarz pozostaje na tym urządzeniu. Łącz się co najmniej raz na 30 dni, aby odnowić weryfikację Premium.",
     "product_feature_bullets": [
       "Znajdź rzeczy w swoich kartonach",
       "Sprawdź, co jest w środku",
@@ -41,85 +41,85 @@
       "scene": "dashboard",
       "headline": "Przygotuj się do przeprowadzki",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/pl-PL-dashboard.png",
-      "premium_sha256": "4ca93749d3cfc67155081e2613af8c158fed028902c93abc9c062e5f45fdb6f3",
+      "premium_sha256": "5e48e4e0dcb641917d3ff27eb7d4ce5183700b4e3bcbda49d490b16c3e1dd02c",
       "native_alternative": "deliverables/validation/fire/screenshots/pl-PL-worldwide-dashboard.png",
-      "native_sha256": "6ae5176b3b75fc54872ce5ed7e5faecbc6c33d6447750157061351ac37afc773"
+      "native_sha256": "194fc7f471b1a909b40eee023bda45841b9cf95b435723d06b2e396d5deab044"
     },
     {
       "order": 2,
       "scene": "finder",
       "headline": "Znajdź rzeczy w swoich kartonach",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/pl-PL-finder.png",
-      "premium_sha256": "78acf7d642a5f00431de32727d685ec69bafcc0518c1d3ac26cc450e52cb3020",
+      "premium_sha256": "756006b0d4f0a4a6ba1c486d8b56b39db8b89b1be0f7804f7c4f8b2b7b61f3de",
       "native_alternative": "deliverables/validation/fire/screenshots/pl-PL-worldwide-finder.png",
-      "native_sha256": "973bb51e2d1fae2f0ebf39ba6d93f89b6eebfbd0361132eb50f050612a70fa38"
+      "native_sha256": "83496e95b9542c5704a4aebd86a2b614c4e7909cf2c95c34f4c02720a6c8a901"
     },
     {
       "order": 3,
       "scene": "label-preview",
       "headline": "Drukuj etykiety QR do swoich kartonów",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/pl-PL-label-preview.png",
-      "premium_sha256": "5f1c78f358d1bfe446b5f2e6cf5f974873174947eca9c254d110ed5e99726f21",
+      "premium_sha256": "8a5d3f9718136c0b4e6688439e55ff74009f99ca93138392fb3d9ac8c2bbe9ee",
       "native_alternative": "deliverables/validation/fire/screenshots/pl-PL-worldwide-label-preview.png",
-      "native_sha256": "26b935f8f2f24830262f95e42c8a11c848fb705c4291ca95f7a19e3b1f353620"
+      "native_sha256": "cc8aa362612043e8de9ec8979bdb2b3f050c1142fe080bab994f2c655fcdd0f7"
     },
     {
       "order": 4,
       "scene": "contents",
       "headline": "Sprawdź, co jest w środku",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/pl-PL-contents.png",
-      "premium_sha256": "729c6c28b14f25850c1b0cb75bc16f5f1793dd0083360f0d347047d0124ff7e3",
+      "premium_sha256": "f342d65b929b4bbbaa34aab72a076711a51ba235bb3864491e1df79d43b1f143",
       "native_alternative": "deliverables/validation/fire/screenshots/pl-PL-worldwide-contents.png",
-      "native_sha256": "f29af121f61fd44daeb8fd495a688d3406a273d0deaa8bc2aecf3011a108623a"
+      "native_sha256": "66716ebf28d959dda9335b3516a6da719b4c0a47e7e2256ebe07e627ed3046cc"
     },
     {
       "order": 5,
       "scene": "rooms",
       "headline": "Pakuj pokój po pokoju",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/pl-PL-rooms.png",
-      "premium_sha256": "2c395dea2baf5762a6f212bdccfffd4f93e1dd1683bf3e2e8d72045aa3e313de",
+      "premium_sha256": "cf4cf8f63c6559ef9e5dbe99ba817df835b2f028c82d79e81b6c5abf148c8f08",
       "native_alternative": "deliverables/validation/fire/screenshots/pl-PL-worldwide-rooms.png",
-      "native_sha256": "cdd7dc418d371bb51bf2965603524829cbd0c1c75d7cca36273ca9be45dbc496"
+      "native_sha256": "ac3f417e4139d3d223c20c3722383ad1e8a7bffe58f39c17f0c7e786f1bc65f1"
     },
     {
       "order": 6,
       "scene": "tasks",
       "headline": "Zbierz zadania w jednym miejscu",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/pl-PL-tasks.png",
-      "premium_sha256": "2fcaaaa10f8a04ce812b0ea96b99dc0ccbd130a16b8319ae908074b27c07f5d9",
+      "premium_sha256": "828aacf7d5ab13f8485ddbd4e7389c448a30a46b72c0b392133971d3d4a6b7e2",
       "native_alternative": "deliverables/validation/fire/screenshots/pl-PL-worldwide-tasks.png",
-      "native_sha256": "1d203b0ea1e69566d3c6e6ba27d0d8de4066d8cd1c83fa007d59c95dc28776ab"
+      "native_sha256": "b2caec7e43f21fbd00a4cfd6c9395d0484237b31a71250be42ff71aad1d55223"
     },
     {
       "order": 7,
       "scene": "trips",
       "headline": "Sprawdzaj pudła przy odbiorze",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/pl-PL-trips.png",
-      "premium_sha256": "ef82fad03b33fc0e0487ee429ece4877ad37994fb3d49a1a5d2aae035665f835",
+      "premium_sha256": "51ed89fd0588fdca37ef6f38357ac2e7b44857aac95e363626eeb0aeb3583203",
       "native_alternative": "deliverables/validation/fire/screenshots/pl-PL-worldwide-trips.png",
-      "native_sha256": "89fff3b6b507a4b649a20cf89c85edcbc8b5000acc093f52aa32ac007f88f456"
+      "native_sha256": "796a437b27db099c8e827ab55b3f9c907232858833e338c448a4265ac67a8de7"
     },
     {
       "order": 8,
       "scene": "budget",
       "headline": "Kontroluj koszty przeprowadzki",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/pl-PL-budget.png",
-      "premium_sha256": "4e06288ade0c83df4a324132e9f2ff4edb3a9ff43a787790987f118b2b571158",
+      "premium_sha256": "f27f164e204c18a8a66c49ba0e46df4d5f331031f343066ad50767c4943a9a11",
       "native_alternative": "deliverables/validation/fire/screenshots/pl-PL-worldwide-budget.png",
-      "native_sha256": "61604c10c74d20e83697c975cddbed21d6269e19e2c4c848c4326e5ff1901827"
+      "native_sha256": "8b787e9bdf8741bdc6858c65119b21ea369225edb24d3fe310d640a207403573"
     },
     {
       "order": 9,
       "scene": "quotes",
       "headline": "Porównuj zapisane oferty",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/pl-PL-quotes.png",
-      "premium_sha256": "bf43270338bc729712fc3edd6db3f0845fa2f309f4ffacafd5ee34133cb7c240",
+      "premium_sha256": "a1729de50767a405d22b2d4ae320c55993b28a8ff46983f3366ee38663efc497",
       "native_alternative": "deliverables/validation/fire/screenshots/pl-PL-worldwide-quotes.png",
-      "native_sha256": "bd54cda1ca6e42aaaf1383819fa04ec3b5fd66388740feec7bb5daed686e4ce6"
+      "native_sha256": "93bfb8776a19b2b2143973214e383388a538fae9d10bdf0ac0d551680d564988"
     }
   ],
-  "source_apk_sha256": "0bd12b01a953e0610859fd0db45a180ee9b3835abd41fbf05e8291141751d52f",
-  "source_test_apk_sha256": "d75f30548e95adb0a6836fad48ccd0b06d9459f68b563feecd0436678a72cb6f",
+  "source_apk_sha256": "7a2dc1179e7d9c71a89f3bac8ce00b0bd61c01eecc0738866ef0f235bdb261cf",
+  "source_test_apk_sha256": "b214361a8c0d9fb54d159909f91477a14f193f9442cd65421b0a72e943ed5f64",
   "limits_source": "https://developer.amazon.com/docs/app-submission/add-store-listing-information",
   "recommended_category": "Productivity; confirm the actual console category",
   "github_urls": {
@@ -135,5 +135,5 @@
     "user_data_privacy_questionnaire": null,
     "owner_signed_release": null
   },
-  "asset_note": "Premium compositions are the preferred candidates for review. Use native alternatives when the actual field requires app-only images. Console acceptance and native-language review remain unverified."
+  "asset_note": "Premium compositions are the preferred candidates for review. Captures use an explicit androidTest-only Premium fixture; they do not verify purchases. Use native alternatives when the actual field requires app-only images. Console acceptance and native-language review remain unverified."
 }

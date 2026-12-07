@@ -7,7 +7,7 @@
   "listing_fields": {
     "display_title": "Moveventory - Inventario del trasloco",
     "short_description": "Trova i tuoi oggetti registrati, organizza le scatole del trasloco e stampa etichette QR.",
-    "long_description": "Organizza il trasloco con Moveventory. Conserva sul dispositivo un inventario delle tue scatole e dei tuoi oggetti, senza un account obbligatorio.\n\nCerca per nome, descrizione, categoria, tag, stanza o codice della scatola. Trova la scatola corrispondente e la sua ultima posizione salvata. Gli oggetti simili conservati in scatole diverse restano separati.\n\nStampa etichette con codice, nome, stanza di destinazione e indicazioni per la movimentazione. Esporta gruppi di etichette in PDF o singole etichette in PNG. Il contenuto è nascosto per impostazione predefinita. I codici QR contengono identificativi casuali; per riconoscerli su un altro dispositivo occorre ripristinare il database.\n\nOrganizza stanze, attività, viaggi, deposito e spese. Registra il carico e la consegna di ogni scatola, oltre ai pagamenti e ai rimborsi relativi ai preventivi di trasloco.\n\nEsporta rapporti e inventari scegliendo quali dati privati includere. I rapporti esportati non sono cifrati. Foto e documenti sono cifrati sul dispositivo e inclusi nei backup protetti da password.\n\nMoveventory mostra i dati che inserisci. Non localizza fisicamente le scatole e non segue i veicoli in tempo reale. La ricerca vocale e la lettura ad alta voce dipendono dai servizi e dalle lingue compatibili del dispositivo. La stampa richiede servizi Android e una stampante compatibili.",
+    "long_description": "Organizza il trasloco con Moveventory. Conserva sul dispositivo un inventario delle tue scatole e dei tuoi oggetti, senza un account obbligatorio.\n\nCerca per nome, descrizione, categoria, tag, stanza o codice della scatola. Trova la scatola corrispondente e la sua ultima posizione salvata. Gli oggetti simili conservati in scatole diverse restano separati.\n\nStampa etichette con codice, nome, stanza di destinazione e indicazioni per la movimentazione. Esporta gruppi di etichette in PDF o singole etichette in PNG. Il contenuto è nascosto per impostazione predefinita. I codici QR contengono identificativi casuali; per riconoscerli su un altro dispositivo occorre ripristinare il database.\n\nOrganizza stanze, attività, viaggi, deposito e spese. Registra il carico e la consegna di ogni scatola, oltre ai pagamenti e ai rimborsi relativi ai preventivi di trasloco.\n\nEsporta rapporti e inventari scegliendo quali dati privati includere. I rapporti esportati non sono cifrati. Foto e documenti sono cifrati sul dispositivo e inclusi nei backup protetti da password.\n\nMoveventory mostra i dati che inserisci. Non localizza fisicamente le scatole e non segue i veicoli in tempo reale. La ricerca vocale e la lettura ad alta voce dipendono dai servizi e dalle lingue compatibili del dispositivo. La stampa richiede servizi Android e una stampante compatibili.\n\nUn solo pagamento. Premium per i prossimi traslochi. Nessun abbonamento.\n\nGratis: un progetto attivo, fino a 20 scatole, ricerca di base e anteprime di singole etichette.\n\nProgetti e scatole illimitati · ricerca avanzata · etichette QR stampabili · analisi e report\n\nI dati esistenti, le esportazioni di base e i backup cifrati restano accessibili senza Premium.\n\nAmazon e il nostro servizio verificano gli acquisti online. Il tuo inventario resta su questo dispositivo. Collegati almeno ogni 30 giorni per rinnovare la verifica di Premium.",
     "product_feature_bullets": [
       "Trova gli oggetti nelle tue scatole",
       "Scopri cosa contiene",
@@ -41,85 +41,85 @@
       "scene": "dashboard",
       "headline": "Preparati al trasloco",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/it-IT-dashboard.png",
-      "premium_sha256": "dcc7312731b6a3e897a243e5539b5ea023e4c70c5e761c57f2dc1b0912652b36",
+      "premium_sha256": "94fffe894d7789b2b38e8f0d97a1f387aeaf5cc4f3f99b3c00a6c1af6697fdb1",
       "native_alternative": "deliverables/validation/fire/screenshots/it-IT-worldwide-dashboard.png",
-      "native_sha256": "a0bf3b4c60d4b382462af589ad9a65d0d26042cc5a88f7832baf659cd0af1b89"
+      "native_sha256": "272416b92a9b5447bb7047715eafe71e48855d7e05ad574685244b04d3265da7"
     },
     {
       "order": 2,
       "scene": "finder",
       "headline": "Trova gli oggetti nelle tue scatole",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/it-IT-finder.png",
-      "premium_sha256": "c51b15791b8e14824ae9f692c660c5f45ae588e7ccc21555e021321dc2f04f84",
+      "premium_sha256": "6818090eee59c3bc1a769a1c78703fceb106ec0f014405dfb53f2191b2ee6561",
       "native_alternative": "deliverables/validation/fire/screenshots/it-IT-worldwide-finder.png",
-      "native_sha256": "039f0917be5ba6c1094a31e513c393ceccdedd7ee30c7df3de21528024be86eb"
+      "native_sha256": "ca9bda128ba631883ced1cc301522d50a3238482c4b66503d2acf948aaa08d5f"
     },
     {
       "order": 3,
       "scene": "label-preview",
       "headline": "Stampa etichette QR per le tue scatole",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/it-IT-label-preview.png",
-      "premium_sha256": "8ba9b96eb428c7971b25850ffa0f386ac7b8d9186e0b9f2d380ae2af99693dd2",
+      "premium_sha256": "c17f9ef5e5e93638a58c44ba692916e8c608dca212b32ae99f2ed2429d9b01ec",
       "native_alternative": "deliverables/validation/fire/screenshots/it-IT-worldwide-label-preview.png",
-      "native_sha256": "ed9dedfb3e08624e24a19001a8c33d7b070df23c0ad1d53f6d75e0ac256237e9"
+      "native_sha256": "75d45ce906e61d0797ec524293c8fa3383ed686dc0d88372713a061fcca164bb"
     },
     {
       "order": 4,
       "scene": "contents",
       "headline": "Scopri cosa contiene",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/it-IT-contents.png",
-      "premium_sha256": "bc12cfdec145fa739773e639d766661577a238456d4f9a1063852adf6d21e515",
+      "premium_sha256": "e6c26be8510910b35ce915982822cdf123686a16184049e69855d6aa1da1b89f",
       "native_alternative": "deliverables/validation/fire/screenshots/it-IT-worldwide-contents.png",
-      "native_sha256": "66c86236f2bb2307c396af7e987e34c9f7db3b1956842455ca0238abaf2481db"
+      "native_sha256": "52237abdf6b7ae67ed154c318f265d8b2803fe8abea5b76e9e3e50e00b2a222d"
     },
     {
       "order": 5,
       "scene": "rooms",
       "headline": "Imballa una stanza alla volta",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/it-IT-rooms.png",
-      "premium_sha256": "7a5e926ff11cbaf4b876e9b5f7beabdde35517336b1b92f87d831d1ec413903b",
+      "premium_sha256": "4513d86d239969ff784cba07b8f6318d418602aaada57cd6a0bd14362814fbf9",
       "native_alternative": "deliverables/validation/fire/screenshots/it-IT-worldwide-rooms.png",
-      "native_sha256": "5ba4defb8b20777d46d5bb492a621a2f08dafa0cc03083d17c7636a2e1cb84fd"
+      "native_sha256": "caec0ba8e3f5e3dbe18ae054ddc655fd9346e72a606a756400224dd1ef7e1f74"
     },
     {
       "order": 6,
       "scene": "tasks",
       "headline": "Organizza le attività del trasloco",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/it-IT-tasks.png",
-      "premium_sha256": "6e01c035ff97f4d30faeba7973593a34a262d1eff471fc7417b9e8d26b5186cc",
+      "premium_sha256": "f2216674c51de5da949fb1653fdc74a03fc91aeeb7727d6faeb4b24144a966dc",
       "native_alternative": "deliverables/validation/fire/screenshots/it-IT-worldwide-tasks.png",
-      "native_sha256": "688d9a4639b13fe6720a859c61377b1399d1a11f5a5bc6e06075f32dfa45eb71"
+      "native_sha256": "a44c49471d8eeef42a969619d8643ae57345501ef905533c0498053b45e6f0c7"
     },
     {
       "order": 7,
       "scene": "trips",
       "headline": "Controlla le scatole all’arrivo",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/it-IT-trips.png",
-      "premium_sha256": "c73e6176909719bdf028054d04b35bdd1a1028a580db7d984eb859d05d44f53d",
+      "premium_sha256": "4a7ec9c320dace5e73b0af194cf5c1fc3d432b5b54d3dd51702d0ce85676f291",
       "native_alternative": "deliverables/validation/fire/screenshots/it-IT-worldwide-trips.png",
-      "native_sha256": "dc2222685e929eb284fee3311c9d85d2bc5b61a387175ea6eb5f5f358875bc13"
+      "native_sha256": "0afae3c9e0ad1a1ed9768df2d405552a2d2c5f9ac7bdefd4eee42f9c9dddce62"
     },
     {
       "order": 8,
       "scene": "budget",
       "headline": "Tieni traccia delle spese",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/it-IT-budget.png",
-      "premium_sha256": "6e5d18d10bff4df8a4e50d8744740526a49707d922846e2c1de5f0142e226c7a",
+      "premium_sha256": "27146df0ed96b0794dde0ea444a1290393cf3c49da565c7514ade122c2d33756",
       "native_alternative": "deliverables/validation/fire/screenshots/it-IT-worldwide-budget.png",
-      "native_sha256": "19f31697dcaa66c088e30e3cce7017a4c01e614176a66fee5c7d637e48a8e64e"
+      "native_sha256": "200891dbf94bc9fa1512fe6300310d20f775158d8cea38556486ba25a00c6bfd"
     },
     {
       "order": 9,
       "scene": "quotes",
       "headline": "Confronta i preventivi salvati",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/it-IT-quotes.png",
-      "premium_sha256": "9032535983c7598cd98d74e346c964c448e7cacb0790acaf1238ecbf3713c04c",
+      "premium_sha256": "cb4578918ef7933f8b038dec71f07b2476be54d29644c3f285ddc15124807a6b",
       "native_alternative": "deliverables/validation/fire/screenshots/it-IT-worldwide-quotes.png",
-      "native_sha256": "af424f4dfcb25cdeec558fbf4d48c41baf008e9b2003731f7febcedd48002c6c"
+      "native_sha256": "d97e0d3a302fe040b0b3b0963d380a07e40ad3d3d87e46946b100cbd2f9f71f0"
     }
   ],
-  "source_apk_sha256": "0bd12b01a953e0610859fd0db45a180ee9b3835abd41fbf05e8291141751d52f",
-  "source_test_apk_sha256": "d75f30548e95adb0a6836fad48ccd0b06d9459f68b563feecd0436678a72cb6f",
+  "source_apk_sha256": "7a2dc1179e7d9c71a89f3bac8ce00b0bd61c01eecc0738866ef0f235bdb261cf",
+  "source_test_apk_sha256": "b214361a8c0d9fb54d159909f91477a14f193f9442cd65421b0a72e943ed5f64",
   "limits_source": "https://developer.amazon.com/docs/app-submission/add-store-listing-information",
   "recommended_category": "Productivity; confirm the actual console category",
   "github_urls": {
@@ -135,5 +135,5 @@
     "user_data_privacy_questionnaire": null,
     "owner_signed_release": null
   },
-  "asset_note": "Premium compositions are the preferred candidates for review. Use native alternatives when the actual field requires app-only images. Console acceptance and native-language review remain unverified."
+  "asset_note": "Premium compositions are the preferred candidates for review. Captures use an explicit androidTest-only Premium fixture; they do not verify purchases. Use native alternatives when the actual field requires app-only images. Console acceptance and native-language review remain unverified."
 }

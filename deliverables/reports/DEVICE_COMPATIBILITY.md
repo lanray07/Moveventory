@@ -1,6 +1,8 @@
 # Device compatibility evidence
 
-Version 0.5.0 configurations:
+Current 0.6.0: Amazon KFTRWI / API 28 passes 68 declared cases with zero failures in 504.577 seconds. Ordinary-run App Tester and emulator credential scenarios are conditionally skipped; live App Tester/RVS Cloud Sandbox purchasing passed separately. No current-version emulator or broader Fire-model result is claimed. See verified-build.json and premium-billing-verification.json for source/APK hashes and scope.
+
+Historical version 0.5.0 configurations:
 
 | Configuration | Executed scope | Remaining checks |
 |---|---|---|

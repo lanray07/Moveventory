@@ -1,0 +1,29 @@
+{
+  "production_deployed": false,
+  "production_secrets_uploaded": false,
+  "paid_upgrades_performed": false,
+  "vercel": {
+    "plan": "hobby",
+    "authenticated_api_verified": true,
+    "commercial_eligible": false,
+    "deployment_stopped": true
+  },
+  "supabase": {
+    "organization_plan": "free",
+    "active_projects": 2,
+    "new_project_slot_available": false,
+    "existing_projects_changed": false
+  },
+  "cloudflare": {
+    "existing_wrangler_authorization_works": true,
+    "billing_read_http": 403,
+    "worker_name_already_exists": false,
+    "worker_lookup_http": 404,
+    "free_plan_confirmed": false,
+    "owner_dashboard_sign_in_needed": true,
+    "dry_run": "PASS",
+    "actual_workerd_smoke": "PASS",
+    "production_endpoint": null
+  },
+  "owner_choice": "Use a free commercial-eligible host; do not purchase or upgrade a plan"
+}

@@ -7,7 +7,7 @@
   "listing_fields": {
     "display_title": "Moveventory - Inventário da mudança",
     "short_description": "Encontre os objetos registados, organize as caixas da mudança e imprima etiquetas QR.",
-    "long_description": "Planeie a sua mudança com o Moveventory. Mantenha um inventário das caixas e dos seus objetos no dispositivo, sem precisar de criar uma conta.\n\nPesquise por nome, descrição, categoria, etiqueta, divisão ou código da caixa. Encontre a caixa correspondente e a última localização guardada. Os objetos semelhantes em caixas diferentes aparecem separadamente.\n\nImprima etiquetas com código, nome, divisão de destino e instruções de manuseamento. Exporte conjuntos em PDF ou etiquetas individuais em PNG. O conteúdo fica oculto por predefinição. Os códigos QR contêm identificadores aleatórios; para os reconhecer noutro dispositivo, é necessário restaurar a base de dados.\n\nOrganize divisões, tarefas, viagens, armazenamento e despesas. Registe o carregamento e a entrega de cada caixa, além dos pagamentos e reembolsos dos orçamentos de mudanças.\n\nExporte relatórios e inventários e escolha quais os dados privados a incluir. Os relatórios exportados não são cifrados. As fotografias e os documentos são cifrados no dispositivo e incluídos nas cópias de segurança protegidas por palavra-passe.\n\nO Moveventory mostra os dados que regista. Não localiza fisicamente as caixas nem segue veículos em tempo real. A pesquisa por voz e a leitura em voz alta dependem dos serviços e idiomas compatíveis do dispositivo. A impressão requer serviços Android e uma impressora compatíveis.",
+    "long_description": "Planeie a sua mudança com o Moveventory. Mantenha um inventário das caixas e dos seus objetos no dispositivo, sem precisar de criar uma conta.\n\nPesquise por nome, descrição, categoria, etiqueta, divisão ou código da caixa. Encontre a caixa correspondente e a última localização guardada. Os objetos semelhantes em caixas diferentes aparecem separadamente.\n\nImprima etiquetas com código, nome, divisão de destino e instruções de manuseamento. Exporte conjuntos em PDF ou etiquetas individuais em PNG. O conteúdo fica oculto por predefinição. Os códigos QR contêm identificadores aleatórios; para os reconhecer noutro dispositivo, é necessário restaurar a base de dados.\n\nOrganize divisões, tarefas, viagens, armazenamento e despesas. Registe o carregamento e a entrega de cada caixa, além dos pagamentos e reembolsos dos orçamentos de mudanças.\n\nExporte relatórios e inventários e escolha quais os dados privados a incluir. Os relatórios exportados não são cifrados. As fotografias e os documentos são cifrados no dispositivo e incluídos nas cópias de segurança protegidas por palavra-passe.\n\nO Moveventory mostra os dados que regista. Não localiza fisicamente as caixas nem segue veículos em tempo real. A pesquisa por voz e a leitura em voz alta dependem dos serviços e idiomas compatíveis do dispositivo. A impressão requer serviços Android e uma impressora compatíveis.\n\nUm pagamento único. Premium para as próximas mudanças. Sem subscrição.\n\nGrátis: um projeto ativo, até 20 caixas, pesquisa básica e pré-visualização de etiquetas individuais.\n\nProjetos e caixas ilimitados · pesquisa avançada · etiquetas QR para impressão · análises e relatórios\n\nOs seus registos existentes, exportações básicas e cópias de segurança cifradas continuam acessíveis sem Premium.\n\nA Amazon e o nosso serviço verificam as compras online. O inventário permanece neste dispositivo. Ligue-se pelo menos a cada 30 dias para renovar a verificação do Premium.",
     "product_feature_bullets": [
       "Encontre objetos nas suas caixas",
       "Veja o que está dentro",
@@ -41,85 +41,85 @@
       "scene": "dashboard",
       "headline": "Prepare a sua mudança",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/pt-PT-dashboard.png",
-      "premium_sha256": "6a3fdf94dab60546452321a071dd3995e6cb42451f8993b855571f6da1b6f28b",
+      "premium_sha256": "b468ecf9d5dbce0ff6d6ca71777e292d6360de7b6a00369ca227efb37275bd09",
       "native_alternative": "deliverables/validation/fire/screenshots/pt-PT-worldwide-dashboard.png",
-      "native_sha256": "c1bd1b2bad3f52b1348b21ae6ff4534997abb7b6d002d648ae7498a955edc4f0"
+      "native_sha256": "2f135cf62b82969ac334f1787d6fce1db9424c9f02a5efb581f64501d411d831"
     },
     {
       "order": 2,
       "scene": "finder",
       "headline": "Encontre objetos nas suas caixas",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/pt-PT-finder.png",
-      "premium_sha256": "65892bc910d0314a5ceba5a329264b89794ce59068577cfabe70f22dc46e7acf",
+      "premium_sha256": "993c93a08db799ea31f34a310ce623243ca41045a2b9e2b2b6a51fdad814b3fa",
       "native_alternative": "deliverables/validation/fire/screenshots/pt-PT-worldwide-finder.png",
-      "native_sha256": "1cebfa0d65bdcbf75edc85469493088b9a7fb445126eb9d90b7dd7b0bc68455b"
+      "native_sha256": "9f0dfc5095f7985e9cf22b8ba979f1ee114d33d3c2f8926cdc6b741481b00a5a"
     },
     {
       "order": 3,
       "scene": "label-preview",
       "headline": "Imprima etiquetas QR para as suas caixas",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/pt-PT-label-preview.png",
-      "premium_sha256": "cf9e7f7cc5e49b95636cbce7fd2d3dd554e9ae8218979b2e98f00ea235e5f346",
+      "premium_sha256": "41f6c147e634dff08cfc64b1fd0883c0188a1fb0734587bc43968715d776736d",
       "native_alternative": "deliverables/validation/fire/screenshots/pt-PT-worldwide-label-preview.png",
-      "native_sha256": "2cfc6ef8f67a9eaf5d85540f94a1b336f4f78472a00abf4fc21b84bbc8232fc6"
+      "native_sha256": "15c9dfe9da96734faa8ab22a5d67f5dd25dbb592193cc601520fdf40f56f2eb9"
     },
     {
       "order": 4,
       "scene": "contents",
       "headline": "Veja o que está dentro",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/pt-PT-contents.png",
-      "premium_sha256": "0e98851c6015c53e01354abb1ad35e19172a8f48dae9978a6cf824a9ee85fae7",
+      "premium_sha256": "8d89d41c53ed631245906779d2d096aebf56edf1931bed45d243b23553d0fb65",
       "native_alternative": "deliverables/validation/fire/screenshots/pt-PT-worldwide-contents.png",
-      "native_sha256": "5bb3d7c279c4adfd70538a7688023b06ad34d5defc36c1ad5e29a965ec122e26"
+      "native_sha256": "031a517f33d47f6de27278504ff32fc25193022eb432f0916fbbccb1de5b38e3"
     },
     {
       "order": 5,
       "scene": "rooms",
       "headline": "Organize uma divisão de cada vez",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/pt-PT-rooms.png",
-      "premium_sha256": "aa5891096ea8380ca8eeee7931c829b82d074c0de14361a746516d30243acdc4",
+      "premium_sha256": "a3a131e1632c533c405b3dcafb45e12fa0a42096e481e6ee78e22ffdec991835",
       "native_alternative": "deliverables/validation/fire/screenshots/pt-PT-worldwide-rooms.png",
-      "native_sha256": "79205565a8e4d01f965719a93514971692bca84a8444afd4ba0fe5442683a4c5"
+      "native_sha256": "398ccdae5fdb995b8e81e5af184645febb9c8cd347e4ee4b354b4aa12f91d89a"
     },
     {
       "order": 6,
       "scene": "tasks",
       "headline": "Reúna as tarefas da mudança",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/pt-PT-tasks.png",
-      "premium_sha256": "4a4fcf6e41f6ec991024f2c673854e74af3a6ffa25ea313ea2167245a7c235d7",
+      "premium_sha256": "405519e3e942c9e74c7f9e2c7570052f8a318156d9e243f135ed54b04f47f1bf",
       "native_alternative": "deliverables/validation/fire/screenshots/pt-PT-worldwide-tasks.png",
-      "native_sha256": "355262b8351912e9877ab42665a571430c102f17c3ab7634ba595206e7f96ba8"
+      "native_sha256": "0e891f8217ee0ba9f03e1833e712fd6ff688890b8300173999e32e058cddc8a4"
     },
     {
       "order": 7,
       "scene": "trips",
       "headline": "Confira as caixas à chegada",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/pt-PT-trips.png",
-      "premium_sha256": "3934612cd455879bc060bfd48b6409331062b94be65fb6f5861db9f6bc2df3bd",
+      "premium_sha256": "a8d58029e3d2a011b35db59cff4b835c9973303a4d6f2a41b584863ee2378927",
       "native_alternative": "deliverables/validation/fire/screenshots/pt-PT-worldwide-trips.png",
-      "native_sha256": "c4e1b5a12131aeb6e41280a68fd0fe16109d306130809b1e2c8ae0b1749177a8"
+      "native_sha256": "5f47488dd992cf63b4fdc31fc7dcb0ccc78c7949acf88194009a34f2700934f3"
     },
     {
       "order": 8,
       "scene": "budget",
       "headline": "Acompanhe os gastos da mudança",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/pt-PT-budget.png",
-      "premium_sha256": "09f08b6985db31dc68d545b70321c296cd5d958dd105fc8e038dbd95833dbae6",
+      "premium_sha256": "25c5bd55f4aaf9115e94dbcb6f44553b984d4d2067ad280d09deab22b6682a70",
       "native_alternative": "deliverables/validation/fire/screenshots/pt-PT-worldwide-budget.png",
-      "native_sha256": "e692f560a0f35afb365331f211ec54f09e46555484a57891b51068b426a4f5d1"
+      "native_sha256": "643f76c08d606df1cea539a257464bb0fae3c15390d61fcc5d1778c117ccef54"
     },
     {
       "order": 9,
       "scene": "quotes",
       "headline": "Compare os orçamentos guardados",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/pt-PT-quotes.png",
-      "premium_sha256": "16729d0fcdec37993a0c355e6b9cbfd36abe021a4befd5ddc9deed501d80cd18",
+      "premium_sha256": "e6d40fce8d0e506035ad6de022504191ca185619f9cca841f710449abc936a46",
       "native_alternative": "deliverables/validation/fire/screenshots/pt-PT-worldwide-quotes.png",
-      "native_sha256": "87f16b51d7c7abddd4fbdf52faf3e0b5e95bd330396abea955660a05ea5a287f"
+      "native_sha256": "c90f7ee40bea335062e22c1232a490173b290a59265ee5bd735dd0e0017f0c8c"
     }
   ],
-  "source_apk_sha256": "0bd12b01a953e0610859fd0db45a180ee9b3835abd41fbf05e8291141751d52f",
-  "source_test_apk_sha256": "d75f30548e95adb0a6836fad48ccd0b06d9459f68b563feecd0436678a72cb6f",
+  "source_apk_sha256": "7a2dc1179e7d9c71a89f3bac8ce00b0bd61c01eecc0738866ef0f235bdb261cf",
+  "source_test_apk_sha256": "b214361a8c0d9fb54d159909f91477a14f193f9442cd65421b0a72e943ed5f64",
   "limits_source": "https://developer.amazon.com/docs/app-submission/add-store-listing-information",
   "recommended_category": "Productivity; confirm the actual console category",
   "github_urls": {
@@ -135,5 +135,5 @@
     "user_data_privacy_questionnaire": null,
     "owner_signed_release": null
   },
-  "asset_note": "Premium compositions are the preferred candidates for review. Use native alternatives when the actual field requires app-only images. Console acceptance and native-language review remain unverified."
+  "asset_note": "Premium compositions are the preferred candidates for review. Captures use an explicit androidTest-only Premium fixture; they do not verify purchases. Use native alternatives when the actual field requires app-only images. Console acceptance and native-language review remain unverified."
 }

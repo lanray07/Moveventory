@@ -177,9 +177,9 @@ document.getElementById(id).style.display = 'none';
 <div class="mdl-layout mdl-js-layout mdl-layout--fixed-header">
   <header class="mdl-layout__header">
     <div class="mdl-layout__header-row">
-      <span class="mdl-layout-title">Lint Report: 155 warnings</span>
+      <span class="mdl-layout-title">Lint Report: 254 warnings</span>
       <div class="mdl-layout-spacer"></div>
-      <nav class="mdl-navigation mdl-layout--large-screen-only">Check performed at Sun Dec 06 17:10:36 GMT 2026 by AGP (8.9.2)</nav>
+      <nav class="mdl-navigation mdl-layout--large-screen-only">Check performed at Mon Dec 07 09:17:39 GMT 2026 by AGP (8.9.2)</nav>
     </div>
   </header>
   <div class="mdl-layout__drawer">
@@ -194,10 +194,9 @@ document.getElementById(id).style.display = 'none';
       <a class="mdl-navigation__link" href="#Typos"><i class="material-icons warning-icon">warning</i>Spelling error (24)</a>
       <a class="mdl-navigation__link" href="#PluralsCandidate"><i class="material-icons warning-icon">warning</i>Potential Plurals (26)</a>
       <a class="mdl-navigation__link" href="#ObsoleteSdkInt"><i class="material-icons warning-icon">warning</i>Obsolete SDK_INT Version Check (1)</a>
-      <a class="mdl-navigation__link" href="#UnusedResources"><i class="material-icons warning-icon">warning</i>Unused resources (26)</a>
+      <a class="mdl-navigation__link" href="#UnusedResources"><i class="material-icons warning-icon">warning</i>Unused resources (27)</a>
       <a class="mdl-navigation__link" href="#TypographyDashes"><i class="material-icons warning-icon">warning</i>Hyphen can be replaced with dash (6)</a>
-      <a class="mdl-navigation__link" href="#TypographyEllipsis"><i class="material-icons warning-icon">warning</i>Ellipsis string can be replaced with ellipsis character (48)</a>
-      <a class="mdl-navigation__link" href="#MonochromeLauncherIcon"><i class="material-icons warning-icon">warning</i>Monochrome icon is not defined (1)</a>
+      <a class="mdl-navigation__link" href="#TypographyEllipsis"><i class="material-icons warning-icon">warning</i>Ellipsis string can be replaced with ellipsis character (147)</a>
       <a class="mdl-navigation__link" href="#UseKtx"><i class="material-icons warning-icon">warning</i>Use KTX extension function (7)</a>
     </nav>
   </div>
@@ -242,7 +241,7 @@ document.getElementById(id).style.display = 'none';
 <td class="countColumn">1</td><td class="issueColumn"><i class="material-icons warning-icon">warning</i>
 <a href="#ObsoleteSdkInt">ObsoleteSdkInt</a>: Obsolete SDK_INT Version Check</td></tr>
 <tr>
-<td class="countColumn">26</td><td class="issueColumn"><i class="material-icons warning-icon">warning</i>
+<td class="countColumn">27</td><td class="issueColumn"><i class="material-icons warning-icon">warning</i>
 <a href="#UnusedResources">UnusedResources</a>: Unused resources</td></tr>
 <tr><td class="countColumn"></td><td class="categoryColumn"><a href="#Usability:Typography">Usability:Typography</a>
 </td></tr>
@@ -250,13 +249,8 @@ document.getElementById(id).style.display = 'none';
 <td class="countColumn">6</td><td class="issueColumn"><i class="material-icons warning-icon">warning</i>
 <a href="#TypographyDashes">TypographyDashes</a>: Hyphen can be replaced with dash</td></tr>
 <tr>
-<td class="countColumn">48</td><td class="issueColumn"><i class="material-icons warning-icon">warning</i>
+<td class="countColumn">147</td><td class="issueColumn"><i class="material-icons warning-icon">warning</i>
 <a href="#TypographyEllipsis">TypographyEllipsis</a>: Ellipsis string can be replaced with ellipsis character</td></tr>
-<tr><td class="countColumn"></td><td class="categoryColumn"><a href="#Usability:Icons">Usability:Icons</a>
-</td></tr>
-<tr>
-<td class="countColumn">1</td><td class="issueColumn"><i class="material-icons warning-icon">warning</i>
-<a href="#MonochromeLauncherIcon">MonochromeLauncherIcon</a>: Monochrome icon is not defined</td></tr>
 <tr><td class="countColumn"></td><td class="categoryColumn"><a href="#Productivity">Productivity</a>
 </td></tr>
 <tr>
@@ -283,14 +277,14 @@ Dismiss</button>            </div>
               <div class="mdl-card__supporting-text">
 <div class="issue">
 <div class="warningslist">
-<span class="location"><a href="../../src/main/java/com/moveventory/app/AppViewModel.kt">../../src/main/java/com/moveventory/app/AppViewModel.kt</a>:102</span>: <span class="message">Consider using <code>apply()</code> instead; <code>commit</code> writes its data to persistent storage immediately, whereas <code>apply</code> will handle it in the background</span><br /><pre class="errorlines">
-<span class="lineno">  99 </span>  <span class="keyword">fun</span> eraseData() = run {
-<span class="lineno"> 100 </span>      repository.deleteAll(); clearSearchState()
-<span class="lineno"> 101 </span>      <span class="keyword">val</span> context=getApplication&lt;Application>()
-<span class="caretline"><span class="lineno"> 102 </span>      context.getSharedPreferences(<span class="string">"reminder-deliveries"</span>,android.content.Context.MODE_PRIVATE).edit().clear().<span class="warning">commit()</span></span>
-<span class="lineno"> 103 </span>      TaskReminders.configure(context,<span class="keyword">false</span>)
-<span class="lineno"> 104 </span>      (context.getSystemService(android.content.Context.NOTIFICATION_SERVICE) <span class="keyword">as</span> android.app.NotificationManager).cancel(<span class="number">1701</span>)
-<span class="lineno"> 105 </span>      selectedProject.value=<span class="string">""</span>; openedBox.value=<span class="keyword">null</span></pre>
+<span class="location"><a href="../../src/main/java/com/moveventory/app/AppViewModel.kt">../../src/main/java/com/moveventory/app/AppViewModel.kt</a>:110</span>: <span class="message">Consider using <code>apply()</code> instead; <code>commit</code> writes its data to persistent storage immediately, whereas <code>apply</code> will handle it in the background</span><br /><pre class="errorlines">
+<span class="lineno"> 107 </span>  repository.deleteAll(); clearSearchState()
+<span class="lineno"> 108 </span>  billing.clearLocal()
+<span class="lineno"> 109 </span>  <span class="keyword">val</span> context=getApplication&lt;Application>()
+<span class="caretline"><span class="lineno"> 110 </span>  context.getSharedPreferences(<span class="string">"reminder-deliveries"</span>,android.content.Context.MODE_PRIVATE).edit().clear().<span class="warning">commit()</span></span>
+<span class="lineno"> 111 </span>  TaskReminders.configure(context,<span class="keyword">false</span>)
+<span class="lineno"> 112 </span>  (context.getSystemService(android.content.Context.NOTIFICATION_SERVICE) <span class="keyword">as</span> android.app.NotificationManager).cancel(<span class="number">1701</span>)
+<span class="lineno"> 113 </span>  selectedProject.value=<span class="string">""</span>; openedBox.value=<span class="keyword">null</span></pre>
 
 </div>
 <div class="metadata"><div class="explanation" id="explanationApplySharedPref" style="display: none;">
@@ -373,14 +367,14 @@ Dismiss</button>            </div>
               <div class="mdl-card__supporting-text">
 <div class="issue">
 <div class="warningslist">
-<span class="location"><a href="../../build.gradle.kts">../../build.gradle.kts</a>:15</span>: <span class="message">Not targeting the latest versions of Android; compatibility modes apply. Consider testing and updating this version. Consult the <code>android.os.Build.VERSION_CODES</code> javadoc for details.</span><br /><pre class="errorlines">
-<span class="lineno"> 12 </span>    defaultConfig {
-<span class="lineno"> 13 </span>        applicationId = "com.moveventory.app"
-<span class="lineno"> 14 </span>        minSdk = 26
-<span class="caretline"><span class="lineno"> 15 </span>        <span class="warning">targetSdk = 35</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-<span class="lineno"> 16 </span>        versionCode = 5
-<span class="lineno"> 17 </span>        versionName = "0.5.0"
-<span class="lineno"> 18 </span>        testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+<span class="location"><a href="../../build.gradle.kts">../../build.gradle.kts</a>:22</span>: <span class="message">Not targeting the latest versions of Android; compatibility modes apply. Consider testing and updating this version. Consult the <code>android.os.Build.VERSION_CODES</code> javadoc for details.</span><br /><pre class="errorlines">
+<span class="lineno"> 19 </span>  defaultConfig {
+<span class="lineno"> 20 </span>      applicationId = "com.moveventory.app"
+<span class="lineno"> 21 </span>      minSdk = 26
+<span class="caretline"><span class="lineno"> 22 </span>      <span class="warning">targetSdk = 35</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno"> 23 </span>      versionCode = 6
+<span class="lineno"> 24 </span>      versionName = "0.6.0"
+<span class="lineno"> 25 </span>      buildConfigField("String", "BILLING_VERIFIER_URL", configLiteral(providers.environmentVariable("MOVEVENTORY_BILLING_VERIFIER_URL").orNull ?: ""))
 </pre>
 
 </div>
@@ -424,126 +418,126 @@ Dismiss</button>            </div>
               <div class="mdl-card__supporting-text">
 <div class="issue">
 <div class="warningslist">
-<span class="location"><a href="../../build.gradle.kts">../../build.gradle.kts</a>:37</span>: <span class="message">A newer version of androidx.compose:compose-bom than 2025.06.01 is available: 2026.12.00</span><br /><pre class="errorlines">
-<span class="lineno"> 34 </span>}
-<span class="lineno"> 35 </span>ksp { arg("room.schemaLocation", "$projectDir/schemas") }
-<span class="lineno"> 36 </span>dependencies {
-<span class="caretline"><span class="lineno"> 37 </span>    implementation(<span class="warning">platform("androidx.compose:compose-bom:2025.06.01")</span>)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-<span class="lineno"> 38 </span>    androidTestImplementation(platform("androidx.compose:compose-bom:2025.06.01"))
-<span class="lineno"> 39 </span>    implementation("androidx.activity:activity-compose:1.10.1")
-<span class="lineno"> 40 </span>    implementation("androidx.compose.material3:material3")
+<span class="location"><a href="../../build.gradle.kts">../../build.gradle.kts</a>:59</span>: <span class="message">A newer version of androidx.compose:compose-bom than 2025.06.01 is available: 2026.12.00</span><br /><pre class="errorlines">
+<span class="lineno"> 56 </span>}
+<span class="lineno"> 57 </span>dependencies {
+<span class="lineno"> 58 </span>    implementation("com.amazon.device:amazon-appstore-sdk:3.0.9")
+<span class="caretline"><span class="lineno"> 59 </span>    implementation(<span class="warning">platform("androidx.compose:compose-bom:2025.06.01")</span>)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno"> 60 </span>    androidTestImplementation(platform("androidx.compose:compose-bom:2025.06.01"))
+<span class="lineno"> 61 </span>    implementation("androidx.activity:activity-compose:1.10.1")
+<span class="lineno"> 62 </span>    implementation("androidx.compose.material3:material3")
 </pre>
 
-<span class="location"><a href="../../build.gradle.kts">../../build.gradle.kts</a>:38</span>: <span class="message">A newer version of androidx.compose:compose-bom than 2025.06.01 is available: 2026.12.00</span><br /><pre class="errorlines">
-<span class="lineno"> 35 </span>ksp { arg("room.schemaLocation", "$projectDir/schemas") }
-<span class="lineno"> 36 </span>dependencies {
-<span class="lineno"> 37 </span>    implementation(platform("androidx.compose:compose-bom:2025.06.01"))
-<span class="caretline"><span class="lineno"> 38 </span>    androidTestImplementation(<span class="warning">platform("androidx.compose:compose-bom:2025.06.01")</span>)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-<span class="lineno"> 39 </span>    implementation("androidx.activity:activity-compose:1.10.1")
-<span class="lineno"> 40 </span>    implementation("androidx.compose.material3:material3")
-<span class="lineno"> 41 </span>    implementation("androidx.compose.material:material-icons-extended")
+<span class="location"><a href="../../build.gradle.kts">../../build.gradle.kts</a>:60</span>: <span class="message">A newer version of androidx.compose:compose-bom than 2025.06.01 is available: 2026.12.00</span><br /><pre class="errorlines">
+<span class="lineno"> 57 </span>dependencies {
+<span class="lineno"> 58 </span>    implementation("com.amazon.device:amazon-appstore-sdk:3.0.9")
+<span class="lineno"> 59 </span>    implementation(platform("androidx.compose:compose-bom:2025.06.01"))
+<span class="caretline"><span class="lineno"> 60 </span>    androidTestImplementation(<span class="warning">platform("androidx.compose:compose-bom:2025.06.01")</span>)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno"> 61 </span>    implementation("androidx.activity:activity-compose:1.10.1")
+<span class="lineno"> 62 </span>    implementation("androidx.compose.material3:material3")
+<span class="lineno"> 63 </span>    implementation("androidx.compose.material:material-icons-extended")
 </pre>
 
-<span class="location"><a href="../../build.gradle.kts">../../build.gradle.kts</a>:39</span>: <span class="message">A newer version of androidx.activity:activity-compose than 1.10.1 is available: 1.13.0</span><br /><pre class="errorlines">
-<span class="lineno"> 36 </span>dependencies {
-<span class="lineno"> 37 </span>    implementation(platform("androidx.compose:compose-bom:2025.06.01"))
-<span class="lineno"> 38 </span>    androidTestImplementation(platform("androidx.compose:compose-bom:2025.06.01"))
-<span class="caretline"><span class="lineno"> 39 </span>    implementation(<span class="warning">"androidx.activity:activity-compose:1.10.1"</span>)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-<span class="lineno"> 40 </span>    implementation("androidx.compose.material3:material3")
-<span class="lineno"> 41 </span>    implementation("androidx.compose.material:material-icons-extended")
-<span class="lineno"> 42 </span>    implementation("androidx.compose.ui:ui-tooling-preview")
+<span class="location"><a href="../../build.gradle.kts">../../build.gradle.kts</a>:61</span>: <span class="message">A newer version of androidx.activity:activity-compose than 1.10.1 is available: 1.13.0</span><br /><pre class="errorlines">
+<span class="lineno"> 58 </span>    implementation("com.amazon.device:amazon-appstore-sdk:3.0.9")
+<span class="lineno"> 59 </span>    implementation(platform("androidx.compose:compose-bom:2025.06.01"))
+<span class="lineno"> 60 </span>    androidTestImplementation(platform("androidx.compose:compose-bom:2025.06.01"))
+<span class="caretline"><span class="lineno"> 61 </span>    implementation(<span class="warning">"androidx.activity:activity-compose:1.10.1"</span>)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno"> 62 </span>    implementation("androidx.compose.material3:material3")
+<span class="lineno"> 63 </span>    implementation("androidx.compose.material:material-icons-extended")
+<span class="lineno"> 64 </span>    implementation("androidx.compose.ui:ui-tooling-preview")
 </pre>
 
-<span class="location"><a href="../../build.gradle.kts">../../build.gradle.kts</a>:44</span>: <span class="message">A newer version of androidx.lifecycle:lifecycle-viewmodel-compose than 2.8.7 is available: 2.11.1</span><br /><pre class="errorlines">
-<span class="lineno"> 41 </span>    implementation("androidx.compose.material:material-icons-extended")
-<span class="lineno"> 42 </span>    implementation("androidx.compose.ui:ui-tooling-preview")
-<span class="lineno"> 43 </span>    debugImplementation("androidx.compose.ui:ui-tooling")
-<span class="caretline"><span class="lineno"> 44 </span>    implementation(<span class="warning">"androidx.lifecycle:lifecycle-viewmodel-compose:2.8.7"</span>)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-<span class="lineno"> 45 </span>    implementation("androidx.lifecycle:lifecycle-runtime-compose:2.8.7")
-<span class="lineno"> 46 </span>    implementation("androidx.room:room-runtime:2.6.1")
-<span class="lineno"> 47 </span>    implementation("androidx.room:room-ktx:2.6.1")
+<span class="location"><a href="../../build.gradle.kts">../../build.gradle.kts</a>:66</span>: <span class="message">A newer version of androidx.lifecycle:lifecycle-viewmodel-compose than 2.8.7 is available: 2.11.1</span><br /><pre class="errorlines">
+<span class="lineno"> 63 </span>    implementation("androidx.compose.material:material-icons-extended")
+<span class="lineno"> 64 </span>    implementation("androidx.compose.ui:ui-tooling-preview")
+<span class="lineno"> 65 </span>    debugImplementation("androidx.compose.ui:ui-tooling")
+<span class="caretline"><span class="lineno"> 66 </span>    implementation(<span class="warning">"androidx.lifecycle:lifecycle-viewmodel-compose:2.8.7"</span>)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno"> 67 </span>    implementation("androidx.lifecycle:lifecycle-runtime-compose:2.8.7")
+<span class="lineno"> 68 </span>    implementation("androidx.room:room-runtime:2.6.1")
+<span class="lineno"> 69 </span>    implementation("androidx.room:room-ktx:2.6.1")
 </pre>
 
-<span class="location"><a href="../../build.gradle.kts">../../build.gradle.kts</a>:45</span>: <span class="message">A newer version of androidx.lifecycle:lifecycle-runtime-compose than 2.8.7 is available: 2.11.1</span><br /><pre class="errorlines">
-<span class="lineno"> 42 </span>    implementation("androidx.compose.ui:ui-tooling-preview")
-<span class="lineno"> 43 </span>    debugImplementation("androidx.compose.ui:ui-tooling")
-<span class="lineno"> 44 </span>    implementation("androidx.lifecycle:lifecycle-viewmodel-compose:2.8.7")
-<span class="caretline"><span class="lineno"> 45 </span>    implementation(<span class="warning">"androidx.lifecycle:lifecycle-runtime-compose:2.8.7"</span>)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-<span class="lineno"> 46 </span>    implementation("androidx.room:room-runtime:2.6.1")
-<span class="lineno"> 47 </span>    implementation("androidx.room:room-ktx:2.6.1")
-<span class="lineno"> 48 </span>    ksp("androidx.room:room-compiler:2.6.1")
+<span class="location"><a href="../../build.gradle.kts">../../build.gradle.kts</a>:67</span>: <span class="message">A newer version of androidx.lifecycle:lifecycle-runtime-compose than 2.8.7 is available: 2.11.1</span><br /><pre class="errorlines">
+<span class="lineno"> 64 </span>    implementation("androidx.compose.ui:ui-tooling-preview")
+<span class="lineno"> 65 </span>    debugImplementation("androidx.compose.ui:ui-tooling")
+<span class="lineno"> 66 </span>    implementation("androidx.lifecycle:lifecycle-viewmodel-compose:2.8.7")
+<span class="caretline"><span class="lineno"> 67 </span>    implementation(<span class="warning">"androidx.lifecycle:lifecycle-runtime-compose:2.8.7"</span>)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno"> 68 </span>    implementation("androidx.room:room-runtime:2.6.1")
+<span class="lineno"> 69 </span>    implementation("androidx.room:room-ktx:2.6.1")
+<span class="lineno"> 70 </span>    ksp("androidx.room:room-compiler:2.6.1")
 </pre>
 
 <button class="mdl-button mdl-js-button mdl-button--primary" id="GradleDependencyDivLink" onclick="reveal('GradleDependencyDiv');" />+ 7 More Occurrences...</button>
 <div id="GradleDependencyDiv" style="display: none">
-<span class="location"><a href="../../build.gradle.kts">../../build.gradle.kts</a>:46</span>: <span class="message">A newer version of androidx.room:room-runtime than 2.6.1 is available: 2.8.5</span><br /><pre class="errorlines">
-<span class="lineno"> 43 </span>    debugImplementation("androidx.compose.ui:ui-tooling")
-<span class="lineno"> 44 </span>    implementation("androidx.lifecycle:lifecycle-viewmodel-compose:2.8.7")
-<span class="lineno"> 45 </span>    implementation("androidx.lifecycle:lifecycle-runtime-compose:2.8.7")
-<span class="caretline"><span class="lineno"> 46 </span>    implementation(<span class="warning">"androidx.room:room-runtime:2.6.1"</span>)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-<span class="lineno"> 47 </span>    implementation("androidx.room:room-ktx:2.6.1")
-<span class="lineno"> 48 </span>    ksp("androidx.room:room-compiler:2.6.1")
-<span class="lineno"> 49 </span>    implementation("androidx.datastore:datastore-preferences:1.1.1")
+<span class="location"><a href="../../build.gradle.kts">../../build.gradle.kts</a>:68</span>: <span class="message">A newer version of androidx.room:room-runtime than 2.6.1 is available: 2.8.5</span><br /><pre class="errorlines">
+<span class="lineno"> 65 </span>    debugImplementation("androidx.compose.ui:ui-tooling")
+<span class="lineno"> 66 </span>    implementation("androidx.lifecycle:lifecycle-viewmodel-compose:2.8.7")
+<span class="lineno"> 67 </span>    implementation("androidx.lifecycle:lifecycle-runtime-compose:2.8.7")
+<span class="caretline"><span class="lineno"> 68 </span>    implementation(<span class="warning">"androidx.room:room-runtime:2.6.1"</span>)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno"> 69 </span>    implementation("androidx.room:room-ktx:2.6.1")
+<span class="lineno"> 70 </span>    ksp("androidx.room:room-compiler:2.6.1")
+<span class="lineno"> 71 </span>    implementation("androidx.datastore:datastore-preferences:1.1.1")
 </pre>
 
-<span class="location"><a href="../../build.gradle.kts">../../build.gradle.kts</a>:47</span>: <span class="message">A newer version of androidx.room:room-ktx than 2.6.1 is available: 2.8.5</span><br /><pre class="errorlines">
-<span class="lineno"> 44 </span>    implementation("androidx.lifecycle:lifecycle-viewmodel-compose:2.8.7")
-<span class="lineno"> 45 </span>    implementation("androidx.lifecycle:lifecycle-runtime-compose:2.8.7")
-<span class="lineno"> 46 </span>    implementation("androidx.room:room-runtime:2.6.1")
-<span class="caretline"><span class="lineno"> 47 </span>    implementation(<span class="warning">"androidx.room:room-ktx:2.6.1"</span>)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-<span class="lineno"> 48 </span>    ksp("androidx.room:room-compiler:2.6.1")
-<span class="lineno"> 49 </span>    implementation("androidx.datastore:datastore-preferences:1.1.1")
-<span class="lineno"> 50 </span>    implementation("androidx.work:work-runtime-ktx:2.9.1")
+<span class="location"><a href="../../build.gradle.kts">../../build.gradle.kts</a>:69</span>: <span class="message">A newer version of androidx.room:room-ktx than 2.6.1 is available: 2.8.5</span><br /><pre class="errorlines">
+<span class="lineno"> 66 </span>    implementation("androidx.lifecycle:lifecycle-viewmodel-compose:2.8.7")
+<span class="lineno"> 67 </span>    implementation("androidx.lifecycle:lifecycle-runtime-compose:2.8.7")
+<span class="lineno"> 68 </span>    implementation("androidx.room:room-runtime:2.6.1")
+<span class="caretline"><span class="lineno"> 69 </span>    implementation(<span class="warning">"androidx.room:room-ktx:2.6.1"</span>)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno"> 70 </span>    ksp("androidx.room:room-compiler:2.6.1")
+<span class="lineno"> 71 </span>    implementation("androidx.datastore:datastore-preferences:1.1.1")
+<span class="lineno"> 72 </span>    implementation("androidx.work:work-runtime-ktx:2.9.1")
 </pre>
 
-<span class="location"><a href="../../build.gradle.kts">../../build.gradle.kts</a>:48</span>: <span class="message">A newer version of androidx.room:room-compiler than 2.6.1 is available: 2.8.5</span><br /><pre class="errorlines">
-<span class="lineno"> 45 </span>    implementation("androidx.lifecycle:lifecycle-runtime-compose:2.8.7")
-<span class="lineno"> 46 </span>    implementation("androidx.room:room-runtime:2.6.1")
-<span class="lineno"> 47 </span>    implementation("androidx.room:room-ktx:2.6.1")
-<span class="caretline"><span class="lineno"> 48 </span>    ksp(<span class="warning">"androidx.room:room-compiler:2.6.1"</span>)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-<span class="lineno"> 49 </span>    implementation("androidx.datastore:datastore-preferences:1.1.1")
-<span class="lineno"> 50 </span>    implementation("androidx.work:work-runtime-ktx:2.9.1")
-<span class="lineno"> 51 </span>    implementation("com.journeyapps:zxing-android-embedded:4.3.0")
+<span class="location"><a href="../../build.gradle.kts">../../build.gradle.kts</a>:70</span>: <span class="message">A newer version of androidx.room:room-compiler than 2.6.1 is available: 2.8.5</span><br /><pre class="errorlines">
+<span class="lineno"> 67 </span>    implementation("androidx.lifecycle:lifecycle-runtime-compose:2.8.7")
+<span class="lineno"> 68 </span>    implementation("androidx.room:room-runtime:2.6.1")
+<span class="lineno"> 69 </span>    implementation("androidx.room:room-ktx:2.6.1")
+<span class="caretline"><span class="lineno"> 70 </span>    ksp(<span class="warning">"androidx.room:room-compiler:2.6.1"</span>)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno"> 71 </span>    implementation("androidx.datastore:datastore-preferences:1.1.1")
+<span class="lineno"> 72 </span>    implementation("androidx.work:work-runtime-ktx:2.9.1")
+<span class="lineno"> 73 </span>    implementation("com.journeyapps:zxing-android-embedded:4.3.0")
 </pre>
 
-<span class="location"><a href="../../build.gradle.kts">../../build.gradle.kts</a>:49</span>: <span class="message">A newer version of androidx.datastore:datastore-preferences than 1.1.1 is available: 1.3.0</span><br /><pre class="errorlines">
-<span class="lineno"> 46 </span>    implementation("androidx.room:room-runtime:2.6.1")
-<span class="lineno"> 47 </span>    implementation("androidx.room:room-ktx:2.6.1")
-<span class="lineno"> 48 </span>    ksp("androidx.room:room-compiler:2.6.1")
-<span class="caretline"><span class="lineno"> 49 </span>    implementation(<span class="warning">"androidx.datastore:datastore-preferences:1.1.1"</span>)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-<span class="lineno"> 50 </span>    implementation("androidx.work:work-runtime-ktx:2.9.1")
-<span class="lineno"> 51 </span>    implementation("com.journeyapps:zxing-android-embedded:4.3.0")
-<span class="lineno"> 52 </span>    implementation("com.google.zxing:core:3.5.3")
+<span class="location"><a href="../../build.gradle.kts">../../build.gradle.kts</a>:71</span>: <span class="message">A newer version of androidx.datastore:datastore-preferences than 1.1.1 is available: 1.3.0</span><br /><pre class="errorlines">
+<span class="lineno"> 68 </span>    implementation("androidx.room:room-runtime:2.6.1")
+<span class="lineno"> 69 </span>    implementation("androidx.room:room-ktx:2.6.1")
+<span class="lineno"> 70 </span>    ksp("androidx.room:room-compiler:2.6.1")
+<span class="caretline"><span class="lineno"> 71 </span>    implementation(<span class="warning">"androidx.datastore:datastore-preferences:1.1.1"</span>)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno"> 72 </span>    implementation("androidx.work:work-runtime-ktx:2.9.1")
+<span class="lineno"> 73 </span>    implementation("com.journeyapps:zxing-android-embedded:4.3.0")
+<span class="lineno"> 74 </span>    implementation("com.google.zxing:core:3.5.3")
 </pre>
 
-<span class="location"><a href="../../build.gradle.kts">../../build.gradle.kts</a>:50</span>: <span class="message">A newer version of androidx.work:work-runtime-ktx than 2.9.1 is available: 2.12.0</span><br /><pre class="errorlines">
-<span class="lineno"> 47 </span>    implementation("androidx.room:room-ktx:2.6.1")
-<span class="lineno"> 48 </span>    ksp("androidx.room:room-compiler:2.6.1")
-<span class="lineno"> 49 </span>    implementation("androidx.datastore:datastore-preferences:1.1.1")
-<span class="caretline"><span class="lineno"> 50 </span>    implementation(<span class="warning">"androidx.work:work-runtime-ktx:2.9.1"</span>)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-<span class="lineno"> 51 </span>    implementation("com.journeyapps:zxing-android-embedded:4.3.0")
-<span class="lineno"> 52 </span>    implementation("com.google.zxing:core:3.5.3")
-<span class="lineno"> 53 </span>    implementation("com.google.code.gson:gson:2.11.0")
+<span class="location"><a href="../../build.gradle.kts">../../build.gradle.kts</a>:72</span>: <span class="message">A newer version of androidx.work:work-runtime-ktx than 2.9.1 is available: 2.12.0</span><br /><pre class="errorlines">
+<span class="lineno"> 69 </span>    implementation("androidx.room:room-ktx:2.6.1")
+<span class="lineno"> 70 </span>    ksp("androidx.room:room-compiler:2.6.1")
+<span class="lineno"> 71 </span>    implementation("androidx.datastore:datastore-preferences:1.1.1")
+<span class="caretline"><span class="lineno"> 72 </span>    implementation(<span class="warning">"androidx.work:work-runtime-ktx:2.9.1"</span>)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno"> 73 </span>    implementation("com.journeyapps:zxing-android-embedded:4.3.0")
+<span class="lineno"> 74 </span>    implementation("com.google.zxing:core:3.5.3")
+<span class="lineno"> 75 </span>    implementation("com.google.code.gson:gson:2.11.0")
 </pre>
 
-<span class="location"><a href="../../build.gradle.kts">../../build.gradle.kts</a>:55</span>: <span class="message">A newer version of androidx.test:runner than 1.6.2 is available: 1.7.0</span><br /><pre class="errorlines">
-<span class="lineno"> 52 </span>    implementation("com.google.zxing:core:3.5.3")
-<span class="lineno"> 53 </span>    implementation("com.google.code.gson:gson:2.11.0")
-<span class="lineno"> 54 </span>    testImplementation("junit:junit:4.13.2")
-<span class="caretline"><span class="lineno"> 55 </span>    androidTestImplementation(<span class="warning">"androidx.test:runner:1.6.2"</span>)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-<span class="lineno"> 56 </span>    androidTestImplementation("androidx.test.ext:junit:1.2.1")
-<span class="lineno"> 57 </span>    androidTestImplementation("androidx.compose.ui:ui-test-junit4")
-<span class="lineno"> 58 </span>    debugImplementation("androidx.compose.ui:ui-test-manifest")
+<span class="location"><a href="../../build.gradle.kts">../../build.gradle.kts</a>:77</span>: <span class="message">A newer version of androidx.test:runner than 1.6.2 is available: 1.7.0</span><br /><pre class="errorlines">
+<span class="lineno"> 74 </span>    implementation("com.google.zxing:core:3.5.3")
+<span class="lineno"> 75 </span>    implementation("com.google.code.gson:gson:2.11.0")
+<span class="lineno"> 76 </span>    testImplementation("junit:junit:4.13.2")
+<span class="caretline"><span class="lineno"> 77 </span>    androidTestImplementation(<span class="warning">"androidx.test:runner:1.6.2"</span>)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno"> 78 </span>    androidTestImplementation("androidx.test.ext:junit:1.2.1")
+<span class="lineno"> 79 </span>    androidTestImplementation("androidx.compose.ui:ui-test-junit4")
+<span class="lineno"> 80 </span>    debugImplementation("androidx.compose.ui:ui-test-manifest")
 </pre>
 
-<span class="location"><a href="../../build.gradle.kts">../../build.gradle.kts</a>:56</span>: <span class="message">A newer version of androidx.test.ext:junit than 1.2.1 is available: 1.3.0</span><br /><pre class="errorlines">
-<span class="lineno"> 53 </span>    implementation("com.google.code.gson:gson:2.11.0")
-<span class="lineno"> 54 </span>    testImplementation("junit:junit:4.13.2")
-<span class="lineno"> 55 </span>    androidTestImplementation("androidx.test:runner:1.6.2")
-<span class="caretline"><span class="lineno"> 56 </span>    androidTestImplementation(<span class="warning">"androidx.test.ext:junit:1.2.1"</span>)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-<span class="lineno"> 57 </span>    androidTestImplementation("androidx.compose.ui:ui-test-junit4")
-<span class="lineno"> 58 </span>    debugImplementation("androidx.compose.ui:ui-test-manifest")
-<span class="lineno"> 59 </span>}
+<span class="location"><a href="../../build.gradle.kts">../../build.gradle.kts</a>:78</span>: <span class="message">A newer version of androidx.test.ext:junit than 1.2.1 is available: 1.3.0</span><br /><pre class="errorlines">
+<span class="lineno"> 75 </span>    implementation("com.google.code.gson:gson:2.11.0")
+<span class="lineno"> 76 </span>    testImplementation("junit:junit:4.13.2")
+<span class="lineno"> 77 </span>    androidTestImplementation("androidx.test:runner:1.6.2")
+<span class="caretline"><span class="lineno"> 78 </span>    androidTestImplementation(<span class="warning">"androidx.test.ext:junit:1.2.1"</span>)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno"> 79 </span>    androidTestImplementation("androidx.compose.ui:ui-test-junit4")
+<span class="lineno"> 80 </span>    debugImplementation("androidx.compose.ui:ui-test-manifest")
+<span class="lineno"> 81 </span>}
 </pre>
 
 </div>
@@ -583,15 +577,15 @@ Dismiss</button>            </div>
               <div class="mdl-card__supporting-text">
 <div class="issue">
 <div class="warningslist">
-<span class="location"><a href="../../src/main/AndroidManifest.xml">../../src/main/AndroidManifest.xml</a>:14</span>: <span class="message">Should not restrict activity to fixed orientation. This may not be suitable for different form factors, causing the app to be letterboxed.</span><br /><pre class="errorlines">
-<span class="lineno"> 11 </span>  <span class="tag">&lt;provider</span><span class="attribute"> </span><span class="prefix">android:</span><span class="attribute">name</span>=<span class="value">"androidx.core.content.FileProvider"</span> <span class="prefix">android:</span><span class="attribute">authorities</span>=<span class="value">"${applicationId}.capture"</span> <span class="prefix">android:</span><span class="attribute">exported</span>=<span class="value">"false"</span> <span class="prefix">android:</span><span class="attribute">grantUriPermissions</span>=<span class="value">"true"</span>><span class="tag">&lt;meta-data</span><span class="attribute"> </span><span class="prefix">android:</span><span class="attribute">name</span>=<span class="value">"android.support.FILE_PROVIDER_PATHS"</span> <span class="prefix">android:</span><span class="attribute">resource</span>=<span class="value">"@xml/capture_paths"</span> /><span class="tag">&lt;/provider></span>
-<span class="lineno"> 12 </span>  <span class="tag">&lt;receiver</span><span class="attribute"> </span><span class="prefix">android:</span><span class="attribute">name</span>=<span class="value">".ReminderSnoozeReceiver"</span> <span class="prefix">android:</span><span class="attribute">exported</span>=<span class="value">"false"</span> />
-<span class="lineno"> 13 </span>  <span class="tag">&lt;provider</span><span class="attribute"> </span><span class="prefix">android:</span><span class="attribute">name</span>=<span class="value">".data.AttachmentProvider"</span> <span class="prefix">android:</span><span class="attribute">authorities</span>=<span class="value">"${applicationId}.attachments"</span> <span class="prefix">android:</span><span class="attribute">exported</span>=<span class="value">"false"</span> <span class="prefix">android:</span><span class="attribute">grantUriPermissions</span>=<span class="value">"true"</span> />
-<span class="caretline"><span class="lineno"> 14 </span>  <span class="tag">&lt;activity</span><span class="attribute"> </span><span class="prefix">android:</span><span class="attribute">name</span>=<span class="value">".LocalizedCaptureActivity"</span> <span class="prefix">android:</span><span class="attribute">exported</span>=<span class="value">"false"</span> <span class="warning"><span class="prefix">android:</span><span class="attribute">screenOrientation</span>=<span class="value">"fullSensor"</span></span> <span class="prefix">android:</span><span class="attribute">theme</span>=<span class="value">"@style/zxing_CaptureTheme"</span> />
+<span class="location"><a href="../../src/main/AndroidManifest.xml">../../src/main/AndroidManifest.xml</a>:20</span>: <span class="message">Should not restrict activity to fixed orientation. This may not be suitable for different form factors, causing the app to be letterboxed.</span><br /><pre class="errorlines">
+<span class="lineno"> 17 </span>  <span class="tag">&lt;provider</span><span class="attribute"> </span><span class="prefix">android:</span><span class="attribute">name</span>=<span class="value">"androidx.core.content.FileProvider"</span> <span class="prefix">android:</span><span class="attribute">authorities</span>=<span class="value">"${applicationId}.capture"</span> <span class="prefix">android:</span><span class="attribute">exported</span>=<span class="value">"false"</span> <span class="prefix">android:</span><span class="attribute">grantUriPermissions</span>=<span class="value">"true"</span>><span class="tag">&lt;meta-data</span><span class="attribute"> </span><span class="prefix">android:</span><span class="attribute">name</span>=<span class="value">"android.support.FILE_PROVIDER_PATHS"</span> <span class="prefix">android:</span><span class="attribute">resource</span>=<span class="value">"@xml/capture_paths"</span> /><span class="tag">&lt;/provider></span>
+<span class="lineno"> 18 </span>  <span class="tag">&lt;receiver</span><span class="attribute"> </span><span class="prefix">android:</span><span class="attribute">name</span>=<span class="value">".ReminderSnoozeReceiver"</span> <span class="prefix">android:</span><span class="attribute">exported</span>=<span class="value">"false"</span> />
+<span class="lineno"> 19 </span>  <span class="tag">&lt;provider</span><span class="attribute"> </span><span class="prefix">android:</span><span class="attribute">name</span>=<span class="value">".data.AttachmentProvider"</span> <span class="prefix">android:</span><span class="attribute">authorities</span>=<span class="value">"${applicationId}.attachments"</span> <span class="prefix">android:</span><span class="attribute">exported</span>=<span class="value">"false"</span> <span class="prefix">android:</span><span class="attribute">grantUriPermissions</span>=<span class="value">"true"</span> />
+<span class="caretline"><span class="lineno"> 20 </span>  <span class="tag">&lt;activity</span><span class="attribute"> </span><span class="prefix">android:</span><span class="attribute">name</span>=<span class="value">".LocalizedCaptureActivity"</span> <span class="prefix">android:</span><span class="attribute">exported</span>=<span class="value">"false"</span> <span class="warning"><span class="prefix">android:</span><span class="attribute">screenOrientation</span>=<span class="value">"fullSensor"</span></span> <span class="prefix">android:</span><span class="attribute">theme</span>=<span class="value">"@style/zxing_CaptureTheme"</span> />
 </span>
-<span class="lineno"> 15 </span>  <span class="tag">&lt;activity</span><span class="attribute"> </span><span class="prefix">android:</span><span class="attribute">name</span>=<span class="value">".MainActivity"</span> <span class="prefix">android:</span><span class="attribute">exported</span>=<span class="value">"true"</span> <span class="prefix">android:</span><span class="attribute">windowSoftInputMode</span>=<span class="value">"adjustResize"</span>>
-<span class="lineno"> 16 </span>      <span class="tag">&lt;intent-filter>&lt;action</span><span class="attribute"> </span><span class="prefix">android:</span><span class="attribute">name</span>=<span class="value">"android.intent.action.MAIN"</span> /><span class="tag">&lt;category</span><span class="attribute"> </span><span class="prefix">android:</span><span class="attribute">name</span>=<span class="value">"android.intent.category.LAUNCHER"</span> /><span class="tag">&lt;/intent-filter></span>
-<span class="lineno"> 17 </span>  <span class="tag">&lt;/activity></span>
+<span class="lineno"> 21 </span>  <span class="tag">&lt;activity</span><span class="attribute"> </span><span class="prefix">android:</span><span class="attribute">name</span>=<span class="value">".MainActivity"</span> <span class="prefix">android:</span><span class="attribute">exported</span>=<span class="value">"true"</span> <span class="prefix">android:</span><span class="attribute">windowSoftInputMode</span>=<span class="value">"adjustResize"</span>>
+<span class="lineno"> 22 </span>      <span class="tag">&lt;intent-filter>&lt;action</span><span class="attribute"> </span><span class="prefix">android:</span><span class="attribute">name</span>=<span class="value">"android.intent.action.MAIN"</span> /><span class="tag">&lt;category</span><span class="attribute"> </span><span class="prefix">android:</span><span class="attribute">name</span>=<span class="value">"android.intent.category.LAUNCHER"</span> /><span class="tag">&lt;/intent-filter></span>
+<span class="lineno"> 23 </span>  <span class="tag">&lt;/activity></span>
 </pre>
 
 </div>
@@ -635,8 +629,7 @@ Dismiss</button>            </div>
 <span class="lineno">  5 </span>    <span class="tag">&lt;item</span><span class="attribute"> quantity</span>=<span class="value">"other"</span>>%1$d Tage bis zum Umzug<span class="tag">&lt;/item></span>
 <span class="lineno">  6 </span>  <span class="tag">&lt;/plurals></span>
 <span class="lineno">  7 </span>  <span class="tag">&lt;plurals</span><span class="attribute"> name</span>=<span class="value">"days_since_count"</span>>
-<span class="caretline"><span class="lineno">  8 </span>    <span class="tag">&lt;item</span><span class="attribute"> quantity</span>=<span class="value">"one"</span>>%1$d Tag <span class="warning">seit dem</span> Umzug<span class="tag">&lt;/item></span>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="caretline"><span class="lineno">  8 </span>    <span class="tag">&lt;item</span><span class="attribute"> quantity</span>=<span class="value">"one"</span>>%1$d Tag <span class="warning">seit dem</span> Umzug<span class="tag">&lt;/item></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
 <span class="lineno">  9 </span>    <span class="tag">&lt;item</span><span class="attribute"> quantity</span>=<span class="value">"other"</span>>%1$d Tage seit dem Umzug<span class="tag">&lt;/item></span>
 <span class="lineno"> 10 </span>  <span class="tag">&lt;/plurals></span>
 <span class="lineno"> 11 </span>  <span class="tag">&lt;plurals</span><span class="attribute"> name</span>=<span class="value">"boxes_count"</span>>
@@ -646,8 +639,7 @@ Dismiss</button>            </div>
 <span class="lineno">  5 </span>    <span class="tag">&lt;item</span><span class="attribute"> quantity</span>=<span class="value">"other"</span>>%1$d Tage bis zum Umzug<span class="tag">&lt;/item></span>
 <span class="lineno">  6 </span>  <span class="tag">&lt;/plurals></span>
 <span class="lineno">  7 </span>  <span class="tag">&lt;plurals</span><span class="attribute"> name</span>=<span class="value">"days_since_count"</span>>
-<span class="caretline"><span class="lineno">  8 </span>    <span class="tag">&lt;item</span><span class="attribute"> quantity</span>=<span class="value">"one"</span>>%1$d Tag <span class="warning">seit dem</span> Umzug<span class="tag">&lt;/item></span>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="caretline"><span class="lineno">  8 </span>    <span class="tag">&lt;item</span><span class="attribute"> quantity</span>=<span class="value">"one"</span>>%1$d Tag <span class="warning">seit dem</span> Umzug<span class="tag">&lt;/item></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
 <span class="lineno">  9 </span>    <span class="tag">&lt;item</span><span class="attribute"> quantity</span>=<span class="value">"other"</span>>%1$d Tage seit dem Umzug<span class="tag">&lt;/item></span>
 <span class="lineno"> 10 </span>  <span class="tag">&lt;/plurals></span>
 <span class="lineno"> 11 </span>  <span class="tag">&lt;plurals</span><span class="attribute"> name</span>=<span class="value">"boxes_count"</span>>
@@ -657,23 +649,19 @@ Dismiss</button>            </div>
 <span class="lineno">  6 </span>  <span class="tag">&lt;/plurals></span>
 <span class="lineno">  7 </span>  <span class="tag">&lt;plurals</span><span class="attribute"> name</span>=<span class="value">"days_since_count"</span>>
 <span class="lineno">  8 </span>    <span class="tag">&lt;item</span><span class="attribute"> quantity</span>=<span class="value">"one"</span>>%1$d Tag seit dem Umzug<span class="tag">&lt;/item></span>
-<span class="caretline"><span class="lineno">  9 </span>    <span class="tag">&lt;item</span><span class="attribute"> quantity</span>=<span class="value">"other"</span>>%1$d Tage <span class="warning">seit dem</span> Umzug<span class="tag">&lt;/item></span>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="caretline"><span class="lineno">  9 </span>    <span class="tag">&lt;item</span><span class="attribute"> quantity</span>=<span class="value">"other"</span>>%1$d Tage <span class="warning">seit dem</span> Umzug<span class="tag">&lt;/item></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
 <span class="lineno"> 10 </span>  <span class="tag">&lt;/plurals></span>
 <span class="lineno"> 11 </span>  <span class="tag">&lt;plurals</span><span class="attribute"> name</span>=<span class="value">"boxes_count"</span>>
-<span class="lineno"> 12 </span>    <span class="tag">&lt;item</span><span class="attribute"> quantity</span>=<span class="value">"one"</span>>%1$d Karton erfasst<span class="tag">&lt;/item></span>
-</pre>
+<span class="lineno"> 12 </span>    <span class="tag">&lt;item</span><span class="attribute"> quantity</span>=<span class="value">"one"</span>>%1$d Karton erfasst<span class="tag">&lt;/item></span></pre>
 
 <span class="location"><a href="../../src/main/res/values-de/plurals.xml">../../src/main/res/values-de/plurals.xml</a>:9</span>: <span class="message">"seit dem" is a common misspelling; did you mean "seitdem"?</span><br /><pre class="errorlines">
 <span class="lineno">  6 </span>  <span class="tag">&lt;/plurals></span>
 <span class="lineno">  7 </span>  <span class="tag">&lt;plurals</span><span class="attribute"> name</span>=<span class="value">"days_since_count"</span>>
 <span class="lineno">  8 </span>    <span class="tag">&lt;item</span><span class="attribute"> quantity</span>=<span class="value">"one"</span>>%1$d Tag seit dem Umzug<span class="tag">&lt;/item></span>
-<span class="caretline"><span class="lineno">  9 </span>    <span class="tag">&lt;item</span><span class="attribute"> quantity</span>=<span class="value">"other"</span>>%1$d Tage <span class="warning">seit dem</span> Umzug<span class="tag">&lt;/item></span>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="caretline"><span class="lineno">  9 </span>    <span class="tag">&lt;item</span><span class="attribute"> quantity</span>=<span class="value">"other"</span>>%1$d Tage <span class="warning">seit dem</span> Umzug<span class="tag">&lt;/item></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
 <span class="lineno"> 10 </span>  <span class="tag">&lt;/plurals></span>
 <span class="lineno"> 11 </span>  <span class="tag">&lt;plurals</span><span class="attribute"> name</span>=<span class="value">"boxes_count"</span>>
-<span class="lineno"> 12 </span>    <span class="tag">&lt;item</span><span class="attribute"> quantity</span>=<span class="value">"one"</span>>%1$d Karton erfasst<span class="tag">&lt;/item></span>
-</pre>
+<span class="lineno"> 12 </span>    <span class="tag">&lt;item</span><span class="attribute"> quantity</span>=<span class="value">"one"</span>>%1$d Karton erfasst<span class="tag">&lt;/item></span></pre>
 
 <span class="location"><a href="../../src/main/res/values-b%2Btr%2BTR/strings.xml">../../src/main/res/values-b%2Btr%2BTR/strings.xml</a>:18</span>: <span class="message">"Ka&#287;&#305;t" is a common misspelling; did you mean "Kâ&#287;&#305;t"?</span><br /><pre class="errorlines">
 <span class="lineno">  15 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"plan_storage"</span>>Depolama<span class="tag">&lt;/string></span>
@@ -1376,7 +1364,7 @@ Dismiss</button>            </div>
 <span class="lineno"> 106 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"voice_notice"</span>>Your device speech service processes your voice and may use the internet. Moveventory does not store audio. Review the transcript before searching.<span class="tag">&lt;/string></span>
 </pre>
 
-<button class="mdl-button mdl-js-button mdl-button--primary" id="UnusedResourcesDivLink" onclick="reveal('UnusedResourcesDiv');" />+ 21 More Occurrences...</button>
+<button class="mdl-button mdl-js-button mdl-button--primary" id="UnusedResourcesDivLink" onclick="reveal('UnusedResourcesDiv');" />+ 22 More Occurrences...</button>
 <div id="UnusedResourcesDiv" style="display: none">
 <span class="location"><a href="../../src/main/res/values/strings.xml">../../src/main/res/values/strings.xml</a>:114</span>: <span class="message">The resource <code>R.string.days_until</code> appears to be unused</span><br /><pre class="errorlines">
 <span class="lineno"> 111 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"read_aloud"</span>>Read this box aloud<span class="tag">&lt;/string></span>
@@ -1453,6 +1441,17 @@ Dismiss</button>            </div>
 <span class="lineno"> 136 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"project"</span>>Moving project<span class="tag">&lt;/string></span>
 <span class="lineno"> 137 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"edit_project"</span>>Edit move<span class="tag">&lt;/string></span>
 <span class="lineno"> 138 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"archive_project"</span>>Archive / restore move<span class="tag">&lt;/string></span>
+</pre>
+
+<span class="location"><a href="../../src/main/res/values/strings.xml">../../src/main/res/values/strings.xml</a>:166</span>: <span class="message">The resource <code>R.string.premium_note</code> appears to be unused</span><br /><pre class="errorlines">
+<span class="lineno"> 163 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"privacy_body"</span>>Your records stay in this app’s private storage. No account, advertisements, analytics or cloud uploads. PDF labels and backups are shared only through actions you initiate. Device speech services have their own data policies. Deleting all records is permanent.<span class="tag">&lt;/string></span>
+<span class="lineno"> 164 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"delete_all"</span>>Delete all local records<span class="tag">&lt;/string></span>
+<span class="lineno"> 165 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"premium"</span>>Moveventory Premium<span class="tag">&lt;/string></span>
+<span class="caretline"><span class="lineno"> 166 </span>  <span class="tag">&lt;string</span><span class="attribute"> </span><span class="warning"><span class="attribute">name</span>=<span class="value">"premium_note"</span></span>>Premium purchasing is not available in this development build. No payment is taken. Pricing and feature limits are under evaluation. Finder and label tools are available for testing.<span class="tag">&lt;/string></span>
+</span>
+<span class="lineno"> 167 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"local_assistant"</span>>Packing plan<span class="tag">&lt;/string></span>
+<span class="lineno"> 168 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"plan_note"</span>>An editable local template based on your recorded rooms. Review suggestions before adding them to your checklist. No external AI service is connected.<span class="tag">&lt;/string></span>
+<span class="lineno"> 169 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"plan_task"</span>>Pack and label: %1$s<span class="tag">&lt;/string></span>
 </pre>
 
 <span class="location"><a href="../../src/main/res/values/strings.xml">../../src/main/res/values/strings.xml</a>:173</span>: <span class="message">The resource <code>R.string.working</code> appears to be unused</span><br /><pre class="errorlines">
@@ -1815,7 +1814,7 @@ Dismiss</button>            </div>
 <span class="lineno"> 135 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"read_aloud"</span>>Leia esta caixa de áudio<span class="tag">&lt;/string></span>
 </pre>
 
-<button class="mdl-button mdl-js-button mdl-button--primary" id="TypographyEllipsisDivLink" onclick="reveal('TypographyEllipsisDiv');" />+ 43 More Occurrences...</button>
+<button class="mdl-button mdl-js-button mdl-button--primary" id="TypographyEllipsisDivLink" onclick="reveal('TypographyEllipsisDiv');" />+ 142 More Occurrences...</button>
 <div id="TypographyEllipsisDiv" style="display: none">
 <span class="location"><a href="../../src/main/res/values-b%2Bsv%2BSE/strings.xml">../../src/main/res/values-b%2Bsv%2BSE/strings.xml</a>:132</span>: <span class="message">Replace "..." with ellipsis character (&#8230;, &amp;#8230;) ?</span><br /><pre class="errorlines">
 <span class="lineno"> 129 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"voice"</span>>Röst sökning<span class="tag">&lt;/string></span>
@@ -2290,7 +2289,29 @@ Dismiss</button>            </div>
 <span class="lineno"> 198 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"label_private"</span>>プライベート ローカル レコード · Moveventory でスキャン<span class="tag">&lt;/string></span>
 </pre>
 
-</div>
+<span class="location"><a href="../../src/main/res/values-ar/strings.xml">../../src/main/res/values-ar/strings.xml</a>:564</span>: <span class="message">Replace "..." with ellipsis character (&#8230;, &amp;#8230;) ?</span><br /><pre class="errorlines">
+<span class="lineno"> 561 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"billing_active"</span>>Premium مفعّل.<span class="tag">&lt;/string></span>
+<span class="lineno"> 562 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"billing_already_owned"</span>>يمتلك هذا الحساب Premium بالفعل. جارٍ الاستعادة…<span class="tag">&lt;/string></span>
+<span class="lineno"> 563 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"billing_buy"</span>>فتح Premium<span class="tag">&lt;/string></span>
+<span class="caretline"><span class="lineno"> 564 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"billing_checking"</span>><span class="warning">التحقق من شراء...</span><span class="tag">&lt;/string></span>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno"> 565 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"billing_failed"</span>>لم يتم الانتهاء من الشراء.تحقق من حساب Amazon الخاص بك ومحاولة مرة أخرى.<span class="tag">&lt;/string></span>
+<span class="lineno"> 566 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"billing_features"</span>>مشاريع وصناديق بلا حدود · بحث متقدم · طباعة ملصقات QR · تحليلات وتقارير<span class="tag">&lt;/string></span>
+<span class="lineno"> 567 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"billing_free"</span>>مجانًا: مشروع نشط واحد، وحتى %1$s صندوقًا، وبحث أساسي، ومعاينة الملصقات بشكل فردي.<span class="tag">&lt;/string></span>
+</pre>
+
+<span class="location"><a href="../../src/main/res/values-b%2Bde%2BDE/strings.xml">../../src/main/res/values-b%2Bde%2BDE/strings.xml</a>:564</span>: <span class="message">Replace "..." with ellipsis character (&#8230;, &amp;#8230;) ?</span><br /><pre class="errorlines">
+<span class="lineno"> 561 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"billing_active"</span>>Premium ist aktiv.<span class="tag">&lt;/string></span>
+<span class="lineno"> 562 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"billing_already_owned"</span>>Dieses Konto besitzt bereits Premium. Wiederherstellung läuft…<span class="tag">&lt;/string></span>
+<span class="lineno"> 563 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"billing_buy"</span>>Premium freischalten<span class="tag">&lt;/string></span>
+<span class="caretline"><span class="lineno"> 564 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"billing_checking"</span>><span class="warning">Überprüfung der Einkaufs...</span><span class="tag">&lt;/string></span>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno"> 565 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"billing_failed"</span>>Der Kauf wurde nicht abgeschlossen. Überprüfen Sie Ihr Amazon-Konto und versuchen Sie es erneut.<span class="tag">&lt;/string></span>
+<span class="lineno"> 566 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"billing_features"</span>>Unbegrenzte Projekte und Kartons · erweiterte Suche · druckbare QR-Etiketten · Auswertungen und Berichte<span class="tag">&lt;/string></span>
+<span class="lineno"> 567 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"billing_free"</span>>Kostenlos: ein aktives Projekt, bis zu %1$s Kartons, einfache Suche und einzelne Etikettenvorschauen.<span class="tag">&lt;/string></span>
+</pre>
+
+<br/><b>NOTE: 97 results omitted.</b><br/><br/></div>
 </div>
 <div class="metadata"><div class="explanation" id="explanationTypographyEllipsis" style="display: none;">
 You can replace the string "..." with a dedicated ellipsis character, ellipsis character (u2026, &amp;#8230;). This can help make the text more readable.<br/><div class="moreinfo">More info: <a href="https://en.wikipedia.org/wiki/Ellipsis">https://en.wikipedia.org/wiki/Ellipsis</a>
@@ -2323,52 +2344,6 @@ Explain</button><button class="mdl-button mdl-js-button mdl-js-ripple-effect" id
 Dismiss</button>            </div>
             </div>
           </section>
-<a name="Usability:Icons"></a>
-<a name="MonochromeLauncherIcon"></a>
-<section class="section--center mdl-grid mdl-grid--no-spacing mdl-shadow--2dp" id="MonochromeLauncherIconCard" style="display: block;">
-            <div class="mdl-card mdl-cell mdl-cell--12-col">
-  <div class="mdl-card__title">
-    <h2 class="mdl-card__title-text">Monochrome icon is not defined</h2>
-  </div>
-              <div class="mdl-card__supporting-text">
-<div class="issue">
-<div class="warningslist">
-<span class="location"><a href="../../src/main/res/mipmap-anydpi-v26/ic_launcher.xml">../../src/main/res/mipmap-anydpi-v26/ic_launcher.xml</a>:1</span>: <span class="message">The application adaptive icon is missing a monochrome tag</span><br /><pre class="errorlines">
-<span class="caretline"><span class="lineno"> 1 </span><span class="warning"><span class="tag">&lt;adaptive-icon</span><span class="attribute"> </span><span class="prefix">xmlns:</span><span class="attribute">android</span>=<span class="value">"http://schemas.android.com/apk/res/android"</span>><span class="tag">&lt;background</span><span class="attribute"> </span><span class="prefix">android:</span><span class="attribute">drawable</span>=<span class="value">"@color/icon_background"</span>/><span class="tag">&lt;foreground</span><span class="attribute"> </span><span class="prefix">android:</span><span class="attribute">drawable</span>=<span class="value">"@drawable/ic_launcher"</span>/><span class="tag">&lt;/adaptive-icon></span></span></span>
-</pre>
-
-</div>
-<div class="metadata"><div class="explanation" id="explanationMonochromeLauncherIcon" style="display: none;">
-If <code>android:roundIcon</code> and <code>android:icon</code> are both in your manifest, you must either remove the reference to <code>android:roundIcon</code> if it is not needed; or, supply the monochrome icon in the drawable defined by the <code>android:roundIcon</code> and <code>android:icon</code> attribute.<br/>
-<br/>
-For example, if <code>android:roundIcon</code> and <code>android:icon</code> are both in the manifest, a launcher might choose to use <code>android:roundIcon</code> over <code>android:icon</code> to display the adaptive app icon. Therefore, your themed application iconwill not show if your monochrome attribute is not also specified in <code>android:roundIcon</code>.<br/>To suppress this error, use the issue id "MonochromeLauncherIcon" as explained in the <a href="#SuppressInfo">Suppressing Warnings and Errors</a> section.<br/>
-<br/></div>
-</div>
-</div>
-<div class="chips">
-<span class="mdl-chip">
-    <span class="mdl-chip__text">MonochromeLauncherIcon</span>
-</span>
-<span class="mdl-chip">
-    <span class="mdl-chip__text">Icons</span>
-</span>
-<span class="mdl-chip">
-    <span class="mdl-chip__text">Usability</span>
-</span>
-<span class="mdl-chip">
-    <span class="mdl-chip__text">Warning</span>
-</span>
-<span class="mdl-chip">
-    <span class="mdl-chip__text">Priority 6/10</span>
-</span>
-</div>
-              </div>
-              <div class="mdl-card__actions mdl-card--border">
-<button class="mdl-button mdl-js-button mdl-js-ripple-effect" id="explanationMonochromeLauncherIconLink" onclick="reveal('explanationMonochromeLauncherIcon');">
-Explain</button><button class="mdl-button mdl-js-button mdl-js-ripple-effect" id="MonochromeLauncherIconCardLink" onclick="hideid('MonochromeLauncherIconCard');">
-Dismiss</button>            </div>
-            </div>
-          </section>
 <a name="Productivity"></a>
 <a name="UseKtx"></a>
 <section class="section--center mdl-grid mdl-grid--no-spacing mdl-shadow--2dp" id="UseKtxCard" style="display: block;">
@@ -2379,14 +2354,14 @@ Dismiss</button>            </div>
               <div class="mdl-card__supporting-text">
 <div class="issue">
 <div class="warningslist">
-<span class="location"><a href="../../src/main/java/com/moveventory/app/AppViewModel.kt">../../src/main/java/com/moveventory/app/AppViewModel.kt</a>:102</span>: <span class="message">Use the KTX extension function <code>SharedPreferences.edit</code> instead?</span><br /><pre class="errorlines">
-<span class="lineno">  99 </span>  <span class="keyword">fun</span> eraseData() = run {
-<span class="lineno"> 100 </span>      repository.deleteAll(); clearSearchState()
-<span class="lineno"> 101 </span>      <span class="keyword">val</span> context=getApplication&lt;Application>()
-<span class="caretline"><span class="lineno"> 102 </span>      <span class="warning">context.getSharedPreferences(<span class="string">"reminder-deliveries"</span>,android.content.Context.MODE_PRIVATE).edit()</span>.clear().commit()</span>
-<span class="lineno"> 103 </span>      TaskReminders.configure(context,<span class="keyword">false</span>)
-<span class="lineno"> 104 </span>      (context.getSystemService(android.content.Context.NOTIFICATION_SERVICE) <span class="keyword">as</span> android.app.NotificationManager).cancel(<span class="number">1701</span>)
-<span class="lineno"> 105 </span>      selectedProject.value=<span class="string">""</span>; openedBox.value=<span class="keyword">null</span></pre>
+<span class="location"><a href="../../src/main/java/com/moveventory/app/AppViewModel.kt">../../src/main/java/com/moveventory/app/AppViewModel.kt</a>:110</span>: <span class="message">Use the KTX extension function <code>SharedPreferences.edit</code> instead?</span><br /><pre class="errorlines">
+<span class="lineno"> 107 </span>  repository.deleteAll(); clearSearchState()
+<span class="lineno"> 108 </span>  billing.clearLocal()
+<span class="lineno"> 109 </span>  <span class="keyword">val</span> context=getApplication&lt;Application>()
+<span class="caretline"><span class="lineno"> 110 </span>  <span class="warning">context.getSharedPreferences(<span class="string">"reminder-deliveries"</span>,android.content.Context.MODE_PRIVATE).edit()</span>.clear().commit()</span>
+<span class="lineno"> 111 </span>  TaskReminders.configure(context,<span class="keyword">false</span>)
+<span class="lineno"> 112 </span>  (context.getSystemService(android.content.Context.NOTIFICATION_SERVICE) <span class="keyword">as</span> android.app.NotificationManager).cancel(<span class="number">1701</span>)
+<span class="lineno"> 113 </span>  selectedProject.value=<span class="string">""</span>; openedBox.value=<span class="keyword">null</span></pre>
 
 <span class="location"><a href="../../src/main/java/com/moveventory/app/labels/LabelRenderer.kt">../../src/main/java/com/moveventory/app/labels/LabelRenderer.kt</a>:29</span>: <span class="message">Use the KTX function <code>createBitmap</code> instead?</span><br /><pre class="errorlines">
 <span class="lineno">  26 </span>  <span class="keyword">fun</span> qrBitmap(id: String, minimumPixels: Int = <span class="number">600</span>): Bitmap {
