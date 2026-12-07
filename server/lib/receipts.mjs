@@ -26,7 +26,10 @@ export function validateReceipt(receipt, input, config, now) {
       typeof receipt.testTransaction !== 'boolean' || typeof receipt.betaProduct !== 'boolean') {
     throw new VerificationError('INVALID_RECEIPT', 422);
   }
-  if (config.environment === 'production' && (receipt.testTransaction || receipt.betaProduct) && !config.allowBeta) {
+  // Production RVS also verifies Amazon publishing/reviewer transactions.
+  // Its authenticated testTransaction flag does not make a receipt invalid.
+  // LAT beta products remain opt-in on an isolated test deployment.
+  if (config.environment === 'production' && receipt.betaProduct && !config.allowBeta) {
     throw new VerificationError('TEST_RECEIPT', 422);
   }
   return receipt.cancelDate === null;

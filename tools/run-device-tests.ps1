@@ -1,4 +1,4 @@
-param([Parameter(Mandatory=$true)][string]$Serial, [ValidatePattern('^[a-zA-Z0-9_-]+$')][string]$Label = 'device', [ValidatePattern('^([0-9]{4,8})?$')][string]$DevicePin = '')
+param([Parameter(Mandatory=$true)][string]$Serial, [ValidatePattern('^[a-zA-Z0-9_-]+$')][string]$Label = 'device', [ValidatePattern('^([0-9]{4,8})?$')][string]$DevicePin = '', [switch]$ProductionBillingProbe)
 $ErrorActionPreference = 'Stop'
 Set-Location (Split-Path $PSScriptRoot -Parent)
 $sdkRoot = if ($env:ANDROID_HOME) { $env:ANDROID_HOME } else { Join-Path $env:LOCALAPPDATA 'Android\Sdk' }
@@ -14,6 +14,7 @@ if ($LASTEXITCODE -ne 0) { throw 'App installation failed' }
 if ($LASTEXITCODE -ne 0) { throw 'Test installation failed' }
 $testArguments = @('-s',$Serial,'shell','am','instrument','-w')
 if($DevicePin) { $testArguments += @('-e','qa_pin',$DevicePin) }
+if($ProductionBillingProbe) { $testArguments += @('-e','production_billing_probe','true') }
 $testArguments += 'com.moveventory.app.debug.test/androidx.test.runner.AndroidJUnitRunner'
 $testOutput = & $adbTool @testArguments 2>&1
 $testOutput | Set-Content -Encoding utf8 "$Label-tests.log"

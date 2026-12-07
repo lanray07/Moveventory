@@ -26,7 +26,7 @@ Workers Free has request/CPU limits and no paid upgrade is authorized. Validate 
 
 The corresponding RSA SPKI public key, Base64 encoded without PEM headers, is pinned into the Android build. Key rotation requires an app update or an explicitly reviewed key-rotation design. The app refuses malformed/weak verification keys. The production APK must use HTTPS and the production public key; unconfigured builds keep purchasing unavailable.
 
-The request is POST /api/verify with application/json: userId, receiptId and sku. Successful responses contain a signed token. Definitive canceled/invalid receipts produce an inactive token. Upstream outages and configuration errors return a retryable error, never an active entitlement. Test receipts are rejected by the production configuration. Do not log request bodies or exception URLs. Response caching is disabled.
+The Vercel request path is POST /api/verify; the Worker uses POST /verify. Send application/json with userId, receiptId and sku. Successful responses contain a signed token. Definitive canceled/invalid receipts produce an inactive token. Upstream outages and configuration errors return a retryable error, never an active entitlement. Production RVS must authenticate every receipt, including Amazon publishing/reviewer transactions marked testTransaction. LAT beta products remain disabled by default and Cloud Sandbox uses a separate host/environment; release clients reject sandbox leases. Do not log request bodies or exception URLs. Response caching is disabled.
 
 ## Disposable local sandbox
 

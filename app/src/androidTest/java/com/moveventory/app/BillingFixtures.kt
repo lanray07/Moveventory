@@ -10,6 +10,10 @@ import kotlinx.coroutines.flow.MutableStateFlow
 @Suppress("UNCHECKED_CAST")
 fun premiumFeatureFixture(model: AppViewModel, enabled: Boolean = true) {
     check(BuildConfig.DEBUG)
+    // Prevent real catalog/account callbacks from replacing a visual fixture
+    // when this debug APK contains the public production configuration.
+    AmazonBilling::class.java.getDeclaredField("configured").apply { isAccessible = true }.setBoolean(model.billing, false)
+    model.billing.clearLocal()
     val field = AmazonBilling::class.java.getDeclaredField("mutable").apply { isAccessible = true }
     val state = field.get(model.billing) as MutableStateFlow<BillingState>
     state.value = BillingState(message = if (enabled) BillingMessage.ACTIVE else BillingMessage.READY,

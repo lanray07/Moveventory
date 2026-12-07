@@ -1,0 +1,9 @@
+{
+  "endpoint_url": "https://moveventory-receipts.lanraybanks.workers.dev/verify",
+  "public_key_base64": "MIIBojANBgkqhkiG9w0BAQEFAAOCAY8AMIIBigKCAYEA5tMWig/yALxr5fChBR/u9Gj8S3d0Iz6DEfPYjVJD9oOSZrx4UjLUiOpkVbox2n4tk6T4X+L6uIOvR6UjXgrhEIa6aW28yFQuCfoI6EDD96FhM54XE2yynmMC8D4v4lWqTvwyqC4TvBGtL9it+U0ddvXZLYqVOYEv4e59RYuV5XqEBl90OUEZ0HV7zeLTIZmH9V4mdMPEaiQCHfFGTRLBXU1+b0FhxIJ9rZWZe22xEd406VXaovcYgdfuMqGz06AC6+2Fleu2SEs8qpJEmXz0BHnrcM2GW5xYJvMAbd29+Mtr9MaWvtz/RHQJyl5uAb4ft72lj8CE44wsq9LpkMxGm9laPe0Bq7b88dvoCoq6/X5NIw89EaCeZKSTh1jZC8g8yYDNznI+tqI/HWmiw5TYWPF1icAs53MueS/FQbKMhHVZS38Q9EPS/ueNYvkCHGlRbx2cStUhSuSWIf/IVnoF5NdpIs8uF9Nq2IcXI4Z4Egvlx3xqZzIX7FCcCn6ViLV7AgMBAAE=",
+  "public_key_sha256": "732ee56ed97808bdbf388024aa41662811c65b02c4c3e60893257e371e5eb7b2",
+  "modulus_bits": 3072,
+  "algorithm": "RSA-SHA256",
+  "production_inactive_receipt_verified": true,
+  "production_active_purchase_verified": false
+}

@@ -26,11 +26,23 @@ test('active RVS receipt creates a verifiable app/account/receipt-bound offline 
   assert.equal(decoded.packageName, 'com.moveventory.app'); assert.equal(decoded.expiresAt - now, 30 * 86400_000);
   assert(!token.includes(env.AMAZON_RVS_SHARED_SECRET)); assert(!Buffer.from(payload, 'base64url').includes(Buffer.from(input.userId)));
 });
-test('wrong product/type/receipt, future purchase, missing cancellation field and test receipts never unlock production', () => {
+test('wrong product/type/receipt, future purchase, missing cancellation field and LAT products never unlock production', () => {
   for (const change of [{ productId: 'other' }, { productType: 'CONSUMABLE' }, { receiptId: 'other' },
-    { purchaseDate: now + 90_000 }, { cancelDate: undefined }, { testTransaction: true }, { betaProduct: true }]) {
+    { purchaseDate: now + 90_000 }, { cancelDate: undefined }, { betaProduct: true }]) {
     assert.throws(() => validateReceipt({ ...receipt, ...change }, input, config, now));
   }
+});
+
+test('Amazon-attested publishing transactions work through production RVS without accepting a sandbox endpoint', async () => {
+  const { token } = await verifyPurchase(input, config, { now, fetcher:async url => {
+    assert.match(url, /^https:\/\/appstore-sdk.amazon.com\/version\/1.0\//);
+    assert.ok(!url.includes('/sandbox/'));
+    return response({ ...receipt, testTransaction:true, betaProduct:false });
+  } });
+  const [payload, signature] = token.split('.');
+  assert.ok(verify('RSA-SHA256', Buffer.from(payload), keys.publicKey, Buffer.from(signature,'base64url')));
+  const lease = JSON.parse(Buffer.from(payload,'base64url'));
+  assert.equal(lease.active,true); assert.equal(lease.environment,'production');
 });
 test('cancellation and RVS 400/410/497 return signed inactive leases; infrastructure errors do not revoke', async () => {
   for (const result of [response({ ...receipt, cancelDate: now }), ...[400,410,497].map(code => response({}, code))]) {
