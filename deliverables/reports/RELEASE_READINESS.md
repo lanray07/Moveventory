@@ -1,6 +1,6 @@
 # Moveventory release-readiness report
 
-Date: 6 December 2026. Version 0.5.0. Status: **release blocked**. The master brief remains incomplete; MASTER_BRIEF_COVERAGE.md records remaining engineering and external review.
+Date: 7 December 2026. Version 0.5.0. Status: **release blocked**. The master brief remains incomplete; MASTER_BRIEF_COVERAGE.md records remaining engineering and external review.
 
 ## Implemented milestone
 
@@ -14,7 +14,7 @@ A public development privacy notice, project website and support tracker are hos
 
 ## Verification
 
-The final local check compiled debug, instrumentation and unsigned release APKs with JDK 17. **57 JVM tests passed** and **14 Python regressions passed**. Android lint reports **zero errors and 155 warnings**, including zero MissingQuantity warnings. The final copy build completed in 6m 51s. All three APK variants compile; release output remains unsigned.
+The final local check compiled debug, instrumentation and unsigned release APKs with JDK 17. **57 JVM tests passed** and **14 Python regressions passed**. Android lint reports **zero errors and 155 warnings**, including zero MissingQuantity warnings. The final copy build completed in 6m 51s. All three APK variants compile; that earlier release output was unsigned. A dedicated signed candidate is now verified; see the signing update below.
 
 Three targeted command/resource checks passed on Fire in 20.039 seconds and on the owned API 36 emulator in 35.451 seconds. They cover the displayed commands in all 22 variants, actual typed entry, editable proposal fields, cancellation, explicit saving and named-box status changes. The earlier capture-helper failures are retained as diagnostic history: a Compose Dialog owns focus, so dialog captures check the active app root while ordinary locale captures retain Activity focus checks. The mutation assertions were retained.
 
@@ -32,7 +32,7 @@ Nine actual app scenes per variant produce 198 worldwide captures per configurat
 
 The Amazon draft was saved using the owner-supplied public support email and GitHub support/privacy URLs. Thirteen description locales and nine tablet asset locales (81 premium screenshots, two icons per gallery) were entered and reread after a page reload. All description fingerprints and gallery identifiers matched. Ten non-English title/description/keyword sets received editorial corrections before entry; native-language approval remains outstanding. See docs/SUBMISSION_WORKSHEET.md and deliverables/validation/amazon-console-draft.json for exact locale mappings and persistence evidence.
 
-The owner approved adults-only (18+) targeting and Free download. All 13 rating questions are now Complete. The 39-row privacy questionnaire is Saved for review; each row was reopened and verified after fresh navigation. Account creation is No and data deletion is Yes, with a verified GitHub deletion-instructions URL. Local search history is explicitly disclosed. All-country distribution remains a default pending final review. Owner signing, device selection, optional SKU review and export/import certification remain outstanding. Reviewer notes were entered but did not persist before binary upload; their source is preserved in docs/AMAZON_TESTING_INSTRUCTIONS.txt and repopulated in the open form. No production binary was uploaded and nothing submitted or published. The console persisted Business > Organizers & Assistants as the primary category; earlier Productivity selections were transient.
+The owner approved adults-only (18+) targeting and Free download. All 13 rating questions are now Complete. The 39-row privacy questionnaire is Saved for review; each row was reopened and verified after fresh navigation. Account creation is No and data deletion is Yes, with a verified GitHub deletion-instructions URL. Local search history is explicitly disclosed. All-country distribution remains a default pending final review. The dedicated owner-signed 0.5.0 APK is now uploaded and persisted in the Amazon draft. Revised reviewer notes (1694 characters) and DRM No also persisted after reload. Amazon preselected 12 Fire tablet entries and zero TV/automotive entries; defaults are not physical compatibility certification. API exclusions and an absent Amazon DRM SDK warning remain visible. Export certification was cleared in the final form but reappeared checked after reload, so persistence is unreliable and owner review remains essential. The publication date is blank; nothing was submitted or published. The console persisted Business > Organizers & Assistants as the primary category; earlier Productivity selections were transient.
 
 ## Release gates
 
@@ -41,12 +41,20 @@ The owner approved adults-only (18+) targeting and Free download. All 13 rating 
 - Verify physical printing/optical scans, camera/gallery/providers, compatible speech/TTS engines and background reminder/battery behavior on intended devices.
 - Complete native-language/regional, accessibility, security/privacy/dependency and wider Fire-model/cold-start review. Resolve lint debt as appropriate.
 - Complete owner support/contact and privacy-policy review, exact store declarations, trademark/demand checks and approved promotional copy.
-- Configure and verify an owner-signed release. Complete reviewed draft fields and obtain authorization before final publication.
+- Preserve an independent backup of the verified signing identity, test the freshly signed candidate on devices, complete reviewed draft fields and obtain authorization before submission/publication.
 
-No INTERNET permission, remote AI or analytics is configured. The Room database/preferences are not separately encrypted. External speech services, viewers, exports and printing have their own data implications. The release remains unsigned and purchases/store approval have not been tested.
+No INTERNET permission, remote AI or analytics is configured. The Room database/preferences are not separately encrypted. External speech services, viewers, exports and printing have their own data implications. The signed candidate is cryptographically verified; fresh signed-install, purchases and store approval have not been tested.
 
 ## Clean CI
 
 [GitHub Actions run 47677787570](https://github.com/lanray07/Moveventory/actions/runs/47677787570) passed for final source commit `fa138936523dae604d75a01c01acfb83af458bf9`. It validates localization/status distinctness/editorial synchronization, runs 14 Python and 57 JVM regressions with lint, and builds debug, instrumentation and unsigned release APKs on a clean Linux runner. The subsequent store-copy/submission-packet update changes editorial data and offline packet provenance; application source and screenshot captures remain at that verified build.
 
 Latest clean CI: [run 47700096535](https://github.com/lanray07/Moveventory/actions/runs/47700096535) succeeded for commit `788b6d0ed4ae150f3cfec39aafbe97478116a5ee`, including the corrected store packets and deletion/privacy documentation. Later console-audit updates change documentation/evidence only.
+
+## Signed candidate update — 7 December 2026
+
+Owner approved a dedicated Moveventory RSA-3072 production key with a 10000-day certificate. Private material is outside GitHub with restricted local access. The recovery copy matches, but no independent offline backup is confirmed. Public identity is pinned in docs/SIGNING_CERTIFICATE.json.
+
+The signed 0.5.0 APK passes independent v2 signature/fingerprint and 16K zip-alignment checks. All 177 payload entries match the verified unsigned input. Delivery packaging independently verifies and preserves it. This is a signed candidate, not production-readiness certification. No Android device is currently connected for a fresh signed-install check.
+
+Current local checks: Gradle unit/lint/release build passed; 57 JVM tests, 20 Python regressions, zero lint errors and 155 warnings. Localization validates 558/558 keys in all 22 variants, with zero placeholder errors; store-copy validation passes. Four real signing/verification scenarios pass using disposable QA keys, which are deleted. CI now exercises that workflow without owner keys. See validation/production-signing.json and validation/signing-workflow-smoke.json.

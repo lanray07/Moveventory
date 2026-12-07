@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "checks": [
+    "real APK alignment, signing and independent signature/fingerprint verification",
+    "wrong expected certificate rejected on verification",
+    "wrong key rejected before an APK is signed",
+    "Android debug signing key rejected"
+  ],
+  "owner_key_used": false,
+  "temporary_keys_and_apks_removed": true,
+  "production_apk_created": false,
+  "unsigned_input_sha256": "d162143646a49bb2d3fb0c503bdda1291e1ec985a0d4b5cbb9d310ff06491cfc",
+  "uploaded": false,
+  "published": false
+}

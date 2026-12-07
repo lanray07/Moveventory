@@ -10,4 +10,4 @@ Voice search and spoken readout are optional and depend on installed speech serv
 
 Deletion: More > Privacy & your data > Delete all local records. This is destructive; use disposable test data. More > Preferences > Clear search history clears recent/saved searches and filters.
 
-This draft is not authorized for submission. Production signing, purchase/restore integration and sandbox validation remain release gates; do not represent purchases as available in this development version.
+This signed candidate is retained as a draft and is not authorized for submission. Purchases and restore purchases are unavailable in this version. Billing integration, sandbox validation and physical-device checks remain release gates.

@@ -4,6 +4,9 @@
 local.properties
 *.jks
 *.keystore
+*.p12
+*.pfx
+owner-recovery.json
 .idea/
 .env
 __pycache__/

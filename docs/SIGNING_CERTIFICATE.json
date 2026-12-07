@@ -1,0 +1,9 @@
+{
+  "package": "com.moveventory.app",
+  "certificate_sha256": "8e44b787e9efe656c2172e324da8f1683d49cb020e751f7e2747863e92a81401",
+  "created": "2026-12-07",
+  "key_algorithm": "RSA",
+  "key_size_bits": 3072,
+  "validity_days": 10000,
+  "purpose": "Owner-authorized dedicated Moveventory production signing identity. Public certificate fingerprint only; private key and recovery passwords stay outside the repository."
+}

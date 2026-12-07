@@ -25,6 +25,8 @@ jobs:
           python3 -m unittest discover -s tools -p 'test_*.py'
       - name: Build and check
         run: bash gradlew :app:testDebugUnitTest :app:lintDebug :app:assembleDebug :app:assembleDebugAndroidTest :app:assembleRelease --console=plain
+      - name: Verify signing workflow with disposable QA keys
+        run: python3 tools/signing_smoke_test.py
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         if: always()
         with:
@@ -33,4 +35,5 @@ jobs:
             app/build/reports/
             app/build/outputs/apk/
             deliverables/localization/validation/
+            deliverables/validation/signing-workflow-smoke.json
           retention-days: 14

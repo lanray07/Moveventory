@@ -22,9 +22,25 @@ if metadata.is_file():
     actual=(apk_dir/json.loads(metadata.read_text(encoding='utf-8'))['elements'][0]['outputFile']).resolve()
     assert actual.parent==apk_dir and actual.suffix=='.apk'
     name='Moveventory-release-unsigned.apk' if '-unsigned' in actual.name else 'Moveventory-release.apk'
-    for old_name in ['Moveventory-release-unsigned.apk','Moveventory-release.apk']:
-        old=OUT/'android/release'/old_name
-        if old_name!=name and old.is_file(): old.unlink()
+    signed=OUT/'android/release/Moveventory-release.apk'
+    pin=ROOT/'docs/SIGNING_CERTIFICATE.json'
+    if signed.is_file() and '-unsigned' in actual.name:
+        # A separately signed candidate is owner work, not a disposable cache.
+        # Refuse stale/mismatched evidence; never delete or overwrite that APK.
+        from sign_release import sdk_tools,verify_apk
+        proof=json.loads(signed.with_suffix('.signing.json').read_text(encoding='utf-8'))
+        certificate=json.loads(pin.read_text(encoding='utf-8'))['certificate_sha256']
+        if hashlib.sha256(actual.read_bytes()).hexdigest()!=proof['unsigned_input_sha256']:
+            raise ValueError('Signed candidate belongs to a different unsigned build; preserve it and explicitly prepare a new candidate.')
+        checked=verify_apk(signed,certificate,sdk_tools())
+        if checked['apk_sha256']!=proof['apk_sha256']:
+            raise ValueError('Signed candidate differs from its verification report.')
+        print('Preserved independently verified owner-signed release candidate.')
+    elif '-unsigned' not in actual.name:
+        from sign_release import sdk_tools,verify_apk
+        verify_apk(actual,json.loads(pin.read_text(encoding='utf-8'))['certificate_sha256'],sdk_tools())
+        if signed.is_file() and hashlib.sha256(signed.read_bytes()).digest()!=hashlib.sha256(actual.read_bytes()).digest():
+            raise ValueError('An existing signed candidate would be overwritten. Choose an explicit new output first.')
     copy(actual.relative_to(ROOT),'android/release/'+name)
 copy('unpacking-regression-red.log','validation/diagnostics/unpacking-regression-before-fix.log')
 copy('qr-regression-red.log','validation/diagnostics/qr-mask-regression-before-fix.log')
@@ -42,7 +58,7 @@ for device in ['fire','emulator']:
 folder=OUT/'store-assets/screenshots'; folder.mkdir(parents=True,exist_ok=True)
 with (folder/'SCREENSHOT_MANIFEST.csv').open('w',encoding='utf-8',newline='') as file:
     writer=csv.DictWriter(file,fieldnames=['device','locale','file','use']); writer.writeheader(); writer.writerows(screenshots)
-for name in ['final-build.log','release-checks.log','household-regression-tests.log','household-ui-tests.log','command-fire-target-tests.log','command-emulator-target-tests.log','fire-tests.log','emulator-tests.log','localization-check.log','localization-unit-tests.log']:
+for name in ['release-preparation-checks.log','final-build.log','release-checks.log','household-regression-tests.log','household-ui-tests.log','command-fire-target-tests.log','command-emulator-target-tests.log','fire-tests.log','emulator-tests.log','localization-check.log','localization-unit-tests.log']:
     file=ROOT/name
     if file.is_file():
         raw=file.read_bytes()

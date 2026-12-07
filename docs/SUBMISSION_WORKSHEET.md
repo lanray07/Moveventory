@@ -30,9 +30,9 @@ Account creation is No; data deletion is Yes, linked to the verified GitHub DELE
 
 ## Remaining release requirements
 
-- Owner-signed production APK is needed before the console enables supported-device selection. Debug and unsigned APKs were not uploaded. No Fire TV or Vega compatibility is established.
+- The verified owner-signed 0.5.0 APK (version code 5) was uploaded on 7 December 2026 and retained after reload. Amazon preselected 12 Fire tablet entries, zero Fire TV and zero automotive entries. Defaults remain subject to actual-device validation; API/device exclusions were reported. DRM is No, retained after reload; Amazon warns that its SDK DRM integration is absent. No Fire TV or Vega compatibility is established.
 - The export/import-compliance certification, including encryption-related requirements, remains unchecked for the authorized owner's assessment. No Submit for Review or publication action was taken.
-- Testing instructions were entered in the release form, but Amazon did not retain them when returning before a binary was attached. They were re-entered and left in the open form; docs/AMAZON_TESTING_INSTRUCTIONS.txt preserves the reusable source. Release creation remains incomplete.
+- Revised testing instructions (1694 characters) persisted after binary upload and reload; docs/AMAZON_TESTING_INSTRUCTIONS.txt preserves the source. Export certification was cleared in the final live form, but reappeared checked after reload. Its unchecked state is not reliably persisted; owner review is required before submission. Publication date is blank; Submit for Review was not clicked.
 - All-country distribution remains the draft default pending final market review; optional SKU remains blank. Purchasing/receipt verification still needs engineering and sandbox validation.
 - Native-language, legal/privacy, trademark, commercial and broader device/provider reviews remain outstanding. Human-review and publication approval flags remain false.
 
