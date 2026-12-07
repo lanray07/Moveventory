@@ -69,6 +69,8 @@ class PhysicalLabelScanTest {
             val progress = File(output, "physical-label-scan-progress.json")
             val scanned = linkedSetOf<String>()
             progress.writeText("""{"status":"READY","scanned_codes":[]}""")
+            val autoReopen = InstrumentationRegistry.getArguments().getString("auto_reopen_scanner") == "true"
+            var lastLaunch = android.os.SystemClock.uptimeMillis()
             rule.runOnUiThread { rule.activity.scan() }
             // Accept any order and record progress while the owner uses the QR
             // control again after each result. No synthetic scan is injected.
@@ -76,6 +78,11 @@ class PhysicalLabelScanTest {
                 val index = ids.indexOf(model.openedBox.value)
                 if (index >= 0 && rule.activity.lifecycle.currentState == Lifecycle.State.RESUMED && scanned.add(codes[index])) {
                     progress.writeText("""{"status":"SCANNING","scanned_codes":${com.google.gson.Gson().toJson(scanned)}}""")
+                }
+                if (autoReopen && scanned.size < codes.size && rule.activity.lifecycle.currentState == Lifecycle.State.RESUMED &&
+                    android.os.SystemClock.uptimeMillis() - lastLaunch > 1500) {
+                    lastLaunch = android.os.SystemClock.uptimeMillis()
+                    rule.runOnUiThread { rule.activity.scan() }
                 }
                 scanned.size == codes.size
             }
