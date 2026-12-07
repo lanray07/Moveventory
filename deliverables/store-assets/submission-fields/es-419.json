@@ -43,25 +43,25 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/es-419-dashboard.png",
       "premium_sha256": "b2bf976478afb16d55ab77c480fa058fc63fec6a30c73ae99b04db2155dd9f71",
       "native_alternative": "deliverables/validation/fire/screenshots/es-419-worldwide-dashboard.png",
-      "native_sha256": "59b3227d3c22a52e8f6e5d9989883a3509b58436333162432cb2471c9ad9a90e"
+      "native_sha256": "499f3710e1ace1f13461579fe691929972a6494e1daeef1423149bf2ac0734d9"
     },
     {
       "order": 2,
       "scene": "finder",
       "headline": "Encuentra tus cosas en las cajas",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/es-419-finder.png",
-      "premium_sha256": "e0a61c563ca09e66a5f148cbba27c3f26656cc6b8744e9d4f036afdde9e781b2",
+      "premium_sha256": "52170c4082f51e1ce2b03fbc033447dcabf39bb1cb761dcb9dc68e2debf00c70",
       "native_alternative": "deliverables/validation/fire/screenshots/es-419-worldwide-finder.png",
-      "native_sha256": "eb95f0817eea79ede90b72cbb39893460ad8611ea2a11b7c4e92da88721cdb76"
+      "native_sha256": "990980234262fc8ef1404f1b9951ad00af668abcf8cceeb6ecfcceab800894d2"
     },
     {
       "order": 3,
       "scene": "label-preview",
       "headline": "Imprime etiquetas QR para tus cajas",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/es-419-label-preview.png",
-      "premium_sha256": "99e2174d08e2b929dfda42f4a934d4a4981e08b969c77b1f081c6d3089c8ed23",
+      "premium_sha256": "b0e7790a2cc7ec37f9e2c54ec30821c8f1038e046bdc7d77be2dfae04a1b6bb6",
       "native_alternative": "deliverables/validation/fire/screenshots/es-419-worldwide-label-preview.png",
-      "native_sha256": "bde4c0a618f445222ad411d066bc661ad0313a2793cf8bb85f196ff6c005e220"
+      "native_sha256": "4789299fbf0d0df44c40a631b5c1bd87a8f61e7f6c75a2a4f3b28ee56a17c2f4"
     },
     {
       "order": 4,
@@ -70,7 +70,7 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/es-419-contents.png",
       "premium_sha256": "b1617771dc5927f7b05235c2aa502e4648b2e3c314bbbc724f74d2dbce2e70f5",
       "native_alternative": "deliverables/validation/fire/screenshots/es-419-worldwide-contents.png",
-      "native_sha256": "f7dd543ef4ea16c0ce56b968db7fc3082fdccd470ffe6bf71f932d5c01d827d9"
+      "native_sha256": "514034bcb08de4403331f5746e77832ca0b35fb689e286ba3d97b5ae20f6ecf8"
     },
     {
       "order": 5,
@@ -79,7 +79,7 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/es-419-rooms.png",
       "premium_sha256": "dbe64ccf53a1d642c0cd7e8f27baafc0f196f4d70440513c38af05157fe0be3e",
       "native_alternative": "deliverables/validation/fire/screenshots/es-419-worldwide-rooms.png",
-      "native_sha256": "7bef61314f0ae2922465cc056c260f8abbdf981c6621771611675205dcac4ad3"
+      "native_sha256": "6dc7d775402eae5d9c1705f2d27683217c8bbafe81277b8867a9f95c50b29fb6"
     },
     {
       "order": 6,
@@ -88,7 +88,7 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/es-419-tasks.png",
       "premium_sha256": "eb87e46c6da0e07dc4cf8f92194007eb5b6253ad47ccfa1ddf420ed0048e9f89",
       "native_alternative": "deliverables/validation/fire/screenshots/es-419-worldwide-tasks.png",
-      "native_sha256": "ca6e2a0232bbea213355511d6449b791116e9f47caada4672b99d2ba2542bc46"
+      "native_sha256": "37bdc6cb3a7fd9f548055a98150bd2209bc30ad4ba4fed53ad8898363678a4af"
     },
     {
       "order": 7,
@@ -97,7 +97,7 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/es-419-trips.png",
       "premium_sha256": "e181d7e7753316466becfb12b388f67dcd97b60337ff1b525218d67096058aaa",
       "native_alternative": "deliverables/validation/fire/screenshots/es-419-worldwide-trips.png",
-      "native_sha256": "f71bbf2e21bdc75fe8f12577f2336fc53da5f57189246cfa436c747f4ba00a71"
+      "native_sha256": "1b4f58e5f828e1d9377b92ac2df1651b7f6aa914a4cc4988d7459909e7e36a5d"
     },
     {
       "order": 8,
@@ -106,7 +106,7 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/es-419-budget.png",
       "premium_sha256": "c8e6d4f4f6e983dc53109dc1d90c7ba237a24da62eb65b4e16d349d4443bb306",
       "native_alternative": "deliverables/validation/fire/screenshots/es-419-worldwide-budget.png",
-      "native_sha256": "9ff41493f2600155342a12fab30823c90dbc0ca78fcb0ed91c2c83115d2f8af3"
+      "native_sha256": "11697a8a9c4789cc55dd8ecfeb678fc23051b13c5127032a8db127f2ab386a70"
     },
     {
       "order": 9,
@@ -115,11 +115,11 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/es-419-quotes.png",
       "premium_sha256": "845afee4ff7daa79f75a5055c7edf92544a2f8044438b9566acbf39f41981983",
       "native_alternative": "deliverables/validation/fire/screenshots/es-419-worldwide-quotes.png",
-      "native_sha256": "b791ceade40240119a0a001a0c1cf4f8f3fa24fd8c53a0ef5a015b1ccc339979"
+      "native_sha256": "3a7ea90317c6dd3a1cee39ee6032cd5f715c4c1d11c25d5f888d9a4d7c04114f"
     }
   ],
-  "source_apk_sha256": "7a2dc1179e7d9c71a89f3bac8ce00b0bd61c01eecc0738866ef0f235bdb261cf",
-  "source_test_apk_sha256": "b214361a8c0d9fb54d159909f91477a14f193f9442cd65421b0a72e943ed5f64",
+  "source_apk_sha256": "c0e440675f927b8f4ae4cc9b620960c28b7b6df99fbfcd6a5482fde6b0625ab3",
+  "source_test_apk_sha256": "debd9d8416ec93955fc2dd600d7386b536bc02fdb8629a5e883cac2fef67319b",
   "limits_source": "https://developer.amazon.com/docs/app-submission/add-store-listing-information",
   "recommended_category": "Productivity; confirm the actual console category",
   "github_urls": {

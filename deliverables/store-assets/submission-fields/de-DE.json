@@ -41,9 +41,9 @@
       "scene": "dashboard",
       "headline": "Bereit für den Umzug",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/de-DE-dashboard.png",
-      "premium_sha256": "89da8d8f89289ff35a1b20035709b050f1c5c54354e007f99d6c0d87aee65be7",
+      "premium_sha256": "dcb56a6c81b202906c47f05f4a462f31177ee78d0ee32821b9708c5ffdaedf2b",
       "native_alternative": "deliverables/validation/fire/screenshots/de-DE-worldwide-dashboard.png",
-      "native_sha256": "60ea9ab6f8e69ea311ed3d7fd1fda9dcd141e9210835bee349f1b5cf6810bfaf"
+      "native_sha256": "935e32bac17cdae3a9de9065f63485b7cf8ba3ad21ab16269e55fdc7d90d7092"
     },
     {
       "order": 2,
@@ -52,16 +52,16 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/de-DE-finder.png",
       "premium_sha256": "a7a5276e74868c4b896df003de3cf28d6b2e762688b3ab1ac06f5de99e6240ee",
       "native_alternative": "deliverables/validation/fire/screenshots/de-DE-worldwide-finder.png",
-      "native_sha256": "0575d27bf76320b19358f220fc92d9bbf16b668308647be7445d6ac28855d9f3"
+      "native_sha256": "8105d8f39e6bbacbe30bd375e467826cdd229c06c80bd679d0965e5268dcd3b0"
     },
     {
       "order": 3,
       "scene": "label-preview",
       "headline": "Drucke QR-Etiketten für deine Kartons",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/de-DE-label-preview.png",
-      "premium_sha256": "7e354f174bbb158b9151008adbe3f8922a0db617b4925428417d1ddc78b402a5",
+      "premium_sha256": "2d442dc42de9720e85ce0dde79a7843ff8f92e253909d43bea35a8e1f13cfedd",
       "native_alternative": "deliverables/validation/fire/screenshots/de-DE-worldwide-label-preview.png",
-      "native_sha256": "987041e8b2df59557a763aeb94c007bf0e8dd6d5ef37e4e052712fdb36c34f84"
+      "native_sha256": "58c8c2929881bdb8d173cd9f5dffa3daa90bd0774f433b8fd4324b248dd4ec46"
     },
     {
       "order": 4,
@@ -70,16 +70,16 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/de-DE-contents.png",
       "premium_sha256": "5e852ef411c836ae882ef3c347dabd3ce0cbe82ea7ae9eac2ab09fa765e2a6e4",
       "native_alternative": "deliverables/validation/fire/screenshots/de-DE-worldwide-contents.png",
-      "native_sha256": "e971caba3ebbff429ce182dcbd6ebda7e4c173f24bc3089fd4f62e97c522f5b5"
+      "native_sha256": "45881be82bc24307559af7c97d311678faf9d59f4573cef3fc7b225691531532"
     },
     {
       "order": 5,
       "scene": "rooms",
       "headline": "Zimmer für Zimmer packen",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/de-DE-rooms.png",
-      "premium_sha256": "e11a1946a66367665b025317853bde5690872a14658d6fce41eaaab37ed00ad1",
+      "premium_sha256": "817412a0a1b841967757d7376c0c093760b0cd4e47d07be54084d40a1e8afddd",
       "native_alternative": "deliverables/validation/fire/screenshots/de-DE-worldwide-rooms.png",
-      "native_sha256": "433005bce135d1269bcf971fe985c405d8da10dcb38387b9204bb2eee8b55507"
+      "native_sha256": "99b3caa35543ea571f073fb934bbf1b918dcce9c014ba5f3d1b1a6d01b86b349"
     },
     {
       "order": 6,
@@ -88,7 +88,7 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/de-DE-tasks.png",
       "premium_sha256": "ad984193418d94e38c3b1adeca6705a0cc2ee258a67b75179d94a14a20d2da18",
       "native_alternative": "deliverables/validation/fire/screenshots/de-DE-worldwide-tasks.png",
-      "native_sha256": "33c547c421056e49734a73c4f6bc6974eed3a708360f0a4e129e877c974d0d5a"
+      "native_sha256": "17e91d35a0cc136bf567b9af1c6a91209052854eadcd3f3214d915eeb92aba3a"
     },
     {
       "order": 7,
@@ -97,7 +97,7 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/de-DE-trips.png",
       "premium_sha256": "b3b3a0727dc7d3fe9623bad1a5df3770c117ff2012781050dd9de53bead327e0",
       "native_alternative": "deliverables/validation/fire/screenshots/de-DE-worldwide-trips.png",
-      "native_sha256": "5ec7fadcee1a972485d4288aeac5fa14ebdc5af9c066c0a50ac4be3588ac6051"
+      "native_sha256": "6e74a631f20fd8d5513a5c72fd7ee571130d7afd8518f2c414053bab9852e93a"
     },
     {
       "order": 8,
@@ -106,7 +106,7 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/de-DE-budget.png",
       "premium_sha256": "6bfd950f4988ea17e3b9d906df8e6711c2f38425f58e3525c3fffb38a281a915",
       "native_alternative": "deliverables/validation/fire/screenshots/de-DE-worldwide-budget.png",
-      "native_sha256": "7b5a5e75f58e8e3846cf8e9ef6526e14eb0dcea76d02119e3f8baf4a36e8dbf3"
+      "native_sha256": "25c10b3dc40b9ba4c403eb66902a56a3863376525d440b73426b63a74a5aaa16"
     },
     {
       "order": 9,
@@ -115,11 +115,11 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/de-DE-quotes.png",
       "premium_sha256": "6a6d94fcaef630a6ddfb17910cbafefaf2dd5587942a80930eefd081fc8e0cd9",
       "native_alternative": "deliverables/validation/fire/screenshots/de-DE-worldwide-quotes.png",
-      "native_sha256": "9d94cd4be247dd3948d39b8358990f0b892badb5c06323b3191af1edf4ef1c57"
+      "native_sha256": "664e39def0e41b659a4c70845fa01c9bad8ff8f88cd19f6402af59398aa2f7e0"
     }
   ],
-  "source_apk_sha256": "7a2dc1179e7d9c71a89f3bac8ce00b0bd61c01eecc0738866ef0f235bdb261cf",
-  "source_test_apk_sha256": "b214361a8c0d9fb54d159909f91477a14f193f9442cd65421b0a72e943ed5f64",
+  "source_apk_sha256": "c0e440675f927b8f4ae4cc9b620960c28b7b6df99fbfcd6a5482fde6b0625ab3",
+  "source_test_apk_sha256": "debd9d8416ec93955fc2dd600d7386b536bc02fdb8629a5e883cac2fef67319b",
   "limits_source": "https://developer.amazon.com/docs/app-submission/add-store-listing-information",
   "recommended_category": "Productivity; confirm the actual console category",
   "github_urls": {

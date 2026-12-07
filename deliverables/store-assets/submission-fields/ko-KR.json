@@ -43,25 +43,25 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/ko-KR-dashboard.png",
       "premium_sha256": "cade2f8b2c196990b36bb8ce95340dbe1776e1d357d794f9cf34f60813c8f9ab",
       "native_alternative": "deliverables/validation/fire/screenshots/ko-KR-worldwide-dashboard.png",
-      "native_sha256": "638b9b1381ffe464032e894f15b6f232e89dff71c887db5a58b297aa18b37d19"
+      "native_sha256": "8e9a00933c713952ffc70ce30e63f9075e67ea5e522b3457961fb3486b0cd413"
     },
     {
       "order": 2,
       "scene": "finder",
       "headline": "내용물로 상자를 찾으세요",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/ko-KR-finder.png",
-      "premium_sha256": "531f5892330821db93414e759d2b7766c6d1adbe86adbf9147bb0ee578879101",
+      "premium_sha256": "12748da5550d02bc62bd47834fe5348d7e799314171bafa8046db3f3cf04059c",
       "native_alternative": "deliverables/validation/fire/screenshots/ko-KR-worldwide-finder.png",
-      "native_sha256": "861d5d20c44ff1e5730509a99e786f2e79690c3704ce7c6a45f5675b394bd8dd"
+      "native_sha256": "d157dccb98c14dfd507f3838e7ebe1a424ad0c18159e627f07d6bf15b75f360d"
     },
     {
       "order": 3,
       "scene": "label-preview",
       "headline": "상자에 붙일 QR 라벨을 인쇄하세요",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/ko-KR-label-preview.png",
-      "premium_sha256": "886012f55e43ea755702660a6572789ab485bc18633a55c6c28c77b8881043aa",
+      "premium_sha256": "823fbc7e1cf21dc0e6ec3974ba657285da5e0907e1e5a92df793d0fa11209aac",
       "native_alternative": "deliverables/validation/fire/screenshots/ko-KR-worldwide-label-preview.png",
-      "native_sha256": "3f69d05c077627f10949181a6b821eb2ed96175c3ecec049a5516403a9587ad9"
+      "native_sha256": "4a66991dd1c84c1ccbee4b57723e53e815c30332b9377ffc0731f2df709284c2"
     },
     {
       "order": 4,
@@ -70,16 +70,16 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/ko-KR-contents.png",
       "premium_sha256": "d3387ec0a0519176610fbb151593ecc388ddbf2cb237597e3c28d9f1305e8013",
       "native_alternative": "deliverables/validation/fire/screenshots/ko-KR-worldwide-contents.png",
-      "native_sha256": "d23a69eb3321598ff1f9f850d57ea76c890bc0ff836ddd923dcbff691c61375a"
+      "native_sha256": "1c4e85f65ce82900f5ebfd2fae386bff218b2715426457e46e618ef266a8e7c2"
     },
     {
       "order": 5,
       "scene": "rooms",
       "headline": "방별로 차근차근 포장하세요",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/ko-KR-rooms.png",
-      "premium_sha256": "52f3cc28d8079456dd08c1d7497ab617f0937ee03354c97008dff839e9cf9b3e",
+      "premium_sha256": "408ad32fe5548bedb335a21b2d9b20246b22545238e16c9da4471d15f731ff49",
       "native_alternative": "deliverables/validation/fire/screenshots/ko-KR-worldwide-rooms.png",
-      "native_sha256": "ad0f37eb485f8b7bdafdff44eee6963bc05b9a48508d7752fbdbe9d2dfe38d53"
+      "native_sha256": "eb0e6b93f067445e4eaae995bb2b9b5095abc9b28e7f83dc15dd2e884adca59b"
     },
     {
       "order": 6,
@@ -88,7 +88,7 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/ko-KR-tasks.png",
       "premium_sha256": "6c61c6eee1f8406876fa77b18bffc6e17d4f7e8c85772fcfcfbeca3fbfaa223c",
       "native_alternative": "deliverables/validation/fire/screenshots/ko-KR-worldwide-tasks.png",
-      "native_sha256": "ff13358622aafdb9d371fb858a85600369549728e23ba615c2bdcbfaf8c492b5"
+      "native_sha256": "a9b6482b746b0d80d10d94a31ea62b132c2de90e80aa7775fbfe5599c9558e6d"
     },
     {
       "order": 7,
@@ -97,7 +97,7 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/ko-KR-trips.png",
       "premium_sha256": "0c12bf7f6df8d1a98640af211a363bc7bc211b5e088f291f44698ac0a03cde7f",
       "native_alternative": "deliverables/validation/fire/screenshots/ko-KR-worldwide-trips.png",
-      "native_sha256": "dc6bf8fccb98f732f07b732af84d74dedd101bf69c199bb3eb11bee3689760a3"
+      "native_sha256": "aecb5bb14fadbb2f719130cdd54a0ed1ce43ddc84613e6c25da14ae3b3a62e20"
     },
     {
       "order": 8,
@@ -106,7 +106,7 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/ko-KR-budget.png",
       "premium_sha256": "4485bf60b09d91fbd8fc8fe4ba8492997c7e2289025d7abb51298e8cdac50999",
       "native_alternative": "deliverables/validation/fire/screenshots/ko-KR-worldwide-budget.png",
-      "native_sha256": "5fbc29a850f9331bb53c79dfed5d731a6f0054f7e02cd17bac3b318574a26846"
+      "native_sha256": "0877422f90470ec22c482ef757154bf9d342260245c3439481ae015686cc97cb"
     },
     {
       "order": 9,
@@ -115,11 +115,11 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/ko-KR-quotes.png",
       "premium_sha256": "35cfddb0c870b905990cdc03a095e685ca3b0fc95919b3a178d93f31a23004de",
       "native_alternative": "deliverables/validation/fire/screenshots/ko-KR-worldwide-quotes.png",
-      "native_sha256": "ef8fc5940193ffe8a95a37a20eb9418f60a4e85a6ceea0e70c271b1c621cff1c"
+      "native_sha256": "f984c95936c01148ec3f2db28971f9f76a123cf8cefddd0c00171d7e7b9fd1fb"
     }
   ],
-  "source_apk_sha256": "7a2dc1179e7d9c71a89f3bac8ce00b0bd61c01eecc0738866ef0f235bdb261cf",
-  "source_test_apk_sha256": "b214361a8c0d9fb54d159909f91477a14f193f9442cd65421b0a72e943ed5f64",
+  "source_apk_sha256": "c0e440675f927b8f4ae4cc9b620960c28b7b6df99fbfcd6a5482fde6b0625ab3",
+  "source_test_apk_sha256": "debd9d8416ec93955fc2dd600d7386b536bc02fdb8629a5e883cac2fef67319b",
   "limits_source": "https://developer.amazon.com/docs/app-submission/add-store-listing-information",
   "recommended_category": "Productivity; confirm the actual console category",
   "github_urls": {

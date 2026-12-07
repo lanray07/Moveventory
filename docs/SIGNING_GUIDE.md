@@ -21,7 +21,7 @@ Run python -m unittest discover -s tools -p 'test_*.py' for guards and python to
 
 The production candidate is local at deliverables/android/release/Moveventory-release.apk and ignored by Git. The public report records its hash. package_delivery.py preserves and verifies separately signed candidates; it refuses stale build evidence or mismatched fingerprints instead of overwriting owner work.
 
-The candidate was retained in the Amazon draft. Publishing and review submission remain unauthorized. Billing integration, broader signed-release device and physical print checks, native-language and policy reviews remain release gates.
+The older 0.5.0 candidate is retained locally for provenance. The production-configured 0.6.0 candidate is deliverables/android/release/Moveventory-0.6.0-production.apk, with a separate public signing report. The owner authorized submission after Premium billing preparation; the current console outcome is recorded in the submission worksheet. Physical printing, broader devices, native-language review and active production purchase tests remain unverified.
 
 Fresh signed candidate installation and startup passed on the physical KFTRWI/API 28 tablet. The installed APK hash and certificate match the candidate; activity resumed with no observed fatal/ANR lines. See deliverables/validation/signed-release-fire-startup.json. Camera, speech, printing, purchase and full release journeys are not covered by this check. The owned QA emulator did not become online and was stopped.
 

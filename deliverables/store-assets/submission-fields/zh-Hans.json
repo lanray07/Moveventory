@@ -41,9 +41,9 @@
       "scene": "dashboard",
       "headline": "为搬家当天做好准备",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/zh-Hans-dashboard.png",
-      "premium_sha256": "4a35997572104e33c3d05ff97ecf19032d340d5953a806a788d22b41160fb456",
+      "premium_sha256": "b1f549fdcaac88612248d7deb7432bdb2e75e0855b5d9300d1d649c6d611ff1f",
       "native_alternative": "deliverables/validation/fire/screenshots/zh-Hans-worldwide-dashboard.png",
-      "native_sha256": "070bcd8ed530b549bf09bd9d71b415ece175d9638429e328412bf60e49e1c872"
+      "native_sha256": "ecdcc463aefe988c2e656286f56faf61bbf8789d7c94240cf38c0fa6ce289fef"
     },
     {
       "order": 2,
@@ -52,16 +52,16 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/zh-Hans-finder.png",
       "premium_sha256": "ddfdc815ccc3eaace31fb8ef826da6e29d4bb5955ffc572c20b4d3790c3cad50",
       "native_alternative": "deliverables/validation/fire/screenshots/zh-Hans-worldwide-finder.png",
-      "native_sha256": "bb9fe70c80e2118f187c698ded60e0302da43523a5530d195f7e845201462055"
+      "native_sha256": "b4d4f144ef93cb4e07955b23907455e66222177197817cb90bc6d80013cacefa"
     },
     {
       "order": 3,
       "scene": "label-preview",
       "headline": "为你的箱子打印QR标签",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/zh-Hans-label-preview.png",
-      "premium_sha256": "439be56995035fbc34ee9a7a326b26e6492faecf8e242cf2b3e762e130913ec4",
+      "premium_sha256": "9ec240147933a7df91c033d5c5f8c868a6be898ab59cbb0a87bcab90786870b1",
       "native_alternative": "deliverables/validation/fire/screenshots/zh-Hans-worldwide-label-preview.png",
-      "native_sha256": "e39f3cb98d624f6c7d9d371b5fc8a6ee39b98e922248efdefb71c11371b6d422"
+      "native_sha256": "1ec288211d665e88e6d8cac518a2dbcda74a84a3d00c35d9de076ab0995ab8f6"
     },
     {
       "order": 4,
@@ -70,16 +70,16 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/zh-Hans-contents.png",
       "premium_sha256": "ab29427b467aab9338cae43f58ea5e776ffc768e9a422cc7a9d46a3523ce2b8a",
       "native_alternative": "deliverables/validation/fire/screenshots/zh-Hans-worldwide-contents.png",
-      "native_sha256": "952b37635c9ee33cd9316f47b9adf1fe618a7aca82d0c727b6d2d84624564344"
+      "native_sha256": "fa900dffab65fca3ef393c288a860a4186de47b21e4578687930be2275d3edaa"
     },
     {
       "order": 5,
       "scene": "rooms",
       "headline": "逐个房间打包",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/zh-Hans-rooms.png",
-      "premium_sha256": "6c5b1dfca0bfeefe4f98d48fe1f996364ae60252029497741bdceee0998f21f9",
+      "premium_sha256": "7b5ca7c360954e74b4749e18f3a220add7f73d8f38700c7ab86b12b0d015b110",
       "native_alternative": "deliverables/validation/fire/screenshots/zh-Hans-worldwide-rooms.png",
-      "native_sha256": "69812ee357d43c0e606cc605952132093834afa46a97abfedcf5723cc66756e2"
+      "native_sha256": "9297ec8243f2fe304ce14558c89335cadb6bfdec726803c9d9b67abd6eb84be8"
     },
     {
       "order": 6,
@@ -88,7 +88,7 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/zh-Hans-tasks.png",
       "premium_sha256": "6df60de5217c216d58ab6cf9093af05638c48e95f1c79e3f2a8c73bca11ab563",
       "native_alternative": "deliverables/validation/fire/screenshots/zh-Hans-worldwide-tasks.png",
-      "native_sha256": "f9aee841150b552b6ee333d6af7a362fa8ffc52faa413df8b154e9d25491f747"
+      "native_sha256": "b67deb67aa71f5a9bbf3b4a3c5f658859733b47623db6ed2d479c5d5efffe469"
     },
     {
       "order": 7,
@@ -97,7 +97,7 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/zh-Hans-trips.png",
       "premium_sha256": "5478de9ac96fdf4cead82808f228b1ff1230ab310886afee181d39986ae50e68",
       "native_alternative": "deliverables/validation/fire/screenshots/zh-Hans-worldwide-trips.png",
-      "native_sha256": "17063274b81535d68d0cd656fee996f4a4f51325379d2f1605bf1627a9004345"
+      "native_sha256": "a1a4d28b7af3012d34b5adde9476b63e33a5bdddb3893a5a309a7e0348c67a87"
     },
     {
       "order": 8,
@@ -106,7 +106,7 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/zh-Hans-budget.png",
       "premium_sha256": "4ecfbd9ee87c33d369d8f123a24931ee68c5a65fe5250bf0e1bb111e96422366",
       "native_alternative": "deliverables/validation/fire/screenshots/zh-Hans-worldwide-budget.png",
-      "native_sha256": "d75d5e37c4ba241fad689c120ecf99279fb9a24f2ae212147e84e809b9e996aa"
+      "native_sha256": "19baaac9c78613c7314123187ad3b7a2e73ad88dab3e969681d5ab2e68837820"
     },
     {
       "order": 9,
@@ -115,11 +115,11 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/zh-Hans-quotes.png",
       "premium_sha256": "322adb41c348a1b2ec449e4e78d5a4bc571e2146df2a5c4694868ea6b09ed452",
       "native_alternative": "deliverables/validation/fire/screenshots/zh-Hans-worldwide-quotes.png",
-      "native_sha256": "b83a657512bbaf8f0956e597e5649984399a6002deec9a7f6d0267f1fb9ca859"
+      "native_sha256": "0aa1d6591e2065d9c7b96810805e54a704942aa6e6d42609feedcf81aa11e6a1"
     }
   ],
-  "source_apk_sha256": "7a2dc1179e7d9c71a89f3bac8ce00b0bd61c01eecc0738866ef0f235bdb261cf",
-  "source_test_apk_sha256": "b214361a8c0d9fb54d159909f91477a14f193f9442cd65421b0a72e943ed5f64",
+  "source_apk_sha256": "c0e440675f927b8f4ae4cc9b620960c28b7b6df99fbfcd6a5482fde6b0625ab3",
+  "source_test_apk_sha256": "debd9d8416ec93955fc2dd600d7386b536bc02fdb8629a5e883cac2fef67319b",
   "limits_source": "https://developer.amazon.com/docs/app-submission/add-store-listing-information",
   "recommended_category": "Productivity; confirm the actual console category",
   "github_urls": {

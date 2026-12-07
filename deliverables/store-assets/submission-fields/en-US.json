@@ -43,7 +43,7 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/en-US-dashboard.png",
       "premium_sha256": "c16ebeb39bc54bc29449b301187f249e5a1279278e1ad15289c93854e06effab",
       "native_alternative": "deliverables/validation/fire/screenshots/en-US-worldwide-dashboard.png",
-      "native_sha256": "4d4406819baa8242ccf63c124579e65560889f11bc9d0f20a54eab5d4c47108d"
+      "native_sha256": "dc27956ccd67d3c748d8e76f17d2276d7c3029ef7bf8b0c711a09654721eb100"
     },
     {
       "order": 2,
@@ -52,16 +52,16 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/en-US-finder.png",
       "premium_sha256": "0ebea94897740baa9b26fba2260db403a35ea6713bad13b11b68c7b0c4d7c439",
       "native_alternative": "deliverables/validation/fire/screenshots/en-US-worldwide-finder.png",
-      "native_sha256": "5c4fddcd5fd4a951bdceebb0d7ff1ed96fd26bb15aab62951a575226572d4d48"
+      "native_sha256": "7caa78e7094aad170163cd0a450f3ecd765d102dfe99567048b5c2e411356c66"
     },
     {
       "order": 3,
       "scene": "label-preview",
       "headline": "Print QR labels for your boxes",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/en-US-label-preview.png",
-      "premium_sha256": "9431a90f5d6c42f5463bf58e79e1b77136f573de9eeccef6814e329fc680f5dc",
+      "premium_sha256": "a1fcec93aa32718026103715f396ecce0798236a0e4b7a7ee53c2bc02f00f331",
       "native_alternative": "deliverables/validation/fire/screenshots/en-US-worldwide-label-preview.png",
-      "native_sha256": "36e6eda4f32056017d72cdc07c833ef518cb464d511b873bb59080d960dc5cee"
+      "native_sha256": "9db9ee7341e28b5c54edd9daacc4d839d91e66ffeb561a79969be243b78987ad"
     },
     {
       "order": 4,
@@ -70,16 +70,16 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/en-US-contents.png",
       "premium_sha256": "f6c967c29393e734a894d80c2a357821c21585fc31227266f322f27fb7c901ba",
       "native_alternative": "deliverables/validation/fire/screenshots/en-US-worldwide-contents.png",
-      "native_sha256": "8c6f1716d119f5923797352ce6b87c3bb5ee716103b1b09cf1c0706485bd2c79"
+      "native_sha256": "c1ab2f38735cc48c9eae9c200ee717bf3a14f3d6e819cb75b41f55c05da62897"
     },
     {
       "order": 5,
       "scene": "rooms",
       "headline": "Pack one room at a time",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/en-US-rooms.png",
-      "premium_sha256": "1512ed90eb67f9ca3f12961f8fe0621e658a9610ec7271d1a8a44e012a3bc757",
+      "premium_sha256": "7abfa429b904da5fc80d95439ea34680aebb8cefca28800b221962e46b3f0bff",
       "native_alternative": "deliverables/validation/fire/screenshots/en-US-worldwide-rooms.png",
-      "native_sha256": "f454321cd895e1d92043c68d2660674e683b26ebd5b4122abb449c160ba48927"
+      "native_sha256": "93b3c25ddb70e5fa12adf15e5d48a466fffa7386e53c519be632ec709a898bba"
     },
     {
       "order": 6,
@@ -88,7 +88,7 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/en-US-tasks.png",
       "premium_sha256": "9be0dc7ab23616145dfd8151bd416246b498d7e6c781263821c1f211bb84930b",
       "native_alternative": "deliverables/validation/fire/screenshots/en-US-worldwide-tasks.png",
-      "native_sha256": "2e66f1c2ce2227e3596e87162ab4d3f6239c4672e61ddc7e458d3e299be5b287"
+      "native_sha256": "77339363a89d7812c0854412db97aef44c644587753914f8724bcdb264eab72e"
     },
     {
       "order": 7,
@@ -97,7 +97,7 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/en-US-trips.png",
       "premium_sha256": "4c33bde818da056837a6ebb7d6f0b313ace2ed5b5e16675a20c1ad6aa6550cbb",
       "native_alternative": "deliverables/validation/fire/screenshots/en-US-worldwide-trips.png",
-      "native_sha256": "e5fc0c3022561d8a032af9a716bd16b8fcfe21b0dc72000188307e615f68f60d"
+      "native_sha256": "20b7b2bf59200e758a5cde775668b9019ace119948289c3eb46b5c11fcf387c9"
     },
     {
       "order": 8,
@@ -106,7 +106,7 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/en-US-budget.png",
       "premium_sha256": "f355b88d1b2a524da298a74a58cbeb68a0ece73c3ed97b4a482e6578a2fa0edd",
       "native_alternative": "deliverables/validation/fire/screenshots/en-US-worldwide-budget.png",
-      "native_sha256": "fee72fea4dead47a928da6e65e3e01bf9782e703c9984d78aaa6f0ae8de780d0"
+      "native_sha256": "7324a0153a16af27f87fc4984f1fb656b38497d38cce1d7dd1c2abeeb5bd2c6d"
     },
     {
       "order": 9,
@@ -115,11 +115,11 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/en-US-quotes.png",
       "premium_sha256": "3586a9c010c354c7e33c48af8ba8cbafff9eefae4211257aa91caee5d16e831f",
       "native_alternative": "deliverables/validation/fire/screenshots/en-US-worldwide-quotes.png",
-      "native_sha256": "af742bae8f0e9d57a785e7fd92961156909ff54d2f3b3d550fbe2c39da466559"
+      "native_sha256": "c5b98400ad0d9629ac3ca085c4e912cd711391b22d4c2d824e6e85bf70e4b570"
     }
   ],
-  "source_apk_sha256": "7a2dc1179e7d9c71a89f3bac8ce00b0bd61c01eecc0738866ef0f235bdb261cf",
-  "source_test_apk_sha256": "b214361a8c0d9fb54d159909f91477a14f193f9442cd65421b0a72e943ed5f64",
+  "source_apk_sha256": "c0e440675f927b8f4ae4cc9b620960c28b7b6df99fbfcd6a5482fde6b0625ab3",
+  "source_test_apk_sha256": "debd9d8416ec93955fc2dd600d7386b536bc02fdb8629a5e883cac2fef67319b",
   "limits_source": "https://developer.amazon.com/docs/app-submission/add-store-listing-information",
   "recommended_category": "Productivity; confirm the actual console category",
   "github_urls": {

@@ -1,11 +1,11 @@
 {
   "version": "0.6.0",
-  "source_commit": "8783a259ac957d2f3a92096a092d83a173f2279d",
+  "source_commit": "152d83f16ba72e85582e5d2af1985cf57e338544",
   "github_ci": {
     "conclusion": "success",
-    "headSha": "8783a259ac957d2f3a92096a092d83a173f2279d",
+    "headSha": "152d83f16ba72e85582e5d2af1985cf57e338544",
     "status": "completed",
-    "url": "https://github.com/lanray07/Moveventory/actions/runs/47791451103"
+    "url": "https://github.com/lanray07/Moveventory/actions/runs/47796359845"
   },
   "application_source_hashes": {
     "app/build.gradle.kts": "5f549afa9ac3db10e415f7366b65e8e7e1534b1b6b825dfbdff899e252c65d1a",
@@ -17,13 +17,14 @@
     "app/src/androidTest/assets/store-headlines.json": "813b5bafce170214723fe3ade7b138fd8126fd537265d8fdd81fe1dfc055674d",
     "app/src/androidTest/java/com/moveventory/app/AmazonSandboxInstrumentedTest.kt": "e80d9b7a9372c67f59e7ea0e8d35274b2aedba31a6914953d5b92fea903e62a8",
     "app/src/androidTest/java/com/moveventory/app/AttachmentCipherInstrumentedTest.kt": "8e7dae9a017b9aa38e7a227847c1dcd4de71bd5497c3e9c49ecc8e9a166d0326",
-    "app/src/androidTest/java/com/moveventory/app/BillingFixtures.kt": "b4ec724145a23dca3bb093248ad8fde35a68521ff718f381728494c56b796d4d",
+    "app/src/androidTest/java/com/moveventory/app/BillingFixtures.kt": "b830992c827297f629168e07fde99ad8a5a7017931a8e0ced92ef119cf43dc9b",
     "app/src/androidTest/java/com/moveventory/app/CapabilityTest.kt": "d960626b23ad88e763decce2c9bea5797fe045760c7cb44cea60d11b869ff10b",
     "app/src/androidTest/java/com/moveventory/app/HouseholdWorkflowTest.kt": "3db3727037cbb2aa2fc8f57b2579513e0083918852f7e35408943e8c0551fbb5",
     "app/src/androidTest/java/com/moveventory/app/InventoryInstrumentedTest.kt": "e25f5125854bf291ea5a09911b2f34fac8b6b20083737f6ea9d10bdce2371896",
     "app/src/androidTest/java/com/moveventory/app/OperationsInstrumentedTest.kt": "a881906c92b711e2af173be7bb18f8bb4f047d834c19044c3c3028b98cc54db0",
     "app/src/androidTest/java/com/moveventory/app/PlanningInstrumentedTest.kt": "c2f6751aeef9b1db78958627d358ea205a133bb67a0a33a2d2507d5653a5712c",
     "app/src/androidTest/java/com/moveventory/app/PremiumAccessInstrumentedTest.kt": "521abba29337771bc5fa1c53425407f948047e9fcf7a863b76c0bb48907222ad",
+    "app/src/androidTest/java/com/moveventory/app/ProductionBillingEndpointTest.kt": "42dc7553d56cb8fec8e8f872469c8a05cfc8cf2062e1b8937344cfff5fd49c8c",
     "app/src/androidTest/java/com/moveventory/app/ReportInstrumentedTest.kt": "e2a5fca534faf19a683681c829c75a38a8d22c6e22f4c10e9a51b4bf184a4232",
     "app/src/androidTest/java/com/moveventory/app/StoreScreenshotRenderer.kt": "55c7bbb347dcca623604273c6183fb62bf10535b9c462e665a1f1a38e23ead31",
     "app/src/androidTest/java/com/moveventory/app/UiJourneyTest.kt": "a53ff9c409ab45a841e18c7b08607d7e627c2a9d62c1e4af350e740b7a355198",
@@ -170,9 +171,9 @@
     "app/src/test/java/com/moveventory/app/VoiceCommandsTest.kt": "4f9ce248b19313845fb0e527ea1e1a3ac9b91dfa4312341d3319a5897fcfe0eb"
   },
   "apk_hashes": {
-    "app/build/outputs/apk/debug/app-debug.apk": "7a2dc1179e7d9c71a89f3bac8ce00b0bd61c01eecc0738866ef0f235bdb261cf",
-    "app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk": "b214361a8c0d9fb54d159909f91477a14f193f9442cd65421b0a72e943ed5f64",
-    "app/build/outputs/apk/release/app-release-unsigned.apk": "1207b697de249fbcf1b72f5f89ccc0bdafcfcd05d0fa84c7dd723cf0c76b01a8"
+    "app/build/outputs/apk/debug/app-debug.apk": "c0e440675f927b8f4ae4cc9b620960c28b7b6df99fbfcd6a5482fde6b0625ab3",
+    "app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk": "debd9d8416ec93955fc2dd600d7386b536bc02fdb8629a5e883cac2fef67319b",
+    "app/build/outputs/apk/release/app-release-unsigned.apk": "8d3374fc3919932810d7382f03102c8ea9543144dca8b60aeff778a770cd396e"
   },
   "server_source_hashes": {
     "server/.env.example": "1bf4955f9c8a9c2eb7ade69ba266aecdc224c0eafe7ab07d090f37a452ff76a3",
@@ -180,12 +181,12 @@
     "server/api/verify.mjs": "552d09b0fdd719a0adc789f2c37ffcf9a5c3aa1c63d8512659b4f4bb7654b31e",
     "server/dev-server.mjs": "acc9c83774f5bf81db4f708180154d4aa222b1d198ec71eff74a4aca876dd052",
     "server/lib/http.mjs": "abab99cfd848f274e56710f73aae7592dd39aa14726bc2d5c2a224b8a856f1f6",
-    "server/lib/receipts.mjs": "f430cea71c322148e4b313c47fd0f97bd1d78ae91dc5bad7eeb13d8b7c7517b4",
+    "server/lib/receipts.mjs": "914480f688862ea775da01f67575243d7eddfef28a085928861e157548a141ab",
     "server/package-lock.json": "1e38e644cbd4494b8858d7cf48256b8260a443728a5790381c680092f3763614",
     "server/package.json": "50cd4423b62d4fc27ba7c99f6d3783fd44327a22f75e5e2d4e23d6de9e3ac6c4",
-    "server/README.md": "00923e0ff7319f83cf8cd7d28d994e1d95701046c469753c3f7b926ee7266dee",
+    "server/README.md": "b09cbc2bc32b15227e0c6178280f6023da1899ade10852c3bc9432dc7c70405f",
     "server/test/handler.test.mjs": "53116e475b520155d5a49724a19cbc703fcae640c4f98b7d60fe8af4ddb234a4",
-    "server/test/receipts.test.mjs": "76960450fa664c27c63724debba6671efe77a7c8406c6e273427ad3eb39269b2",
+    "server/test/receipts.test.mjs": "5474ea9331983de110ae883d006e004fa8a2bf251561554e5b2fc368ca2b4d6a",
     "server/test/worker.test.mjs": "b4fa3dc57e2a872e0bfc51dd6cda935e41833e4e5f38ea48d1b9914fa7bf6607",
     "server/vercel.json": "948e6bcf1754c971bb19e3df13e726ea6ac64cbdd000b907f2b4eec27740d8b6",
     "server/worker-smoke.mjs": "154228ac7164481652f98c3af3993610b0dc0f679451e4f1171735a3801570e0",
@@ -195,10 +196,10 @@
   "tests": {
     "jvm_passed": 63,
     "python_passed": 23,
-    "server_passed": 10,
+    "server_passed": 11,
     "worker_runtime_smoke": "PASS",
-    "fire_declared": 68,
-    "fire_seconds": 504.577,
+    "fire_declared": 69,
+    "fire_seconds": 542.276,
     "fire_failures": 0,
     "fire_conditionally_skipped": [
       "App Tester scenario requires a separate sandbox-configured build/argument; passed separately",
@@ -207,8 +208,8 @@
     "signing_smoke_scenarios_passed": 4
   },
   "device": "Amazon KFTRWI/API 28",
-  "release_signed": false,
-  "production_billing_configured": false,
+  "release_signed": true,
+  "production_billing_configured": true,
   "emulator_current_version_tested": false,
   "screenshots_use_android_test_premium_fixture": true
 }

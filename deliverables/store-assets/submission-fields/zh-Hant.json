@@ -41,9 +41,9 @@
       "scene": "dashboard",
       "headline": "為搬家當天做好準備",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/zh-Hant-dashboard.png",
-      "premium_sha256": "ef2fa49566c0b22f89b44118847921f72cf440f9c8819e4716f193283f177611",
+      "premium_sha256": "1e4abf14e6c5c1822e25d3de92888b1aef8b2405e6e8a2e1674654c9b25c5a48",
       "native_alternative": "deliverables/validation/fire/screenshots/zh-Hant-worldwide-dashboard.png",
-      "native_sha256": "95abc0869551bbb4494e0e04e2ad92b832f3bc1a37e00b8a6a852c4e242c7818"
+      "native_sha256": "fb07487844f99786dc111dca607130bd0ee5861facb599650d2a70d0bd0de71a"
     },
     {
       "order": 2,
@@ -52,16 +52,16 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/zh-Hant-finder.png",
       "premium_sha256": "593964d45d65423facea41a9fd10a0b00bfcd538174828b1f2331ae796240527",
       "native_alternative": "deliverables/validation/fire/screenshots/zh-Hant-worldwide-finder.png",
-      "native_sha256": "7ef031b06709825db08b6e8c21e6ebb6c8bdcc2b81f9cf5025503cedb149fad4"
+      "native_sha256": "a619c4139694913b3f63cdd54b2475ba63c78d282a2bf4ae976fa46f7a9029cc"
     },
     {
       "order": 3,
       "scene": "label-preview",
       "headline": "為你的箱子列印QR標籤",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/zh-Hant-label-preview.png",
-      "premium_sha256": "cc0ed0242563b91f198fd720d34ff29c04e2117d921fed80535523601daab2d3",
+      "premium_sha256": "9729ad007c507d45077d17e5fc463e980dbaca928e85d19a90ecfe67c186736f",
       "native_alternative": "deliverables/validation/fire/screenshots/zh-Hant-worldwide-label-preview.png",
-      "native_sha256": "793a38ad1aa0a755f7d5a4ced063297964604a8839fe31ea4417e3e564e032df"
+      "native_sha256": "fa8241f49742f272fb4453194a31c2929461e0fbc361d820edd8e62801f367e9"
     },
     {
       "order": 4,
@@ -70,25 +70,25 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/zh-Hant-contents.png",
       "premium_sha256": "9a6c8c2d5192d078937a31ee9d77d9c8a67515307ae3de12e0f26dda1e3c30a6",
       "native_alternative": "deliverables/validation/fire/screenshots/zh-Hant-worldwide-contents.png",
-      "native_sha256": "de2f4e7e4282f60b9b96eef8d924772068f023403aba3de983b534b6b6c28290"
+      "native_sha256": "1c89b255178fe3246bb0f8b403821c6cf49fd17be0228252037db1222ddb79f0"
     },
     {
       "order": 5,
       "scene": "rooms",
       "headline": "逐個房間打包",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/zh-Hant-rooms.png",
-      "premium_sha256": "7caa740254364fa7b6a65e6b54d44b511d85313449d35330187dc07ae4958677",
+      "premium_sha256": "2b37b7a3a9edbb8ebba7d1b9277fa9ff3386a5d0ac8d7aeda7f4712f31339cc7",
       "native_alternative": "deliverables/validation/fire/screenshots/zh-Hant-worldwide-rooms.png",
-      "native_sha256": "94542fe97740776a8e0c49772cc6f799363e85297f74b0d85b68766fa81097c3"
+      "native_sha256": "b6de9597a7f253fe5e7bd0c51aa6bf8419a7ba2b2adaab94287bb124b8d249e9"
     },
     {
       "order": 6,
       "scene": "tasks",
       "headline": "集中管理搬家待辦事項",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/zh-Hant-tasks.png",
-      "premium_sha256": "1e7be995ca0ad6e260484843f74bd49df6f9443f29d30357e375f59d9017f707",
+      "premium_sha256": "ded5ed228c0660f42d3e83f5d61cc33abc739d28948985897b2c5fd4f1d368ac",
       "native_alternative": "deliverables/validation/fire/screenshots/zh-Hant-worldwide-tasks.png",
-      "native_sha256": "5aa5e6397b5c2fb7f95985ab3f2d540310bc3c99820162251e9980253dc96a6c"
+      "native_sha256": "093c8dba380ffcdf021e8849f66bf49a8a45182f7eb8687320779ca106d607e2"
     },
     {
       "order": 7,
@@ -97,7 +97,7 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/zh-Hant-trips.png",
       "premium_sha256": "a2a6d95f6a9563f052bbc816bc06e7ce70d423013370eae07a6c6a70024940b4",
       "native_alternative": "deliverables/validation/fire/screenshots/zh-Hant-worldwide-trips.png",
-      "native_sha256": "6f8ed6591dce658f3ad1fc6ceb476263f7a5a703cfdb577fd346da7460a86dbd"
+      "native_sha256": "4caa846327c09372d5bab6937c96640bfa3737bc5921812f0b51ec6a3b679dc8"
     },
     {
       "order": 8,
@@ -106,7 +106,7 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/zh-Hant-budget.png",
       "premium_sha256": "be5ab4c3930358093551141b71eda6b577904260294a50e537eead5e18b90284",
       "native_alternative": "deliverables/validation/fire/screenshots/zh-Hant-worldwide-budget.png",
-      "native_sha256": "5db2d1699aa78f1ae512153c6f60865a25cf5e0bcf9b2ae3ae306410dc1f0888"
+      "native_sha256": "094febaaec90bd82cadd44115d7be66c5986ae44211d1e9f669a84b0fe014d12"
     },
     {
       "order": 9,
@@ -115,11 +115,11 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/zh-Hant-quotes.png",
       "premium_sha256": "ace3221f96e33f0d8bb9b6db66571110650ba817fc43470e2a5658e833cbd5ae",
       "native_alternative": "deliverables/validation/fire/screenshots/zh-Hant-worldwide-quotes.png",
-      "native_sha256": "f973806b2e0bf1554decfa4b36926913941317d24b78eb3f6c1be49fa19b2f5e"
+      "native_sha256": "720ed73c957d39f7dc49e5d990afc5b2ed82a61406701548b787d30613a24090"
     }
   ],
-  "source_apk_sha256": "7a2dc1179e7d9c71a89f3bac8ce00b0bd61c01eecc0738866ef0f235bdb261cf",
-  "source_test_apk_sha256": "b214361a8c0d9fb54d159909f91477a14f193f9442cd65421b0a72e943ed5f64",
+  "source_apk_sha256": "c0e440675f927b8f4ae4cc9b620960c28b7b6df99fbfcd6a5482fde6b0625ab3",
+  "source_test_apk_sha256": "debd9d8416ec93955fc2dd600d7386b536bc02fdb8629a5e883cac2fef67319b",
   "limits_source": "https://developer.amazon.com/docs/app-submission/add-store-listing-information",
   "recommended_category": "Productivity; confirm the actual console category",
   "github_urls": {

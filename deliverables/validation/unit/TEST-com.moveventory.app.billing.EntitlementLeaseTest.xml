@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='utf-8'?>
-<testsuite name="com.moveventory.app.billing.EntitlementLeaseTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-12-07T09:16:05.404Z" hostname="local-build-host" time="2.373">
+<testsuite name="com.moveventory.app.billing.EntitlementLeaseTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-12-07T09:57:45.779Z" hostname="local-build-host" time="1.95">
   <properties />
-  <testcase name="revocationRemainsInactiveAndDuplicateVerificationIsIdempotent" classname="com.moveventory.app.billing.EntitlementLeaseTest" time="2.116" />
-  <testcase name="tamperingAndSandboxLeasesNeverUnlockProduction" classname="com.moveventory.app.billing.EntitlementLeaseTest" time="0.025" />
-  <testcase name="wrongAccountReceiptProductAppAndExpiredLeasesAreRejected" classname="com.moveventory.app.billing.EntitlementLeaseTest" time="0.057" />
-  <testcase name="validSignedLeaseSurvivesOfflineVerification" classname="com.moveventory.app.billing.EntitlementLeaseTest" time="0.008" />
-  <testcase name="malformedAndWeakVerificationKeysAreRejectedBeforePurchasing" classname="com.moveventory.app.billing.EntitlementLeaseTest" time="0.166" />
+  <testcase name="revocationRemainsInactiveAndDuplicateVerificationIsIdempotent" classname="com.moveventory.app.billing.EntitlementLeaseTest" time="1.513" />
+  <testcase name="tamperingAndSandboxLeasesNeverUnlockProduction" classname="com.moveventory.app.billing.EntitlementLeaseTest" time="0.043" />
+  <testcase name="wrongAccountReceiptProductAppAndExpiredLeasesAreRejected" classname="com.moveventory.app.billing.EntitlementLeaseTest" time="0.092" />
+  <testcase name="validSignedLeaseSurvivesOfflineVerification" classname="com.moveventory.app.billing.EntitlementLeaseTest" time="0.011" />
+  <testcase name="malformedAndWeakVerificationKeysAreRejectedBeforePurchasing" classname="com.moveventory.app.billing.EntitlementLeaseTest" time="0.287" />
   <testcase name="freeLimitsOnlyRestrictNewCreation" classname="com.moveventory.app.billing.EntitlementLeaseTest" time="0.001" />
   <system-out />
   <system-err />

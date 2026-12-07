@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "endpoint": "https://moveventory-receipts.lanraybanks.workers.dev/verify",
+  "plan": "Workers Free",
+  "production_credentials_configured": true,
+  "invalid_receipt_rejected_with_signed_inactive_lease": true,
+  "public_key_sha256": "732ee56ed97808bdbf388024aa41662811c65b02c4c3e60893257e371e5eb7b2",
+  "https": true,
+  "no_store": true,
+  "live_rate_limit_observed": true,
+  "active_purchase_tested": false,
+  "charged_purchase_tested": false,
+  "note": "Uses deliberately invalid readiness identifiers. Active ownership, LAT/refunds/account switching and device HTTPS remain separate checks."
+}

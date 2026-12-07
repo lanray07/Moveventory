@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-07",
+  "status": "REFRESHED_PRODUCTION_DRAFT_NOT_SUBMITTED",
+  "source_commit": "152d83f16ba72e85582e5d2af1985cf57e338544",
+  "version_code": 6,
+  "version_name": "0.6.0",
+  "apk_sha256": "15bd7b04155e25217f6763250a30365fbb5c6c2b5915d2ef17be73fad7fca044",
+  "binary_filename_observed": "Moveventory-0.6.0-production.apk",
+  "amazon_binary_saved": true,
+  "reviewer_notes_characters": 1782,
+  "premium_disclosures_reloaded_locales": [
+    "en-US",
+    "de-DE",
+    "en-AU",
+    "en-GB",
+    "es-ES",
+    "fr-FR",
+    "it-IT",
+    "ja-JP",
+    "nl-NL",
+    "pl-PL",
+    "pt-BR",
+    "pt-PT",
+    "sv-SE"
+  ],
+  "screenshots": [
+    {
+      "locale": "en-US",
+      "count": 9,
+      "asset_identifiers_match_after_reload": true,
+      "source_prefix": "deliverables/validation/fire/premium-screenshots/en-US"
+    },
+    {
+      "locale": "en-AU",
+      "count": 9,
+      "asset_identifiers_match_after_reload": true,
+      "source_prefix": "deliverables/validation/fire/premium-screenshots/en-AU"
+    },
+    {
+      "locale": "en-GB",
+      "count": 9,
+      "asset_identifiers_match_after_reload": true,
+      "source_prefix": "deliverables/validation/fire/premium-screenshots/en-GB"
+    },
+    {
+      "locale": "de-DE",
+      "count": 9,
+      "asset_identifiers_match_after_reload": true,
+      "source_prefix": "deliverables/validation/fire/premium-screenshots/de-DE"
+    },
+    {
+      "locale": "es-ES",
+      "count": 9,
+      "asset_identifiers_match_after_reload": true,
+      "source_prefix": "deliverables/validation/fire/premium-screenshots/es-ES"
+    },
+    {
+      "locale": "fr-FR",
+      "count": 9,
+      "asset_identifiers_match_after_reload": true,
+      "source_prefix": "deliverables/validation/fire/premium-screenshots/fr-FR"
+    },
+    {
+      "locale": "it-IT",
+      "count": 9,
+      "asset_identifiers_match_after_reload": true,
+      "source_prefix": "deliverables/validation/fire/premium-screenshots/it-IT"
+    },
+    {
+      "locale": "ja-JP",
+      "count": 9,
+      "asset_identifiers_match_after_reload": true,
+      "source_prefix": "deliverables/validation/fire/premium-screenshots/ja-JP"
+    },
+    {
+      "locale": "pt-BR",
+      "count": 9,
+      "asset_identifiers_match_after_reload": true,
+      "source_prefix": "deliverables/validation/fire/premium-screenshots/pt-BR"
+    }
+  ],
+  "screenshots_use_instrumentation_feature_fixture": true,
+  "native_language_reviewed": false,
+  "download_price": "Free",
+  "iap_base_price": "GBP 7.99",
+  "iap_sku": "moveventory_premium_lifetime",
+  "iap_state_observed": "Ready to Submit",
+  "export_checkbox_observed_checked": true,
+  "owner_export_confirmation_received": true,
+  "app_submitted": false,
+  "iap_submitted": false,
+  "published": false,
+  "evidence_scope": "Manual live console observations; local capture manifests trace files selected for upload. Amazon-served image bytes were not independently compared. Historical 0.5 console evidence remains in amazon-console-draft.json."
+}

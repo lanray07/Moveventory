@@ -43,7 +43,7 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/tr-TR-dashboard.png",
       "premium_sha256": "846e925503907bc38ce1d134b41091d4cd2b5ecff153ab2462679af033d2568c",
       "native_alternative": "deliverables/validation/fire/screenshots/tr-TR-worldwide-dashboard.png",
-      "native_sha256": "67e79137a539cf97120f62a1777c75201b4174fc214fd066f7f8f0503ff47a88"
+      "native_sha256": "5363f355b7a76cdc915e9381fafa3a488ed0788557a891ee39d00c00d6af281f"
     },
     {
       "order": 2,
@@ -52,16 +52,16 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/tr-TR-finder.png",
       "premium_sha256": "ddbca4b59f284c506ef1ee548d918bec1627da68174785d49c98cb4d04e0207b",
       "native_alternative": "deliverables/validation/fire/screenshots/tr-TR-worldwide-finder.png",
-      "native_sha256": "d304eb82c6fbe283ac6b5158329417d7f915d35cbc0a3715bba8ae79524a102c"
+      "native_sha256": "de9927c1f479dc21666df46c45387cfc0584deaadad9838c2189252b8f8e63bc"
     },
     {
       "order": 3,
       "scene": "label-preview",
       "headline": "Kutularınız için QR etiketleri yazdırın",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/tr-TR-label-preview.png",
-      "premium_sha256": "47eb09482a41c9f92c2e84ca83c4969e93b34b2d86ab501ddadab3ef9e6c2f3f",
+      "premium_sha256": "c2030ab9fed28b8db0541d760b8915423de72e372a3d95198ad5f902fbb6f2a5",
       "native_alternative": "deliverables/validation/fire/screenshots/tr-TR-worldwide-label-preview.png",
-      "native_sha256": "eaa3df5e8279a3e422f08400d241156bfc0c9b7a89cacdaa80513375177d17ac"
+      "native_sha256": "e773ecb7c9975d6a9c522ea812837789bb48c807e9f9a08a12909c2a86ff0a02"
     },
     {
       "order": 4,
@@ -70,16 +70,16 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/tr-TR-contents.png",
       "premium_sha256": "8be791e1727042c73eed8dfcd589255b897d7cb81f64272006864ca2335a7dc6",
       "native_alternative": "deliverables/validation/fire/screenshots/tr-TR-worldwide-contents.png",
-      "native_sha256": "c8fb74548f77bed36998a21ca8b22d5b410b44dbd53a33b288386fcfa43f1205"
+      "native_sha256": "ef9945d2d431a5cb0e28a9e5cf5bab411cd3a1379b1d335ed47ee4b9b87006c7"
     },
     {
       "order": 5,
       "scene": "rooms",
       "headline": "Odaları tek tek paketleyin",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/tr-TR-rooms.png",
-      "premium_sha256": "782c4fc4bf1de6d9f6789e838c09ff0cf2b090a3ea256c04e8b3082933f01ba6",
+      "premium_sha256": "a8d1e287c412684fbe90363ea50339f9f809dd7f10cda17c46c00b6768fb8fda",
       "native_alternative": "deliverables/validation/fire/screenshots/tr-TR-worldwide-rooms.png",
-      "native_sha256": "0d4f5e5a67badc2437fcfd8df831a63882b68e2b2bb6023311bd3ccfe352b1a4"
+      "native_sha256": "ab39689c8889656b2b50012fcdecf8729859c8f8878ec91e1e58deb1026c5577"
     },
     {
       "order": 6,
@@ -88,7 +88,7 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/tr-TR-tasks.png",
       "premium_sha256": "42c98f6c4b19a6b61135dfb2d91f0d94f273a4d9a659165daa47c8bac4801382",
       "native_alternative": "deliverables/validation/fire/screenshots/tr-TR-worldwide-tasks.png",
-      "native_sha256": "0b3231d24501a017705f97e1ec1fdb2717e2290b01402fd366cdb9fe88b1a9a7"
+      "native_sha256": "2a8a61b221b5865a1d35705a3ba592f3b9806c71f2a92511100aacefd330ad19"
     },
     {
       "order": 7,
@@ -97,7 +97,7 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/tr-TR-trips.png",
       "premium_sha256": "d3d5fb3b1387a4273be4b3617aaff37aacb084ff43ef480ad75a1ec268f7a72b",
       "native_alternative": "deliverables/validation/fire/screenshots/tr-TR-worldwide-trips.png",
-      "native_sha256": "a4489fffdcbaf5c3abad3e70e4d1a2fd07d268fd823302ea5379e4d42bf6c756"
+      "native_sha256": "cf803c7c848118c19c5b061e507cf0766aeab8c8cbc1940785c88d5dcdd35f28"
     },
     {
       "order": 8,
@@ -106,7 +106,7 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/tr-TR-budget.png",
       "premium_sha256": "42fbb5efe8c53d81dc2b7a25129083c9015178095c562f9a3d9a00a18ff48dd5",
       "native_alternative": "deliverables/validation/fire/screenshots/tr-TR-worldwide-budget.png",
-      "native_sha256": "515bc06a14e22444fee3d8484a2d92569398759cf368872e29c5d1ffdc948869"
+      "native_sha256": "0aa01c47b82a00314b7509a9df5ae46add0e3bb661c467f00aa80a4762da36b1"
     },
     {
       "order": 9,
@@ -115,11 +115,11 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/tr-TR-quotes.png",
       "premium_sha256": "5ea7a41d1a80c2f3a9414ba466c2625dc7790b5f9ce42ec83ed24bcb772b635f",
       "native_alternative": "deliverables/validation/fire/screenshots/tr-TR-worldwide-quotes.png",
-      "native_sha256": "85453126383e4d3b23ec84896412a5eb21b7cdc1da4cc0ef42ea72afb2c8a8ff"
+      "native_sha256": "b133f0cc9bdb8f335c242cd647f6b70bda148997a86f4d9e06554a1a76c822a8"
     }
   ],
-  "source_apk_sha256": "7a2dc1179e7d9c71a89f3bac8ce00b0bd61c01eecc0738866ef0f235bdb261cf",
-  "source_test_apk_sha256": "b214361a8c0d9fb54d159909f91477a14f193f9442cd65421b0a72e943ed5f64",
+  "source_apk_sha256": "c0e440675f927b8f4ae4cc9b620960c28b7b6df99fbfcd6a5482fde6b0625ab3",
+  "source_test_apk_sha256": "debd9d8416ec93955fc2dd600d7386b536bc02fdb8629a5e883cac2fef67319b",
   "limits_source": "https://developer.amazon.com/docs/app-submission/add-store-listing-information",
   "recommended_category": "Productivity; confirm the actual console category",
   "github_urls": {

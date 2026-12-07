@@ -1,6 +1,6 @@
 {
-  "production_deployed": false,
-  "production_secrets_uploaded": false,
+  "production_deployed": true,
+  "production_secrets_uploaded": true,
   "paid_upgrades_performed": false,
   "vercel": {
     "plan": "hobby",
@@ -16,14 +16,23 @@
   },
   "cloudflare": {
     "existing_wrangler_authorization_works": true,
-    "billing_read_http": 403,
-    "worker_name_already_exists": false,
-    "worker_lookup_http": 404,
-    "free_plan_confirmed": false,
-    "owner_dashboard_sign_in_needed": true,
-    "dry_run": "PASS",
+    "free_plan_confirmed": true,
+    "plan": "Workers Free",
+    "monthly_base_price_usd": 0,
+    "owner_dashboard_sign_in_needed": false,
     "actual_workerd_smoke": "PASS",
-    "production_endpoint": null
+    "production_endpoint": "https://moveventory-receipts.lanraybanks.workers.dev/verify",
+    "worker_version": "737cd8ec-8d72-477c-98de-7bdcaac7155d",
+    "protected_secrets": [
+      "AMAZON_RVS_SHARED_SECRET",
+      "ENTITLEMENT_PRIVATE_KEY_PEM"
+    ],
+    "logs_and_traces_enabled": false,
+    "rate_limit_requests": 30,
+    "rate_limit_period_seconds": 60,
+    "live_signed_inactive_probe": "PASS",
+    "active_purchase_verified": false,
+    "billing_permissions_expanded": false
   },
   "owner_choice": "Use a free commercial-eligible host; do not purchase or upgrade a plan"
 }

@@ -41,9 +41,9 @@
       "scene": "dashboard",
       "headline": "घर बदलने के दिन की तैयारी करें",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/hi-IN-dashboard.png",
-      "premium_sha256": "41f30915621cf35e9b9cf68b325677b52b62105df0ec5ed34d6825e99b9bad4b",
+      "premium_sha256": "aaa6d25336ced8f5becc97b8667929d4a8f59fb838a4550e2794d34f8f097fcf",
       "native_alternative": "deliverables/validation/fire/screenshots/hi-IN-worldwide-dashboard.png",
-      "native_sha256": "f2a604723107f60107aac0656595e37f96c955f7bd739f8007975afbed778b83"
+      "native_sha256": "92cf562fc37a8e935f7a914b8d4c80867a3b01b0718685a9922e31628f7f479f"
     },
     {
       "order": 2,
@@ -52,16 +52,16 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/hi-IN-finder.png",
       "premium_sha256": "21bdc79768a1ec327e38101c3cea1e55ed4678e8438dd18cc2d6fe154404165d",
       "native_alternative": "deliverables/validation/fire/screenshots/hi-IN-worldwide-finder.png",
-      "native_sha256": "8fbaecec6f29343f9421ba6d4d2e8c879e2e85461b5288702d1621ea1ca77900"
+      "native_sha256": "423858a267c600b7f9754bb0091a504d96f422a092d1cd0eeb56b5bb69f481a1"
     },
     {
       "order": 3,
       "scene": "label-preview",
       "headline": "अपने डिब्बों के लिए QR लेबल प्रिंट करें",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/hi-IN-label-preview.png",
-      "premium_sha256": "631656a1da128f44504ad92c60ce57b456820fa14af451ebd682e907abd6438a",
+      "premium_sha256": "caf5693e1f39d747f0bedecd919a4778a4ebfa66a16ea411269b99f6ba60b5cf",
       "native_alternative": "deliverables/validation/fire/screenshots/hi-IN-worldwide-label-preview.png",
-      "native_sha256": "49689ca8a14b1bab3340ea893d4f9035c50485678504fbb82bb51c099ef0a479"
+      "native_sha256": "881c39fc5aa1971e0812462598cff054470b30dbfb6e82860d560d3ab9c74da0"
     },
     {
       "order": 4,
@@ -70,16 +70,16 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/hi-IN-contents.png",
       "premium_sha256": "386326fea82a223bd65f0e82a09ae56cb2617098b9b0e856430119ba8293ddcb",
       "native_alternative": "deliverables/validation/fire/screenshots/hi-IN-worldwide-contents.png",
-      "native_sha256": "7ac500da166b60dece0bce69ac4860e45b5b3bb06b73c89bdde2b3b9dde9db96"
+      "native_sha256": "a0fda8794ad5c6ba2d92e34ba0214eaca82aff69108a2b9fc61863a16591615d"
     },
     {
       "order": 5,
       "scene": "rooms",
       "headline": "एक-एक कमरे का सामान पैक करें",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/hi-IN-rooms.png",
-      "premium_sha256": "70b43748e8daf4881e3e320e50c83f260b4afd596d19c386a127cf3c66a3f3b9",
+      "premium_sha256": "3f5c41186155277474825579127eb6f1df57d6521934f8347733acc9a1cf3e5e",
       "native_alternative": "deliverables/validation/fire/screenshots/hi-IN-worldwide-rooms.png",
-      "native_sha256": "7034cbc68e96771a85850192dbd5a56e9205dc9803df83629745f26b03f5defd"
+      "native_sha256": "386fa3a60c15a4f865f760b6a3181ae5ce3c356c7aa55012f463fc7c95fe731e"
     },
     {
       "order": 6,
@@ -88,7 +88,7 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/hi-IN-tasks.png",
       "premium_sha256": "a29d95d86a877be9998facf124308d726d9519d3a6793b30fc8c9f8edd61777f",
       "native_alternative": "deliverables/validation/fire/screenshots/hi-IN-worldwide-tasks.png",
-      "native_sha256": "3fce5625fb163f1ed018048d520833f72e30894aef27d8bbaa3769fb4363a2a8"
+      "native_sha256": "d1acafd1cc3531dd173ebb532f2f630fcd21fdb8686fc4441915f28265fb3ca4"
     },
     {
       "order": 7,
@@ -97,7 +97,7 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/hi-IN-trips.png",
       "premium_sha256": "74484697834a7b220891096efaaeef909f1bbdaa37d358dbd3f5c24bf47d4988",
       "native_alternative": "deliverables/validation/fire/screenshots/hi-IN-worldwide-trips.png",
-      "native_sha256": "850db6491917bf1047522d6118950db07c0538f1aa158318bee1b90455032e6b"
+      "native_sha256": "56011860b9e85aad59dee92178dca52c6c31b77d6ee6524714ecc2cb774f4e07"
     },
     {
       "order": 8,
@@ -106,7 +106,7 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/hi-IN-budget.png",
       "premium_sha256": "877eb1bd8fdc620ae8045965bd26c3815e6bebf1288d542e24030c317c2de290",
       "native_alternative": "deliverables/validation/fire/screenshots/hi-IN-worldwide-budget.png",
-      "native_sha256": "440f122b2ab9a4413b5f5d38120ddf44a166995391895820943c88c4430110e2"
+      "native_sha256": "a1db5c7d3ff303158eca30a1c7ae767a40873976253e20d0ca11d51a0f806447"
     },
     {
       "order": 9,
@@ -115,11 +115,11 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/hi-IN-quotes.png",
       "premium_sha256": "d4175a99ad3a23f0ba7c986e81c5ca8f0541b1e2f29a9169992bb46f86d83075",
       "native_alternative": "deliverables/validation/fire/screenshots/hi-IN-worldwide-quotes.png",
-      "native_sha256": "c7e990157464706b91f04e74ce8f0a3a823881ce52c8525a87d461cbe942bc37"
+      "native_sha256": "36594f66df130f370b31a4f7ec6d0789844d6d66afb3093bb3470a4d9a280a75"
     }
   ],
-  "source_apk_sha256": "7a2dc1179e7d9c71a89f3bac8ce00b0bd61c01eecc0738866ef0f235bdb261cf",
-  "source_test_apk_sha256": "b214361a8c0d9fb54d159909f91477a14f193f9442cd65421b0a72e943ed5f64",
+  "source_apk_sha256": "c0e440675f927b8f4ae4cc9b620960c28b7b6df99fbfcd6a5482fde6b0625ab3",
+  "source_test_apk_sha256": "debd9d8416ec93955fc2dd600d7386b536bc02fdb8629a5e883cac2fef67319b",
   "limits_source": "https://developer.amazon.com/docs/app-submission/add-store-listing-information",
   "recommended_category": "Productivity; confirm the actual console category",
   "github_urls": {

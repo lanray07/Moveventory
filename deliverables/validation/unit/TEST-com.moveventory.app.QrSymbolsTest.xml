@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='utf-8'?>
-<testsuite name="com.moveventory.app.QrSymbolsTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-07T09:16:07.783Z" hostname="local-build-host" time="1.727">
+<testsuite name="com.moveventory.app.QrSymbolsTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-07T09:57:47.748Z" hostname="local-build-host" time="2.18">
   <properties />
-  <testcase name="retainedFailureRoundTripsThroughNormalDetection" classname="com.moveventory.app.QrSymbolsTest" time="0.135" />
-  <testcase name="cachedSymbolsCannotBeCorruptedByCallers" classname="com.moveventory.app.QrSymbolsTest" time="0.001" />
-  <testcase name="seededIdentifiersRetainTheirPayloadAtMultipleScales" classname="com.moveventory.app.QrSymbolsTest" time="1.591" />
+  <testcase name="retainedFailureRoundTripsThroughNormalDetection" classname="com.moveventory.app.QrSymbolsTest" time="0.173" />
+  <testcase name="cachedSymbolsCannotBeCorruptedByCallers" classname="com.moveventory.app.QrSymbolsTest" time="0.0" />
+  <testcase name="seededIdentifiersRetainTheirPayloadAtMultipleScales" classname="com.moveventory.app.QrSymbolsTest" time="2.006" />
   <system-out />
   <system-err />
 </testsuite>

@@ -41,9 +41,9 @@
       "scene": "dashboard",
       "headline": "Bereid je verhuizing voor",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/nl-NL-dashboard.png",
-      "premium_sha256": "460170b2d8b215cd1b636929ea16026d00271204faefc83800c374a144aa8c70",
+      "premium_sha256": "fc2411fed7f49f30b72aa3430a3ab799460a086d30c3ebc8d9dbf804bb87febe",
       "native_alternative": "deliverables/validation/fire/screenshots/nl-NL-worldwide-dashboard.png",
-      "native_sha256": "5c2d4a92557fabff027ca7f35bf04893131ccff65d730c626a4362bcaed9020b"
+      "native_sha256": "b840d1a58ece98df4677c272882bf92ed975671eb6493eec13a57a75eeb61711"
     },
     {
       "order": 2,
@@ -52,16 +52,16 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/nl-NL-finder.png",
       "premium_sha256": "fa57adc48b4daaaa3d19b7e3fe736620752aa22995399a144f1c74b9f4b59b8d",
       "native_alternative": "deliverables/validation/fire/screenshots/nl-NL-worldwide-finder.png",
-      "native_sha256": "e319b105e3eab9cf82eaeff531428c7f14ea13ce30baa9effe3d25ab2c856dd0"
+      "native_sha256": "fe49740ed382a71dde45800513d5ca641b5df2085d6c35bd32d4f1dd898fe1ca"
     },
     {
       "order": 3,
       "scene": "label-preview",
       "headline": "Print QR-etiketten voor je dozen",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/nl-NL-label-preview.png",
-      "premium_sha256": "e9cf094f37a71c9e711ef41224c2b892160d60e29b466d3c4997731537a4e8c6",
+      "premium_sha256": "8cc1659b1de4a5a9cc71055cda25e82433b06df1c2b82d123c8193fd6dfb2307",
       "native_alternative": "deliverables/validation/fire/screenshots/nl-NL-worldwide-label-preview.png",
-      "native_sha256": "2e7592a31092d62978c2c9900e652558c068fd320d409a907ce903557777027a"
+      "native_sha256": "b4381f3b03fa854cbf482a9267ccc4b84a3547afcbc704f18dee29fde8144b6e"
     },
     {
       "order": 4,
@@ -70,16 +70,16 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/nl-NL-contents.png",
       "premium_sha256": "6028c57d77e1a56702c06f63fbc7afb2312f10af2fe474c7b5643d2ce27bc9d9",
       "native_alternative": "deliverables/validation/fire/screenshots/nl-NL-worldwide-contents.png",
-      "native_sha256": "735ddf5f4470b8eb6aa8f00bd7f08177eb3c3a9f3405ca1ce0f957eb8efbfd30"
+      "native_sha256": "2f5604b03f27febfdc66b0c4770e796cb6620938d83e6bf4e2972eb7decb20ea"
     },
     {
       "order": 5,
       "scene": "rooms",
       "headline": "Pak kamer voor kamer in",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/nl-NL-rooms.png",
-      "premium_sha256": "b3d8ce3dc124289e94b5722db7e5c32216035057575782158536250885a21ce8",
+      "premium_sha256": "a13cfad00c115c22a1e0ae73b1b1c186a106caed0388499d9649f0eaa1ddd00c",
       "native_alternative": "deliverables/validation/fire/screenshots/nl-NL-worldwide-rooms.png",
-      "native_sha256": "6e1342b6bbf61f6acbcb0a715d240bf9e3eda2c3acdc774b09e17b671313254b"
+      "native_sha256": "3d90766e17dea1a311ccf9d0b4d210016d3c6f5b2673168952a9617ddfa15f93"
     },
     {
       "order": 6,
@@ -88,7 +88,7 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/nl-NL-tasks.png",
       "premium_sha256": "e68b1ce3ba3b65d74d3c4c8f8353e86f4b9194a33f970f620f419bc555315880",
       "native_alternative": "deliverables/validation/fire/screenshots/nl-NL-worldwide-tasks.png",
-      "native_sha256": "e1b8d7710e60d08cea87997dada6649677c9c050c1429735d97a223bf21f8b06"
+      "native_sha256": "7cbf73cc2d8e9f99b01b202d9443ac08b4c3816c0f54cb1fdccb427d4cc61fca"
     },
     {
       "order": 7,
@@ -97,7 +97,7 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/nl-NL-trips.png",
       "premium_sha256": "28ca34f92a3d8844f62a045921d58917c813e419ebd77ef42e8b259f58973b8e",
       "native_alternative": "deliverables/validation/fire/screenshots/nl-NL-worldwide-trips.png",
-      "native_sha256": "ca26da0777cf7c01c9b8004a310a631dffca6986712b0152d91e1ef1f7cc397e"
+      "native_sha256": "bb35cc95ee4e3e6a481e8133f7c521a9c5414c180fd5b251ea2ed8b4eb709fa0"
     },
     {
       "order": 8,
@@ -106,7 +106,7 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/nl-NL-budget.png",
       "premium_sha256": "7be6f7d6583befa9a885ada956cbe637044710399d395360caab3f3f37a8632f",
       "native_alternative": "deliverables/validation/fire/screenshots/nl-NL-worldwide-budget.png",
-      "native_sha256": "384bb3572a49a98de498c99b0b8c269aae00166ca3eeecd3744a217aebaf9120"
+      "native_sha256": "0d662ab20f39eda6ce6c1e99da61b310d24d9b4d3fc52a862eb4b8f6a51235b5"
     },
     {
       "order": 9,
@@ -115,11 +115,11 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/nl-NL-quotes.png",
       "premium_sha256": "b75f2d1346d89bb47e4721db907348dd1613ad44305beb8193a0773d18eda1d6",
       "native_alternative": "deliverables/validation/fire/screenshots/nl-NL-worldwide-quotes.png",
-      "native_sha256": "62b519dfc4303ed58262b773dabab1dab21eb091035575519767ba48257d4f9c"
+      "native_sha256": "2a3294fc8180d0e7ecec891d3b4921c8762f10ac644aa1b4ce16375f51941992"
     }
   ],
-  "source_apk_sha256": "7a2dc1179e7d9c71a89f3bac8ce00b0bd61c01eecc0738866ef0f235bdb261cf",
-  "source_test_apk_sha256": "b214361a8c0d9fb54d159909f91477a14f193f9442cd65421b0a72e943ed5f64",
+  "source_apk_sha256": "c0e440675f927b8f4ae4cc9b620960c28b7b6df99fbfcd6a5482fde6b0625ab3",
+  "source_test_apk_sha256": "debd9d8416ec93955fc2dd600d7386b536bc02fdb8629a5e883cac2fef67319b",
   "limits_source": "https://developer.amazon.com/docs/app-submission/add-store-listing-information",
   "recommended_category": "Productivity; confirm the actual console category",
   "github_urls": {

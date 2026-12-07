@@ -1,0 +1,28 @@
+{
+  "package": "com.moveventory.app",
+  "version_code": 6,
+  "version_name": "0.6.0",
+  "min_sdk": 26,
+  "debuggable": false,
+  "permissions": [
+    "android.permission.INTERNET",
+    "android.permission.CAMERA",
+    "android.permission.RECORD_AUDIO",
+    "android.permission.POST_NOTIFICATIONS",
+    "android.permission.WAKE_LOCK",
+    "android.permission.ACCESS_NETWORK_STATE",
+    "android.permission.RECEIVE_BOOT_COMPLETED",
+    "android.permission.FOREGROUND_SERVICE",
+    "com.moveventory.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+  ],
+  "apk_sha256": "15bd7b04155e25217f6763250a30365fbb5c6c2b5915d2ef17be73fad7fca044",
+  "certificate_sha256": "8e44b787e9efe656c2172e324da8f1683d49cb020e751f7e2747863e92a81401",
+  "signature_verification": "PASS",
+  "v2_signature": "PASS",
+  "zip_alignment_16k": "PASS",
+  "uploaded": true,
+  "published": false,
+  "unsigned_input_sha256": "8d3374fc3919932810d7382f03102c8ea9543144dca8b60aeff778a770cd396e",
+  "readiness": "SIGNED_CANDIDATE_ONLY; remaining product/policy/device gates still apply",
+  "submission_status": "Saved Amazon draft, Version Code 6; not submitted"
+}

@@ -43,7 +43,7 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/fr-CA-dashboard.png",
       "premium_sha256": "b6ed72e7abe1a243bbb0f0cf0b7a0a587166e95912d5606051910130378912f8",
       "native_alternative": "deliverables/validation/fire/screenshots/fr-CA-worldwide-dashboard.png",
-      "native_sha256": "ae9644a7983665292f2af614c890d75c2f17989f46bd9c5b62f6c85f40ea31c1"
+      "native_sha256": "11d3f3c2016dc380a132a1986407ccd54d9ad87a010f18d8f1a3d7abefb05a46"
     },
     {
       "order": 2,
@@ -52,16 +52,16 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/fr-CA-finder.png",
       "premium_sha256": "2f47121ce3fee07dc8cade614bb4220f6aefa283d58999884e892e41f12c6c5c",
       "native_alternative": "deliverables/validation/fire/screenshots/fr-CA-worldwide-finder.png",
-      "native_sha256": "7f147ec7b291f377303f8b2bf75d87ab699ead2dac7edfd67b2382eec283ce4a"
+      "native_sha256": "b55c5c1ae1c21ff5f755922049ad856ef7858804ef3305c4f5f0fbf2a408aa84"
     },
     {
       "order": 3,
       "scene": "label-preview",
       "headline": "Imprimez des étiquettes QR pour vos boîtes",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/fr-CA-label-preview.png",
-      "premium_sha256": "761fec7a57a2ad709980f1ff62ba063ee0dc6d447151ef03d018fd80e6b2d28a",
+      "premium_sha256": "791c65ec4b3d13b8f1f0b710c5bdb5338eb74eb39b18c40d5b20bd405b021ed4",
       "native_alternative": "deliverables/validation/fire/screenshots/fr-CA-worldwide-label-preview.png",
-      "native_sha256": "538745a55feac91a1efb7d332d2852508eee7269b90876e84d64fccd84c18190"
+      "native_sha256": "013ecf3cb9a14214c5bbd2011bb966f54d7f75cd99a94dadebc9927bcee1270c"
     },
     {
       "order": 4,
@@ -70,16 +70,16 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/fr-CA-contents.png",
       "premium_sha256": "00d991dd671fc5a545cba36b0209475da1179b3c67eb38182735dca3e6724ace",
       "native_alternative": "deliverables/validation/fire/screenshots/fr-CA-worldwide-contents.png",
-      "native_sha256": "67f9c6709c9f4010a641aa3966aeabcb2d55bd8b0f7d148236a1785af7b080f5"
+      "native_sha256": "f7742b79f8465401922a54a3c8ecfb580ba844f6eba7d2332da73b80a18593e2"
     },
     {
       "order": 5,
       "scene": "rooms",
       "headline": "Préparez une pièce à la fois",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/fr-CA-rooms.png",
-      "premium_sha256": "a3752f7642e32251a19347d0bd696fcda0c048a8793827f71f0d422a793388ef",
+      "premium_sha256": "197e53e7d3973a9022395ca6f8526d2f6f81bce372ab28eaac1774a68d3b09f3",
       "native_alternative": "deliverables/validation/fire/screenshots/fr-CA-worldwide-rooms.png",
-      "native_sha256": "a94307fb093496b73cd75cd5809642ca6ef18798291060a1d76a401c3ce5606a"
+      "native_sha256": "7e930531e1d5fe37c7a06f9c2ad67c37b8ebd24cad1ace462a14076027f96de2"
     },
     {
       "order": 6,
@@ -88,7 +88,7 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/fr-CA-tasks.png",
       "premium_sha256": "29adcaf8dedeb374cb2d8bfbc5fd518670c33d20867e706fd73a8a40fcf1b1e1",
       "native_alternative": "deliverables/validation/fire/screenshots/fr-CA-worldwide-tasks.png",
-      "native_sha256": "27db6bb3b700537b3134f8803b31b4750a22594498579973962c234074ac8401"
+      "native_sha256": "2073de342894404dc15777a120bda8475c0bec344d84c75638c209e823d0d9e9"
     },
     {
       "order": 7,
@@ -97,7 +97,7 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/fr-CA-trips.png",
       "premium_sha256": "df404a1a7368dc500ade51835b7eec2d2e623f843b8703acd3b9f7a9c31c2a8a",
       "native_alternative": "deliverables/validation/fire/screenshots/fr-CA-worldwide-trips.png",
-      "native_sha256": "388fedbd5ee24c1af18a3efe3f9f7217c2ebe74ecf6550d1b33e2f5ec9b76973"
+      "native_sha256": "e4753f003474bdc021a8f40283819ecd0e4de221640e4419a61ec623a13a3047"
     },
     {
       "order": 8,
@@ -106,7 +106,7 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/fr-CA-budget.png",
       "premium_sha256": "8275a2da70d8fd0c17bcf685eeddccba934cfd5d969cb577c24ea64b300f7351",
       "native_alternative": "deliverables/validation/fire/screenshots/fr-CA-worldwide-budget.png",
-      "native_sha256": "5db4c67d7de019de484c761d74196d6010249b8e6c62260544d32fdb24becd58"
+      "native_sha256": "fe5815923f79cad28ee28326339a5b792ff969a7a7d5bf43c431dea9061901d2"
     },
     {
       "order": 9,
@@ -115,11 +115,11 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/fr-CA-quotes.png",
       "premium_sha256": "056434a46791709e6a57e2e3f636557df9d03f545d9a3c6253849e7e2f95e812",
       "native_alternative": "deliverables/validation/fire/screenshots/fr-CA-worldwide-quotes.png",
-      "native_sha256": "7bfd7f0cc4770f6382bd6cea0027978fb7ded05955a7ae05c9f75420d1ca2289"
+      "native_sha256": "b078423c73b6c508f646e475726cb642fc009fcbef60860f8e081bc929a9262b"
     }
   ],
-  "source_apk_sha256": "7a2dc1179e7d9c71a89f3bac8ce00b0bd61c01eecc0738866ef0f235bdb261cf",
-  "source_test_apk_sha256": "b214361a8c0d9fb54d159909f91477a14f193f9442cd65421b0a72e943ed5f64",
+  "source_apk_sha256": "c0e440675f927b8f4ae4cc9b620960c28b7b6df99fbfcd6a5482fde6b0625ab3",
+  "source_test_apk_sha256": "debd9d8416ec93955fc2dd600d7386b536bc02fdb8629a5e883cac2fef67319b",
   "limits_source": "https://developer.amazon.com/docs/app-submission/add-store-listing-information",
   "recommended_category": "Productivity; confirm the actual console category",
   "github_urls": {

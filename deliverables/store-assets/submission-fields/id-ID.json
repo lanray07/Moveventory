@@ -41,9 +41,9 @@
       "scene": "dashboard",
       "headline": "Bersiap untuk hari pindahan",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/id-ID-dashboard.png",
-      "premium_sha256": "d23fe85559c72c5fae9def0203e1b18c0168ef811e2b28146fd1921f45cc687a",
+      "premium_sha256": "91d0e446bb97e63d972a3dbfcf414d01809028e2ccb7ff4f0493512f1a583657",
       "native_alternative": "deliverables/validation/fire/screenshots/id-ID-worldwide-dashboard.png",
-      "native_sha256": "37d56ea01083f38fa230c2010a32e84f6b1aac38e214b12f640cd0ca56671c40"
+      "native_sha256": "f4712a4db571c1cc64a4a58c9fba80558e47567b08a6304be9eb03ef97b7f209"
     },
     {
       "order": 2,
@@ -52,16 +52,16 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/id-ID-finder.png",
       "premium_sha256": "f31da023a6216667ca55ea5021fe01467b4ef5e8c2dc9439dd378a36a44883e0",
       "native_alternative": "deliverables/validation/fire/screenshots/id-ID-worldwide-finder.png",
-      "native_sha256": "b2bf8b2e5c6a9fcc55a149ad1a972ac15aa4cd6a50cdba47fa203ab8cd5bd619"
+      "native_sha256": "9f50d7cb42c442c80fc39b88d2ed166d8ad04e2a6db58d2252582bc42fa1bbf2"
     },
     {
       "order": 3,
       "scene": "label-preview",
       "headline": "Cetak label QR untuk kotakmu",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/id-ID-label-preview.png",
-      "premium_sha256": "fde3aac7a9dfdb88c87de7607fb96aa79fef30e4b871fb5739d5c1b126b7a02b",
+      "premium_sha256": "57b7feaed60bf093947046f0eb93324ceef260e3307cb2b7caa86d639de165e4",
       "native_alternative": "deliverables/validation/fire/screenshots/id-ID-worldwide-label-preview.png",
-      "native_sha256": "200010b02eb155571018c6cb57fbb8d25d39ff16e46669aba80d6d1120aa0855"
+      "native_sha256": "849e8ad9f6ce843dd40743b85631a41518db4a4c94e548adb470bfe3fff23db1"
     },
     {
       "order": 4,
@@ -70,16 +70,16 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/id-ID-contents.png",
       "premium_sha256": "6e66a1ced5119e24267bea60b795b99e0325461100a50ea31837aed38e4d26e4",
       "native_alternative": "deliverables/validation/fire/screenshots/id-ID-worldwide-contents.png",
-      "native_sha256": "4c8e00d79722a1123eeb4473a3697c2fdb6075c530ad55bbc6601c091b8c4e5f"
+      "native_sha256": "6f2c3f2289162699554f483acf437866349e0a1175ad2d8690b971d03f0def5f"
     },
     {
       "order": 5,
       "scene": "rooms",
       "headline": "Kemas satu ruangan setiap kali",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/id-ID-rooms.png",
-      "premium_sha256": "3c32c1ecffaa0375cdfc0b4c8e23ff155ec06ec15ec71ed2f88206ec7160f6d9",
+      "premium_sha256": "6799288e3cd3c0040c03c57050e33395a5aa3cdc75569494f393708b9821996d",
       "native_alternative": "deliverables/validation/fire/screenshots/id-ID-worldwide-rooms.png",
-      "native_sha256": "6f8678e1a1ea54b2d947e3d95d7deb8e807bafc491d1e0a125ff06ae5b93237a"
+      "native_sha256": "57b40334d63287f29735e49ffba7febb1d2b459ffb2e183c1ed547acf8c1252a"
     },
     {
       "order": 6,
@@ -88,7 +88,7 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/id-ID-tasks.png",
       "premium_sha256": "a4fc8dc30c3d5e93323f388f844bcd224d5b803d0364160ee0081ce951d01ff5",
       "native_alternative": "deliverables/validation/fire/screenshots/id-ID-worldwide-tasks.png",
-      "native_sha256": "292a399ac151a41a7c9142809b679a5f95cceec7db712d8a043194b0a4692eae"
+      "native_sha256": "3c6bb069e9a766f34a3d4250d776c0323963f7074897f4e4994cfbf1b5f73685"
     },
     {
       "order": 7,
@@ -97,7 +97,7 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/id-ID-trips.png",
       "premium_sha256": "d18e3eb45eb88c4ad6940e104e8e3d969ce2efe8124b847159e1d14db377964d",
       "native_alternative": "deliverables/validation/fire/screenshots/id-ID-worldwide-trips.png",
-      "native_sha256": "ce2f0b9e29805d74f515fbd7eec7c7f6477429b21f5077e8c6572c5f422277e4"
+      "native_sha256": "5bbbaa9eaf419ba3c7007889e2940b41b049fd8feaae30bbf8c16d6c76412ca1"
     },
     {
       "order": 8,
@@ -106,7 +106,7 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/id-ID-budget.png",
       "premium_sha256": "889a2ae7591e063ed26e1de54627f39158e31f510b68d7ab73c2a8c65de3fca3",
       "native_alternative": "deliverables/validation/fire/screenshots/id-ID-worldwide-budget.png",
-      "native_sha256": "d52949ffc6b4112e518aaad0e95c396defd3725cc0af2c9e61c8d9026034bd31"
+      "native_sha256": "3b3d3cfeece5a5eec4ad9466be33b83bf1a0914b843953d7956da6c704dd3119"
     },
     {
       "order": 9,
@@ -115,11 +115,11 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/id-ID-quotes.png",
       "premium_sha256": "d3c28ea7d2532b3d33c193cce16c8127137277a2ff03af8141985609cd4972e3",
       "native_alternative": "deliverables/validation/fire/screenshots/id-ID-worldwide-quotes.png",
-      "native_sha256": "568041dece86b022adba6a2f444830d660c0dcef4b0e01b43411bf11a4ae6c27"
+      "native_sha256": "c6595c71de9a891e41598941d77cd97973f051f9b5cbf51c0aa15db70ba55386"
     }
   ],
-  "source_apk_sha256": "7a2dc1179e7d9c71a89f3bac8ce00b0bd61c01eecc0738866ef0f235bdb261cf",
-  "source_test_apk_sha256": "b214361a8c0d9fb54d159909f91477a14f193f9442cd65421b0a72e943ed5f64",
+  "source_apk_sha256": "c0e440675f927b8f4ae4cc9b620960c28b7b6df99fbfcd6a5482fde6b0625ab3",
+  "source_test_apk_sha256": "debd9d8416ec93955fc2dd600d7386b536bc02fdb8629a5e883cac2fef67319b",
   "limits_source": "https://developer.amazon.com/docs/app-submission/add-store-listing-information",
   "recommended_category": "Productivity; confirm the actual console category",
   "github_urls": {

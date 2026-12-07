@@ -1,6 +1,14 @@
 # Amazon draft submission worksheet — 7 December 2026
 
-## Premium update (current)
+## Current production update
+
+Cloudflare Workers Free was confirmed in the authenticated dashboard. The production verifier is deployed with encrypted secrets, disabled application logging/tracing and a 30-per-minute hashed-IP rate limit. Live signed inactive receipt verification and rate rejection passed. Production active purchases, LAT, refund/revocation and account switching remain unverified. App Tester/live RVS Cloud Sandbox purchase/restore/outage checks passed separately.
+
+The signed production-configured 0.6.0 APK (version code 6) replaced the 0.5.0 binary in the live draft; Amazon displayed its filename and saved state. Updated reviewer instructions describe Premium purchase/restore and free limits. The export declaration is already checked in the loaded release and the owner has explicitly confirmed and authorized it. All 13 descriptions were updated with localized Premium disclosures; All 13 disclosures were verified after reload. All nine galleries were replaced with the production-configured build’s 81 composed screenshots and verified by matching their asset identifiers after reload. No Submit for Review or Submit IAP action has occurred.
+
+GitHub CI run 47796359845 passed for source 152d83f. The production-configured Fire suite passed 69 declared cases with zero failures in 542.276 seconds. The signed release updated the existing production installation and launched successfully; installed SHA-256 matches the candidate. The real HTTPS/signature check passed on the device. The earlier evidence below is historical and does not establish the current build’s test or screenshot provenance.
+
+## Historical draft preparation
 
 The owner approved £7.99 lifetime Premium, Free download, one active project and 20 boxes free. Entitlement moveventory_premium_lifetime is saved at base GBP 7.99 with Amazon-converted marketplace prices and ten localized title/description drafts; no Submit IAP action occurred. The app's 0.6.0 purchase/restore/RVS/cache integration passes App Tester/live RVS Cloud Sandbox checks. Production hosting approval and protected server configuration remain outstanding.
 
@@ -52,4 +60,4 @@ Account creation is No; data deletion is Yes, linked to the verified GitHub DELE
 
 The public project website is https://github.com/lanray07/Moveventory. This setup page exposed a support website field, which uses GitHub Issues; no separate project-website field was present. Existing URL checks remain in `deliverables/validation/github-urls.json`.
 
-Resume the existing draft with an owner-signed release, review market/device choices and export certification, and restore the testing instructions if needed. The owner explicitly instructed that the app must not be published yet.
+The earlier draft-only instruction was superseded by the owner’s authorization to submit after finishing Premium billing. Consult the current update above for the latest state.

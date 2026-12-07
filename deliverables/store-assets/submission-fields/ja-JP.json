@@ -43,7 +43,7 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/ja-JP-dashboard.png",
       "premium_sha256": "0630dd607a1880de3a46ceeadce268ab2be9eec014add61a0f8b4906468d3d5c",
       "native_alternative": "deliverables/validation/fire/screenshots/ja-JP-worldwide-dashboard.png",
-      "native_sha256": "01e17d72e02fc5caa62956c0b9759fbc6e3c2027e678d63542272d64b954ee49"
+      "native_sha256": "95d5153993112893546ce6ed1d0874efb3c17fad585eca59b33cc0e94ffb8c46"
     },
     {
       "order": 2,
@@ -52,16 +52,16 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/ja-JP-finder.png",
       "premium_sha256": "c33328c7cfb47e50add7be316c19936b59b403e1d82106721190e927c8967f87",
       "native_alternative": "deliverables/validation/fire/screenshots/ja-JP-worldwide-finder.png",
-      "native_sha256": "d1f758d1b0e3186d513e4883e304eeee2aca216a53f759f56066737e7ef63069"
+      "native_sha256": "0b3990913352233b5aa96d9bce9cb1f3f3ee2932dc9435af435847e7ece08dde"
     },
     {
       "order": 3,
       "scene": "label-preview",
       "headline": "箱に貼るQRラベルを印刷",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/ja-JP-label-preview.png",
-      "premium_sha256": "c220d27b0edd7293356cc2b1e192c35fb09b32bd2e7d669d446b11d1d53c847f",
+      "premium_sha256": "af7eb2494feeaec5385a1e635907f62fe6c82b75ea96227e0d3899322da079e8",
       "native_alternative": "deliverables/validation/fire/screenshots/ja-JP-worldwide-label-preview.png",
-      "native_sha256": "28ae575aad862037b270d09b13dc3c7135166b13b6a5729dc59520b44694960b"
+      "native_sha256": "fb51ea8a2958e0391acc125547f5f266dde2d3ff2d26fd6869ed0660b933e2a2"
     },
     {
       "order": 4,
@@ -70,16 +70,16 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/ja-JP-contents.png",
       "premium_sha256": "d7aa13173ea1c1d7fa9288909b43ce4fa82f12f7b92f727728b76169822f3838",
       "native_alternative": "deliverables/validation/fire/screenshots/ja-JP-worldwide-contents.png",
-      "native_sha256": "aa870b22c709c77147734541287b8908730853756acb0a33216543bac7048e52"
+      "native_sha256": "46e5663f1f192fe332c17ce07b0d4b468933160781db26471ca023a02798ff90"
     },
     {
       "order": 5,
       "scene": "rooms",
       "headline": "部屋ごとに荷造りする",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/ja-JP-rooms.png",
-      "premium_sha256": "0131e61c4e2ca6e732289efba99ce20e754c490712ed19cce71e08151d285395",
+      "premium_sha256": "c1ecac23fe243752d3cae1a12f8afd5d67326ba2d0ba7d2e0e2dfa187658a3b3",
       "native_alternative": "deliverables/validation/fire/screenshots/ja-JP-worldwide-rooms.png",
-      "native_sha256": "53111ab01793cd1e7d6fb04f40e64ecc7eec6d9ea39176b105b9f9d52d1af323"
+      "native_sha256": "c9281fd35735a82afe0ed266c480cd9c581295d49d4eb699300b5df0b9d6cc6d"
     },
     {
       "order": 6,
@@ -88,7 +88,7 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/ja-JP-tasks.png",
       "premium_sha256": "71ea54b3ae29ee5f726a9e49f2f5357cc4ea063ddd5e62378a436a5ca8b8bcb5",
       "native_alternative": "deliverables/validation/fire/screenshots/ja-JP-worldwide-tasks.png",
-      "native_sha256": "42fd9960e649e71a10fcdf07d5789d8278f27f355b1d753c758c05877ac3b113"
+      "native_sha256": "bf521de2e30d0fe2d0b3a7420c3add0ede12bf1cade81f3a9c5542f8f9be4425"
     },
     {
       "order": 7,
@@ -97,7 +97,7 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/ja-JP-trips.png",
       "premium_sha256": "8ae6cdfbf765bfc9666a80c48f84d9de4c40c9523d5165bee311aac09708e10a",
       "native_alternative": "deliverables/validation/fire/screenshots/ja-JP-worldwide-trips.png",
-      "native_sha256": "e15b2cedc6b9c3d748e4f66f4e851cf3daa493f9a57f5f1d2d935d8a4fe0d163"
+      "native_sha256": "f282206d156f64bb1a105ef358b0be163dc9b4bbc4ce3a5a5ea8e06e2061c1a2"
     },
     {
       "order": 8,
@@ -106,7 +106,7 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/ja-JP-budget.png",
       "premium_sha256": "8c4fdcb651ecc1fba6464b3935a712e4c89b04892bf30fa3f4f16c7e56b2b8c2",
       "native_alternative": "deliverables/validation/fire/screenshots/ja-JP-worldwide-budget.png",
-      "native_sha256": "8e4f2aad8021f1d92873bfc978846f0a06687a5cde69a4c2f34916a3b1882625"
+      "native_sha256": "19031904ca2f3b6041b06cf4ce0436398a86fa4c7d4896966bde0858901a6abd"
     },
     {
       "order": 9,
@@ -115,11 +115,11 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/ja-JP-quotes.png",
       "premium_sha256": "17f7087498c0deeea851a5219110d61115a9dfb745e0286bb7853a6316314518",
       "native_alternative": "deliverables/validation/fire/screenshots/ja-JP-worldwide-quotes.png",
-      "native_sha256": "e08c3846fc2ba68007bfc5f7ae8222cdebaa802c8b8cecf1c6eb616bfbfd4d71"
+      "native_sha256": "beb294b102d6cb5cb93a58781fe2d5edb10b3602f1b78a97b6e4f5d458c3fb0f"
     }
   ],
-  "source_apk_sha256": "7a2dc1179e7d9c71a89f3bac8ce00b0bd61c01eecc0738866ef0f235bdb261cf",
-  "source_test_apk_sha256": "b214361a8c0d9fb54d159909f91477a14f193f9442cd65421b0a72e943ed5f64",
+  "source_apk_sha256": "c0e440675f927b8f4ae4cc9b620960c28b7b6df99fbfcd6a5482fde6b0625ab3",
+  "source_test_apk_sha256": "debd9d8416ec93955fc2dd600d7386b536bc02fdb8629a5e883cac2fef67319b",
   "limits_source": "https://developer.amazon.com/docs/app-submission/add-store-listing-information",
   "recommended_category": "Productivity; confirm the actual console category",
   "github_urls": {

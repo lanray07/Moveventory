@@ -41,9 +41,9 @@
       "scene": "dashboard",
       "headline": "Förbered flyttdagen",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/sv-SE-dashboard.png",
-      "premium_sha256": "269b6d2f276a8fb2b5048f733f9cc6e05294ad1291ff4286a7b99a8bddce6d94",
+      "premium_sha256": "68cf303cc61008d591a482d6685181fad30efa5ef6e22f5318bdaca80549e071",
       "native_alternative": "deliverables/validation/fire/screenshots/sv-SE-worldwide-dashboard.png",
-      "native_sha256": "c189d3a0f5f46971ab32adf9d5312c3ebb463372bfe5960606ef3ab3f353744c"
+      "native_sha256": "85e63ab6a97fbbabf92f286b855524ab910439a0f76b54d9d320cd3ee24b379a"
     },
     {
       "order": 2,
@@ -52,16 +52,16 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/sv-SE-finder.png",
       "premium_sha256": "a505170be864a2de5159ccacee538513d361672a9b93ed066bb4e64b273a6257",
       "native_alternative": "deliverables/validation/fire/screenshots/sv-SE-worldwide-finder.png",
-      "native_sha256": "edc07ba4815482be0fa0d626ebd3b7840598a84c3341a9eec0ae4c28fb1cdfc3"
+      "native_sha256": "2899b8552be2906d442085e3230698f2a1a1eec47d5d0ef49cedae4d0448cb37"
     },
     {
       "order": 3,
       "scene": "label-preview",
       "headline": "Skriv ut QR-etiketter till dina lådor",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/sv-SE-label-preview.png",
-      "premium_sha256": "75c7f6efd6c1d07c3e63a5ba4d2b0d1fe452eea9ef4b0ef4675df908bdae1742",
+      "premium_sha256": "404406250a144d72c995bba34377733a025c41b7eaa75f095b856f69b6b848de",
       "native_alternative": "deliverables/validation/fire/screenshots/sv-SE-worldwide-label-preview.png",
-      "native_sha256": "595f89e8057378d837a62d062d706f16f5900122cf19a1327ecda36a77edc92f"
+      "native_sha256": "0547e369e4c5d15b30589de69fa029bd240fbea7fbeaf2a3263c9b2ba2d9c8f5"
     },
     {
       "order": 4,
@@ -70,16 +70,16 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/sv-SE-contents.png",
       "premium_sha256": "aa150cf96cad1fa32dbb443cd8ee952a4e15a13cae8a105d4022279c93b594e7",
       "native_alternative": "deliverables/validation/fire/screenshots/sv-SE-worldwide-contents.png",
-      "native_sha256": "43a5624fd5b9d6e9f6a0550df2a4b5b4743141838f7a8daef3330bd47794337e"
+      "native_sha256": "488b9f1492e5e5f6af5658461cd60e3c3a494c131d8ec86717f25aa158e51651"
     },
     {
       "order": 5,
       "scene": "rooms",
       "headline": "Packa ett rum i taget",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/sv-SE-rooms.png",
-      "premium_sha256": "d2b5bf0266d478ab632044e9ecc939c839ded4756bc999bd8bf4647dce8c0aea",
+      "premium_sha256": "77b9a642c792d8d6ef70ef0cc010b7272d814cb307664b7f57c25f19abf75b4c",
       "native_alternative": "deliverables/validation/fire/screenshots/sv-SE-worldwide-rooms.png",
-      "native_sha256": "b1ac28ee982bf31d5a04b1416e011035b415afd6de8ebb0ab7395a96a50e9558"
+      "native_sha256": "a19e542a5a39cc80c6cfd7eef1edee95810d43371cc5fe21ebc5155bb99aa98e"
     },
     {
       "order": 6,
@@ -88,7 +88,7 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/sv-SE-tasks.png",
       "premium_sha256": "106ab90a74436a79fff1466dd8025201c3f2d863c893287cc1f34db2f71f02b2",
       "native_alternative": "deliverables/validation/fire/screenshots/sv-SE-worldwide-tasks.png",
-      "native_sha256": "fafe9028a050440357536b2c51f781bb390cc86a014f972ffdb57eb46f6f2401"
+      "native_sha256": "a8ad2633f8f5428a3fe8c368ef87c877cb1c6bf6f64ee157573ea04f4b7a0d03"
     },
     {
       "order": 7,
@@ -97,7 +97,7 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/sv-SE-trips.png",
       "premium_sha256": "601893cf6c3ff28b42fba8db02286dccc0f882a0b21eff70a0a045df99c4d816",
       "native_alternative": "deliverables/validation/fire/screenshots/sv-SE-worldwide-trips.png",
-      "native_sha256": "dc928b90a2a9f52b1f45ac9cbb38ab514a2832edf3da4fa713eefdc1bb0e8186"
+      "native_sha256": "b3e81bb6ccde73e3be3219859f4334bb2f411df86b32e6a174dfe7e755b075a7"
     },
     {
       "order": 8,
@@ -106,7 +106,7 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/sv-SE-budget.png",
       "premium_sha256": "859ca6fcbb49df646f23891387f02341247adcd3e9f493a741292f8904e9fb9d",
       "native_alternative": "deliverables/validation/fire/screenshots/sv-SE-worldwide-budget.png",
-      "native_sha256": "71376174534b93ba4677f54db379c2b7a644dca4318b4ba0c860a7bde1381318"
+      "native_sha256": "8397c900124ff3c1c2423b5f9fcca5ce967574b2d31aab646b93789b0f4ac4cf"
     },
     {
       "order": 9,
@@ -115,11 +115,11 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/sv-SE-quotes.png",
       "premium_sha256": "d86417602443069705a2308cea8d214c6b7c6649eac50f48420933104c0b8f17",
       "native_alternative": "deliverables/validation/fire/screenshots/sv-SE-worldwide-quotes.png",
-      "native_sha256": "f66c782a7f106c731f43c4d83e7f55146bc22d8fa350d9c235f921b7b60dcead"
+      "native_sha256": "326a888421e9060180b075a1295d08fe113012a662ceb3157d1b752b4f39698c"
     }
   ],
-  "source_apk_sha256": "7a2dc1179e7d9c71a89f3bac8ce00b0bd61c01eecc0738866ef0f235bdb261cf",
-  "source_test_apk_sha256": "b214361a8c0d9fb54d159909f91477a14f193f9442cd65421b0a72e943ed5f64",
+  "source_apk_sha256": "c0e440675f927b8f4ae4cc9b620960c28b7b6df99fbfcd6a5482fde6b0625ab3",
+  "source_test_apk_sha256": "debd9d8416ec93955fc2dd600d7386b536bc02fdb8629a5e883cac2fef67319b",
   "limits_source": "https://developer.amazon.com/docs/app-submission/add-store-listing-information",
   "recommended_category": "Productivity; confirm the actual console category",
   "github_urls": {

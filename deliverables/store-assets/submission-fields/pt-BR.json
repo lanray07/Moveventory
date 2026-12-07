@@ -43,7 +43,7 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/pt-BR-dashboard.png",
       "premium_sha256": "4f48ad077954658e493539af4c47878f7e54e2a455d4552794d2c1fcc457c5d4",
       "native_alternative": "deliverables/validation/fire/screenshots/pt-BR-worldwide-dashboard.png",
-      "native_sha256": "1bf73eaa09ca8f08ad9b326c587ee3ca159628c9bb62ff35ed19c46260e61b8c"
+      "native_sha256": "22e49684ecc310db24bb3865820c1f5485cb99893314b070cd7b5e05fbe8171b"
     },
     {
       "order": 2,
@@ -52,16 +52,16 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/pt-BR-finder.png",
       "premium_sha256": "1314a3b2774594ee94db036f5412eb0d8b1c88f8a5b320c4bffdb0570b509199",
       "native_alternative": "deliverables/validation/fire/screenshots/pt-BR-worldwide-finder.png",
-      "native_sha256": "8209dbf4d365fbd6c9e308f88a20d3198e4b7ae84583afc51dc0318de4e4412f"
+      "native_sha256": "ac5826f0f1d38f2619e6978870b114916e8a510863faff9c716e3b8ab4d7ca02"
     },
     {
       "order": 3,
       "scene": "label-preview",
       "headline": "Imprima etiquetas QR para suas caixas",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/pt-BR-label-preview.png",
-      "premium_sha256": "31f0e6a1f986c46f0c466d716bf11c1a00e57041f5dbb627cdce04de8fda2d66",
+      "premium_sha256": "e7e86e969ce5c64434a944eda311b6bb7e46d692cac61bd1e241e6258a126ceb",
       "native_alternative": "deliverables/validation/fire/screenshots/pt-BR-worldwide-label-preview.png",
-      "native_sha256": "67442f77e48319969128a211e7d154014ee80608a3693a887157722691176f85"
+      "native_sha256": "796c3ce04e31c3a390a6fd0e50b7c13cedcb601163d8f294138ef7ea404dace9"
     },
     {
       "order": 4,
@@ -70,16 +70,16 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/pt-BR-contents.png",
       "premium_sha256": "e0d7a7d462efda58f439811d36d086e32dcf9394c1fb0ba775521923c37d0fbb",
       "native_alternative": "deliverables/validation/fire/screenshots/pt-BR-worldwide-contents.png",
-      "native_sha256": "9c7de27dd4f9ad6baaa27a73df9c6854a649626b29fa2f99c9e175f7fd95b1d5"
+      "native_sha256": "86d49809a939c9a29e3edb9380828063c86e97b3e78d718ac0f21891af100d86"
     },
     {
       "order": 5,
       "scene": "rooms",
       "headline": "Organize um cômodo por vez",
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/pt-BR-rooms.png",
-      "premium_sha256": "bd2c6b2cd3170dbd8ec5f319f094bc23feacb8335079b6552aa73c03ea1a0613",
+      "premium_sha256": "eefb29866af2b73434cb6583c1ff747978954f37aef751a23637cd26acbb60e2",
       "native_alternative": "deliverables/validation/fire/screenshots/pt-BR-worldwide-rooms.png",
-      "native_sha256": "c4df63906a3c9e10607eb6216f3e4d7fd2d509c0b385b41654f3e65bd257451a"
+      "native_sha256": "dc5f2e9a681e9de640132c45a46faed30b53849c828b6a7e2030a1df24c2680a"
     },
     {
       "order": 6,
@@ -88,7 +88,7 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/pt-BR-tasks.png",
       "premium_sha256": "26558794816bc17b0a64b09371a7658831af3fc29d85a9e44eb1ed5854a861b3",
       "native_alternative": "deliverables/validation/fire/screenshots/pt-BR-worldwide-tasks.png",
-      "native_sha256": "289390cc10cade7c3c9c2aae51409da8d44c1d4245901a50d47467cd85c4a974"
+      "native_sha256": "14993a9a82bf5039116c21f034a89a53a9a3e3d6bdf6538374fe58d70f5a4eb0"
     },
     {
       "order": 7,
@@ -97,7 +97,7 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/pt-BR-trips.png",
       "premium_sha256": "c873251772760a81a86e90de7848ca7906b103f977fc3822c882a7dbc89acb82",
       "native_alternative": "deliverables/validation/fire/screenshots/pt-BR-worldwide-trips.png",
-      "native_sha256": "ec63a3b25a76f6db2aad65e77d73d421d159184736e3f7497a91af213c3e7fb6"
+      "native_sha256": "f6f40453fd76db830aaaff5f2ce4f078a42abf0acbb598c81124bac01d717524"
     },
     {
       "order": 8,
@@ -106,7 +106,7 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/pt-BR-budget.png",
       "premium_sha256": "53c22648c8532f2f3a04437b3f95e7bd4868cde2c8573e84a3ef775355c43308",
       "native_alternative": "deliverables/validation/fire/screenshots/pt-BR-worldwide-budget.png",
-      "native_sha256": "5b209cf67f5910718a60113aba6db3f6ca827b5b3250ac9f92275e04266cf2dc"
+      "native_sha256": "da2144d77687a137a8610630f561d1f98601a3f63575502d04f382c2a76ec4c6"
     },
     {
       "order": 9,
@@ -115,11 +115,11 @@
       "premium_candidate": "deliverables/validation/fire/premium-screenshots/pt-BR-quotes.png",
       "premium_sha256": "c335eca4cd21a43b8af052162ba1b98c45b078763f5fceb0dd01599a4878d18b",
       "native_alternative": "deliverables/validation/fire/screenshots/pt-BR-worldwide-quotes.png",
-      "native_sha256": "4796f9baaf771aa99d1f7250fc62130b42242ed2ca446fe3f455002e6512e825"
+      "native_sha256": "fd2d9de4d68f2722016c1f216cfcc4340065fd6cc8ab24fbdb8ff15b59b17304"
     }
   ],
-  "source_apk_sha256": "7a2dc1179e7d9c71a89f3bac8ce00b0bd61c01eecc0738866ef0f235bdb261cf",
-  "source_test_apk_sha256": "b214361a8c0d9fb54d159909f91477a14f193f9442cd65421b0a72e943ed5f64",
+  "source_apk_sha256": "c0e440675f927b8f4ae4cc9b620960c28b7b6df99fbfcd6a5482fde6b0625ab3",
+  "source_test_apk_sha256": "debd9d8416ec93955fc2dd600d7386b536bc02fdb8629a5e883cac2fef67319b",
   "limits_source": "https://developer.amazon.com/docs/app-submission/add-store-listing-information",
   "recommended_category": "Productivity; confirm the actual console category",
   "github_urls": {

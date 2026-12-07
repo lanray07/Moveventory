@@ -1,13 +1,9 @@
-No account, login, or test credentials are required. This is a touch-first Fire tablet app; Fire TV and Vega support are not established.
+No separate Moveventory account is required. Amazon account/store services and an internet connection are required to purchase or restore Premium. This is a touch-first Fire tablet app; Fire TV and Vega support are not established.
 
-Create a moving project, add a room and a box, then record an item with a distinctive name and quantity. Search for that item in Smart Box Finder and confirm the returned box and its last saved location. Similar items in different boxes should remain separate. Locations are user-entered records, not live tracking.
+Free: create one active project and up to 20 active boxes, add belongings and use basic Smart Box Finder. Search a distinctive item and confirm its recorded box/location. Duplicate names in different boxes remain separate. Locations are user-entered records. Open a single-label preview; creating a 21st box or using an advanced feature opens the Premium offer without deleting records.
 
-Open the box label preview and export a PDF sheet or PNG label. Check that its code, destination and handling flags match the box. Contents are excluded by default. A QR payload is an opaque identifier; another device needs the restored database to resolve it. Camera scanning and physical printing depend on the device and installed services.
+Premium: More shows the localized Amazon price for one-time lifetime access. Purchase through Amazon, then verify advanced Finder filters, QR scanning, PDF/PNG label exports, batch printing, insights and professional reports. A pending or failed purchase must not grant access. Restore purchases checks Amazon ownership and the receipt service. Previously verified access can work offline for up to 30 days; reconnect to refresh it. Existing records, inventory CSV and encrypted backup remain accessible without Premium.
 
-Test moving tasks, trip loading/delivery confirmations, stored quotes, expenses, and reports. Review report privacy options before export. Test backup/restore using disposable sample records and a password of at least 12 characters.
+QR payloads contain opaque identifiers, with contents excluded from labels by default. Another device needs the restored database. Optical scans and physical printing depend on device/services. Test tasks, trip box confirmations, expenses and quotations; review report privacy options before export.
 
-Voice search and spoken readout are optional and depend on installed speech services and supported languages. Typed input and touch controls remain available. The local assistant shows editable command proposals before Save.
-
-Deletion: More > Privacy & your data > Delete all local records. This is destructive; use disposable test data. More > Preferences > Clear search history clears recent/saved searches and filters.
-
-This signed candidate is retained as a draft and is not authorized for submission. Purchases and restore purchases are unavailable in this version. Billing integration, sandbox validation and physical-device checks remain release gates.
+Voice search/readout depends on installed speech services/languages; typed input and touch remain available. Command proposals require explicit Save. Use disposable data for backup/restore and deletion: More > Privacy & your data > Delete all local records. Deletion clears local verification, not Amazon ownership or transaction records.
