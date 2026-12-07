@@ -1,0 +1,14 @@
+{
+  "owner_approved": "2026-12-07",
+  "product_type": "ENTITLED",
+  "sku": "moveventory_premium_lifetime",
+  "base_price": "7.99",
+  "base_currency": "GBP",
+  "billing_period": "one-time; no subscription",
+  "free_active_projects": 1,
+  "free_non_archived_boxes_per_project": 20,
+  "free_label_access": "single-label previews; printing/export requires Premium",
+  "always_accessible": ["existing records", "basic inventory CSV export", "encrypted backup and restore"],
+  "store_price_source": "Amazon ProductDataResponse; never a hardcoded runtime price",
+  "publication_status": "not submitted; production billing deployment and validation pending"
+}

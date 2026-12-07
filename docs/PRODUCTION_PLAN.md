@@ -17,7 +17,7 @@ The original master brief remains the acceptance contract. Implemented code and 
 
 - Complete the broader structured voice commands and assistant workflows. Existing search/readout must retain typed/touch alternatives. A room task template is not a complete AI assistant.
 - Review the implemented optional planning fields, structure duplication, room checklists, quote service comparisons, insights and document/photo management against every detailed master-brief acceptance case. Review the implemented local planning tools, household room assignments, loose-item metadata/reboxing and confirmed storage retrieval. Broader free-form command interpretation and richer explanations are separate engineering work; external AI is optional.
-- Finish approved Amazon purchase, entitlement and restore integration with server receipt verification. SKU, Amazon app authentication public key and a verification service are not configured in this repository. Do not grant ownership based solely on a client callback.
+- Deploy and configure the implemented Amazon receipt verifier after hosting approval. The approved SKU, public app authentication key, purchase/restore integration and encrypted entitlements are implemented; App Tester/live RVS Cloud Sandbox purchase, restore and outage cases pass. Production credentials, HTTPS deployment, LAT/refund/account-switching checks and the final signed 0.6.0 remain release gates. Do not grant ownership based solely on a client callback.
 - Review nine native and premium composed screenshot candidates per locale, and select the strongest allowed set for the actual submission form. Obtain reviewed store copy for each approved listing locale. Draft rendering captures are evidence, not final store assets.
 
 ## External release evidence
@@ -28,4 +28,4 @@ The original master brief remains the acceptance contract. Implemented code and 
 - Exercise real Amazon sandbox purchase/restore/error/refund cases after approved configuration. Confirm current account-specific submission requirements.
 - Review trademark/marketplace conflicts, demand, final offer and developer privacy/support information.
 - Complete accessibility/manual assistive-technology, security/dependency and supported Fire-device checks; configure a user-owned production signing key.
-- Obtain authorization for store submission. Git pushes do not authorize account changes, purchases or production publishing.
+- The owner authorized submission after Premium billing is finished, and confirmed the export declaration. Complete the remaining release checks before exercising that authorization. New paid infrastructure remains unauthorized; Git pushes alone do not authorize it.

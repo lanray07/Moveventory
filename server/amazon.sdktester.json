@@ -1,0 +1,8 @@
+{
+  "moveventory_premium_lifetime": {
+    "itemType": "ENTITLED",
+    "price": 7.99,
+    "title": "Moveventory Premium - disposable sandbox test",
+    "description": "QA entitlement only. No real payment or production access."
+  }
+}

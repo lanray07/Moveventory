@@ -558,4 +558,25 @@
   <string name="command_status">Status</string>
   <string name="voice_command_help">Perintah: “%1$s cangkir”, “%2$s 3 cangkir”, atau “%3$s KIT-001” diikuti status yang ditampilkan. Gunakan angka untuk jumlah. Tinjau dan konfirmasikan setiap saran.</string>
   <string name="review_command">Tinjau perintah</string>
+  <string name="billing_active">Premium aktif.</string>
+  <string name="billing_already_owned">Akun ini sudah memiliki Premium. Memulihkan…</string>
+  <string name="billing_buy">Buka Premium</string>
+  <string name="billing_checking">Pemeriksaan pembelian...</string>
+  <string name="billing_failed">Pembelian belum selesai. periksa akun Amazon Anda dan coba lagi.</string>
+  <string name="billing_features">Proyek dan kotak tanpa batas · pencarian lanjutan · cetak label QR · analisis dan laporan</string>
+  <string name="billing_free">Gratis: satu proyek aktif, hingga %1$s kotak, pencarian dasar, dan pratinjau label satu per satu.</string>
+  <string name="billing_keep">Catatan yang ada, ekspor dasar, dan cadangan terenkripsi tetap dapat diakses tanpa Premium.</string>
+  <string name="billing_network">Amazon dan layanan kami memverifikasi pembelian secara online. Catatan barang tetap tersimpan di perangkat ini. Hubungkan setidaknya setiap 30 hari untuk memperbarui verifikasi Premium.</string>
+  <string name="billing_not_owned">Tidak ditemukan pembelian Premium aktif untuk akun Amazon ini.</string>
+  <string name="billing_offer">Bayar sekali. Gunakan Premium untuk pindahan berikutnya. Tanpa langganan.</string>
+  <string name="billing_pending">Amazon menunggu persetujuan pembelian. Premium aktif setelah persetujuan dan verifikasi.</string>
+  <string name="billing_preview">Pratinjau label gratis. Gunakan Premium untuk mencetak atau mengekspor.</string>
+  <string name="billing_price">Pembelian sekali bayar: %1$s</string>
+  <string name="billing_ready">Harga Anda datang langsung dari Amazon.</string>
+  <string name="billing_restore">Pulihkan pembelian</string>
+  <string name="billing_restored">Premium dipulihkan.</string>
+  <string name="billing_restoring">Restorasi pembelian...</string>
+  <string name="billing_retry">Pembelian belum dapat diverifikasi. Hubungkan kembali dan pulihkan pembelian. Catatan yang ada tetap dapat diakses.</string>
+  <string name="billing_unavailable">Pembelian tidak tersedia pada perangkat ini atau belum dikonfigurasi.</string>
+  <string name="billing_verifying">Periksa pembelian Anda...</string>
 </resources>

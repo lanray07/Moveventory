@@ -57,7 +57,7 @@ private data class LabelPreviewResult(val bitmap: android.graphics.Bitmap? = nul
     }
     val preview = previewState.bitmap
     DisposableEffect(preview) { onDispose { preview?.recycle() } }
-    val header: @Composable () -> Unit = { TextButton(back) { Icon(Icons.AutoMirrored.Outlined.ArrowBack, null); Text(tr(R.string.back)) }; PageTitle(tr(R.string.labels), tr(R.string.labels_hint))
+    val header: @Composable () -> Unit = { TextButton(back) { Icon(Icons.AutoMirrored.Outlined.ArrowBack, null); Text(tr(R.string.back)) }; PageTitle(tr(R.string.labels), tr(R.string.labels_hint)); Text(tr(R.string.billing_preview), style = MaterialTheme.typography.bodySmall)
     }
     val controls: @Composable () -> Unit = { Panel {
             Row(verticalAlignment = Alignment.CenterVertically) { Text(countText(R.plurals.selected_boxes_count, records.size), Modifier.weight(1f), style = MaterialTheme.typography.titleMedium)

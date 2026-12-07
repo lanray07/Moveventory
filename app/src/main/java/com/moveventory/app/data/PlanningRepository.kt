@@ -89,6 +89,7 @@ suspend fun InventoryRepository.deleteProject(id:String) {
 suspend fun InventoryRepository.duplicateProject(id:String,name:String):Project=database.withTransaction {
     require(name.isNotBlank() && name.length<=100)
     val s=snapshot(); val original=requireNotNull(s.projects.find { it.id==id }); val p=original.copy(id=BoxQr.newId(),name=name.trim(),movingDate="",archived=false)
+    if (!com.moveventory.app.billing.PremiumPolicy.canCreateProject(premiumAccess(), s.projects.count { !it.archived })) throw com.moveventory.app.billing.PremiumRequired()
     dao.project(p)
     // Structure only: no belongings, money, private documents, history or delivery confirmations.
     val roomIds=mutableMapOf<String,String>()
@@ -190,7 +191,10 @@ suspend fun InventoryRepository.replaceAttachment(id:String,name:String,mime:Str
 }
 
 suspend fun InventoryRepository.saveProject(p:Project)=database.withTransaction {
-    val s=snapshot(); InventoryRepository.validateSnapshot(s.copy(projects=s.projects.filter { it.id!=p.id }+p)); dao.project(p)
+    val s=snapshot()
+    val old=s.projects.find { it.id==p.id }
+    if (!p.archived && (old==null || old.archived) && !com.moveventory.app.billing.PremiumPolicy.canCreateProject(premiumAccess(), s.projects.count { !it.archived && it.id!=p.id })) throw com.moveventory.app.billing.PremiumRequired()
+    InventoryRepository.validateSnapshot(s.copy(projects=s.projects.filter { it.id!=p.id }+p)); dao.project(p)
 }
 
 suspend fun InventoryRepository.duplicateBox(id:String)=database.withTransaction {

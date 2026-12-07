@@ -21,6 +21,7 @@ Debug package: `com.moveventory.app.debug`. Production package: `com.moveventory
 python tools/localization.py --validate
 python tools/validate_store_copy.py
 python -m unittest discover -s tools -p "test_*.py"
+node --test server/test/*.test.mjs
 ./gradlew.bat :app:testDebugUnitTest :app:lintDebug :app:assembleDebug :app:assembleRelease
 $env:ANDROID_SERIAL = 'your-test-device-id'
 ./gradlew.bat :app:connectedDebugAndroidTest
@@ -40,9 +41,9 @@ Print studio offers A4, US Letter, individual and custom layouts, partial-sheet 
 
 ## Privacy, language & voice
 
-Records remain in private Android storage, with automatic Android backups disabled. Password-encrypted local backups preserve IDs and are validated before a confirmed transactional replacement. The database itself is not separately encrypted. No app INTERNET permission, analytics or remote AI is configured.
+Records remain in private Android storage, with automatic Android backups disabled. Password-encrypted local backups preserve IDs and are validated before a confirmed transactional replacement. The database itself is not separately encrypted. INTERNET permission supports Amazon billing and HTTPS receipt verification; household records are not sent to the verifier. No analytics or remote AI is configured. See PRIVACY.md for billing data and device-service disclosures.
 
-558 interface strings and required plural quantities cover 22 locale variants: en-GB, en-US, en-AU, es-ES, es-419, fr-FR, fr-CA, de-DE, it-IT, pt-BR, pt-PT, nl-NL, pl-PL, sv-SE, ja-JP, hi-IN, ar, tr-TR, id-ID, ko-KR, zh-Hans and zh-Hant. Translations are drafts awaiting native-language review. Arabic uses RTL layout. Users can select a language or use device defaults; unsupported languages fall back to English. Numeric fields accept local digits and separators; financial validation respects currency precision.
+579 interface strings and required plural quantities cover 22 locale variants: en-GB, en-US, en-AU, es-ES, es-419, fr-FR, fr-CA, de-DE, it-IT, pt-BR, pt-PT, nl-NL, pl-PL, sv-SE, ja-JP, hi-IN, ar, tr-TR, id-ID, ko-KR, zh-Hans and zh-Hant. Translations are drafts awaiting native-language review. Arabic uses RTL layout. Users can select a language or use device defaults; unsupported languages fall back to English. Numeric fields accept local digits and separators; financial validation respects currency precision.
 
 Offline translation regeneration is optional: install `requirements-localization.txt`, run `python tools/prepare_translation_model.py`, then `python tools/translate_local.py`. The pinned development model processes public interface copy only. Model weights stay in ignored `tmp/` and are not bundled in the APK. No translation credentials or paid provider are required. Regional adaptation and grammar still need review.
 
@@ -60,9 +61,11 @@ Voice provides push-to-talk search transcription for review and optional user-in
 
 ## Commercial configuration & release
 
-Pricing, SKU and Premium limits remain proposals. This development build does not sell or simulate entitlements. Amazon purchasing, receipt verification, restore tests and approved commercial configuration are still required. Release builds are unsigned. Keep signing keys outside this repository; use a user-owned key before any installation or submission of a release artifact.
+The owner approved £7.99 once for lifetime Premium, SKU `moveventory_premium_lifetime`, with a free download, one active project and 20 boxes. Basic Finder/voice, label previews, existing records, inventory CSV and encrypted backup remain accessible. Premium adds unlimited projects/boxes, advanced Finder, QR scanning, label export/printing, insights and professional reports. The price shown to users comes from Amazon's localized product response. See [billing configuration](docs/PREMIUM_BILLING.md) and [approved offer](docs/PREMIUM_OFFER.json).
 
-Optional owner signing is wired through the four `MOVEVENTORY_SIGNING_*` variables in `.env.example`. Gradle reads process environment variables; it does not automatically load that file. All four must be supplied together, with the keystore kept outside the checkout. With none configured, release output remains unsigned. No production key has been created or tested in this task.
+Version 0.6.0 implements Appstore SDK purchasing, restore, server receipt verification and encrypted signed offline leases. A complete App Tester/live RVS Cloud Sandbox purchase/restore/outage test passed on the owned Fire QA device. This does not verify production billing. The production HTTPS service and server-only credentials remain unconfigured; purchases fail closed without valid configuration. Do not submit the older signed 0.5.0 APK as the Premium build.
+
+Owner signing is wired through the four `MOVEVENTORY_SIGNING_*` variables in `.env.example`. Gradle reads process environment variables; it does not automatically load that file. All four must be supplied together, with the keystore kept outside the checkout. With none configured, release output remains unsigned. A dedicated owner key signed 0.5.0 previously; only its public certificate is tracked. Preserve that signing identity for updates. Before signing 0.6.0, configure the public billing URL/key, run `:app:validateProductionBilling`, and verify the deployed service and store flows.
 
 The Fire candidate asset pack is generated with `python tools/package_store_assets.py` after device captures exist. It contains nine native screens per locale, candidate listing copy, and 114/512 px store icon variants. Native-language review, final commercial approval and account-specific submission checks remain required; the script never uploads anything.
 

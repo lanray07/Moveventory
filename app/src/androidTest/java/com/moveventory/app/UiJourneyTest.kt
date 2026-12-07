@@ -22,6 +22,7 @@ class UiJourneyTest {
     private lateinit var previousReminderMarks:Map<String,*>
     @Before fun setup() {
         vm = ViewModelProvider(rule.activity)[AppViewModel::class.java]
+        premiumFeatureFixture(vm)
         runBlocking {
             previousPreferences = rule.activity.preferences.data.first()
             previousReminderMarks=rule.activity.getSharedPreferences("reminder-deliveries",android.content.Context.MODE_PRIVATE).all.toMap()

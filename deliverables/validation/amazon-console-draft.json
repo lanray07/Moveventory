@@ -712,11 +712,10 @@
   "rating_answers_entered": 13,
   "rating_fields_unanswered": [],
   "pending": [
-    "Export/import compliance certification by an authorized owner",
-    "Final country/distribution and optional SKU review",
-    "Purchase integration and sandbox validation",
-    "Native-language and broader release reviews",
-    "Final supported-device review and broader signed-release testing"
+    "Production receipt hosting approval and protected server configuration",
+    "Deployed verifier/LAT/refund/account-switch validation and signed 0.6.0",
+    "Replace old 0.5.0 binary, notes, app descriptions and galleries",
+    "Native-language and broader device/privacy/accessibility release reviews"
   ],
   "defaults_not_commercially_approved": {
     "distribution": "All countries and regions"
@@ -761,7 +760,9 @@
   "approved_owner_choices": {
     "intended_audience": "18+ only",
     "download_price": "Free",
-    "publication": "Do not publish"
+    "publication": "Submit after Premium billing is finished and verified",
+    "premium_offer": "GBP 7.99 one-time lifetime; one active project and 20 boxes free",
+    "export_declaration_confirmed": true
   },
   "audience_price_reload_verified": true,
   "privacy_questionnaire": {
@@ -770,6 +771,7 @@
     "collected_types": [
       "Address",
       "Contacts / Phone Logs",
+      "Device or other ID",
       "Files and doc",
       "In-app search history",
       "Name",
@@ -777,6 +779,7 @@
       "Other user-generated content",
       "Photos",
       "Purchase history",
+      "User IDs",
       "Voice or sound recordings"
     ],
     "all_rows_reopened_and_verified_after_fresh_navigation": true,
@@ -797,9 +800,11 @@
       },
       {
         "type": "User IDs",
-        "collected": false,
+        "collected": true,
         "third_party_transfer": false,
-        "purposes": []
+        "purposes": [
+          "App functionality"
+        ]
       },
       {
         "type": "Address",
@@ -869,9 +874,11 @@
       },
       {
         "type": "Device or other ID",
-        "collected": false,
+        "collected": true,
         "third_party_transfer": false,
-        "purposes": []
+        "purposes": [
+          "App functionality"
+        ]
       },
       {
         "type": "Advertising ID",
@@ -1042,7 +1049,16 @@
       "https://developer.amazon.com/docs/app-submission/appstore-privacy-labels",
       "https://developer.amazon.com/docs/policy-center/privacy-security",
       "https://developer.amazon.com/docs/app-submission/user-account-and-data-deletion"
-    ]
+    ],
+    "billing_update": {
+      "version": "0.6.0",
+      "changed_rows": [
+        "User IDs",
+        "Device or other ID"
+      ],
+      "saved_and_reopened_after_reload": true,
+      "rationale": "App-specific Amazon account/receipt verification and connection identifiers; provider-processing exceptions applied. Hosting retention still requires review."
+    }
   },
   "account_creation": false,
   "data_deletion_available": true,
@@ -1055,14 +1071,15 @@
     "testing_instructions_file": "docs/AMAZON_TESTING_INSTRUCTIONS.txt",
     "testing_instructions_entered_in_open_form": true,
     "testing_instructions_persisted_before_binary_upload": false,
-    "testing_instructions_note": "Revised notes retained after signed APK upload and page reload.",
+    "testing_instructions_note": "Live notes were revised to 1687 characters for the old 0.5.0 draft. They still describe unavailable purchasing and require replacement for 0.6.0.",
     "export_compliance_checked": false,
     "publication_date": "",
     "submit_for_review_clicked": false,
     "navigation_note": "Back to Tracks followed by immediate policy navigation produced an undefined-route error; the known valid setup URL recovered the saved draft.",
     "testing_instructions_persisted_after_binary_upload": true,
-    "testing_instructions_characters": 1694,
-    "export_compliance_note": "Unchecked in final live form. The control reappeared checked after reload; the unchecked state is not reliably persisted. Owner must assess and explicitly review certification before submission. No certification or Submit for Review action was taken."
+    "testing_instructions_characters": 1687,
+    "export_compliance_note": "Owner explicitly confirmed and authorized certification. Checkbox has not been selected by the agent for the new Premium candidate.",
+    "export_owner_confirmed": true
   },
   "ci": {
     "commit": "a85e9ffbe86edf64245a0e4fa425ad5521fa356a",
@@ -1087,5 +1104,40 @@
     "device_selections": "Amazon automatic defaults retained for draft review; not certification of physical device compatibility",
     "submitted": false,
     "published": false
+  },
+  "premium_iap": {
+    "status": "Ready to Submit; draft only",
+    "id": "amzn1.dex.title.ebe33e35ce914246b794835f88ef139f",
+    "sku": "moveventory_premium_lifetime",
+    "type": "ENTITLED",
+    "base_currency": "GBP",
+    "base_price": "7.99",
+    "localized_descriptions_saved_and_reload_verified": [
+      "en-US",
+      "en-GB",
+      "en-AU",
+      "de-DE",
+      "es-ES",
+      "fr-FR",
+      "it-IT",
+      "ja-JP",
+      "pt-BR",
+      "zh-Hans"
+    ],
+    "icons_uploaded": [
+      "en-US"
+    ],
+    "prices": {
+      "CAD": "14.76",
+      "EUR": "9.59",
+      "INR": "965.23",
+      "JPY": "1668",
+      "AUD": "15.75",
+      "USD": "10.37",
+      "MXN": "204.96",
+      "GBP": "7.99",
+      "BRL": "59.15"
+    },
+    "submitted": false
   }
 }

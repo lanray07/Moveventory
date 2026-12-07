@@ -558,4 +558,25 @@
   <string name="command_status">状态</string>
   <string name="voice_command_help">命令示例：“%1$s 杯子”、“%2$s 3 杯子”，或在“%3$s KIT-001”后输入界面显示的状态。数量请使用数字。请检查并确认每项建议。</string>
   <string name="review_command">检查命令</string>
+  <string name="billing_active">Premium已启用。</string>
+  <string name="billing_already_owned">此账户已购买Premium。正在恢复…</string>
+  <string name="billing_buy">解锁Premium</string>
+  <string name="billing_checking">查看購買...</string>
+  <string name="billing_failed">購買未完成,請檢查您的 Amazon 帳戶,然後再試一次。</string>
+  <string name="billing_features">不限项目和箱子数量 · 高级搜索 · QR标签打印 · 分析与报告</string>
+  <string name="billing_free">免费版：1个进行中的项目、最多%1$s个箱子、基本搜索和单张标签预览。</string>
+  <string name="billing_keep">即使没有Premium，现有记录、基本导出和加密备份仍可使用。</string>
+  <string name="billing_network">Amazon和我们的服务会在线验证购买。物品记录保存在此设备上。请至少每30天联网一次，以更新Premium验证。</string>
+  <string name="billing_not_owned">未找到此Amazon账户的有效Premium购买记录。</string>
+  <string name="billing_offer">一次购买，今后搬家也能使用Premium。无需订阅。</string>
+  <string name="billing_pending">Amazon正在等待购买批准。批准并验证后，Premium即可启用。</string>
+  <string name="billing_preview">标签预览免费。打印或导出标签需要Premium。</string>
+  <string name="billing_price">一次性购买：%1$s</string>
+  <string name="billing_ready">您的价格直接来自亚马逊。</string>
+  <string name="billing_restore">恢复购买</string>
+  <string name="billing_restored">已恢复Premium。</string>
+  <string name="billing_restoring">恢复购买...</string>
+  <string name="billing_retry">暂时无法验证购买。请重新联网并恢复购买。现有记录仍可使用。</string>
+  <string name="billing_unavailable">購買在這個裝置上不可用,或尚未配置。</string>
+  <string name="billing_verifying">查看您的購買...</string>
 </resources>

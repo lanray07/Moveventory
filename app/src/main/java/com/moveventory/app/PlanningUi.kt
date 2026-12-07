@@ -111,11 +111,11 @@ import androidx.room.withTransaction
     if(operations) { OperationsScreen(data,project,vm,activity) { operations=false }; return }
     val expenses = data.expenses.filter { it.projectId == project.id }; val quotes = data.quotes.filter { it.projectId == project.id }
     LazyColumn(contentPadding = PaddingValues(22.dp), verticalArrangement = Arrangement.spacedBy(18.dp)) {
-        item { PageTitle(tr(R.string.more), tr(R.string.offline)); OutlinedButton({ insights=true }) { Text(tr(R.string.insights)) }; OutlinedButton({ unpacking=true }) { Text(tr(R.string.unpacking_dashboard)) } }
+        item { PageTitle(tr(R.string.more), tr(R.string.offline)); OutlinedButton({ vm.premiumAction { insights=true } }) { Text(tr(R.string.insights)) }; OutlinedButton({ unpacking=true }) { Text(tr(R.string.unpacking_dashboard)) } }
         item { Panel { Text(tr(R.string.operations),style=MaterialTheme.typography.titleLarge); Text(tr(R.string.operations_note)); Button({ operations=true }) { Text(tr(R.string.operations)) } } }
         item { Panel { Text(tr(R.string.project), style = MaterialTheme.typography.titleLarge)
             Text(project.name); TextButton({ details=true }) { Text(tr(R.string.planning_details)) }; FlowRow { TextButton({ editProject = true }) { Text(tr(R.string.edit_project)) }
-                TextButton({ vm.run { vm.repository.dao.project(project.copy(archived = !project.archived)) } }) { Text(tr(R.string.archive_project)) }
+                TextButton({ vm.run { vm.repository.saveProject(project.copy(archived = !project.archived)) } }) { Text(tr(R.string.archive_project)) }
                 TextButton({ duplicate=true }) { Text(tr(R.string.duplicate_project)) }; TextButton({ deleteProject=true }) { Text(tr(R.string.delete_project)) } }
         } }
         item { Panel {
@@ -149,7 +149,7 @@ import androidx.room.withTransaction
         item { Panel { Text(tr(R.string.backup), style = MaterialTheme.typography.titleLarge); Text(tr(R.string.backup_note), style = MaterialTheme.typography.bodySmall)
             FlowRow(horizontalArrangement = Arrangement.spacedBy(10.dp)) { OutlinedButton({ backup = false }) { Text(tr(R.string.backup)) }; OutlinedButton({ backup = true }) { Text(tr(R.string.restore)) } }
         } }
-        item { Panel { Text(tr(R.string.premium), style = MaterialTheme.typography.titleLarge); Text(tr(R.string.premium_note)) } }
+        item { PremiumPanel(vm) }
         item { Panel { Text(tr(R.string.privacy), style = MaterialTheme.typography.titleLarge); Text(tr(R.string.privacy_body)); TextButton({ deleteAll = true }) { Text(tr(R.string.delete_all), color = MaterialTheme.colorScheme.error) }; Text(tr(R.string.legal_note), style = MaterialTheme.typography.bodySmall) } }
     }
     if(quiet) QuietHoursDialog(vm) { quiet=false }

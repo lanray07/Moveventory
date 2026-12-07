@@ -1,5 +1,6 @@
 """Copy verified local artifacts and produce a hash manifest. Does not build or publish."""
 import csv
+import argparse
 import hashlib
 import json
 from pathlib import Path
@@ -9,6 +10,9 @@ from localization import TARGETS
 
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/'deliverables'
+parser=argparse.ArgumentParser(description=__doc__)
+parser.add_argument('--preserve-release', action='store_true', help='Refresh other evidence without replacing a previously signed release candidate.')
+options=parser.parse_args()
 
 def copy(source, target):
     source=ROOT/source; target=OUT/target
@@ -17,7 +21,7 @@ def copy(source, target):
 
 copy('app/build/outputs/apk/debug/app-debug.apk','android/debug/Moveventory-debug.apk')
 metadata=ROOT/'app/build/outputs/apk/release/output-metadata.json'
-if metadata.is_file():
+if metadata.is_file() and not options.preserve_release:
     apk_dir=metadata.parent.resolve()
     actual=(apk_dir/json.loads(metadata.read_text(encoding='utf-8'))['elements'][0]['outputFile']).resolve()
     assert actual.parent==apk_dir and actual.suffix=='.apk'

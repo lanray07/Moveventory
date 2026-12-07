@@ -558,4 +558,25 @@
   <string name="command_status">Status</string>
   <string name="voice_command_help">Kommandon: ”%1$s muggar”, ”%2$s 3 muggar” eller ”%3$s KIT-001” följt av en visad status. Använd siffror för antal. Granska och bekräfta varje förslag.</string>
   <string name="review_command">Granska kommando</string>
+  <string name="billing_active">Premium är aktivt.</string>
+  <string name="billing_already_owned">Det här kontot har redan Premium. Återställer…</string>
+  <string name="billing_buy">Lås upp Premium</string>
+  <string name="billing_checking">Kontrollera inköp...</string>
+  <string name="billing_failed">Köpet är inte slutfört. kontrollera ditt Amazon-konto och försök igen.</string>
+  <string name="billing_features">Obegränsat med projekt och lådor · avancerad sökning · utskrivbara QR-etiketter · analyser och rapporter</string>
+  <string name="billing_free">Gratis: ett aktivt projekt, upp till %1$s lådor, enkel sökning och förhandsvisning av enskilda etiketter.</string>
+  <string name="billing_keep">Befintliga uppgifter, grundläggande export och krypterade säkerhetskopior är tillgängliga utan Premium.</string>
+  <string name="billing_network">Amazon och vår tjänst verifierar köp online. Ditt inventarium stannar på den här enheten. Anslut minst var 30:e dag för att förnya verifieringen av Premium.</string>
+  <string name="billing_not_owned">Inget aktivt Premium-köp hittades för det här Amazon-kontot.</string>
+  <string name="billing_offer">Betala en gång. Premium för framtida flyttar. Ingen prenumeration.</string>
+  <string name="billing_pending">Amazon väntar på att köpet godkänns. Premium aktiveras efter godkännande och verifiering.</string>
+  <string name="billing_preview">Förhandsvisa etiketter gratis. Uppgradera till Premium för att skriva ut eller exportera.</string>
+  <string name="billing_price">Engångsköp: %1$s</string>
+  <string name="billing_ready">Priset kommer direkt från Amazon.</string>
+  <string name="billing_restore">Återställ köp</string>
+  <string name="billing_restored">Premium har återställts.</string>
+  <string name="billing_restoring">Återställer inköp...</string>
+  <string name="billing_retry">Köpen kunde inte verifieras. Anslut igen och återställ dina köp. Befintliga uppgifter är fortfarande tillgängliga.</string>
+  <string name="billing_unavailable">Inköp är inte tillgängliga på denna enhet eller inte konfigureras ännu.</string>
+  <string name="billing_verifying">Kontrollera din inköp...</string>
 </resources>

@@ -558,4 +558,25 @@
   <string name="command_status">स्थिति</string>
   <string name="voice_command_help">कमांड: “%1$s कप”, “%2$s 3 कप” या “%3$s KIT-001” के बाद दिखाई गई स्थिति लिखें। मात्रा के लिए अंकों का उपयोग करें। हर सुझाव की जाँच करके पुष्टि करें।</string>
   <string name="review_command">कमांड की समीक्षा करें</string>
+  <string name="billing_active">Premium सक्रिय है।</string>
+  <string name="billing_already_owned">इस खाते में पहले से Premium है। बहाल किया जा रहा है…</string>
+  <string name="billing_buy">Premium अनलॉक करें</string>
+  <string name="billing_checking">खरीदारी की जांच...</string>
+  <string name="billing_failed">खरीद पूरा नहीं हुआ. अपने अमेज़ॅन खाते की जांच करें और फिर से कोशिश करें.</string>
+  <string name="billing_features">असीमित प्रोजेक्ट और डिब्बे · उन्नत खोज · QR लेबल प्रिंटिंग · विश्लेषण और रिपोर्ट</string>
+  <string name="billing_free">मुफ़्त: एक सक्रिय प्रोजेक्ट, अधिकतम %1$s डिब्बे, बुनियादी खोज और एक-एक लेबल का पूर्वावलोकन।</string>
+  <string name="billing_keep">Premium के बिना भी मौजूदा रिकॉर्ड, बुनियादी निर्यात और एन्क्रिप्टेड बैकअप उपलब्ध रहते हैं।</string>
+  <string name="billing_network">Amazon और हमारी सेवा खरीदारी का ऑनलाइन सत्यापन करती हैं। सामान के रिकॉर्ड इसी डिवाइस पर रहते हैं। Premium सत्यापन नवीनीकृत करने के लिए कम से कम हर 30 दिन में इंटरनेट से जुड़ें।</string>
+  <string name="billing_not_owned">इस Amazon खाते के लिए कोई सक्रिय Premium खरीद नहीं मिली।</string>
+  <string name="billing_offer">एक बार भुगतान करें। अगली बार घर बदलने पर भी Premium इस्तेमाल करें। कोई सदस्यता नहीं।</string>
+  <string name="billing_pending">Amazon खरीद की मंज़ूरी का इंतज़ार कर रहा है। मंज़ूरी और सत्यापन के बाद Premium सक्रिय होगा।</string>
+  <string name="billing_preview">लेबल का पूर्वावलोकन मुफ़्त है। प्रिंट या निर्यात करने के लिए Premium लें।</string>
+  <string name="billing_price">एकमुश्त खरीद: %1$s</string>
+  <string name="billing_ready">आपकी कीमत सीधे अमेज़ॅन से आती है।</string>
+  <string name="billing_restore">खरीदारी बहाल करें</string>
+  <string name="billing_restored">Premium बहाल हो गया।</string>
+  <string name="billing_restoring">खरीदें पुनर्स्थापित...</string>
+  <string name="billing_retry">अभी खरीदारी सत्यापित नहीं हो सकी। फिर से कनेक्ट करके खरीदारी बहाल करें। मौजूदा रिकॉर्ड उपलब्ध रहते हैं।</string>
+  <string name="billing_unavailable">खरीदें इस डिवाइस पर उपलब्ध नहीं हैं या अभी तक कॉन्फ़िगर नहीं हैं।</string>
+  <string name="billing_verifying">अपनी खरीद की जांच करें...</string>
 </resources>

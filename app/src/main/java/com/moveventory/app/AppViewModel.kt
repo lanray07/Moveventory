@@ -19,7 +19,10 @@ data class UserSettings(val locale: String = "", val dark: Boolean = false, val 
     val recent: List<String> = emptyList(), val saved: List<String> = emptyList(),val appLock:Boolean=false,val quietStart:String="22:00",val quietEnd:String="08:00")
 
 class AppViewModel(application: Application) : AndroidViewModel(application) {
-    val repository = InventoryRepository(InventoryDatabase.open(application),AttachmentCipher(application))
+    val billing = com.moveventory.app.billing.AmazonBilling(application, viewModelScope)
+    val showPremium = MutableStateFlow(false)
+    fun premiumAction(action: () -> Unit) { if (billing.isPremium()) action() else showPremium.value = true }
+    val repository = InventoryRepository(InventoryDatabase.open(application),AttachmentCipher(application),billing::isPremium)
     private val dao = repository.dao
     val selectedProject = MutableStateFlow("")
     val query = MutableStateFlow("")
@@ -49,7 +52,7 @@ class AppViewModel(application: Application) : AndroidViewModel(application) {
     } }
 
     @OptIn(kotlinx.coroutines.ExperimentalCoroutinesApi::class, kotlinx.coroutines.FlowPreview::class)
-    val results = combine(snapshot, project, query.debounce(120), filter) { s, p, q, f -> arrayOf(s, p, q, f) }
+    val results = combine(snapshot, project, query.debounce(120), filter, billing.state) { s, p, q, f, b -> arrayOf(s, p, q, if(b.premium) f else FinderFilter()) }
         .mapLatest { values ->
             val s = values[0] as Snapshot; val p = values[1] as Project?; val q = values[2] as String; val f = values[3] as FinderFilter
             val indexed = if (SearchText.query(q).isNotEmpty()) dao.search(SearchText.query(q)).toSet() else null
@@ -74,20 +77,24 @@ class AppViewModel(application: Application) : AndroidViewModel(application) {
 
     fun run(action: suspend () -> Unit) { viewModelScope.launch(Dispatchers.IO) {
         synchronized(running) { running.incrementAndGet(); busy.value = true }
-        try { action() } catch (_: Exception) { error.value = true } finally { synchronized(running) { busy.value = running.decrementAndGet()>0 } }
+        try { action() } catch (_: com.moveventory.app.billing.PremiumRequired) { showPremium.value = true }
+        catch (_: Exception) { error.value = true } finally { synchronized(running) { busy.value = running.decrementAndGet()>0 } }
     } }
     fun quietHours(start:String,end:String)=run { java.time.LocalTime.parse(start); java.time.LocalTime.parse(end); getApplication<Application>().preferences.edit { it[stringPreferencesKey("quiet_start")]=start; it[stringPreferencesKey("quiet_end")]=end } }
     fun setting(key: String, value: String) = run { getApplication<Application>().preferences.edit { it[stringPreferencesKey(key)] = value } }
     fun setting(key: String, value: Boolean) = run { getApplication<Application>().preferences.edit { it[booleanPreferencesKey(key)] = value } }
     fun rememberSearch(save: Boolean = false) = run {
+        if (save && !billing.isPremium()) throw com.moveventory.app.billing.PremiumRequired()
         val q = query.value.trim().take(160); if (q.isEmpty()) return@run
         val key = stringPreferencesKey(if (save) "saved" else "recent")
         getApplication<Application>().preferences.edit { it[key] = (listOf(q) + split(it[key]).filter { old -> old != q }).take(8).joinToString("\u001f") }
     }
     fun saveFilter() = run {
+        if (!billing.isPremium()) throw com.moveventory.app.billing.PremiumRequired()
         getApplication<Application>().preferences.edit { it[stringPreferencesKey("filter")] = com.google.gson.Gson().toJson(filter.value) }
     }
     fun loadFilter() = run {
+        if (!billing.isPremium()) throw com.moveventory.app.billing.PremiumRequired()
         val json = getApplication<Application>().preferences.data.first()[stringPreferencesKey("filter")]
         if (json != null) filter.value = com.google.gson.Gson().fromJson(json, FinderFilter::class.java)
     }
@@ -98,6 +105,7 @@ class AppViewModel(application: Application) : AndroidViewModel(application) {
     fun clearSearches() = run { clearSearchState() }
     fun eraseData() = run {
         repository.deleteAll(); clearSearchState()
+        billing.clearLocal()
         val context=getApplication<Application>()
         context.getSharedPreferences("reminder-deliveries",android.content.Context.MODE_PRIVATE).edit().clear().commit()
         TaskReminders.configure(context,false)
@@ -109,7 +117,7 @@ class AppViewModel(application: Application) : AndroidViewModel(application) {
         java.util.Currency.getInstance(currency.uppercase(Locale.ROOT)); com.moveventory.app.domain.Money.parse(budget,currency)
         val total = planned.takeIf { it.isNotBlank() }?.toInt(); require(total == null || total > 0)
         val p = Project(name = name.trim(), movingDate = date, plannedBoxes = total, currency = currency.uppercase(Locale.ROOT), budget = budget)
-        dao.project(p); selectedProject.value = p.id
+        repository.saveProject(p); selectedProject.value = p.id
     }
     private fun split(value: String?) = value?.split('\u001f')?.filter { it.isNotBlank() } ?: emptyList()
     override fun onCleared() { repository.database.close(); super.onCleared() }

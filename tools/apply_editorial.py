@@ -5,6 +5,7 @@ is needed for Traditional Chinese. No household data is read or translated.
 """
 import json,xml.etree.ElementTree as ET
 from localization import ROOT,TARGETS,write_android
+from store_billing_copy import disclose_premium
 
 def apply():
     editorial=json.loads((ROOT/'tools/string-editorial.json').read_text(encoding='utf-8'))
@@ -26,6 +27,7 @@ def apply():
     for locale in TARGETS:
         file=ROOT/'deliverables/store-assets/metadata'/f'{locale}-draft.json'
         draft=json.loads(file.read_text(encoding='utf-8'));draft['fields'].update(store[locale]);draft['human_reviewed']=False
+        disclose_premium(draft['fields'], locale)
         file.write_text(json.dumps(draft,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
         headlines[locale]=[draft['fields'][f'headline_{i}'] for i in range(1,10)]
     (ROOT/'app/src/androidTest/assets/store-headlines.json').write_text(json.dumps(headlines,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')

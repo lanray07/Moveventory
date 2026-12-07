@@ -1,0 +1,4 @@
+{
+  "functions": { "api/verify.mjs": { "maxDuration": 15 } },
+  "headers": [{ "source": "/(.*)", "headers": [{ "key": "Cache-Control", "value": "no-store" }] }]
+}

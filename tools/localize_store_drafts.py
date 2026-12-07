@@ -2,6 +2,7 @@
 import json,re
 from pathlib import Path
 from translate_local import drafts, TARGETS, ROOT
+from store_billing_copy import disclose_premium
 
 source={
  'title':'Moveventory – Moving Box Inventory',
@@ -44,6 +45,7 @@ for locale in TARGETS:
             convert=OpenCC('s2t').convert; values={key:convert(value) for key,value in values.items()}
     editorial=json.loads((ROOT/'tools/store-editorial.json').read_text(encoding='utf-8'))
     values.update(editorial.get(locale,{}))
+    disclose_premium(values, locale)
     payload={'locale':locale,'status':'DRAFT_NOT_APPROVED','human_reviewed':False,
         'validation':'Functional copy only. Native-language review, commercial approval and current account-specific metadata requirements remain outstanding. Search intents are hypotheses, not measured keyword volumes.',
         'fields':values}

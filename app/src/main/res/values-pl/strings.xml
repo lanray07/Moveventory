@@ -558,4 +558,25 @@
   <string name="command_status">Status</string>
   <string name="voice_command_help">Polecenia: „%1$s kubki”, „%2$s 3 kubki” lub „%3$s KIT-001”, a następnie wyświetlany status. Ilości zapisuj cyframi. Sprawdź i potwierdź każdą propozycję.</string>
   <string name="review_command">Sprawdź polecenie</string>
+  <string name="billing_active">Premium jest aktywne.</string>
+  <string name="billing_already_owned">To konto ma już Premium. Trwa przywracanie…</string>
+  <string name="billing_buy">Odblokuj Premium</string>
+  <string name="billing_checking">Sprawdzanie zakupów...</string>
+  <string name="billing_failed">Zakup nie został ukończony. sprawdź konto Amazon i spróbuj ponownie.</string>
+  <string name="billing_features">Nielimitowane projekty i pudła · wyszukiwanie zaawansowane · drukowane etykiety QR · analizy i raporty</string>
+  <string name="billing_free">Bezpłatnie: jeden aktywny projekt, do %1$s pudeł, podstawowe wyszukiwanie i podgląd pojedynczych etykiet.</string>
+  <string name="billing_keep">Istniejące dane, podstawowy eksport i szyfrowane kopie zapasowe pozostają dostępne bez Premium.</string>
+  <string name="billing_network">Amazon i nasza usługa weryfikują zakupy online. Inwentarz pozostaje na tym urządzeniu. Łącz się co najmniej raz na 30 dni, aby odnowić weryfikację Premium.</string>
+  <string name="billing_not_owned">Nie znaleziono aktywnego zakupu Premium dla tego konta Amazon.</string>
+  <string name="billing_offer">Jedna płatność. Premium na kolejne przeprowadzki. Bez subskrypcji.</string>
+  <string name="billing_pending">Amazon czeka na zatwierdzenie zakupu. Premium zostanie aktywowane po zatwierdzeniu i weryfikacji.</string>
+  <string name="billing_preview">Podgląd etykiet jest bezpłatny. Drukowanie i eksport wymagają Premium.</string>
+  <string name="billing_price">Zakup jednorazowy: %1$s</string>
+  <string name="billing_ready">Twoja cena pochodzi bezpośrednio z Amazon.</string>
+  <string name="billing_restore">Przywróć zakupy</string>
+  <string name="billing_restored">Przywrócono Premium.</string>
+  <string name="billing_restoring">Restauracja zakupów...</string>
+  <string name="billing_retry">Nie udało się zweryfikować zakupów. Połącz się ponownie i przywróć zakupy. Istniejące dane pozostają dostępne.</string>
+  <string name="billing_unavailable">Zakupy nie są dostępne na tym urządzeniu lub nie są jeszcze skonfigurowane.</string>
+  <string name="billing_verifying">Sprawdź swój zakup...</string>
 </resources>

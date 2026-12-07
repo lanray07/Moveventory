@@ -1,6 +1,24 @@
 # Moveventory release-readiness report
 
-Date: 7 December 2026. Version 0.5.0. Status: **release blocked**. The master brief remains incomplete; MASTER_BRIEF_COVERAGE.md records remaining engineering and external review.
+Date: 7 December 2026. Version 0.6.0. Status: **release blocked on production billing configuration and remaining external checks**. The master brief remains incomplete; MASTER_BRIEF_COVERAGE.md records the detailed boundaries.
+
+## Current Premium milestone
+
+The owner approved £7.99 lifetime Premium, Free download, one free active project and 20 boxes. Amazon's entitlement draft uses moveventory_premium_lifetime, ten saved localized descriptions and marketplace-converted prices. No IAP or app has been submitted. The owner authorized submission after billing is finished and confirmed the export declaration.
+
+Appstore SDK 3.0.9 purchase, paginated restore, server RVS verification, signed account/receipt-bound leases and encrypted offline caching are implemented. Free limits apply to new creation and reactivation; existing records remain accessible. Advanced Finder, scanning, label export/printing, insights and professional reports require Premium. Basic inventory CSV and encrypted backup remain free. All 579 interface keys validate across 22 variants with exact placeholders. Listing drafts now disclose free limits and optional Premium.
+
+Local checks pass: 63 JVM, 23 Python and eight Node server tests; debug/instrumentation/unsigned release builds; lint with zero errors and 254 warnings; four signing smoke scenarios using disposable keys. The unconfigured production-billing gate correctly refuses a production candidate. A full App Tester/live RVS Cloud Sandbox purchase/restore/outage/recovery test passed on KFTRWI/API 28 in 5.61 seconds. A discovered stale-cache race was fixed and the full purchase test passed afterward. See validation/billing-sandbox-result.json. This is not a real payment or production billing verification.
+
+The QA device's original App Tester user, product fixture (hash verified), empty sandbox-mode flag and tunnel state were restored; the disposable local verifier was stopped. No other apps' transactions were reset. The full current-build Fire feature/capture suite is recorded separately when completed. Its test entitlement fixture is not purchase evidence.
+
+The live privacy questionnaire now includes User IDs and Device or other ID, collected for App functionality; both changes were reopened after reload and matched. Remaining older binary, descriptions, reviewer notes and galleries need replacement with current verified release materials. The saved signed 0.5.0 binary has no billing and must not be submitted as this milestone.
+
+Production HTTPS hosting approval, server-only RVS secret/signing key, durable rate limiting, log-retention review, deployment/LAT/refund/account-switch checks and an owner-signed 0.6.0 remain open. Native-language approval, physical printing/scanning, supported speech engines, camera/provider and broader Fire/accessibility/security checks remain external gates. INTERNET now supports billing; the older no-network statements below describe 0.5.0 only.
+
+## Historical 0.5.0 evidence
+
+The following records describe the preceding signed version and earlier test runs. Current 0.6.0 facts above take precedence.
 
 ## Implemented milestone
 

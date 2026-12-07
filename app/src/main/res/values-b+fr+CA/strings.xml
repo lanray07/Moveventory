@@ -558,4 +558,25 @@
   <string name="command_status">État</string>
   <string name="voice_command_help">Commandes : « %1$s tasses », « %2$s 3 tasses » ou « %3$s KIT-001 » suivi d’un statut affiché. Utilisez des chiffres pour les quantités. Vérifiez et confirmez chaque proposition.</string>
   <string name="review_command">Vérifier la commande</string>
+  <string name="billing_active">Premium est actif.</string>
+  <string name="billing_already_owned">Ce compte possède déjà Premium. Restauration en cours…</string>
+  <string name="billing_buy">Débloquer Premium</string>
+  <string name="billing_checking">Vérification des achats...</string>
+  <string name="billing_failed">L\'achat n\'a pas été achevé. vérifier votre compte Amazon et essayer à nouveau.</string>
+  <string name="billing_features">Projets et boîtes illimités · recherche avancée · étiquettes QR imprimables · analyses et rapports</string>
+  <string name="billing_free">Gratuit : un projet actif, jusqu’à %1$s boîtes, recherche de base et aperçu individuel des étiquettes.</string>
+  <string name="billing_keep">Vos données existantes, les exports de base et la sauvegarde chiffrée restent accessibles sans Premium.</string>
+  <string name="billing_network">Amazon et notre service vérifient les achats en ligne. Votre inventaire reste sur cet appareil. Reconnectez-vous au moins tous les 30 jours pour renouveler la vérification de Premium.</string>
+  <string name="billing_not_owned">Aucun achat Premium actif n’a été trouvé pour ce compte Amazon.</string>
+  <string name="billing_offer">Un seul paiement. Premium pour vos prochains déménagements. Sans abonnement.</string>
+  <string name="billing_pending">Amazon attend l’approbation de l’achat. Premium sera activé après approbation et vérification.</string>
+  <string name="billing_preview">Prévisualisez vos étiquettes gratuitement. Passez à Premium pour les imprimer ou les exporter.</string>
+  <string name="billing_price">Achat unique : %1$s</string>
+  <string name="billing_ready">Votre prix vient directement d’Amazon.</string>
+  <string name="billing_restore">Restaurer les achats</string>
+  <string name="billing_restored">Premium restauré.</string>
+  <string name="billing_restoring">Restauration des achats...</string>
+  <string name="billing_retry">Impossible de vérifier les achats pour le moment. Reconnectez-vous et restaurez vos achats. Vos données existantes restent accessibles.</string>
+  <string name="billing_unavailable">Les achats ne sont pas disponibles sur ce dispositif ou ne sont pas encore configurés.</string>
+  <string name="billing_verifying">Vérifier votre achat...</string>
 </resources>

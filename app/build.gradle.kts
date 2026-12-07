@@ -1,3 +1,9 @@
+import java.net.URI
+import java.security.KeyFactory
+import java.security.interfaces.RSAPublicKey
+import java.security.spec.X509EncodedKeySpec
+import java.util.Base64
+
 plugins {
     id("com.android.application")
     id("org.jetbrains.kotlin.android")
@@ -5,6 +11,7 @@ plugins {
     id("com.google.devtools.ksp")
 }
 val ownerSigning=listOf("MOVEVENTORY_SIGNING_STORE","MOVEVENTORY_SIGNING_STORE_PASSWORD","MOVEVENTORY_SIGNING_ALIAS","MOVEVENTORY_SIGNING_KEY_PASSWORD").map { providers.environmentVariable(it).orNull }
+fun configLiteral(value: String) = "\"" + value.replace("\\", "\\\\").replace("\"", "\\\"").replace("\n", "").replace("\r", "") + "\""
 require(ownerSigning.all { it.isNullOrEmpty() } || ownerSigning.all { !it.isNullOrEmpty() }) { "Provide all four MOVEVENTORY_SIGNING variables, or leave all four unset for an unsigned release." }
 android {
     namespace = "com.moveventory.app"
@@ -13,8 +20,10 @@ android {
         applicationId = "com.moveventory.app"
         minSdk = 26
         targetSdk = 35
-        versionCode = 5
-        versionName = "0.5.0"
+        versionCode = 6
+        versionName = "0.6.0"
+        buildConfigField("String", "BILLING_VERIFIER_URL", configLiteral(providers.environmentVariable("MOVEVENTORY_BILLING_VERIFIER_URL").orNull ?: ""))
+        buildConfigField("String", "BILLING_PUBLIC_KEY", configLiteral(providers.environmentVariable("MOVEVENTORY_BILLING_PUBLIC_KEY").orNull ?: ""))
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
     buildFeatures { compose = true; buildConfig = true }
@@ -33,7 +42,20 @@ android {
     sourceSets.getByName("androidTest").assets.srcDir("$projectDir/schemas")
 }
 ksp { arg("room.schemaLocation", "$projectDir/schemas") }
+tasks.register("validateProductionBilling") {
+    doLast {
+        val endpoint = providers.environmentVariable("MOVEVENTORY_BILLING_VERIFIER_URL").orNull ?: ""
+        val uri = URI(endpoint)
+        require(uri.scheme == "https" && !uri.host.isNullOrBlank() && uri.userInfo == null && uri.query == null && uri.fragment == null) { "Configure the approved production HTTPS receipt verifier before preparing a production candidate." }
+        val publicKey = providers.environmentVariable("MOVEVENTORY_BILLING_PUBLIC_KEY").orNull ?: ""
+        val key = KeyFactory.getInstance("RSA").generatePublic(X509EncodedKeySpec(Base64.getDecoder().decode(publicKey)))
+        require((key as RSAPublicKey).modulus.bitLength() >= 3072) { "Use the production verifier's RSA-3072 or stronger public key." }
+        require(file("src/main/assets/AppstoreAuthenticationKey.pem").isFile) { "Amazon's app-specific public authentication key is missing." }
+        println("Production billing configuration syntax passed. Deployed-service, receipt and store-sandbox checks remain mandatory.")
+    }
+}
 dependencies {
+    implementation("com.amazon.device:amazon-appstore-sdk:3.0.9")
     implementation(platform("androidx.compose:compose-bom:2025.06.01"))
     androidTestImplementation(platform("androidx.compose:compose-bom:2025.06.01"))
     implementation("androidx.activity:activity-compose:1.10.1")

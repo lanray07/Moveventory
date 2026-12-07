@@ -558,4 +558,25 @@
   <string name="command_status">Status</string>
   <string name="voice_command_help">Opdrachten: ‘%1$s mokken’, ‘%2$s 3 mokken’ of ‘%3$s KIT-001’ gevolgd door een getoonde status. Gebruik cijfers voor aantallen. Controleer en bevestig elk voorstel.</string>
   <string name="review_command">Opdracht controleren</string>
+  <string name="billing_active">Premium is actief.</string>
+  <string name="billing_already_owned">Dit account heeft al Premium. Bezig met herstellen…</string>
+  <string name="billing_buy">Premium ontgrendelen</string>
+  <string name="billing_checking">Check aankopen...</string>
+  <string name="billing_failed">De aankoop is niet voltooid. check your Amazon account and try again.</string>
+  <string name="billing_features">Onbeperkt projecten en dozen · geavanceerd zoeken · afdrukbare QR-labels · analyses en rapporten</string>
+  <string name="billing_free">Gratis: één actief project, maximaal %1$s dozen, eenvoudig zoeken en losse labelvoorbeelden.</string>
+  <string name="billing_keep">Bestaande gegevens, basisexports en versleutelde back-ups blijven zonder Premium toegankelijk.</string>
+  <string name="billing_network">Amazon en onze dienst controleren aankopen online. Je inventaris blijft op dit apparaat. Maak minstens elke 30 dagen verbinding om Premium opnieuw te verifiëren.</string>
+  <string name="billing_not_owned">Er is geen actieve Premium-aankoop voor dit Amazon-account gevonden.</string>
+  <string name="billing_offer">Eenmalig betalen. Premium voor toekomstige verhuizingen. Geen abonnement.</string>
+  <string name="billing_pending">Amazon wacht op goedkeuring van de aankoop. Premium wordt na goedkeuring en verificatie geactiveerd.</string>
+  <string name="billing_preview">Bekijk gratis labelvoorbeelden. Upgrade naar Premium om labels af te drukken of te exporteren.</string>
+  <string name="billing_price">Eenmalige aankoop: %1$s</string>
+  <string name="billing_ready">De prijs komt direct van Amazon.</string>
+  <string name="billing_restore">Aankopen herstellen</string>
+  <string name="billing_restored">Premium hersteld.</string>
+  <string name="billing_restoring">Restauratie aankopen...</string>
+  <string name="billing_retry">Aankopen konden niet worden gecontroleerd. Maak opnieuw verbinding en herstel je aankopen. Bestaande gegevens blijven toegankelijk.</string>
+  <string name="billing_unavailable">Aankopen zijn niet beschikbaar op dit apparaat of zijn nog niet geconfigureerd.</string>
+  <string name="billing_verifying">Controleer uw aankoop...</string>
 </resources>

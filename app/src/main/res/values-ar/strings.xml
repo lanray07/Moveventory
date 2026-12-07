@@ -558,4 +558,25 @@
   <string name="command_status">حالة</string>
   <string name="voice_command_help">الأوامر: «%1$s أكواب» أو «%2$s 3 أكواب» أو «%3$s KIT-001» متبوعًا بإحدى الحالات المعروضة. استخدم الأرقام للكميات. راجع كل اقتراح وأكّده.</string>
   <string name="review_command">مراجعة الأمر</string>
+  <string name="billing_active">Premium مفعّل.</string>
+  <string name="billing_already_owned">يمتلك هذا الحساب Premium بالفعل. جارٍ الاستعادة…</string>
+  <string name="billing_buy">فتح Premium</string>
+  <string name="billing_checking">التحقق من شراء...</string>
+  <string name="billing_failed">لم يتم الانتهاء من الشراء.تحقق من حساب Amazon الخاص بك ومحاولة مرة أخرى.</string>
+  <string name="billing_features">مشاريع وصناديق بلا حدود · بحث متقدم · طباعة ملصقات QR · تحليلات وتقارير</string>
+  <string name="billing_free">مجانًا: مشروع نشط واحد، وحتى %1$s صندوقًا، وبحث أساسي، ومعاينة الملصقات بشكل فردي.</string>
+  <string name="billing_keep">تبقى سجلاتك الحالية وعمليات التصدير الأساسية والنسخ الاحتياطية المشفرة متاحة دون Premium.</string>
+  <string name="billing_network">تتحقق أمازون وخدمتنا من المشتريات عبر الإنترنت. يبقى سجل ممتلكاتك على هذا الجهاز. اتصل مرة واحدة على الأقل كل 30 يومًا لتجديد التحقق من Premium.</string>
+  <string name="billing_not_owned">لم يتم العثور على عملية شراء Premium نشطة لحساب أمازون هذا.</string>
+  <string name="billing_offer">ادفع مرة واحدة واستخدم Premium في انتقالاتك القادمة. دون اشتراك.</string>
+  <string name="billing_pending">تنتظر أمازون الموافقة على الشراء. يتم تفعيل Premium بعد الموافقة والتحقق.</string>
+  <string name="billing_preview">معاينة الملصقات مجانية. تحتاج إلى Premium للطباعة أو التصدير.</string>
+  <string name="billing_price">شراء لمرة واحدة: %1$s</string>
+  <string name="billing_ready">سعرك يأتي مباشرة من أمازون.</string>
+  <string name="billing_restore">استعادة المشتريات</string>
+  <string name="billing_restored">تمت استعادة Premium.</string>
+  <string name="billing_restoring">استعادة المشتريات ...</string>
+  <string name="billing_retry">تعذر التحقق من المشتريات الآن. أعد الاتصال واستعد مشترياتك. تبقى سجلاتك الحالية متاحة.</string>
+  <string name="billing_unavailable">لا تتوفر الشراء على هذا الجهاز أو لم يتم تكوينها بعد.</string>
+  <string name="billing_verifying">تحقق من شراء...</string>
 </resources>

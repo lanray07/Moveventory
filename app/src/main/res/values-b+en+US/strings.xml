@@ -558,4 +558,25 @@
   <string name="command_status">Mark</string>
   <string name="voice_command_help">Commands: “%1$s mugs”, “%2$s 3 mugs”, or “%3$s KIT-001” followed by a displayed status. Use digits for quantities. Review and confirm every suggestion.</string>
   <string name="review_command">Review command</string>
+  <string name="billing_active">Premium is active.</string>
+  <string name="billing_already_owned">This account already owns Premium. Restoring it now…</string>
+  <string name="billing_buy">Unlock Premium</string>
+  <string name="billing_checking">Checking purchases…</string>
+  <string name="billing_failed">The purchase was not completed. Check your Amazon account and try again.</string>
+  <string name="billing_features">Unlimited projects and boxes · advanced Finder · printable QR labels · planning insights and professional reports</string>
+  <string name="billing_free">Free: one active project, up to %1$s boxes, basic Finder and single-label previews.</string>
+  <string name="billing_keep">Your existing records, basic exports and encrypted backup stay accessible without Premium.</string>
+  <string name="billing_network">Purchasing and restoring use Amazon and our receipt-verification service. Your inventory stays on this device. Verified Premium works offline for up to 30 days before reconnecting.</string>
+  <string name="billing_not_owned">No active Premium purchase was found for this Amazon account.</string>
+  <string name="billing_offer">Pay once. Use Premium for future moves. No subscription.</string>
+  <string name="billing_pending">Amazon is waiting for purchase approval. Premium activates after approval and verification.</string>
+  <string name="billing_preview">Preview labels free. Upgrade to print or export QR labels.</string>
+  <string name="billing_price">One-time purchase: %1$s</string>
+  <string name="billing_ready">Your price comes directly from Amazon.</string>
+  <string name="billing_restore">Restore purchases</string>
+  <string name="billing_restored">Premium restored.</string>
+  <string name="billing_restoring">Restoring purchases…</string>
+  <string name="billing_retry">We could not verify purchases now. Reconnect and try Restore purchases. Existing records remain accessible.</string>
+  <string name="billing_unavailable">Purchases are unavailable on this device or are not configured yet.</string>
+  <string name="billing_verifying">Verifying your purchase…</string>
 </resources>

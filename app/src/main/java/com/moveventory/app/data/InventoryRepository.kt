@@ -4,7 +4,8 @@ import androidx.room.withTransaction
 import com.moveventory.app.domain.*
 import java.util.Locale
 
-class InventoryRepository(val database: InventoryDatabase,val attachmentCipher:AttachmentCipher?=null) {
+class InventoryRepository(val database: InventoryDatabase,val attachmentCipher:AttachmentCipher?=null,
+    val premiumAccess: () -> Boolean = { false }) {
     val dao = database.dao()
     private suspend fun index(box: Box) {
         dao.clearIndex(box.id)
@@ -19,8 +20,12 @@ class InventoryRepository(val database: InventoryDatabase,val attachmentCipher:A
         require(Regex("[A-Z0-9][A-Z0-9-]{0,23}").matches(box.code))
         require(BoxQr.parse(BoxQr.create(box.id)) == box.id)
         require(box.status in BoxStatus.entries.map { it.name })
-        if (new) dao.box(box) else {
+        if (new) {
+            if (!com.moveventory.app.billing.PremiumPolicy.canCreateBox(premiumAccess(), dao.projectBoxes(box.projectId).count { it.status != "ARCHIVED" })) throw com.moveventory.app.billing.PremiumRequired()
+            dao.box(box)
+        } else {
             val old = requireNotNull(dao.boxById(box.id))
+            if (old.status == "ARCHIVED" && box.status != "ARCHIVED" && !com.moveventory.app.billing.PremiumPolicy.canCreateBox(premiumAccess(), dao.projectBoxes(box.projectId).count { it.status != "ARCHIVED" })) throw com.moveventory.app.billing.PremiumRequired()
             require(old.projectId == box.projectId)
             require(MovementPolicy.allowed(old.status, box.status, correction))
             if (old.status != box.status || old.location != box.location)

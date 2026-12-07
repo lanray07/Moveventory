@@ -558,4 +558,25 @@
   <string name="command_status">Status</string>
   <string name="voice_command_help">Befehle: „%1$s Tassen“, „%2$s 3 Tassen“ oder „%3$s KIT-001“ gefolgt von einem angezeigten Status. Mengen als Ziffern eingeben. Jeden Vorschlag prüfen und bestätigen.</string>
   <string name="review_command">Befehl prüfen</string>
+  <string name="billing_active">Premium ist aktiv.</string>
+  <string name="billing_already_owned">Dieses Konto besitzt bereits Premium. Wiederherstellung läuft…</string>
+  <string name="billing_buy">Premium freischalten</string>
+  <string name="billing_checking">Überprüfung der Einkaufs...</string>
+  <string name="billing_failed">Der Kauf wurde nicht abgeschlossen. Überprüfen Sie Ihr Amazon-Konto und versuchen Sie es erneut.</string>
+  <string name="billing_features">Unbegrenzte Projekte und Kartons · erweiterte Suche · druckbare QR-Etiketten · Auswertungen und Berichte</string>
+  <string name="billing_free">Kostenlos: ein aktives Projekt, bis zu %1$s Kartons, einfache Suche und einzelne Etikettenvorschauen.</string>
+  <string name="billing_keep">Vorhandene Daten, einfache Exporte und verschlüsselte Sicherungen bleiben ohne Premium zugänglich.</string>
+  <string name="billing_network">Amazon und unser Dienst prüfen Käufe online. Ihr Inventar bleibt auf diesem Gerät. Verbinden Sie sich mindestens alle 30 Tage mit dem Internet, um Premium erneut zu bestätigen.</string>
+  <string name="billing_not_owned">Für dieses Amazon-Konto wurde kein aktiver Premium-Kauf gefunden.</string>
+  <string name="billing_offer">Einmal bezahlen. Premium für künftige Umzüge. Kein Abonnement.</string>
+  <string name="billing_pending">Amazon wartet auf die Kaufgenehmigung. Premium wird nach Genehmigung und Prüfung aktiviert.</string>
+  <string name="billing_preview">Etiketten kostenlos ansehen. Für Druck und Export ist Premium erforderlich.</string>
+  <string name="billing_price">Einmaliger Kauf: %1$s</string>
+  <string name="billing_ready">Ihr Preis kommt direkt von Amazon.</string>
+  <string name="billing_restore">Käufe wiederherstellen</string>
+  <string name="billing_restored">Premium wiederhergestellt.</string>
+  <string name="billing_restoring">Wiederherstellung von Einkauf...</string>
+  <string name="billing_retry">Käufe konnten nicht geprüft werden. Stellen Sie eine Verbindung her und stellen Sie Ihre Käufe wieder her. Vorhandene Daten bleiben zugänglich.</string>
+  <string name="billing_unavailable">Einkaufen sind auf diesem Gerät nicht verfügbar oder sind noch nicht konfiguriert.</string>
+  <string name="billing_verifying">Überprüfen Sie Ihren Kauf...</string>
 </resources>

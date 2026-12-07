@@ -159,6 +159,7 @@ class MainActivity : ComponentActivity() {
         if(uri!=null && report!=null) model.run { requireNotNull(contentResolver.openOutputStream(uri)).use { MovingReports.csv(report,it) } }
     }
     fun exportReport(snapshot:Snapshot,project:Project,kind:ReportKind,privacy:ReportPrivacy,copy:ReportCopy,format:String) {
+        if ((kind != ReportKind.INVENTORY || format != "CSV") && !model.billing.isPremium()) { model.showPremium.value = true; return }
         model.run {
             val report=MovingReports.create(snapshot,project,kind,privacy,copy)
             kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.Main) {
@@ -255,6 +256,7 @@ class MainActivity : ComponentActivity() {
         }
         attachmentProject=savedInstanceState?.getString("attachment-project"); attachmentBox=savedInstanceState?.getString("attachment-box"); replacingAttachment=savedInstanceState?.getString("attachment-replace")
         tts = TextToSpeech(this) { ttsReady = it == TextToSpeech.SUCCESS }
+        model.billing.start()
         setContent { MoveventoryApp(model, this) }
     }
     override fun onSaveInstanceState(outState:Bundle) {
@@ -264,16 +266,19 @@ class MainActivity : ComponentActivity() {
         super.onSaveInstanceState(outState)
     }
     fun scan() {
+        if (!model.billing.isPremium()) { model.showPremium.value = true; return }
         if (!packageManager.hasSystemFeature(PackageManager.FEATURE_CAMERA_ANY)) { model.scanIssue.value = true; tripScanId=null; return }
         try { scanner.launch(ScanOptions().setDesiredBarcodeFormats(ScanOptions.QR_CODE).setOrientationLocked(false).setBeepEnabled(false)
             .setCaptureActivity(LocalizedCaptureActivity::class.java).setPrompt(localizedText(R.string.scan_prompt))) } catch (_: Exception) { model.scanIssue.value = true }
     }
     fun export(request: ExportRequest, png: Boolean) {
+        if (!model.billing.isPremium()) { model.showPremium.value = true; return }
         pendingExport = request
         try { if (png) pngExport.launch("Moveventory-${request.records.first().box.code}.png") else pdfExport.launch("Moveventory-labels.pdf") }
         catch (_: Exception) { pendingExport = null; model.error.value = true }
     }
     fun printLabels(request: ExportRequest) {
+        if (!model.billing.isPremium()) { model.showPremium.value = true; return }
         try {
             val manager = getSystemService(PRINT_SERVICE) as? PrintManager ?: throw IllegalStateException()
             val media = PrintAttributes.MediaSize("MV_CUSTOM", "Moveventory", (request.layout.paperWidthMm / 0.0254f).toInt(),
@@ -327,6 +332,7 @@ class MainActivity : ComponentActivity() {
         }
     }
     override fun onStop() { super.onStop(); if(lockRequired) unlocked=false; recognizer?.cancel(); listening = false; tts?.stop() }
+    override fun onResume() { super.onResume(); model.billing.refresh() }
     override fun onDestroy() { recognizer?.destroy(); tts?.shutdown(); password?.fill('\u0000'); super.onDestroy() }
 }
 

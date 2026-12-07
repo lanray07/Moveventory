@@ -558,4 +558,25 @@
   <string name="command_status">Durum</string>
   <string name="voice_command_help">Komutlar: “%1$s kupalar”, “%2$s 3 kupa” veya “%3$s KIT-001” ardından gösterilen bir durum. Miktarlar için rakam kullanın. Her öneriyi inceleyip onaylayın.</string>
   <string name="review_command">Komutu incele</string>
+  <string name="billing_active">Premium etkin.</string>
+  <string name="billing_already_owned">Bu hesap zaten Premium sahibi. Geri yükleniyor…</string>
+  <string name="billing_buy">Premium kilidini aç</string>
+  <string name="billing_checking">Satın alma kontrolü...</string>
+  <string name="billing_failed">Satın alma işlemini tamamlamadı. Amazon hesabınızı kontrol edin ve tekrar deneyin.</string>
+  <string name="billing_features">Sınırsız proje ve koli · gelişmiş arama · QR etiket yazdırma · analizler ve raporlar</string>
+  <string name="billing_free">Ücretsiz: bir etkin proje, en fazla %1$s koli, temel arama ve tek etiket önizlemesi.</string>
+  <string name="billing_keep">Mevcut kayıtlarınız, temel dışa aktarma ve şifreli yedekleme Premium olmadan da kullanılabilir.</string>
+  <string name="billing_network">Amazon ve hizmetimiz satın alımları çevrimiçi doğrular. Eşya kayıtlarınız bu cihazda kalır. Premium doğrulamasını yenilemek için en az 30 günde bir bağlanın.</string>
+  <string name="billing_not_owned">Bu Amazon hesabı için etkin bir Premium satın alımı bulunamadı.</string>
+  <string name="billing_offer">Bir kez ödeyin. Sonraki taşınmalarınızda da Premium kullanın. Abonelik yok.</string>
+  <string name="billing_pending">Amazon satın alma onayını bekliyor. Premium, onay ve doğrulama sonrasında etkinleşir.</string>
+  <string name="billing_preview">Etiket önizlemesi ücretsizdir. Yazdırmak veya dışa aktarmak için Premium gerekir.</string>
+  <string name="billing_price">Tek seferlik satın alım: %1$s</string>
+  <string name="billing_ready">Fiyatınız doğrudan Amazon’dan geliyor.</string>
+  <string name="billing_restore">Satın alımları geri yükle</string>
+  <string name="billing_restored">Premium geri yüklendi.</string>
+  <string name="billing_restoring">Restorasyon Satın Alma...</string>
+  <string name="billing_retry">Satın alımlar şu anda doğrulanamadı. Yeniden bağlanıp satın alımları geri yükleyin. Mevcut kayıtlar kullanılabilir durumda kalır.</string>
+  <string name="billing_unavailable">Bu cihazda satın alınan ürünler mevcut değildir veya henüz yapılandırılmamıştır.</string>
+  <string name="billing_verifying">Alışverişinizi kontrol edin...</string>
 </resources>

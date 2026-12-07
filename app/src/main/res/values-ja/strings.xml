@@ -558,4 +558,25 @@
   <string name="command_status">状態</string>
   <string name="voice_command_help">コマンド例：「%1$s マグカップ」「%2$s 3 マグカップ」、または「%3$s KIT-001」の後に表示された状態を入力します。数量には数字を使い、提案内容を確認して確定してください。</string>
   <string name="review_command">コマンドを確認</string>
+  <string name="billing_active">Premiumは有効です。</string>
+  <string name="billing_already_owned">このアカウントはPremiumを購入済みです。復元しています…</string>
+  <string name="billing_buy">Premiumを購入</string>
+  <string name="billing_checking">買い物チェック...</string>
+  <string name="billing_failed">アマゾンアカウントをチェックし、再度試してみてください。</string>
+  <string name="billing_features">プロジェクトと箱の数が無制限・高度な検索・QRラベルの印刷・分析とレポート</string>
+  <string name="billing_free">無料版：進行中のプロジェクト1件、箱%1$s個まで、基本検索、ラベルの個別プレビュー。</string>
+  <string name="billing_keep">Premiumがなくても、既存の記録、基本的な書き出し、暗号化バックアップは引き続き利用できます。</string>
+  <string name="billing_network">Amazonと当サービスがオンラインで購入を確認します。持ち物の記録はこの端末に保存されます。Premiumの確認を更新するには、少なくとも30日ごとに接続してください。</string>
+  <string name="billing_not_owned">このAmazonアカウントで有効なPremiumの購入が見つかりませんでした。</string>
+  <string name="billing_offer">お支払いは一度だけ。次の引っ越しにもPremiumをご利用いただけます。定期購入ではありません。</string>
+  <string name="billing_pending">Amazonで購入の承認を待っています。承認と確認が完了するとPremiumが有効になります。</string>
+  <string name="billing_preview">ラベルのプレビューは無料です。印刷や書き出しにはPremiumが必要です。</string>
+  <string name="billing_price">買い切り価格：%1$s</string>
+  <string name="billing_ready">あなたの価格は、Amazonから直接来ています。</string>
+  <string name="billing_restore">購入を復元</string>
+  <string name="billing_restored">Premiumを復元しました。</string>
+  <string name="billing_restoring">購入回復...</string>
+  <string name="billing_retry">購入を確認できませんでした。再接続して購入を復元してください。既存の記録は引き続き利用できます。</string>
+  <string name="billing_unavailable">このデバイスでは購入が不利用またはまだ設定されていません。</string>
+  <string name="billing_verifying">購入を確認する...</string>
 </resources>

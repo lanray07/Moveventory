@@ -1,4 +1,12 @@
-# Amazon draft submission worksheet — 6 December 2026
+# Amazon draft submission worksheet — 7 December 2026
+
+## Premium update (current)
+
+The owner approved £7.99 lifetime Premium, Free download, one active project and 20 boxes free. Entitlement moveventory_premium_lifetime is saved at base GBP 7.99 with Amazon-converted marketplace prices and ten localized title/description drafts; no Submit IAP action occurred. The app's 0.6.0 purchase/restore/RVS/cache integration passes App Tester/live RVS Cloud Sandbox checks. Production hosting approval and protected server configuration remain outstanding.
+
+User IDs and Device or other ID were changed to collected for App functionality in the live privacy questionnaire; both were reopened after reload and verified. Service-provider transfer exceptions remain applied. The owner confirmed the export declaration and authorized certification, but it has not yet been selected for this new candidate. The owner now authorizes submission after Premium billing is finished; the prior instruction to keep a draft is superseded by that conditional authorization.
+
+The older signed 0.5.0 binary and its screenshots/reviewer notes remain in the console. They must be replaced after production configuration and signing of a verified 0.6.0. Offline listing drafts now disclose monetization; these revised descriptions have not yet been copied into the app listing. Historical saved-form evidence follows; it is not current-build submission approval.
 
 Status: **saved in the live Amazon console; not submitted or published**. Browser access recovered. The owner supplied the public support email, which was entered without adding it to this public repository. Draft identifiers and the manual verification audit are in `deliverables/validation/amazon-console-draft.json`.
 

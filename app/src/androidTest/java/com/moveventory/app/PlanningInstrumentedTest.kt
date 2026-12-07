@@ -12,7 +12,7 @@ class PlanningInstrumentedTest {
     private val context get()=InstrumentationRegistry.getInstrumentation().targetContext
     private lateinit var db:InventoryDatabase
     private lateinit var repo:InventoryRepository
-    @Before fun setup() { db=Room.inMemoryDatabaseBuilder(context,InventoryDatabase::class.java).build(); repo=InventoryRepository(db,AttachmentCipher(context)) }
+    @Before fun setup() { db=Room.inMemoryDatabaseBuilder(context,InventoryDatabase::class.java).build(); repo=InventoryRepository(db,AttachmentCipher(context)) { true } }
     @After fun close() { db.close() }
     private suspend fun seed():Pair<Project,Box> { val p=Project(name="Existing move",movingDate="2027-02-20"); repo.dao.project(p); return p to repo.createBox(p.id,"Kitchen","KIT","Kitchen","Kitchen",false,false,true) }
     @Test fun duplicatePreservesOnlyStructureAndCreatesNewIdentities()=runBlocking {

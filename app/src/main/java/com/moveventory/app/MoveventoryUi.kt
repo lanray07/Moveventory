@@ -100,6 +100,7 @@ fun statusResource(status:String):Int = when(status) {
     val data by vm.snapshot.collectAsStateWithLifecycle(); val project by vm.project.collectAsStateWithLifecycle()
     val error by vm.error.collectAsStateWithLifecycle(); val scanIssue by vm.scanIssue.collectAsStateWithLifecycle()
     val busy by vm.busy.collectAsStateWithLifecycle(); val boxId by vm.openedBox.collectAsStateWithLifecycle()
+    val premiumDialog by vm.showPremium.collectAsStateWithLifecycle()
     var page by rememberSaveable { mutableIntStateOf(0) }; var labels by rememberSaveable { mutableStateOf(false) }
     var createProject by remember { mutableStateOf(false) }; var createBox by remember { mutableStateOf(false) }
     var voiceConsent by remember { mutableStateOf(false) }
@@ -122,6 +123,7 @@ fun statusResource(status:String):Int = when(status) {
                 Row(Modifier.fillMaxWidth().padding(horizontal = if(wide) 28.dp else 18.dp, vertical = 14.dp), verticalAlignment = Alignment.CenterVertically) {
                     Column(Modifier.weight(1f)) { Text("MOVEVENTORY", style = MaterialTheme.typography.labelLarge, fontWeight = FontWeight.Bold, letterSpacing = 2.sp,
                         color = MaterialTheme.colorScheme.primary); ProjectPicker(data.projects, project, { vm.selectedProject.value = it.id; vm.openedBox.value = null }, { createProject = true }) }
+                    IconButton(onClick = { vm.showPremium.value = true }) { Icon(Icons.Outlined.StarOutline, tr(R.string.premium)) }
                     IconButton(onClick = { voiceConsent = true }) { Icon(Icons.Outlined.MicNone, tr(R.string.voice)) }
                     IconButton(onClick = { activity.scan() }) { Icon(Icons.Outlined.QrCodeScanner, tr(R.string.scan)) }
                 }
@@ -155,6 +157,7 @@ fun statusResource(status:String):Int = when(status) {
         createBox = false
     }
     if(error) Notice(tr(R.string.error_title), tr(R.string.error_body)) { vm.error.value = false }
+    if(premiumDialog) PremiumDialog(vm)
     if(scanIssue) Notice(tr(R.string.scan), tr(R.string.scan_unavailable)) { vm.scanIssue.value = false; openFinder() }
     if(voiceConsent) Confirm(tr(R.string.voice), tr(R.string.voice_notice), { voiceConsent = false }) { voiceConsent = false; activity.voice() }
     if(activity.listening) AlertDialog(onDismissRequest = { activity.cancelVoice() }, title = { Text(tr(R.string.listening)) },
@@ -296,12 +299,12 @@ fun statusResource(status:String):Int = when(status) {
             keyboardOptions = KeyboardOptions(imeAction = ImeAction.Search), keyboardActions = androidx.compose.foundation.text.KeyboardActions(onSearch = { vm.rememberSearch(); keyboard?.hide(); focusManager.clearFocus() }))
         FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             FilterChip(filters == FinderFilter(), { vm.filter.value = FinderFilter() }, label = { Text(tr(R.string.all_boxes)) })
-            FilterChip(filters.fragile, { vm.filter.value = filters.copy(fragile = !filters.fragile) }, label = { Text(tr(R.string.fragile)) })
-            FilterChip(filters.openFirst, { vm.filter.value = filters.copy(openFirst = !filters.openFirst) }, label = { Text(tr(R.string.open_first)) })
-            FilterChip(filters.outstanding, { vm.filter.value = filters.copy(outstanding = !filters.outstanding) }, label = { Text(tr(R.string.outstanding)) })
+            FilterChip(filters.fragile, { vm.premiumAction { vm.filter.value = filters.copy(fragile = !filters.fragile) } }, label = { Text(tr(R.string.fragile)) })
+            FilterChip(filters.openFirst, { vm.premiumAction { vm.filter.value = filters.copy(openFirst = !filters.openFirst) } }, label = { Text(tr(R.string.open_first)) })
+            FilterChip(filters.outstanding, { vm.premiumAction { vm.filter.value = filters.copy(outstanding = !filters.outstanding) } }, label = { Text(tr(R.string.outstanding)) })
         }
         Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
-            TextButton({ advanced = !advanced }) { Icon(Icons.Outlined.Tune, null); Text(tr(R.string.filters)) }
+            TextButton({ vm.premiumAction { advanced = !advanced } }) { Icon(Icons.Outlined.Tune, null); Text(tr(R.string.filters)) }
             if(query.isNotBlank()) IconButton({ vm.rememberSearch(true) }) { Icon(Icons.Outlined.BookmarkAdd, tr(R.string.save_search)) }
             IconButton(labels, enabled = data.boxes.any { it.projectId == project.id }) { Icon(Icons.Outlined.Print, tr(R.string.labels)) }
             IconButton(newBox) { Icon(Icons.Outlined.AddBox, tr(R.string.new_box)) }

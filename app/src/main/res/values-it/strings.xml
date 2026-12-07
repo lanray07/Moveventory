@@ -558,4 +558,25 @@
   <string name="command_status">Stato</string>
   <string name="voice_command_help">Comandi: «%1$s tazze», «%2$s 3 tazze» o «%3$s KIT-001» seguito da uno stato visualizzato. Usa cifre per le quantità. Controlla e conferma ogni proposta.</string>
   <string name="review_command">Controlla comando</string>
+  <string name="billing_active">Premium è attivo.</string>
+  <string name="billing_already_owned">Questo account possiede già Premium. Ripristino in corso…</string>
+  <string name="billing_buy">Sblocca Premium</string>
+  <string name="billing_checking">Controllare gli acquisti...</string>
+  <string name="billing_failed">L\'acquisto non è stato completato. controllare il tuo account Amazon e provare di nuovo.</string>
+  <string name="billing_features">Progetti e scatole illimitati · ricerca avanzata · etichette QR stampabili · analisi e report</string>
+  <string name="billing_free">Gratis: un progetto attivo, fino a %1$s scatole, ricerca di base e anteprime di singole etichette.</string>
+  <string name="billing_keep">I dati esistenti, le esportazioni di base e i backup cifrati restano accessibili senza Premium.</string>
+  <string name="billing_network">Amazon e il nostro servizio verificano gli acquisti online. Il tuo inventario resta su questo dispositivo. Collegati almeno ogni 30 giorni per rinnovare la verifica di Premium.</string>
+  <string name="billing_not_owned">Nessun acquisto Premium attivo trovato per questo account Amazon.</string>
+  <string name="billing_offer">Un solo pagamento. Premium per i prossimi traslochi. Nessun abbonamento.</string>
+  <string name="billing_pending">Amazon attende l’approvazione dell’acquisto. Premium si attiverà dopo l’approvazione e la verifica.</string>
+  <string name="billing_preview">Anteprime delle etichette gratuite. Passa a Premium per stamparle o esportarle.</string>
+  <string name="billing_price">Acquisto unico: %1$s</string>
+  <string name="billing_ready">Il prezzo viene direttamente da Amazon.</string>
+  <string name="billing_restore">Ripristina acquisti</string>
+  <string name="billing_restored">Premium ripristinato.</string>
+  <string name="billing_restoring">Ristrutturazione degli acquisti...</string>
+  <string name="billing_retry">Impossibile verificare gli acquisti. Riconnettiti e ripristina gli acquisti. I dati esistenti restano accessibili.</string>
+  <string name="billing_unavailable">Gli acquisti non sono disponibili su questo dispositivo o non sono ancora configurati.</string>
+  <string name="billing_verifying">Verificare il tuo acquisto...</string>
 </resources>

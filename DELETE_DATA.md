@@ -1,6 +1,6 @@
 # Delete your Moveventory data
 
-These instructions describe Moveventory 0.5.0. Moveventory does not create an online account or keep a remote copy of your household database. You can delete records directly on your device without signing in or contacting support.
+These instructions describe Moveventory 0.6.0 in preparation. Moveventory does not create an online account or keep a remote copy of your household database. You can delete records directly on your device without signing in or contacting support.
 
 ## Delete all local moving records
 
@@ -9,7 +9,7 @@ These instructions describe Moveventory 0.5.0. Moveventory does not create an on
 3. Choose **Delete all local records** and read the confirmation.
 4. Confirm only when you want to erase the records. This cannot be undone in the app.
 
-This removes local moving records and saved attachments, clears search state and turns off task reminders. Appearance and language preferences can remain. To reset the app completely, use your device's app settings to clear Moveventory's storage/data. The wording and location of that device control vary by Android or Fire OS version.
+This removes local moving records and saved attachments, clears search state and the local purchase-verification cache, and turns off task reminders. Appearance and language preferences can remain. To reset the app completely, use your device's app settings to clear Moveventory's storage/data. The wording and location of that device control vary by Android or Fire OS version.
 
 ## Delete selected information
 
@@ -20,6 +20,10 @@ Use a record's Delete action where available to remove individual records. To cl
 Deletion in Moveventory does not remove exported reports, labels, printed pages, backup files, camera-source copies, or files you shared with another app or person. Delete those copies separately using their storage location or recipient's controls. A backup can restore records you previously deleted.
 
 Speech recognition, text-to-speech, document providers and other device services have separate privacy and deletion controls. Moveventory does not retain audio recordings or operate a server that can delete data held by those services.
+
+## Amazon purchase records
+
+The app does not maintain an online household account or receipt database. Amazon keeps purchase records under its own policies. Deleting local data does not cancel or refund a purchase. Use Amazon’s account/support controls for transaction records. Restore purchases can recreate an encrypted local verification record. A configured verification host may also retain infrastructure/security logs according to its hosting settings.
 
 ## Help
 

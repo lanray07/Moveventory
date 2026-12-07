@@ -1,6 +1,6 @@
 # Moveventory privacy notice
 
-Effective 6 December 2026. This notice describes development version 0.5.0. The project is maintained by [lanray07 on GitHub](https://github.com/lanray07), with source and release information in the [Moveventory repository](https://github.com/lanray07/Moveventory).
+Effective 7 December 2026. This notice describes version 0.6.0 in preparation, including optional Premium billing when configured. The older 0.5.0 draft does not provide purchasing. The project is maintained by [lanray07 on GitHub](https://github.com/lanray07), with source and release information in the [Moveventory repository](https://github.com/lanray07/Moveventory).
 
 ## Information you enter
 
@@ -8,7 +8,7 @@ Moveventory stores the moving records you choose to enter on your device. These 
 
 Recent and saved searches and search filters can also be stored locally. Use More > Preferences > Clear search history to remove that search state.
 
-This version has no mandatory account, remote app backend, advertising or analytics service. The app does not request Android's INTERNET permission or a location permission. These facts do not prevent separately selected device services or user-requested exports from sending information elsewhere.
+No Moveventory account, advertising service or product-analytics service is required. Version 0.6.0 requests Android’s INTERNET permission for optional Amazon purchasing and receipt verification. It does not request location permission. Device services and user-requested exports can also send information elsewhere.
 
 ## Device storage and backups
 
@@ -30,11 +30,19 @@ QR payloads contain an opaque box identifier rather than its contents. Visible l
 
 ## Notifications and financial records
 
-Optional reminders use generic notification text rather than household task details. Lock-screen display and delivery also depend on device settings. Recorded expenses, quotes and payments are organizational records; this development version does not process purchases, sell entitlements or collect payment-card details through a billing service.
+Optional reminders use generic notification text rather than household task details. Lock-screen display and delivery also depend on device settings. Recorded moving expenses, quotes and payments are organizational records. Optional Premium purchases are handled by Amazon; Moveventory does not collect payment-card numbers or Amazon passwords.
+
+## Optional Premium purchases
+
+When billing is configured, Amazon supplies the localized price and processes the purchase. The app uses an app-specific Amazon user identifier and receipt identifier to verify ownership through our HTTPS receipt-verification service and Amazon’s Receipt Verification Service. These identifiers and the configured product SKU are sent for purchase verification; household records, item names, property addresses, photos and documents are not included in these requests. Network providers necessarily process connection information such as IP addresses. Amazon applies its own account, payment and transaction policies.
+
+The verification service checks the receipt with Amazon and returns a signed, expiring access record. It does not maintain a household database or an application receipt database, and application code does not log receipts or shared secrets. Hosting providers can retain infrastructure/security logs under their own settings; final production hosting and retention configuration must be reviewed before launch.
+
+An encrypted local record stores the Amazon user/receipt identifiers, signed verification result and verification time. It is excluded from automatic app backup. Premium can remain verified offline for up to 30 days; reconnecting allows purchases, refunds and account changes to be checked. This is a one-time purchase, not a subscription. Existing moving records, basic exports and password-encrypted backup stay accessible when Premium is unavailable.
 
 ## Retention and deletion
 
-Records remain locally until you remove them, clear moving data through the app, clear Android app storage or uninstall the app. [Step-by-step data deletion instructions](https://github.com/lanray07/Moveventory/blob/codex/smart-finder-qr-labels/DELETE_DATA.md) explain the in-app controls and their scope. Deleting app records does not delete copies you exported, printed, shared or backed up elsewhere. Manage those copies separately. There is no remote Moveventory account to delete in this version.
+Records remain locally until you remove them, clear moving data through the app, clear Android app storage or uninstall the app. [Step-by-step data deletion instructions](https://github.com/lanray07/Moveventory/blob/codex/smart-finder-qr-labels/DELETE_DATA.md) explain the in-app controls and their scope. Deleting app records does not delete copies you exported, printed, shared or backed up elsewhere. Manage those copies separately. There is no remote Moveventory household account to delete. The local deletion action also clears the local purchase-verification cache. Amazon retains its own transaction records; deleting app data does not cancel or refund an Amazon purchase. Use Amazon’s account and support controls for those records. Restoring purchases can recreate the local verification cache.
 
 ## Questions and changes
 
