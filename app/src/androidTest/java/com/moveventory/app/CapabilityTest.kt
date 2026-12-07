@@ -35,9 +35,10 @@ class CapabilityTest {
             .put("printingFrameworkAvailable",context.getSystemService(Context.PRINT_SERVICE)!=null)
             .put("microphonePermissionGranted",context.checkSelfPermission(android.Manifest.permission.RECORD_AUDIO)==PackageManager.PERMISSION_GRANTED)
             .put("cameraPermissionGranted",context.checkSelfPermission(android.Manifest.permission.CAMERA)==PackageManager.PERMISSION_GRANTED)
+            .put("internetPermissionForBilling",context.packageManager.getPackageInfo(context.packageName,PackageManager.GET_PERMISSIONS).requestedPermissions.orEmpty().contains(android.Manifest.permission.INTERNET))
             .put("cameraScanPhysicalPrintAndSpokenLanguageTests","NOT TESTED")
         val folder=File(context.getExternalFilesDir(null),"validation").apply { mkdirs() }
         File(folder,"device-capabilities.json").writeText(result.toString(2))
-        assertFalse(context.packageManager.getPackageInfo(context.packageName,PackageManager.GET_PERMISSIONS).requestedPermissions.orEmpty().contains(android.Manifest.permission.INTERNET))
+        assertTrue(result.getBoolean("internetPermissionForBilling"))
     }
 }

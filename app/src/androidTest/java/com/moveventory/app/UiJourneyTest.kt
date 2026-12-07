@@ -472,6 +472,17 @@ class UiJourneyTest {
             rule.onNode(hasScrollToIndexAction()).performScrollToIndex(4)
             rule.onNodeWithText("MoveCo A",substring=true).assertExists()
             capture("$locale-worldwide-quotes")
+            // Exercise long/RTL offer copy in the actual dialog. No product
+            // price or purchase availability is fabricated by this fixture.
+            rule.runOnUiThread { premiumFeatureFixture(vm, false); vm.showPremium.value = true }
+            val quota = java.text.NumberFormat.getIntegerInstance(java.util.Locale.forLanguageTag(locale)).format(20)
+            rule.onNodeWithText(resources.getString(R.string.billing_free, quota)).assertExists()
+            rule.onNodeWithText(resources.getString(R.string.billing_buy)).performScrollTo().assertIsNotEnabled()
+            rule.onNodeWithText(resources.getString(R.string.billing_restore)).performScrollTo().assertIsDisplayed()
+            capture("$locale-premium-offer", activeDialog = true)
+            rule.onNodeWithText(resources.getString(R.string.back)).performClick()
+            rule.waitUntil(10000) { !vm.showPremium.value }
+            rule.runOnUiThread { premiumFeatureFixture(vm) }
         }
     }
 }

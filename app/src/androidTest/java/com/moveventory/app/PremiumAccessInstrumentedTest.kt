@@ -18,7 +18,7 @@ class PremiumAccessInstrumentedTest {
         assertFalse(cache.write(pending, revision))
         assertNull(cache.read())
     }
-    @Test fun freeBoxLimitIsTransactionalAndExistingRecordsRemainEditableAfterRevocation() = runBlocking {
+    @Test fun freeBoxLimitIsTransactionalAndExistingRecordsRemainEditableAfterRevocation() = runBlocking<Unit> {
         val context = InstrumentationRegistry.getInstrumentation().targetContext
         val db = Room.inMemoryDatabaseBuilder(context, InventoryDatabase::class.java).build()
         var premium = false
