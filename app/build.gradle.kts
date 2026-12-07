@@ -20,8 +20,8 @@ android {
         applicationId = "com.moveventory.app"
         minSdk = 26
         targetSdk = 35
-        versionCode = 6
-        versionName = "0.6.0"
+        versionCode = 7
+        versionName = "0.6.1"
         buildConfigField("String", "BILLING_VERIFIER_URL", configLiteral(providers.environmentVariable("MOVEVENTORY_BILLING_VERIFIER_URL").orNull ?: ""))
         buildConfigField("String", "BILLING_PUBLIC_KEY", configLiteral(providers.environmentVariable("MOVEVENTORY_BILLING_PUBLIC_KEY").orNull ?: ""))
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"

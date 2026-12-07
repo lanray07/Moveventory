@@ -198,7 +198,19 @@ class AmazonBilling(context: Context, private val scope: CoroutineScope) : Purch
         val owner = userId
         val cacheRevision = cache.revision()
         mutable.update { it.copy(message = BillingMessage.VERIFYING, busy = true) }
-        if (receipt.isCanceled) { stored = null; withContext(Dispatchers.IO) { cache.clear() }; mutable.update { it.copy(premium = false, expiresAt = 0) } }
+        if (receipt.isCanceled) {
+            // Restore can include an older refunded purchase alongside a newer
+            // repurchase. Only revoke the lease belonging to this receipt.
+            // SDK cancellation is sufficient to revoke; do not wait for RVS.
+            if (stored == null || stored?.receiptId == receipt.receiptId) {
+                stored = null
+                withContext(Dispatchers.IO) { cache.clear() }
+                if (epoch != generation || userId != owner) return@withLock
+                mutable.update { it.copy(premium = false, expiresAt = 0) }
+            }
+            mutable.update { it.copy(busy = false, message = if (it.premium) BillingMessage.ACTIVE else BillingMessage.NOT_OWNED) }
+            return@withLock
+        }
         try {
             val token = withContext(Dispatchers.IO) { requestVerification(owner, receipt.receiptId) }
             val now = System.currentTimeMillis()

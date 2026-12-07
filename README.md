@@ -15,6 +15,8 @@ Install JDK 17 and Android SDK Platform 35. Set `ANDROID_HOME` or create an untr
 
 Debug package: `com.moveventory.app.debug`. Production package: `com.moveventory.app`. Core inventory, search, QR generation and document generation require no account or network configuration. New installations start empty. Fictional sample data is created only by automated tests, which restore prior records afterward.
 
+The 0.6.1 follow-up fixes receipt-specific cancellation after a repurchase. Purchase/refund and physical-print test scopes are documented in [PURCHASE_PRINT_QA.md](docs/PURCHASE_PRINT_QA.md); the Amazon-submitted 0.6.0 artifact remains separate.
+
 ## Verify
 
 ```powershell
