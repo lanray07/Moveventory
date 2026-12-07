@@ -37,6 +37,7 @@ with zipfile.ZipFile(out/'Moveventory-Premium-Screenshot-Candidates.zip','w',zip
                 'image_sha256':hashlib.sha256(image_path.read_bytes()).hexdigest(),'source_capture':native.relative_to(ROOT).as_posix(),
                 'source_sha256':hashlib.sha256(native.read_bytes()).hexdigest(),'source_apk_sha256':apk_hash,
                 'source_test_apk_sha256':test_apk_hash,
+                'premium_access_source':'Explicit androidTest-only feature fixture; not purchasing evidence',
                 'headline':draft['fields']['headline_'+str(index+1)],'renderer':'Android Canvas + StaticLayout; system chrome cropped; app pixels preserved',
                 'source_crop':json.loads(image_path.with_suffix('.json').read_text(encoding='utf-8')),
                 'dimensions':[1920,1200],'native_language_reviewed':False,'submission_approved':False})

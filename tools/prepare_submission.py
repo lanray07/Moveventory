@@ -62,7 +62,7 @@ def build(root=ROOT,targets=TARGETS):
             'github_urls':{'website':GITHUB,'support_website':GITHUB+'/issues','privacy_policy_url':PRIVACY_URL},
             'unresolved_fields':{'support_email':None,'pricing_and_sku':None,
                 'distribution_countries':None,'content_rating_questionnaire':None,'user_data_privacy_questionnaire':None,'owner_signed_release':None},
-            'asset_note':'Premium compositions are the preferred candidates for review. Use native alternatives when the actual field requires app-only images. Console acceptance and native-language review remain unverified.'}
+            'asset_note':'Premium compositions are the preferred candidates for review. Captures use an explicit androidTest-only Premium fixture; they do not verify purchases. Use native alternatives when the actual field requires app-only images. Console acceptance and native-language review remain unverified.'}
         (out/f'{locale}.json').write_text(json.dumps(packet,ensure_ascii=False,indent=2)+'\n',encoding='utf-8',newline='\n');packets.append(packet)
     (out/'INDEX.json').write_text(json.dumps({'listing_candidates':len(packets),'console_actions_performed_by_generator':False,
         'manual_console_state':'See docs/SUBMISSION_WORKSHEET.md; not verified by this generator','submitted':False,

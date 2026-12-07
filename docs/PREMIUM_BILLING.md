@@ -22,6 +22,8 @@ Free users can create one active project and up to 20 non-archived boxes per pro
 
 The production receipt service, its shared secret and final public key/URL remain unconfigured. A local QA bridge is not a production endpoint. Do not submit until these dependencies and the remaining release checks are resolved.
 
+Vercel's [Hobby plan](https://vercel.com/docs/plans/hobby) is restricted to non-commercial personal use. The connected team's commercial-plan eligibility could not be confirmed from the connector; its browser billing page requires sign-in. No plan upgrade or hosting deployment has been performed. Use an already eligible plan or obtain a separate hosting decision before deploying this paid-feature verifier.
+
 ## Testing boundaries
 
 JVM tests exercise signed lease bindings, tampering, expiry, sandbox rejection and free limits. Server tests cover RVS validation, cancellation, upstream failures, request-size limits and missing secrets. Device tests cover repository limits and stale cache writes. Feature/screenshot fixtures explicitly set a test entitlement inside the instrumentation APK; they do not prove purchasing.
