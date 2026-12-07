@@ -21,4 +21,10 @@ Run python -m unittest discover -s tools -p 'test_*.py' for guards and python to
 
 The production candidate is local at deliverables/android/release/Moveventory-release.apk and ignored by Git. The public report records its hash. package_delivery.py preserves and verifies separately signed candidates; it refuses stale build evidence or mismatched fingerprints instead of overwriting owner work.
 
-The candidate was retained in the Amazon draft. Publishing and review submission remain unauthorized. Billing integration, fresh signed-install/device and physical print checks, native-language and policy reviews remain release gates.
+The candidate was retained in the Amazon draft. Publishing and review submission remain unauthorized. Billing integration, broader signed-release device and physical print checks, native-language and policy reviews remain release gates.
+
+Fresh signed candidate installation and startup passed on the physical KFTRWI/API 28 tablet. The installed APK hash and certificate match the candidate; activity resumed with no observed fatal/ANR lines. See deliverables/validation/signed-release-fire-startup.json. Camera, speech, printing, purchase and full release journeys are not covered by this check. The owned QA emulator did not become online and was stopped.
+
+The verifier accepts numbered, SDK-range and Build Tools 37 scheme-prefixed signer labels, requires exactly one signer, and checks every reported certificate against the pin. SDK-range labels are emitted by the Android [apksigner implementation](https://android.googlesource.com/platform/tools/apksig/+/refs/heads/main/src/apksigner/java/com/android/apksigner/ApkSignerTool.java). Unknown or mismatched identities fail closed.
+
+The checksum-verified official Build Tools 37 apksigner JAR passed all four real signing scenarios locally and independently verified the owner APK. See deliverables/validation/apksigner37-compatibility.json; the Windows SDK 36 workflow was also verified.

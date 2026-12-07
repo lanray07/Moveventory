@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-07",
+  "commit": "a85e9ffbe86edf64245a0e4fa425ad5521fa356a",
+  "status": "success",
+  "url": "https://github.com/lanray07/Moveventory/actions/runs/47773096694",
+  "python_regressions": 23,
+  "local_jvm_regressions": 57,
+  "real_signing_scenarios": 4,
+  "owner_key_used_in_ci": false,
+  "steps": [
+    {
+      "name": "Set up job",
+      "conclusion": "success"
+    },
+    {
+      "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+      "conclusion": "success"
+    },
+    {
+      "name": "Run actions/setup-java@b6effb05e454b25005698d916606bdc6ffcbf961",
+      "conclusion": "success"
+    },
+    {
+      "name": "Validate localization",
+      "conclusion": "success"
+    },
+    {
+      "name": "Build and check",
+      "conclusion": "success"
+    },
+    {
+      "name": "Verify signing workflow with disposable QA keys",
+      "conclusion": "success"
+    },
+    {
+      "name": "Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02",
+      "conclusion": "success"
+    },
+    {
+      "name": "Post Run actions/setup-java@b6effb05e454b25005698d916606bdc6ffcbf961",
+      "conclusion": "success"
+    },
+    {
+      "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+      "conclusion": "success"
+    },
+    {
+      "name": "Complete job",
+      "conclusion": "success"
+    }
+  ]
+}

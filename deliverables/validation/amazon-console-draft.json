@@ -715,7 +715,8 @@
     "Export/import compliance certification by an authorized owner",
     "Final country/distribution and optional SKU review",
     "Purchase integration and sandbox validation",
-    "Native-language and broader release reviews"
+    "Native-language and broader release reviews",
+    "Final supported-device review and broader signed-release testing"
   ],
   "defaults_not_commercially_approved": {
     "distribution": "All countries and regions"
@@ -1064,9 +1065,9 @@
     "export_compliance_note": "Unchecked in final live form. The control reappeared checked after reload; the unchecked state is not reliably persisted. Owner must assess and explicitly review certification before submission. No certification or Submit for Review action was taken."
   },
   "ci": {
-    "commit": "788b6d0ed4ae150f3cfec39aafbe97478116a5ee",
+    "commit": "a85e9ffbe86edf64245a0e4fa425ad5521fa356a",
     "status": "success",
-    "url": "https://github.com/lanray07/Moveventory/actions/runs/47700096535"
+    "url": "https://github.com/lanray07/Moveventory/actions/runs/47773096694"
   },
   "signed_candidate": {
     "date": "2026-12-07",

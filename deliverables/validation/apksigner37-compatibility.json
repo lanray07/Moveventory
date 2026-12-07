@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "source": "https://dl.google.com/android/repository/build-tools_r37_linux.zip",
+  "archive_checksum_verified": true,
+  "build_tools_apksigner": "37.0.0",
+  "host_tested": "Windows JDK 17, official Linux cross-platform apksigner JAR",
+  "qa_signing_scenarios": 4,
+  "owner_apk_independently_verified": true,
+  "owner_key_used": false,
+  "temporary_files_removed_on_exit": true
+}

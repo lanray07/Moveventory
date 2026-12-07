@@ -40,6 +40,13 @@
     "Final store review and explicit publication authorization"
   ],
   "amazon_draft_only": true,
-  "fresh_signed_install_tested": false,
-  "package_delivery_preservation_verified": true
+  "fresh_signed_install_tested": true,
+  "package_delivery_preservation_verified": true,
+  "signed_install_scope": "Physical KFTRWI/API 28 fresh install, resumed activity and startup log observation; wider release journeys remain untested",
+  "signed_install_evidence": "signed-release-fire-startup.json",
+  "ci": {
+    "commit": "a85e9ffbe86edf64245a0e4fa425ad5521fa356a",
+    "status": "success",
+    "url": "https://github.com/lanray07/Moveventory/actions/runs/47773096694"
+  }
 }
