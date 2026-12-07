@@ -22,3 +22,6 @@ deliverables/store-assets/Moveventory-Premium-Screenshot-Candidates.zip
 .vercel/
 node_modules/
 *private*.pem
+.wrangler/
+.dev.vars
+.dev.vars.*

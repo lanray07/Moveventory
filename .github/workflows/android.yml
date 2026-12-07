@@ -13,6 +13,11 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: server/package-lock.json
       - uses: actions/setup-java@b6effb05e454b25005698d916606bdc6ffcbf961 # v5
         with:
           distribution: temurin
@@ -25,6 +30,14 @@ jobs:
           python3 -m unittest discover -s tools -p 'test_*.py'
       - name: Verify receipt server
         run: node --test server/test/*.test.mjs
+      - name: Verify Cloudflare runtime
+        working-directory: server
+        env:
+          WRANGLER_SEND_METRICS: 'false'
+        run: |
+          npm ci --ignore-scripts --no-audit --no-fund
+          npm run worker:check
+          npm run worker:test
       - name: Build and check
         run: bash gradlew :app:testDebugUnitTest :app:lintDebug :app:assembleDebug :app:assembleDebugAndroidTest :app:assembleRelease --console=plain
       - name: Verify signing workflow with disposable QA keys
@@ -38,4 +51,5 @@ jobs:
             app/build/outputs/apk/
             deliverables/localization/validation/
             deliverables/validation/signing-workflow-smoke.json
+            deliverables/validation/cloudflare-worker-smoke.json
           retention-days: 14

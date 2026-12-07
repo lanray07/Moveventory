@@ -4,6 +4,18 @@ Stateless Node.js 22+ verification service. It receives only Amazon user/receipt
 
 Deploy the server directory as a separate project on an approved host. The Vercel entry point is api/verify.mjs, using the native POST Request/Response API. Confirm commercial-plan eligibility, request limits, region, log retention and a durable IP rate limit before production. The in-process limiter is only a secondary guard and is not shared between instances. Do not enable logging of RVS URLs: Amazon places its shared secret in the URL path.
 
+## Cloudflare Workers deployment
+
+The owner approved a free commercial-eligible host after the authenticated Vercel API confirmed Hobby. The connected Supabase organization already uses its two free active project slots; neither existing project was modified. `worker.mjs` and `wrangler.jsonc` prepare a separate stateless Cloudflare Worker at `/verify`. No database or household data is involved.
+
+Run `npm ci --ignore-scripts`, `npm run worker:check` and `npm run worker:test` here. Pinned Wrangler/Miniflare exercise the actual workerd runtime with disposable in-memory keys and fully intercepted upstream traffic. `fetch_redirect_error` explicitly preserves the upstream redirect rejection used by the Node verifier. The runtime check is not a production RVS test.
+
+The edge rate-limit binding permits approximately 30 requests per minute per hashed connecting IP within each Cloudflare location. It is shared by edge infrastructure rather than an individual JavaScript instance, but is not a strict global quota. A missing or failed binding denies verification. Worker observability is disabled to avoid application request logs; Cloudflare still processes infrastructure/network information. Review the account's data settings before launch.
+
+Before deployment, confirm the account is on Workers Free and that `moveventory-receipts` does not exist. No paid plan, subscription, billing permission expansion or other existing Worker may be changed. Configure `AMAZON_RVS_SHARED_SECRET` and the separate `ENTITLEMENT_PRIVATE_KEY_PEM` using protected Worker secrets; keep the public parameters in wrangler.jsonc. Do not pass secrets in CLI arguments or commit them. Pin the resulting public HTTPS URL/key into the Android build only after deployed verification succeeds.
+
+Workers Free has request/CPU limits and no paid upgrade is authorized. Validate actual deployed CPU behavior and outages before submission. A successful local dry run does not prove plan eligibility, a live endpoint or production purchasing. Sources: [Workers pricing](https://developers.cloudflare.com/workers/platform/pricing/), [limits](https://developers.cloudflare.com/workers/platform/limits/), [rate limiting](https://developers.cloudflare.com/workers/runtime-apis/bindings/rate-limit/).
+
 ## Server-only configuration
 
 - AMAZON_RVS_SHARED_SECRET: the owner's Amazon RVS shared secret, stored as a protected hosting secret. Never in the APK, GitHub or chat.

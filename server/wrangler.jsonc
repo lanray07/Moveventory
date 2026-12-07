@@ -1,0 +1,19 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "moveventory-receipts",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-12-07",
+  "compatibility_flags": ["nodejs_compat", "fetch_redirect_error"],
+  "workers_dev": true,
+  "observability": { "enabled": false },
+  "vars": {
+    "RVS_ENVIRONMENT": "production",
+    "PREMIUM_SKU": "moveventory_premium_lifetime",
+    "ALLOW_AMAZON_BETA_RECEIPTS": "false"
+  },
+  "ratelimits": [{
+    "name": "RECEIPT_RATE_LIMIT",
+    "namespace_id": "143467003",
+    "simple": { "limit": 30, "period": 60 }
+  }]
+}

@@ -1,4 +1,5 @@
 import { createHash, createPrivateKey, sign } from 'node:crypto';
+import { Buffer } from 'node:buffer';
 
 export const hash = value => createHash('sha256').update(value).digest('hex');
 const ID = /^[A-Za-z0-9_+=/:.\-]{1,512}$/;
