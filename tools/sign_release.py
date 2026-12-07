@@ -88,13 +88,15 @@ def apk_info(apk, tools):
 def verify_apk(apk, expected, tools):
     info = apk_info(apk, tools)
     output = run([tools['java'], '-jar', tools['apksigner'], 'verify', '--verbose', '--print-certs', apk])
-    # New Build Tools also label signers with SDK ranges (v3.1 output).
+    # Build Tools 37 labels schemes as V3.0 Signer:; older tools use
+    # numbered signers or SDK ranges. Source-stamp certificates are excluded.
     # Require one actual signer and every reported scheme/range to use the pin.
-    certs = re.findall(r'^Signer (?:#\d+|\(minSdkVersion=[^\r\n]+\)) certificate SHA-256 digest: ([0-9a-fA-F]+)$', output, re.M)
+    signer_label = r'(?:Signer (?:#\d+|\(minSdkVersion=[^\r\n]+\))|V[1-4](?:\.\d+)? Signer:)'
+    certs = re.findall(r'^' + signer_label + r' certificate SHA-256 digest: ([0-9a-fA-F]+)$', output, re.M)
     count = re.search(r'^Number of signers: (\d+)$', output, re.M)
     if not count or count[1] != '1' or not certs or any(fingerprint(c) != fingerprint(expected) for c in certs):
         raise SigningError(f'APK certificate does not match the expected production certificate (parsed signer count: {count[1] if count else "missing"}; certificate digests: {certs}).')
-    if re.search(r'^Signer [^\r\n]+ certificate DN:.*Android Debug', output, re.M | re.I):
+    if re.search(r'^' + signer_label + r' certificate DN:.*Android Debug', output, re.M | re.I):
         raise SigningError('Refusing an Android debug signing certificate.')
     if not re.search(r'^Verified using v2 scheme .*: true$', output, re.M):
         raise SigningError('APK signature scheme v2 verification did not pass.')

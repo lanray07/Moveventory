@@ -53,10 +53,16 @@ class SigningGuardsTest(unittest.TestCase):
         self.assertEqual(b'preserve this output', output.read_bytes())
 
     def test_verifies_numbered_and_sdk_range_signer_output(self):
-        for prefix in ['Signer #1', 'Signer (minSdkVersion=33, maxSdkVersion=2147483647)']:
+        for prefix in ['Signer #1', 'Signer (minSdkVersion=33, maxSdkVersion=2147483647)', 'V2 Signer:', 'V3.0 Signer:']:
             output = f'Number of signers: 1\n{prefix} certificate SHA-256 digest: {"ab" * 32}\nVerified using v2 scheme (APK Signature Scheme v2): true\n'
             with self.subTest(prefix=prefix), patch.object(signing, 'apk_info', return_value={}), patch.object(signing, 'run', side_effect=[output, '']):
                 self.assertEqual('ab' * 32, signing.verify_apk(self.apk, 'ab' * 32, {'java':'java','apksigner':'jar','zipalign':'zipalign'})['certificate_sha256'])
+
+    def test_new_scheme_prefix_still_rejects_debug_certificate(self):
+        output = f'Number of signers: 1\nV3.0 Signer: certificate SHA-256 digest: {"ab" * 32}\nV3.0 Signer: certificate DN: CN=Android Debug,O=Android,C=US\n'
+        with patch.object(signing, 'apk_info', return_value={}), patch.object(signing, 'run', return_value=output):
+            with self.assertRaisesRegex(signing.SigningError, 'debug signing certificate'):
+                signing.verify_apk(self.apk, 'ab' * 32, {'java':'java','apksigner':'jar'})
 
     def test_rejects_additional_or_different_range_signers(self):
         for count, other in [(2, 'ab' * 32), (1, 'cd' * 32)]:
