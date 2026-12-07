@@ -425,7 +425,9 @@ class UiJourneyTest {
     }
     @Test fun worldwideDraftResourcesRenderFinderAndLabels() {
         val fixtures=InstrumentationRegistry.getInstrumentation().context.assets.open("localized-fixtures.json").bufferedReader().use { com.google.gson.JsonParser.parseReader(it).asJsonObject }
-        for(locale in supportedLocales) {
+        val requestedLocale = InstrumentationRegistry.getArguments().getString("locale_filter")
+        require(requestedLocale == null || requestedLocale in supportedLocales)
+        for(locale in supportedLocales.filter { requestedLocale == null || it == requestedLocale }) {
             val resources=rule.activity.createConfigurationContext(android.content.res.Configuration(rule.activity.resources.configuration).apply { setLocale(java.util.Locale.forLanguageTag(locale)) }).resources
             val expected=mapOf("it-IT" to "Scatole","pt-BR" to "Caixas","pt-PT" to "Caixas","nl-NL" to "Dozen","pl-PL" to "Pudła","sv-SE" to "Flyttlådor","ja-JP" to "箱","hi-IN" to "डिब्बे","tr-TR" to "Kutular","id-ID" to "Kardus","ko-KR" to "상자","zh-Hans" to "箱子","zh-Hant" to "箱子")
             expected[locale]?.let { org.junit.Assert.assertEquals("Runtime resource fallback for $locale",it,resources.getString(R.string.boxes)) }
@@ -476,7 +478,10 @@ class UiJourneyTest {
             // price or purchase availability is fabricated by this fixture.
             rule.runOnUiThread { premiumFeatureFixture(vm, false); vm.showPremium.value = true }
             val quota = java.text.NumberFormat.getIntegerInstance(java.util.Locale.forLanguageTag(locale)).format(20)
-            rule.onNodeWithText(resources.getString(R.string.billing_free, quota)).assertExists()
+            try {
+                rule.waitUntil(10000) { rule.onAllNodesWithText(resources.getString(R.string.billing_free, quota)).fetchSemanticsNodes().size == 1 }
+                rule.onNodeWithText(resources.getString(R.string.billing_free, quota)).assertExists()
+            } catch (failure: Throwable) { capture("$locale-premium-offer-failure", activeDialog = true); throw failure }
             rule.onNodeWithText(resources.getString(R.string.billing_buy)).performScrollTo().assertIsNotEnabled()
             rule.onNodeWithText(resources.getString(R.string.billing_restore)).performScrollTo().assertIsDisplayed()
             capture("$locale-premium-offer", activeDialog = true)

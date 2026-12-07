@@ -45,16 +45,21 @@ val Teal = Color(0xFF217565)
 val Sand = Color(0xFFF0E1CB)
 val Ivory = Color(0xFFFAF8F3)
 
+// Android Dialog supplies its own platform context/configuration. Keep the
+// user's selected resource context in an app-owned local across dialog roots.
+private val LocalMoveventoryContext = staticCompositionLocalOf<android.content.Context?> { null }
+
 @Composable fun tr(@StringRes id: Int, vararg args: Any): String {
     LocalConfiguration.current
-    return if(args.isEmpty()) LocalContext.current.getString(id) else LocalContext.current.getString(id, *args)
+    val context = LocalMoveventoryContext.current ?: LocalContext.current
+    return if(args.isEmpty()) context.getString(id) else context.getString(id, *args)
 }
 
-@Composable fun appLocale(): Locale = LocalConfiguration.current.locales[0]
+@Composable fun appLocale(): Locale = (LocalMoveventoryContext.current ?: LocalContext.current).resources.configuration.locales[0]
 
 @Composable fun countText(id: Int, count: Int): String {
     LocalConfiguration.current
-    return LocalContext.current.resources.getQuantityString(id, count, count)
+    return (LocalMoveventoryContext.current ?: LocalContext.current).resources.getQuantityString(id, count, count)
 }
 
 fun statusResource(status:String):Int = when(status) {
@@ -79,7 +84,7 @@ fun statusResource(status:String):Int = when(status) {
     val scheme = if (dark) darkColorScheme(primary = Color(0xFF8BD5BF), background = Color(0xFF111E24), surface = Color(0xFF19292F), secondaryContainer = Color(0xFF344F48))
         else lightColorScheme(primary = Teal, onPrimary = Color.White, secondary = Slate, background = Ivory, surface = Color.White,
             surfaceVariant = Color(0xFFF1EEE7), secondaryContainer = Sand, onSecondaryContainer = Slate)
-    CompositionLocalProvider(LocalContext provides context, LocalConfiguration provides configuration,
+    CompositionLocalProvider(LocalMoveventoryContext provides context, LocalContext provides context, LocalConfiguration provides configuration,
         LocalLayoutDirection provides if (configuration.layoutDirection == android.view.View.LAYOUT_DIRECTION_RTL) LayoutDirection.Rtl else LayoutDirection.Ltr) {
         MaterialTheme(colorScheme = scheme, typography = Typography()) {
             Surface(Modifier.fillMaxSize(), color = MaterialTheme.colorScheme.background) {
