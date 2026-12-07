@@ -79,9 +79,15 @@
   "remaining": [
     "Real charged purchase and real refund through the production Amazon account",
     "100 mm calibration measurement and other printers/paper stocks",
-    "Native Fire print-service hardware job (this physical proof used desktop Acrobat)",
-    "Amazon submission is still the separate 0.6.0 artifact"
+    "Native Fire print-service hardware job (this physical proof used desktop Acrobat)"
   ],
   "real_money_tests": "Deferred at owner request: keep this run free",
-  "private_camera_diagnostics_removed": true
+  "private_camera_diagnostics_removed": true,
+  "amazon_submission": {
+    "date": "2026-12-07",
+    "state_observed": "Submitted",
+    "version_code": 7,
+    "released": false,
+    "evidence": "deliverables/validation/amazon-production-submission-0.6.1.json"
+  }
 }

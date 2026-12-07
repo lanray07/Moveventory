@@ -20,8 +20,10 @@
   "signature_verification": "PASS",
   "v2_signature": "PASS",
   "zip_alignment_16k": "PASS",
-  "uploaded": false,
+  "uploaded": true,
   "published": false,
   "unsigned_input_sha256": "3e151cae388a3008ecc8d6248faa0dc6c4a18b1fcc02cb4fa88f8e5ea826b08c",
-  "readiness": "SIGNED_CANDIDATE_ONLY; remaining product/policy/device gates still apply"
+  "readiness": "SUBMITTED_FOR_AMAZON_REVIEW; approval and broader verification boundaries remain",
+  "submitted": true,
+  "submission_date": "2026-12-07"
 }

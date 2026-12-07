@@ -18,7 +18,7 @@ Measure the calibration line between its outer ticks: target 100 mm. Check that 
 
 ## Remaining production boundary
 
-Amazon App Tester and RVS Cloud Sandbox simulate purchases; no real money moves. Charged purchase/refund checks require an eligible Amazon account, an available store build and the owner's participation. Never use the sandbox key or HTTP bridge in a release. The currently submitted 0.6.0 APK is a separate immutable artifact; a source fix does not update that Amazon binary automatically.
+Amazon App Tester and RVS Cloud Sandbox simulate purchases; no real money moves. Charged purchase/refund checks require an eligible Amazon account, an available store build and the owner's participation. Never use the sandbox key or HTTP bridge in a release. The historical submitted 0.6.0 APK remains a separate immutable artifact. On 7 December 2026, after owner authorization, the verified signed 0.6.1 APK replaced it and Amazon confirmed Submitted, version code 7. See deliverables/validation/amazon-production-submission-0.6.1.json.
 
 ## Extended sandbox result
 

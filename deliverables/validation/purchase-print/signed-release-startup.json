@@ -11,5 +11,5 @@
   "apk_sha256": "4db5617526a2cdd2e2ce914b385155e6505a796f010742f2521df3e91921a8ef",
   "certificate_sha256": "8e44b787e9efe656c2172e324da8f1683d49cb020e751f7e2747863e92a81401",
   "debuggable": false,
-  "uploaded_to_amazon": false
+  "uploaded_to_amazon": true
 }
