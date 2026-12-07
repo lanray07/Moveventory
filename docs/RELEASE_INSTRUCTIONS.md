@@ -1,6 +1,6 @@
 # Release instructions
 
-The owner authorized submission after Premium billing is finished. Release gates remain open. A dedicated owner key signed 0.5.0 previously; that old binary lacks billing and must not be submitted as 0.6.0. Keep its artifact intact while preparing the new version.
+Amazon Release Tracks shows the signed, production-configured 0.6.0 (version code 6) as Submitted on 7 December 2026; the Premium item is Approved. The app is not yet approved or released. See SUBMISSION_WORKSHEET.md and deliverables/validation/amazon-production-submission.json. Keep the older 0.5.0 artifact intact for provenance. The checklist below also records broader review and testing boundaries that remain unverified.
 
 1. Finish the missing product modules and regression tests; resolve all release-blocking defects. Check every mandatory master-brief criterion against evidence.
 2. Review the brand and demand assumptions. The owner has approved the £7.99 lifetime offer, SKU and limits in PREMIUM_OFFER.json; the Amazon entitlement is a saved draft.

@@ -1,6 +1,6 @@
 # Premium billing
 
-The owner approved £7.99 once for lifetime Premium on 7 December 2026. Amazon's entitlement SKU is `moveventory_premium_lifetime`; the app download remains Free. See PREMIUM_OFFER.json for the exact free limits. The Amazon product is a saved draft, not a published purchase offer.
+The owner approved £7.99 once for lifetime Premium on 7 December 2026. Amazon's entitlement SKU is `moveventory_premium_lifetime`; the app download remains Free. See PREMIUM_OFFER.json for the exact free limits. Amazon’s In-App Items dashboard shows the product Approved after Submit to Test and Live on 7 December 2026. This does not establish app approval or a successful charged purchase.
 
 ## Implementation
 

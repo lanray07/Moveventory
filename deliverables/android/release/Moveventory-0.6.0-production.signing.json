@@ -24,5 +24,5 @@
   "published": false,
   "unsigned_input_sha256": "8d3374fc3919932810d7382f03102c8ea9543144dca8b60aeff778a770cd396e",
   "readiness": "SIGNED_CANDIDATE_ONLY; remaining product/policy/device gates still apply",
-  "submission_status": "Saved Amazon draft, Version Code 6; not submitted"
+  "submission_status": "Submitted for Amazon review, Version Code 6; app not yet released"
 }

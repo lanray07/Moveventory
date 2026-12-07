@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "status": "REFRESHED_PRODUCTION_DRAFT_NOT_SUBMITTED",
+  "status": "APP_SUBMITTED_IAP_APPROVED",
   "source_commit": "152d83f16ba72e85582e5d2af1985cf57e338544",
   "version_code": 6,
   "version_name": "0.6.0",
@@ -84,11 +84,18 @@
   "download_price": "Free",
   "iap_base_price": "GBP 7.99",
   "iap_sku": "moveventory_premium_lifetime",
-  "iap_state_observed": "Ready to Submit",
+  "iap_state_observed": "Approved",
   "export_checkbox_observed_checked": true,
   "owner_export_confirmation_received": true,
-  "app_submitted": false,
-  "iap_submitted": false,
+  "app_submitted": true,
+  "iap_submitted": true,
   "published": false,
-  "evidence_scope": "Manual live console observations; local capture manifests trace files selected for upload. Amazon-served image bytes were not independently compared. Historical 0.5 console evidence remains in amazon-console-draft.json."
+  "evidence_scope": "Manual live console observations; local capture manifests trace files selected for upload. Amazon-served image bytes were not independently compared. Historical 0.5 console evidence remains in amazon-console-draft.json.",
+  "iap_submission_action": "Submit to Test and Live",
+  "iap_last_submitted_date": "Dec 7, 2026",
+  "app_state_observed": "Submitted",
+  "app_submission_date": "2026-12-07",
+  "app_submission_action": "Submit for Review > 100% (Full Release) > Release to All Users",
+  "app_released": false,
+  "submission_result_url": "https://developer.amazon.com/apps-and-games/console/app/amzn1.devportal.mobileapp.2fcde107cc044dae97232abbd572eabc/release-tracks"
 }
