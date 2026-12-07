@@ -1,5 +1,9 @@
 # Amazon draft submission worksheet — 7 December 2026
 
+## Verified 0.6.1 follow-up candidate
+
+The receipt-specific refund fix is committed and verified with Amazon App Tester/live RVS Cloud Sandbox cancellation, eight production-configured Fire checks, and all four physically printed Epson A4 labels through the Fire camera. The signed 0.6.1/version code 7 candidate updates the existing production installation and passes startup/hash checks. See PURCHASE_PRINT_QA.md and deliverables/validation/verified-build-0.6.1.json. It has not replaced the already submitted 0.6.0 Amazon binary. Screenshots and saved forms below retain their original 0.6.0 provenance; the label renderer is unchanged.
+
 ## Current production update — app Submitted, IAP Approved
 
 Cloudflare Workers Free was confirmed in the authenticated dashboard. The production verifier is deployed with encrypted secrets, disabled application logging/tracing and a 30-per-minute hashed-IP rate limit. Live signed inactive receipt verification and rate rejection passed. Production active purchases, LAT, refund/revocation and account switching remain unverified. App Tester/live RVS Cloud Sandbox purchase/restore/outage checks passed separately.

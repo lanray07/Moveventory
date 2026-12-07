@@ -1,0 +1,19 @@
+
+com.moveventory.app.PhysicalLabelScanTest:
+Error in printedSheetOpensAllFourMatchingBoxesThroughCamera(com.moveventory.app.PhysicalLabelScanTest):
+androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 300000 ms
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:504)
+	at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:339)
+	at com.moveventory.app.PhysicalLabelScanTest.printedSheetOpensAllFourMatchingBoxesThroughCamera(PhysicalLabelScanTest.kt:75)
+
+
+Time: 305.571
+There was 1 failure:
+1) printedSheetOpensAllFourMatchingBoxesThroughCamera(com.moveventory.app.PhysicalLabelScanTest)
+androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 300000 ms
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:504)
+	at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:339)
+	at com.moveventory.app.PhysicalLabelScanTest.printedSheetOpensAllFourMatchingBoxesThroughCamera(PhysicalLabelScanTest.kt:75)
+
+FAILURES!!!
+Tests run: 1,  Failures: 1

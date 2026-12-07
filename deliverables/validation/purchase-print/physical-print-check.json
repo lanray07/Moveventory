@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-07",
+  "printer": "Epson WF-4820 network queue",
+  "paper": "A4",
+  "copies": 1,
+  "scaling": "Actual size",
+  "duplex": false,
+  "source_pdf": "deliverables/qr-labels/sample-pdf-sheets/Moveventory-A4.pdf",
+  "source_pdf_sha256": "a79c7a7d45c84c130e4d9870aa6c9a827fb21e15fe7667817491305fa43ba876",
+  "proof_pdf": "output/pdf/Moveventory-A4-print-proof.pdf",
+  "proof_sha256": "cdf41144820d98a85acfc9996a68403b422f7c0ab0849b8370594373671ee779",
+  "owner_confirmed_printed": true,
+  "calibration_target_mm": 100,
+  "calibration_measured_mm": null,
+  "phone_camera_message": "no usable data found",
+  "phone_camera_result_is_proof_of_decode_failure": false,
+  "moveventory_optical_test": "PASS",
+  "charged_purchase_tested": false,
+  "real_refund_tested": false,
+  "optical_codes_confirmed": [
+    "KIT-001",
+    "LIV-001",
+    "BED-001",
+    "OFF-001"
+  ],
+  "optical_device": "Amazon KFTRWI/API 28",
+  "optical_seconds": 64.101,
+  "synthetic_camera_scan_injected": false,
+  "premium_source": "Explicit androidTest-only feature fixture, not purchase evidence",
+  "temporary_records_removed": true
+}

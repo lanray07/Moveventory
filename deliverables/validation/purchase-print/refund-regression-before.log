@@ -1,0 +1,47 @@
+
+com.moveventory.app.BillingRevocationInstrumentedTest:.
+Error in olderCancelledPurchaseDoesNotRevokeNewerRepurchase(com.moveventory.app.BillingRevocationInstrumentedTest):
+java.lang.AssertionError: Cancellation must affect only the matching cached receipt expected:<true> but was:<false>
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:120)
+	at com.moveventory.app.BillingRevocationInstrumentedTest$scenario$1.invokeSuspend(BillingRevocationInstrumentedTest.kt:36)
+	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:33)
+	at kotlinx.coroutines.internal.ScopeCoroutine.afterResume(Scopes.kt:32)
+	at kotlinx.coroutines.AbstractCoroutine.resumeWith(AbstractCoroutine.kt:102)
+	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:46)
+	at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:108)
+	at kotlinx.coroutines.EventLoopImplBase.processNextEvent(EventLoop.common.kt:280)
+	at kotlinx.coroutines.BlockingCoroutine.joinBlocking(Builders.kt:85)
+	at kotlinx.coroutines.BuildersKt__BuildersKt.runBlocking(Builders.kt:59)
+	at kotlinx.coroutines.BuildersKt.runBlocking(Unknown Source:1)
+	at kotlinx.coroutines.BuildersKt__BuildersKt.runBlocking$default(Builders.kt:38)
+	at kotlinx.coroutines.BuildersKt.runBlocking$default(Unknown Source:1)
+	at com.moveventory.app.BillingRevocationInstrumentedTest.scenario(BillingRevocationInstrumentedTest.kt:18)
+	at com.moveventory.app.BillingRevocationInstrumentedTest.olderCancelledPurchaseDoesNotRevokeNewerRepurchase(BillingRevocationInstrumentedTest.kt:42)
+
+
+Time: 1.979
+There was 1 failure:
+1) olderCancelledPurchaseDoesNotRevokeNewerRepurchase(com.moveventory.app.BillingRevocationInstrumentedTest)
+java.lang.AssertionError: Cancellation must affect only the matching cached receipt expected:<true> but was:<false>
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:120)
+	at com.moveventory.app.BillingRevocationInstrumentedTest$scenario$1.invokeSuspend(BillingRevocationInstrumentedTest.kt:36)
+	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:33)
+	at kotlinx.coroutines.internal.ScopeCoroutine.afterResume(Scopes.kt:32)
+	at kotlinx.coroutines.AbstractCoroutine.resumeWith(AbstractCoroutine.kt:102)
+	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:46)
+	at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:108)
+	at kotlinx.coroutines.EventLoopImplBase.processNextEvent(EventLoop.common.kt:280)
+	at kotlinx.coroutines.BlockingCoroutine.joinBlocking(Builders.kt:85)
+	at kotlinx.coroutines.BuildersKt__BuildersKt.runBlocking(Builders.kt:59)
+	at kotlinx.coroutines.BuildersKt.runBlocking(Unknown Source:1)
+	at kotlinx.coroutines.BuildersKt__BuildersKt.runBlocking$default(Builders.kt:38)
+	at kotlinx.coroutines.BuildersKt.runBlocking$default(Unknown Source:1)
+	at com.moveventory.app.BillingRevocationInstrumentedTest.scenario(BillingRevocationInstrumentedTest.kt:18)
+	at com.moveventory.app.BillingRevocationInstrumentedTest.olderCancelledPurchaseDoesNotRevokeNewerRepurchase(BillingRevocationInstrumentedTest.kt:42)
+
+FAILURES!!!
+Tests run: 2,  Failures: 1

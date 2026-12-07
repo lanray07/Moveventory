@@ -28,3 +28,5 @@ Fresh signed candidate installation and startup passed on the physical KFTRWI/AP
 The verifier accepts numbered, SDK-range and Build Tools 37 scheme-prefixed signer labels, requires exactly one signer, and checks every reported certificate against the pin. SDK-range labels are emitted by the Android [apksigner implementation](https://android.googlesource.com/platform/tools/apksig/+/refs/heads/main/src/apksigner/java/com/android/apksigner/ApkSignerTool.java). Unknown or mismatched identities fail closed.
 
 The checksum-verified official Build Tools 37 apksigner JAR passed all four real signing scenarios locally and independently verified the owner APK. See deliverables/validation/apksigner37-compatibility.json; the Windows SDK 36 workflow was also verified.
+
+The 0.6.1 follow-up is separately signed at deliverables/android/release/Moveventory-0.6.1-production.apk. Its signature pin, 16K alignment, installed hash and startup are verified; see deliverables/validation/purchase-print/signed-release-startup.json. Previous 0.5.0 and 0.6.0 artifacts remain intact. No Amazon replacement upload was performed by this follow-up.
